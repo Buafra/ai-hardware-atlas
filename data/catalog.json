@@ -3375,7 +3375,7 @@
       "source_reviewed": "2026-11-28",
       "architecture": "Blackwell Ultra",
       "power_w": 1600,
-      "power_note": "Total system power (20 A circuit required)",
+      "power_note": "Power rating",
       "memory_scope": "Shared CPU + GPU",
       "memory_gb": 748,
       "sources": [
@@ -11090,7 +11090,7 @@
       "source_reviewed": "2026-11-28",
       "architecture": "Zen 5 / RDNA 3.5",
       "power_w": 55,
-      "power_note": "Default TDP; configurable 45-120 W (cTDP)",
+      "power_note": "Power rating",
       "memory_scope": "Shared CPU + GPU",
       "memory_gb": 192,
       "sources": [
@@ -11107,7 +11107,7 @@
           "url": "https://newsroom.amd.com/news/aai-2026-client-computing-update/"
         }
       ],
-      "notes": "Top model of the Ryzen AI Max PRO 400 Series (former codename Gorgon Halo), the successor to Ryzen AI Max PRO 300 parts such as the PRO 395: 16 Zen 5 cores, Radeon 8065S graphics with 40 compute units and up to 192 GB of LPDDR5x-8533 shared by CPU and GPU, of which AMD says up to 160 GB can be dedicated graphics memory (AMD claims enough for 300B-parameter models at 4-bit). The PRO 490 (12 cores) and PRO 485 (8 cores) use Radeon 8050S (32 CUs) and also take 192 GB. AMD said on 20 May 2026 that the series would come from OEMs including HP and Lenovo in Q3 2026, and on 23 July 2026 that developer platforms with it would come in the Ryzen AI Halo and OEM systems later in 2026; no specific shipping system was checked for this edition. AMD publishes no chip price. System memory should not be compared directly with single-GPU VRAM.",
+      "notes": "Top model of the Ryzen AI Max PRO 400 Series (former codename Gorgon Halo), the successor to Ryzen AI Max PRO 300 parts such as the PRO 395: 16 Zen 5 cores, Radeon 8065S graphics with 40 compute units and up to 192 GB of LPDDR5x-8533 shared by CPU and GPU, of which AMD says up to 160 GB can be dedicated graphics memory (AMD claims enough for 300B-parameter models at 4-bit). The PRO 490 (12 cores) and PRO 485 (8 cores) use Radeon 8050S (32 CUs) and also take 192 GB. AMD said on 20 May 2026 that the series would come from OEMs including HP and Lenovo in Q3 2026, and on 23 July 2026 that developer platforms with it would come in the Ryzen AI Halo and OEM systems later in 2026; no specific shipping system was checked for this edition. AMD publishes no chip price. System memory should not be compared directly with single-GPU VRAM. Power: AMD default TDP 55 W, configurable 45-120 W (cTDP).",
       "bandwidth_tbs": null,
       "bandwidth_note": "AMD lists 256-bit LPDDR5x-8533 but no GB/s figure",
       "ai_compute": "Up to 132 TOPS overall (NPU up to 55 TOPS), precision not stated; FP16 up to 61 TFLOPS",
@@ -11122,7 +11122,31 @@
         "shows": "Ryzen AI Max PRO 400 Series chip package render (series image used on the 495 page)",
         "file": "images/ryzen-ai-max-pro-495.webp"
       },
-      "price": null
+      "price": {
+        "usd_low": 7299.99,
+        "usd_high": 7299.99,
+        "usd_kind": "US retail",
+        "aed_low": null,
+        "aed_high": null,
+        "aed_kind": null,
+        "vat_included": null,
+        "basis": "The chip is not sold alone, so this prices AMD's own Ryzen AI Halo developer platform with the Ryzen AI Max+ PRO 495 (192 GB LPDDR5x-8533, 2 TB SSD, Linux), new, checked 2026-11-28. This is the first price for the product. US, before tax: Micro Center (product 717068) $7,299.99, in-store purchase only. AMD directs buyers to order it from Micro Center, which lists it as available only at Micro Center. Micro Center returned HTTP 403, so the price comes from search snapshots of its product page, and it matches Tech Times (14 Oct 2026, available now) and later reports up to 28 Nov. The most recent store-level snapshot found, about 30 days old, showed it in stock at Phoenix, Tustin, Denver, Miami, Duluth, Marietta, Chicago and Westmont and out of stock at Santa Clara. No report of it selling out was found, but stock on 28 Nov could not be confirmed directly. No Windows (Project Zenith) 192 GB version had a US price. Left out, as different systems: B&H's HP ZBook Ultra G3a 16-inch laptop (E77ZQUT#ABA: 192 GB, 2 TB, 2.8K OLED touch) at $11,598.95. Its product-page snapshot shows In Stock but its category snapshots show Preorder, and it is far above every other 192 GB PRO 495 system. CDW lists the same part at $11,599.00 with stock not shown, and Provantage at about $9,275 as a special order. HP.com's US configurator timed out, and its 192 GB prices in search snippets conflict ($8,087 and $9,281). HP's $7,449 for 192 GB / 512 GB comes from HP's Local AI Value Calculator (TechRadar, 25 Sep 2026) and is not a store listing. Framework Desktop 192 GB ($6,799 DIY, $7,449 pre-built) is sold only as batch pre-orders. Minisforum MS-S1 Max-P495 is out of stock and shipping from Hong Kong, and its Linux version on Amazon.com at $8,839 (22 Nov) has a seller that could not be checked. GMKtec EVO-X5 Pro 192 GB ($6,799), Bosgame M5 Max ($6,199, pre-order) and Acemagic F9A are sold from the makers' own stores rather than by a US retailer. UAE: no in-stock UAE listing was found. Microless has no PRO 495 system. Zeta42 (Abu Dhabi) lists an A10A 192 GB at AED 31,499 including VAT, but as a pre-order with about six weeks' delivery (5 Nov 2026). The AED 27,356 reported for the HP ZBook is HP's calculator converting $7,449, not a listing.",
+        "checked": "2026-11-28",
+        "sources": [
+          {
+            "label": "Micro Center: AMD Ryzen AI Halo Developer Platform, Ryzen AI Max+ PRO 495, 192GB, 2TB, Linux (product 717068) $7,299.99, in-store only; store stock from a search snapshot about 30 days old (page returned 403 on 2026-11-28)",
+            "url": "https://www.microcenter.com/product/717068/amd-ryzen-ai-halo-developer-platform-with-ryzen-ai-max-pro-495-processor-linux-os"
+          },
+          {
+            "label": "AMD blog: Meet the Next AMD Ryzen AI Halo (PRO 495, 192GB; order from Micro Center)",
+            "url": "https://www.amd.com/en/blogs/2026/meet-the-next-amd-ryzen-ai-halo.html"
+          },
+          {
+            "label": "Tech Times, 14 Oct 2026: Ryzen AI Halo 192GB Linux configuration $7,299.99, available now at Micro Center",
+            "url": "https://www.techtimes.com/articles/328980/20261014/amd-ryzen-ai-halo-192gb-loads-models-no-rival-can-dgx-spark-still-wins-speed.htm"
+          }
+        ]
+      }
     },
     {
       "vendor": "NVIDIA",
@@ -11140,7 +11164,7 @@
       "source_reviewed": "2026-11-28",
       "architecture": "NVIDIA RTX Spark N1X (Grace Blackwell)",
       "power_w": 140,
-      "power_note": "TDP handled by the cooler (ASUS); 240 W adapter",
+      "power_note": "Power rating",
       "memory_scope": "Shared CPU + GPU",
       "memory_gb": 128,
       "sources": [
@@ -11169,7 +11193,7 @@
           "url": "https://www.nvidia.com/en-us/products/rtx-spark/"
         }
       ],
-      "notes": "First shown by ASUS at Computex on 1 June 2026 as the ProArt Mini PC (same 150 x 150 x 51 mm chassis, availability then given as fall 2026). ASUS announced availability on 18 November 2026 in 64 GB and 128 GB configurations, with pricing and availability varying by region, the same day NVIDIA said RTX Spark compact desktops from ASUS, Dell and MSI were on sale. It uses the 6,144-core GPU and 20-core CPU N1X, which NVIDIA rates at 140 W in desktops versus 45-80 W in laptops. ASUS rates it for 120B-parameter LLMs with up to 1 million tokens of context and up to four 4K displays (HDMI up to 8K). ASUS states no price in its release, and prices were not checked for this edition. The 128 GB is shared CPU/GPU memory and should not be compared directly with single-GPU VRAM. Cooling: dual fans, four heat pipes.",
+      "notes": "First shown by ASUS at Computex on 1 June 2026 as the ProArt Mini PC (same 150 x 150 x 51 mm chassis, availability then given as fall 2026). ASUS announced availability on 18 November 2026 in 64 GB and 128 GB configurations, with pricing and availability varying by region, the same day NVIDIA said RTX Spark compact desktops from ASUS, Dell and MSI were on sale. It uses the 6,144-core GPU and 20-core CPU N1X, which NVIDIA rates at 140 W in desktops versus 45-80 W in laptops. ASUS rates it for 120B-parameter LLMs with up to 1 million tokens of context and up to four 4K displays (HDMI up to 8K). ASUS states no price in its release, and prices were not checked for this edition. The 128 GB is shared CPU/GPU memory and should not be compared directly with single-GPU VRAM. Cooling: dual fans, four heat pipes. Power: ASUS says the cooler handles the 140 W TDP; 240 W adapter.",
       "bandwidth_tbs": 0.3,
       "bandwidth_note": "300 GB/s stated by ASUS (LPDDR5X-9400), shared by CPU and GPU",
       "ai_compute": "Up to 1 petaflop FP4 (sparsity not stated)",
@@ -11184,7 +11208,47 @@
         "shows": "ASUS ProArt GR1X mini PCs in silver (lying flat) and black (standing upright)",
         "file": "images/asus-proart-gr1x.webp"
       },
-      "price": null
+      "price": {
+        "usd_low": 4499.99,
+        "usd_high": 4999.99,
+        "usd_kind": "US retail",
+        "aed_low": 21000,
+        "aed_high": 21000,
+        "aed_kind": "UAE retail",
+        "vat_included": true,
+        "basis": "New ASUS ProArt GR1X (RTX Spark N1X, 20-core CPU / 6,144-core GPU), 64 GB and 128 GB configurations, checked 2026-11-28. Only 64 GB units had a qualifying price. This is the first price for the product, which went on sale in the US on 18 Nov 2026. US, before tax: the ASUS US eShop shows all three of its GR1X listings as 'Out of stock' (the 64 GB / 1 TB silver page, 90MS03L1-M00030, offers only 'Notify me'), so retailer listings are counted. Micro Center: 64 GB / 1 TB (SKU 124321, GR1X-VG0003AN) $4,499.99, in stock at about ten stores (for example Phoenix, Tustin, Denver, Cambridge, Houston, Fairfax), and 64 GB / 2 TB silver (SKU 124305) $4,999.99, in stock at most stores. Both are in-store pickup only. Micro Center pages returned HTTP 403, so these figures come from search-result snapshots of its product pages seen 2026-11-28. They match The Desk Brief's check on 19 Nov ($4,499.99 / $4,999.99, in stock at selected stores). ASUS's US where-to-buy page, loaded today, shows Micro Center 'In Stock' for GR1X-VG0003AN. Left out: Best Buy's 64 GB / 1 TB (Windows 11 Home) and 64 GB / 2 TB (Windows 11 Pro) black models, listed at $4,499.99 and $4,999.99 but shown as 'Coming Soon' with Notify Me (StorageReview, 18 Nov). Best Buy pages timed out today, and counting them would not change the range. Amazon.com's 64 GB / 2 TB black (GR1X-BG0058AN) at $4,999.99 (TechStories India, 18 Nov) and its 64 GB / 2 TB silver listing, because Amazon returned HTTP 503 and seller and stock could not be checked. Amazon's two 128 GB / 2 TB models (GR1X-VG0002AN silver, GR1X-BG0069AN black), which showed no price. Newegg's 64 GB / 2 TB offers at $6,761-$6,899, marketplace offers far above every other price, and its 128 GB / 4 TB listing, sold by a marketplace seller (STELLAR), shipped from China and out of stock. A B&H category-page price of $4,999 that showed no configuration or stock. No 128 GB unit had a US price. UAE, VAT included, in stock: Microless AED 21,000.00 for 64 GB / 1 TB (GR1X-VG0073AN, 90MS03L1-M00290), sold and fulfilled by Microless. Its search results show 'Delivered by Dec 01', and the product page shows 'In Stock' with warehouse stock 'Many'. The page also contains a 'no longer available / Notify Me' block, but Microless lists truly unavailable items as 'Currently Unavailable' with no price, as its ASUS GX10 listings show today. Left out: a MindTech listing at AED 19,999 (was 21,499), seen only in a search snippet about 49 days old with no stock shown; its product page was not found. No 128 GB unit was found in the UAE.",
+        "checked": "2026-11-28",
+        "sources": [
+          {
+            "label": "Micro Center: ProArt GR1X 64GB/1TB (SKU 124321, GR1X-VG0003AN) $4,499.99, in-store pickup, in stock at several stores (search snapshot, 2026-11-28)",
+            "url": "https://www.microcenter.com/product/718837/asus-proart-gr1x-ai-agent-mini-pc"
+          },
+          {
+            "label": "Micro Center: ProArt GR1X 64GB/2TB silver (SKU 124305) $4,999.99, in-store pickup, in stock at most stores (search snapshot, 2026-11-28)",
+            "url": "https://www.microcenter.com/product/718836/asus-proart-gr1x-ai-agent-mini-pc"
+          },
+          {
+            "label": "The Desk Brief: Micro Center GR1X 64GB/1TB $4,499.99 and 64GB/2TB $4,999.99, in stock at selected stores; ASUS eShop out of stock (2026-11-19)",
+            "url": "https://thedeskbrief.com/proart-gr1x/"
+          },
+          {
+            "label": "ASUS US where-to-buy: Micro Center 'In Stock' for GR1X-VG0003AN (2026-11-28)",
+            "url": "https://www.asus.com/us/displays-desktops/mini-pcs/proart-mini-pc-series/proart-gr1x-mini-pc/where-to-buy/"
+          },
+          {
+            "label": "ASUS US eShop search: all three ProArt GR1X listings out of stock (2026-11-28)",
+            "url": "https://eshop.asus.com/us/catalogsearch/result/?q=GR1X"
+          },
+          {
+            "label": "Microless UAE: ProArt GR1X 64GB/1TB AED 21,000 incl. VAT, sold and fulfilled by Microless, In Stock (2026-11-28)",
+            "url": "https://uae.microless.com/product/asus-proart-gr1x-mini-pc-nvidia-rtx-spark-n1x-processor-64gb-unified-memory-1tb-nvme-ssd-up-to-6144-core-blackwell-rtx-gpu-wi-fi-7-10gbe-windows-11-pro-90ms03l1-m00290/"
+          },
+          {
+            "label": "Microless UAE search: ProArt GR1X AED 21,000, Delivered by Dec 01 (2026-11-28)",
+            "url": "https://uae.microless.com/search/?query=rtx%20spark"
+          }
+        ]
+      }
     },
     {
       "vendor": "NVIDIA",
@@ -11202,7 +11266,7 @@
       "source_reviewed": "2026-11-28",
       "architecture": "NVIDIA RTX Spark N1X (Grace Blackwell)",
       "power_w": 140,
-      "power_note": "Sustained TDP per MSI; 240 W AC adapter",
+      "power_note": "Power rating",
       "memory_scope": "Shared CPU + GPU",
       "memory_gb": 128,
       "sources": [
@@ -11227,7 +11291,7 @@
           "url": "https://docs.nvidia.com/rtx-spark/rtx-spark-porting-guide/latest/overview.html"
         }
       ],
-      "notes": "Introduced by MSI on 18 November 2026, the day NVIDIA said RTX Spark compact desktops from ASUS, Dell and MSI were available for purchase; MSI's earlier announcement date was not verified for this edition. MSI's table says up to a 6,144-core GPU and 20-core CPU, and NVIDIA lists only that N1X version (140 W) for desktops. Cooling is a vapor chamber with dual turbo fans that MSI says sustains 140 W TDP for 24/7 agent use; one M.2 NVMe slot; drives up to four displays. MSI states no price or memory configurations below its up-to-128 GB figure in its release, and prices were not checked for this edition. The 128 GB is shared CPU/GPU memory and should not be compared directly with single-GPU VRAM. Cooling: vapor chamber with dual fans.",
+      "notes": "Introduced by MSI on 18 November 2026, the day NVIDIA said RTX Spark compact desktops from ASUS, Dell and MSI were available for purchase; MSI's earlier announcement date was not verified for this edition. MSI's table says up to a 6,144-core GPU and 20-core CPU, and NVIDIA lists only that N1X version (140 W) for desktops. Cooling is a vapor chamber with dual turbo fans that MSI says sustains 140 W TDP for 24/7 agent use; one M.2 NVMe slot; drives up to four displays. MSI states no price or memory configurations below its up-to-128 GB figure in its release, and prices were not checked for this edition. The 128 GB is shared CPU/GPU memory and should not be compared directly with single-GPU VRAM. Cooling: vapor chamber with dual fans. Power: MSI gives a sustained 140 W TDP; 240 W AC adapter.",
       "bandwidth_tbs": 0.3,
       "bandwidth_note": "NVIDIA's figure for the 6,144-core N1X; not stated by the maker",
       "ai_compute": "Up to 1 petaflop FP4 (sparsity not stated)",
@@ -11242,13 +11306,49 @@
         "shows": "MSI EdgeMesa N AI+ front view: silver aluminium chassis with MSI logo and perforated grille",
         "file": "images/msi-edgemesa-n-ai-plus.webp"
       },
-      "price": null
+      "price": {
+        "usd_low": 4399,
+        "usd_high": 7499.99,
+        "usd_kind": "US retail",
+        "aed_low": null,
+        "aed_high": null,
+        "aed_kind": null,
+        "vat_included": null,
+        "basis": "New MSI EdgeMesa N AI+ (RTX Spark N1X, 20-core CPU / 6,144-core GPU), 64 GB and 128 GB configurations, checked 2026-11-28. This is the first price for the product, which went on sale on 18 Nov 2026. MSI has since cut its launch prices of $4,699 (64 GB / 1 TB) and $7,999 (128 GB / 4 TB) by $300 and $500 (Notebookcheck; TweakTown, 21 Nov). US, before tax: MSI US store X-006US 64 GB / 1 TB $4,399.00, shown 'In Stock' in a search snapshot of the store page seen today. The store itself returned HTTP 403; TweakTown reported on 21 Nov that this model could be added to the cart. MSI's X-005US 128 GB / 4 TB ($7,499.00) showed only Notify Me, and Notebookcheck reports it out of stock at MSI and Micro Center. The 128 GB price therefore comes from Best Buy (sold by Best Buy): 128 GB / 2 TB $7,399.99 and 128 GB / 4 TB $7,499.99. These figures come from the PhysicalAI Lab price tracker (checked 23 Nov 2026) and Best Buy page snapshots (the 128 GB / 2 TB is marked InStock), because Best Buy product pages timed out. Best Buy search today shows Add to cart on all four EdgeMesa listings. Left out: Best Buy's 64 GB / 1 TB at $4,399.99, because MSI's own store has that model in stock. Best Buy's new 64 GB / 2 TB silver listing, whose price could not be found. Best Buy marketplace offers on the 128 GB / 4 TB at up to $8,341.42. NVIDIA Marketplace X-005US at $7,499.99, out of stock. B&H X-006US at $4,399 and X-005US at $7,499, because stock could not be confirmed (one listing is marked 'New Item - Coming Soon') and the pages returned HTTP 403. Amazon.com 64 GB / 1 TB at $4,399.99 and 128 GB / 4 TB at $7,499.99 (TechStories India, 18 Nov), because Amazon returned HTTP 503 and seller and stock could not be checked. UAE: no in-stock UAE listing was found. Microless has no EdgeMesa listing, Amazon.ae returned HTTP 503, noon timed out, and searches found no listing at other UAE stores.",
+        "checked": "2026-11-28",
+        "sources": [
+          {
+            "label": "MSI US store: EdgeMesa N AI+ X-006US 64GB/1TB $4,399.00, In Stock (search snapshot; store returned 403 on 2026-11-28)",
+            "url": "https://us-store.msi.com/EdgeMesa-N-AI-X-006US"
+          },
+          {
+            "label": "TweakTown, 21 Nov 2026: EdgeMesa N AI+ now $4,399 (64GB, add to cart) and $7,499 (128GB, Notify Me) on MSI store",
+            "url": "https://www.tweaktown.com/news/114811/msi-edgemesa-n-ai-plus-mini-pc-now-starts-at-dollars4399-as-nvidia-rtx-spark-desktops-go-on-sale/index.html"
+          },
+          {
+            "label": "Best Buy: EdgeMesa N AI+ 128GB/2TB $7,399.99, InStock (page snapshot, 2026-11-28)",
+            "url": "https://www.bestbuy.com/product/msi-edgemesa-n-ai-mini-desktop-nvidia-rtx-spark-n1x-20-core-2026-128gb-memory-2tb-storage-win-11-pro-silver/J3P7TXWFCL"
+          },
+          {
+            "label": "Best Buy: EdgeMesa N AI+ 128GB/4TB $7,499.99, sold by Best Buy (page snapshot, 2026-11-28)",
+            "url": "https://www.bestbuy.com/product/msi-edgemesa-n-ai-mini-desktop-nvidia-rtx-spark-n1x-20-core-2026-128gb-memory-4tb-storage-win-11-pro-silver/J3P7TXWHK3"
+          },
+          {
+            "label": "PhysicalAI Lab price tracker: Best Buy EdgeMesa N AI+ 128GB/2TB $7,399.99, 128GB/4TB $7,499.99 (2026-11-23)",
+            "url": "https://physicalailab.io/en/nvidia-rtx-spark-laptop-price-n1x-asus-surface-dell-hp-lenovo-msi/"
+          },
+          {
+            "label": "Best Buy search: four EdgeMesa N AI+ listings with Add to cart (2026-11-28)",
+            "url": "https://www.bestbuy.com/site/searchpage.jsp?st=msi+edgemesa+n&intl=nosplash"
+          }
+        ]
+      }
     }
   ],
   "changes": [
     {
       "at": "2026-11-28",
-      "summary": "Prices rechecked on 28 Nov 2026, US and UAE, from official stores and major retailers, each change checked twice: 92 ranges changed, 16 confirmed unchanged and 4 newly priced. No current qualifying listing was found for 6 (RTX A5500, DGX H200, RTX PRO Server (8-GPU example), RTX PRO 4500 Blackwell Server Edition, Jetson AGX Orin 32GB, Jetson Orin NX 16GB), so their 16 Oct prices stay with that date."
+      "summary": "Prices rechecked on 28 Nov 2026, US and UAE, from official stores and major retailers, each change checked twice: 92 ranges changed, 16 confirmed unchanged and 4 newly priced; the new ASUS ProArt GR1X, MSI EdgeMesa N AI+ and Ryzen AI Max+ PRO 495 have their first prices. No current qualifying listing was found for 6 (RTX A5500, DGX H200, RTX PRO Server (8-GPU example), RTX PRO 4500 Blackwell Server Edition, Jetson AGX Orin 32GB, Jetson Orin NX 16GB), so their 16 Oct prices stay with that date."
     },
     {
       "at": "2026-11-28",
