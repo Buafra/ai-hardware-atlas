@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-10-08",
+  "updated_at": "2026-11-28",
   "last_check_at": "2026-11-28T03:59:26+00:00",
   "schedule": "02:07 and 14:07 Asia/Dubai",
   "automation_status": "Configured in GitHub Actions",
@@ -2425,8 +2425,8 @@
       "id": "dgx-spark-gb10-64gb",
       "announcement": "2026-10-02",
       "release": "2026-10-23",
-      "release_kind": "Partner rollout expected",
-      "source_reviewed": "2026-10-08",
+      "release_kind": "Partner rollout",
+      "source_reviewed": "2026-11-28",
       "architecture": "Grace Blackwell / GB10",
       "power_w": 140,
       "power_note": "Power rating",
@@ -2448,6 +2448,14 @@
         {
           "label": "Partner 64 GB listings (NVIDIA Marketplace)",
           "url": "https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/"
+        },
+        {
+          "label": "NVIDIA Blog, 21 Oct 2026: DGX Spark 64GB rolls out from partners on Oct 23",
+          "url": "https://blogs.nvidia.com/blog/local-ai-gtc-rtx-dgx-spark-station-sync/"
+        },
+        {
+          "label": "NVIDIA Blog, 28 Oct 2026: DGX Spark 64GB now available to purchase from manufacturer partners",
+          "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-updates-models-agents-games/"
         }
       ],
       "notes": "Announced 2 October 2026 for sale from 23 October 2026, only through Acer, ASUS, Dell, Gigabyte, HP and MSI; NVIDIA does not sell its own 64 GB unit. It keeps the GB10 chip, DGX OS, software and 273 GB/s bandwidth of the 128 GB model with half the memory, shared by CPU and GPU. NVIDIA rates one unit for models up to 100B parameters and two units linked over ConnectX-7 (128 GB pooled) for up to 200B. Storage depends on the partner model (1 TB to 4 TB in NVIDIA Marketplace listings). $4,999 is NVIDIA's stated starting price, and the 140 W figure is the GB10 chip TDP listed in NVIDIA's DGX Spark spec table.",
@@ -3046,32 +3054,44 @@
       "level": "Workstation",
       "type": "System",
       "model": "DGX Station (GB300)",
-      "memory": "784 GB coherent total",
+      "memory": "748 GB coherent total",
       "use": "Deskside multi-user AI",
       "id": "dgx-station-gb300",
       "announcement": "2025-03-18",
-      "release": null,
-      "release_kind": "Not established",
-      "source_reviewed": "2026-09-26",
+      "release": "2026-Q2",
+      "release_kind": "Partner rollout",
+      "source_reviewed": "2026-11-28",
       "architecture": "Blackwell Ultra",
-      "power_w": null,
-      "power_note": "Not documented in this edition",
+      "power_w": 1600,
+      "power_note": "Total system power (20 A circuit required)",
       "memory_scope": "Shared CPU + GPU",
-      "memory_gb": 784.0,
+      "memory_gb": 748,
       "sources": [
         {
           "label": "Timeline source",
           "url": "https://nvidianews.nvidia.com/news/nvidia-announces-dgx-spark-and-dgx-station-personal-ai-computers"
         },
         {
-          "label": "NVIDIA DGX Station product page",
+          "label": "NVIDIA DGX Station product page (748 GB coherent memory; 1,600 W total system power)",
           "url": "https://www.nvidia.com/en-us/products/workstations/dgx-station/"
+        },
+        {
+          "label": "NVIDIA Blog, COMPUTEX live updates, 31 May 2026: DGX Station systems have arrived; partner shipments starting this month",
+          "url": "https://blogs.nvidia.com/blog/nvidia-gtc-taipei-computex-2026-news/"
+        },
+        {
+          "label": "NVIDIA Blog, 21 Oct 2026: DGX Station systems shipping from partners; DGX Station for Windows expected in December",
+          "url": "https://blogs.nvidia.com/blog/local-ai-gtc-rtx-dgx-spark-station-sync/"
+        },
+        {
+          "label": "Availability update (NVIDIA GTC 2026 live blog, Mar 16, 2026: available to order now from partners; first system delivered Mar 6, 2026)",
+          "url": "https://blogs.nvidia.com/blog/gtc-2026-news/"
         }
       ],
-      "notes": "Dates describe the vendor milestone, not current stock. A later date does not imply higher AI performance. System and rack memory should not be compared directly with single-GPU VRAM.",
+      "notes": "Orders opened on 16 March 2026 (GTC 2026). NVIDIA now lists 748 GB of coherent memory: 252 GB HBM3e on the GPU (7.1 TB/s) plus 496 GB LPDDR5X on the CPU (396 GB/s), and 1,600 W total system power with a 20 A circuit required. At COMPUTEX (31 May 2026, Pacific time) NVIDIA said DGX Station systems had arrived, with the first units already delivered to developers, and that partner shipments from ASUS, Dell Technologies, GIGABYTE, HP, MSI and Supermicro were starting that month; on 21 October 2026 it said systems were shipping from ASUS, Dell Technologies, GIGABYTE, HP, MSI, Supermicro and Exxact. DGX Station for Windows, a Windows version of the same GB300 system, is expected from partners in December 2026. Dates describe the vendor milestone, not current stock. System memory should not be compared directly with single-GPU VRAM.",
       "use_ar": "ذكاء اصطناعي مكتبي لعدة مستخدمين",
       "bandwidth_tbs": 7.1,
-      "bandwidth_note": "GPU HBM3e 252 GB at 7.1 TB/s; CPU LPDDR5X 496 GB at 396 GB/s (two pools in the 784 GB coherent total)",
+      "bandwidth_note": "GPU HBM3e 252 GB at 7.1 TB/s; CPU LPDDR5X 496 GB at 396 GB/s (two pools in the 748 GB coherent total)",
       "ai_compute": "FP4 20 PFLOPS (sparse) | 15 PFLOPS (dense)",
       "interconnect": "NVLink-C2C 900 GB/s (CPU-GPU); ConnectX-8 SuperNIC up to 800 Gb/s",
       "form_factor": "Desktop / deskside workstation system",
@@ -4298,12 +4318,12 @@
       "use": "Next-generation AI factory",
       "id": "vera-rubin-nvl72",
       "announcement": null,
-      "release": "2026-H2",
-      "release_kind": "Partner rollout expected",
-      "source_reviewed": "2026-09-26",
+      "release": "2026-10-27",
+      "release_kind": "Generally available",
+      "source_reviewed": "2026-11-28",
       "architecture": "Rubin",
-      "power_w": null,
-      "power_note": "Not documented in this edition",
+      "power_w": 227000,
+      "power_note": "Power rating",
       "memory_scope": "Rack total",
       "memory_gb": 20736,
       "sources": [
@@ -4312,15 +4332,39 @@
           "url": "https://nvidianews.nvidia.com/news/nvidia-vera-rubin-platform"
         },
         {
-          "label": "NVIDIA Vera Rubin NVL72 page",
+          "label": "NVIDIA Vera Rubin NVL72 page (specs and datasheet link)",
           "url": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/"
         },
         {
           "label": "NVIDIA blog: OCP / Vera Rubin NVL72 45C liquid cooling",
           "url": "https://blogs.nvidia.com/blog/gigawatt-ai-factories-ocp-vera-rubin/"
+        },
+        {
+          "label": "NVIDIA newsroom: Vera Rubin NVL72 generally available on OCI (2026-10-27)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure"
+        },
+        {
+          "label": "NVIDIA blog: CoreWeave announces Vera Rubin NVL72 availability (2026-09-30)",
+          "url": "https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/"
+        },
+        {
+          "label": "NVIDIA blog: Google Cloud A5X general availability announced (2026-10-21)",
+          "url": "https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure/"
+        },
+        {
+          "label": "NVIDIA blog: Vera Rubin NVL72 preview in Azure (2026-11-19)",
+          "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/"
+        },
+        {
+          "label": "NVIDIA newsroom: Q3 FY2027 results, Vera Rubin NVL72 shipping (2026-11-17)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+        },
+        {
+          "label": "NVIDIA DSX MaxLPS docs (227 kW MaxP rack TDP)",
+          "url": "https://docs.nvidia.com/dsx/maxlps/overview.html"
         }
       ],
-      "notes": "Dates describe the vendor milestone, not current stock. A later date does not imply higher AI performance. System and rack memory should not be compared directly with single-GPU VRAM.",
+      "notes": "The release date is the first general availability: NVIDIA and Oracle announced Vera Rubin NVL72 generally available on Oracle Cloud Infrastructure on 2026-10-27. CoreWeave had announced availability for early-access customers on 2026-09-30, with Cognition the first in production. Google Cloud announced on 2026-10-21 that A5X instances would become generally available the following month, and Azure showed a Vera Rubin preview on 2026-11-19. NVIDIA's Q3 FY2027 results (2026-11-17) say it began shipping Vera Rubin NVL72, with racks running at CoreWeave, Google Cloud, Microsoft Azure, Oracle Cloud Infrastructure and Nebius. Power is the 227 kW MaxP rack TDP; NVIDIA's Vera Rubin datasheet (Oct 2026) also lists 187 kW MaxQ and 156 kW MaxLPS. System and rack memory should not be compared directly with single-GPU VRAM.",
       "use_ar": "مصنع ذكاء اصطناعي من الجيل القادم",
       "bandwidth_tbs": 1400,
       "bandwidth_note": "1,400 TB/s HBM4 rack total",
@@ -4468,9 +4512,9 @@
       "use": "Helios rack accelerator",
       "id": "instinct-mi455x",
       "announcement": "2026-07-23",
-      "release": null,
-      "release_kind": "Not established",
-      "source_reviewed": "2026-09-26",
+      "release": "2026-Q3",
+      "release_kind": "Released",
+      "source_reviewed": "2026-11-28",
       "architecture": "CDNA 5",
       "power_w": null,
       "power_note": "Not documented in this edition",
@@ -4484,9 +4528,21 @@
         {
           "label": "AMD Instinct MI455X product page",
           "url": "https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html"
+        },
+        {
+          "label": "Availability update (AMD Q3 2026 prepared remarks, Nov 3, 2026: started shipping MI455X in volume in Q3)",
+          "url": "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf"
+        },
+        {
+          "label": "AMD Q3 2026 results (Nov 3, 2026: first Helios racks running at Anthropic, Meta, Microsoft, OpenAI and OCI)",
+          "url": "https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/"
+        },
+        {
+          "label": "AMD newsroom, Nov 12, 2026: MI450X added as a second Helios GPU option",
+          "url": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/"
         }
       ],
-      "notes": "Dates describe the vendor milestone, not current stock. A later date does not imply higher AI performance.",
+      "notes": "AMD said on 3 November 2026 that it started shipping MI455X in volume in the third quarter of 2026 (AMD's fiscal quarter ended 26 September 2026), and that lead customers including Anthropic, Meta, Microsoft, OpenAI and Oracle brought their first Helios racks online; AMD gives no exact day, so the quarter is shown. AMD says MI455X is designed specifically for the AMD Helios rackscale solution; on 12 November 2026 it added the 288 GB MI450X as a second GPU option for Helios. Dates describe the vendor milestone, not current stock. A later date does not imply higher AI performance.",
       "use_ar": "مسرّع رف Helios",
       "bandwidth_tbs": 23.3,
       "bandwidth_note": null,
@@ -4533,9 +4589,9 @@
       "use": "Open rack-scale AI design",
       "id": "helios-mi455x",
       "announcement": null,
-      "release": "2026-H2",
-      "release_kind": "Volume expected",
-      "source_reviewed": "2026-09-26",
+      "release": "2026-Q4",
+      "release_kind": "Partner rollout expected",
+      "source_reviewed": "2026-11-28",
       "architecture": "CDNA 5",
       "power_w": null,
       "power_note": "Not documented in this edition",
@@ -4549,14 +4605,38 @@
         {
           "label": "AMD Instinct MI455X product page",
           "url": "https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html"
+        },
+        {
+          "label": "Availability update (AMD Q3 2026 prepared remarks, Nov 3, 2026: Helios production ramping; first racks online at lead customers; OEM and ODM partners begin shipping systems in Q4)",
+          "url": "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf"
+        },
+        {
+          "label": "AMD Q3 2026 results (Nov 3, 2026: Anthropic, Meta, Microsoft, OpenAI and OCI running workloads on the first Helios racks)",
+          "url": "https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/"
+        },
+        {
+          "label": "AMD newsroom, Nov 23, 2026: Microsoft's first Helios rack in validation after delivery this fall",
+          "url": "https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/"
+        },
+        {
+          "label": "AMD newsroom, Nov 12, 2026: MI450X option for Helios",
+          "url": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/"
+        },
+        {
+          "label": "AMD newsroom, Jul 23, 2026: Helios launched at Advancing AI 2026",
+          "url": "https://newsroom.amd.com/news/aai-2026-helios-update/"
+        },
+        {
+          "label": "AMD Helios rackscale solution page (72 MI455X or MI450X GPUs; up to 31 TB; 43 TB/s scale-out)",
+          "url": "https://www.amd.com/en/products/rackscale-solutions/helios.html"
         }
       ],
-      "notes": "Dates describe the vendor milestone, not current stock. A later date does not imply higher AI performance. System and rack memory should not be compared directly with single-GPU VRAM.",
+      "notes": "AMD launched Helios at Advancing AI 2026 on 23 July 2026. On 3 November 2026 AMD said Helios production was ramping, that it started shipping MI455X in volume in the third quarter, and that lead customers including Anthropic, Meta, Microsoft, OpenAI and Oracle brought their first Helios racks online and are running initial workloads. AMD expects Helios deployments to increase substantially in the fourth quarter of 2026 as HPE, Dell, Lenovo, Supermicro and other OEM and ODM partners begin shipping systems; that partner milestone is the date shown, and AMD gives no exact day. Microsoft accepted delivery of its first Helios rack in fall 2026 and on 23 November 2026 reported it performing early workloads in validation testing. Since 12 November 2026 customers can build Helios with MI455X or the 288 GB MI450X; the memory figure here is for 72 MI455X. Dates describe the vendor milestone, not current stock. A later date does not imply higher AI performance. System and rack memory should not be compared directly with single-GPU VRAM.",
       "use_ar": "تصميم مفتوح للذكاء الاصطناعي على مستوى الرف",
       "bandwidth_tbs": 1670,
       "bandwidth_note": "Stated as 1.67 PB/s rack total ('up to 1.7 PB/s' elsewhere on same page); converted to TB/s",
       "ai_compute": "OCP MXFP4 up to 2.9 exaFLOPS rack total (no sparsity stated); MXFP8 1.4 exaFLOPS",
-      "interconnect": "UALoE scale-up (page: up to 260 TB/s scale-up bandwidth); Pensando networking",
+      "interconnect": "UALoE scale-up (page: up to 260 TB/s scale-up bandwidth); Pensando networking, 43 TB/s scale-out bandwidth (Helios page)",
       "form_factor": "Rack (72 MI455X GPUs + EPYC CPUs)",
       "cooling": "Liquid",
       "msrp_usd": null,
@@ -6767,9 +6847,9 @@
       "use": "Local AI agents on PCs",
       "id": "rtx-spark-n1x",
       "announcement": "2026-05-31",
-      "release": "2026-10-07",
-      "release_kind": "Orders opened",
-      "source_reviewed": "2026-10-08",
+      "release": "2026-10-16",
+      "release_kind": "Released",
+      "source_reviewed": "2026-11-28",
       "architecture": "Grace Blackwell",
       "power_w": 140,
       "power_note": "Power rating",
@@ -6797,6 +6877,18 @@
           "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-microsoft-windows-event/"
         },
         {
+          "label": "Release (NVIDIA newsroom, Oct 16, 2026: RTX Spark laptops available globally today from ASUS, Dell, HP, Lenovo, Microsoft and MSI)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs"
+        },
+        {
+          "label": "NVIDIA Blog, Oct 21, 2026: laptops available from six makers, Acer coming soon",
+          "url": "https://blogs.nvidia.com/blog/local-ai-gtc-rtx-dgx-spark-station-sync/"
+        },
+        {
+          "label": "Desktops (NVIDIA Blog, Nov 18, 2026: ASUS, Dell and MSI compact desktops available; Acer, GIGABYTE, HP and Surface Dev Box coming soon)",
+          "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/"
+        },
+        {
           "label": "N1X variants: 6,144-core laptop and desktop, 5,120-core laptop only (NVIDIA RTX Spark porting guide, GPU identification)",
           "url": "https://docs.nvidia.com/rtx-spark/rtx-spark-porting-guide/latest/gpu-identification.html"
         },
@@ -6805,7 +6897,7 @@
           "url": "https://marketplace.nvidia.com/en-us/products/rtx-spark/"
         }
       ],
-      "notes": "NVIDIA lists two laptop configurations both named N1X (6,144-core GPU and 20-core CPU with up to 128 GB, or 5,120-core GPU and 18-core CPU with up to 64 GB); this record is the 128 GB configuration, rated 45-80 W TDP in laptops and 140 W in desktops, which use only the 6,144-core version. Laptop preorders opened on 7 October 2026 and NVIDIA says laptops are available from 16 October; compact desktops go on sale in November. The first laptops are the ASUS ProArt P16 and P14, Dell XPS 16 Creator Edition, HP OmniBook Ultra 16 and OmniBook X 14, Lenovo Yoga 9n 2-in-1, MSI Prestige N16 Flip AI+ and Microsoft Surface Laptop Ultra, with US starting prices from $2,599.99 (Surface Laptop Ultra and ASUS ProArt). The Surface Laptop Ultra with 128 GB is $5,899.99, and the Surface RTX Spark Dev Box desktop (128 GB, US only, shipping in November) is $5,999.99. The 600 GB/s figure is the CPU-GPU link, not memory bandwidth. The 128 GB is shared CPU/GPU memory that should not be compared directly with single-GPU VRAM, and NVIDIA has published no chip price.",
+      "notes": "NVIDIA lists two laptop configurations both named N1X (6,144-core GPU and 20-core CPU with up to 128 GB, or 5,120-core GPU and 18-core CPU with up to 64 GB); this record is the 128 GB configuration, rated 45-80 W TDP in laptops and 140 W in desktops, which use only the 6,144-core version. Laptop preorders opened on 7 October 2026. On 16 October 2026 NVIDIA announced that RTX Spark laptops were available globally from ASUS, Dell, HP, Lenovo, Microsoft and MSI, through the makers' websites and major retailers, starting at $2,599, with pricing and configurations that vary by region. NVIDIA's launch lineup: ASUS ProArt P14 and P16, Dell XPS 16, HP OmniBook Ultra and OmniBook X 14, Lenovo Yoga Pro 9n, Microsoft Surface Laptop Ultra, and MSI Prestige N16 Flip AI+ and Prestige N16. US starting prices are from $2,599.99 (Surface Laptop Ultra and ASUS ProArt P14). On 21 October NVIDIA said Acer laptops were coming soon. Compact desktops from ASUS (ProArt GR1X), Dell and MSI (EdgeMesa N AI+ Series) went on sale on 18 November 2026; NVIDIA says mini PCs from Acer, GIGABYTE and HP are coming soon, as is the Microsoft Surface RTX Spark Dev Box (128 GB, US only, from $5,999.99). The Surface Laptop Ultra with 128 GB and 1 TB is $5,899.99. The 600 GB/s figure is the CPU-GPU link, not memory bandwidth. The 128 GB is shared CPU/GPU memory that should not be compared directly with single-GPU VRAM, and NVIDIA has published no chip price.",
       "use_ar": "وكلاء ذكاء اصطناعي محليون على الحواسيب الشخصية",
       "bandwidth_tbs": 0.3,
       "bandwidth_note": "300 GB/s over a 256-bit interface, shared by CPU and GPU (NVIDIA porting guide, which calls the memory LPDDR5)",
@@ -6885,9 +6977,9 @@
       "use": "Local AI, coding and creative work on a 15-inch laptop",
       "id": "surface-laptop-ultra",
       "announcement": "2026-05-31",
-      "release": "2026-10-07",
-      "release_kind": "Orders opened",
-      "source_reviewed": "2026-10-08",
+      "release": "2026-10-16",
+      "release_kind": "Released",
+      "source_reviewed": "2026-11-28",
       "architecture": "NVIDIA RTX Spark N1X (Grace Blackwell)",
       "power_w": null,
       "power_note": "Not documented in this edition",
@@ -6907,7 +6999,7 @@
           "url": "https://www.microsoft.com/en-us/d/surface-laptop-ultra-for-business/8wg5vqp0x4d1"
         },
         {
-          "label": "Microsoft Devices Blog, 7 Oct 2026: preorders open",
+          "label": "Microsoft Devices Blog, 7 Oct 2026: preorders open, availability from 16 Oct",
           "url": "https://blogs.windows.com/devices/2026/10/07/pre-order-our-most-powerful-surface-devices-ever/"
         },
         {
@@ -6915,15 +7007,23 @@
           "url": "https://blogs.windows.com/devices/2026/05/31/introducing-surface-laptop-ultra-made-for-world-makers/"
         },
         {
+          "label": "Microsoft: Surface RTX Spark Dev Box (from $5,999.99)",
+          "url": "https://www.microsoft.com/en-us/surface/devices/surface-rtx-spark-dev-box"
+        },
+        {
           "label": "NVIDIA Blog, 7 Oct 2026: RTX Spark laptop preorders open, available 16 Oct",
           "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-microsoft-windows-event/"
+        },
+        {
+          "label": "NVIDIA newsroom, 16 Oct 2026: RTX Spark laptops, including Microsoft Surface Laptop Ultra, available today",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs"
         },
         {
           "label": "NVIDIA RTX Spark page (partner laptop gallery and chip specifications)",
           "url": "https://www.nvidia.com/en-us/products/rtx-spark/"
         }
       ],
-      "notes": "Two N1X versions: the $2,599.99 to $3,299.99 models (24 or 32 GB) use the 5,120-core GPU and 18-core CPU; the models from $3,699.99 (32, 48, 64 or 128 GB) use the 6,144-core GPU and 20-core CPU, which the 1 petaflop and 128 GB figures need. 24 GB models ship with Windows 11 Home, 32 GB and up with Windows 11 Pro; Windows 11 on Arm runs other apps through Prism emulation. Removable SSD of 512 GB to 2 TB. Microsoft states no chip power; NVIDIA rates the laptop N1X at 45-80 W. First shown on 31 May 2026; preorders opened 7 Oct 2026 on Microsoft.com and at select retailers in the US, Canada, UK, Ireland, Germany, France, Australia, New Zealand and Japan (UK from GBP 2,599, Germany from EUR 2,899), with availability from 16 Oct. Surface Laptop Ultra for Business (anti-reflective display, Windows 11 Pro on every model) costs $2,749.99 to $5,949.99. Microsoft also opened US-only preorders for the Surface RTX Spark Dev Box, a compact desktop with 128 GB and 2 TB at $5,999.99, shipping in November. No UAE price or date yet: Microsoft calls it a pre-release product in the UAE, subject to regulatory approval, and the US store does not ship to the UAE.",
+      "notes": "Two N1X versions: the $2,599.99 to $3,299.99 models (24 or 32 GB) use the 5,120-core GPU and 18-core CPU; the models from $3,699.99 (32, 48, 64 or 128 GB) use the 6,144-core GPU and 20-core CPU, which the 1 petaflop and 128 GB figures need. 24 GB models ship with Windows 11 Home, 32 GB and up with Windows 11 Pro; Windows 11 on Arm runs other apps through Prism emulation. Removable SSD of 512 GB to 2 TB. Microsoft states no chip power; NVIDIA rates the laptop N1X at 45-80 W. First shown on 31 May 2026. Preorders opened on 7 Oct 2026 on Microsoft.com and at select retailers in the US, Canada, UK, Ireland, Germany, France, Australia, New Zealand and Japan (UK from GBP 2,599, Germany from EUR 2,899). Microsoft said availability would begin on 16 Oct, and that day NVIDIA announced the Surface Laptop Ultra among the RTX Spark laptops available globally. On 28 Nov 2026 the Microsoft Store US lists no configuration as a pre-order, and the eight configurations priced here are shown in stock. Surface Laptop Ultra for Business (anti-reflective display, Windows 11 Pro on every model) costs $2,749.99 to $5,949.99. Microsoft also opened US-only preorders for the Surface RTX Spark Dev Box, a compact desktop with 128 GB and 2 TB from $5,999.99, saying it would begin shipping in November; NVIDIA still listed it as coming soon on 18 Nov, and on 28 Nov Microsoft's Dev Box page shows a Buy button with no ship date. No UAE price or date when last checked in October 2026: Microsoft called it a pre-release product in the UAE, subject to regulatory approval, and the US store does not ship to the UAE.",
       "use_ar": "ذكاء اصطناعي محلي وبرمجة وأعمال إبداعية على حاسوب محمول بشاشة 15 بوصة",
       "bandwidth_tbs": 0.3,
       "bandwidth_note": "NVIDIA's figure for the 6,144-core N1X; not stated by the maker",
@@ -6967,9 +7067,9 @@
       "use": "Local AI on a 16-inch 2-in-1 with pen",
       "id": "msi-prestige-n16-flip-ai-plus",
       "announcement": "2026-06-01",
-      "release": "2026-10-07",
-      "release_kind": "Orders opened",
-      "source_reviewed": "2026-10-08",
+      "release": "2026-10-16",
+      "release_kind": "Released",
+      "source_reviewed": "2026-11-28",
       "architecture": "NVIDIA RTX Spark N1X (Grace Blackwell)",
       "power_w": null,
       "power_note": "Not documented in this edition",
@@ -6989,19 +7089,31 @@
           "url": "https://us-store.msi.com/PRESTIGE-N16-NVIDIA-RTX-SPARK"
         },
         {
+          "label": "MSI US store: C1XMT-067USY 32 GB/1 TB, out of stock, ships 23 Oct (checked 2026-10-16)",
+          "url": "https://us-store.msi.com/Laptops/business-productivity/prestige-series/Prestige-N16-Flip-AI-C1XMT-067USY"
+        },
+        {
           "label": "MSI news, 1 Jun 2026 (Computex): Prestige N16 Flip AI+ unveiled",
           "url": "https://www.msi.com/news/detail/MSI-Partners-with-NVIDIA-to-Unveil-Its-First-Laptop-Powered-by-NVIDIA-RTX-Spark-at-COMPUTEX-2026-148992"
+        },
+        {
+          "label": "MSI blog, 15 Oct 2026: UAE launch at Virgin Megastore",
+          "url": "https://ar.msi.com/blog/msi-partners-with-nvidia-launches-world-first-2-in-1-laptop-powered-by-nvidia-rtx-spark-in-the-UAE"
         },
         {
           "label": "NVIDIA Blog, 7 Oct 2026: RTX Spark laptop preorders open, available 16 Oct",
           "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-microsoft-windows-event/"
         },
         {
+          "label": "NVIDIA newsroom, 16 Oct 2026: RTX Spark laptops, including MSI Prestige N16 Flip AI+, available today",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs"
+        },
+        {
           "label": "NVIDIA RTX Spark page (partner laptop gallery and chip specifications)",
           "url": "https://www.nvidia.com/en-us/products/rtx-spark/"
         }
       ],
-      "notes": "Every retail model found uses the 6,144-core N1X with 32, 64 or 128 GB and 1 or 2 TB; MSI's specification also lists the 5,120-core version. MSI US store, checked 8 Oct 2026: 32 GB/1 TB $3,299.99, 64 GB/1 TB $4,199.99, 128 GB/2 TB with the 3840 x 2400 Tandem OLED $6,799.99. First shown at Computex on 1 Jun 2026; MSI announced preorders on 8 Oct through certified partners in select markets; ship dates vary by model and are later than NVIDIA's 16 Oct platform date (MSI US store 23 Oct for the 64 GB model, Newegg 6 Nov for the 32 GB model). 140 W USB-C adapter; MSI states no chip power. Not yet listed in the UAE: MSI Arabia has no page for it.",
+      "notes": "Every retail model found uses the 6,144-core N1X with 32, 64 or 128 GB and 1 or 2 TB; MSI's specification also lists the 5,120-core version. MSI US store, checked 8 Oct 2026: 32 GB/1 TB $3,299.99, 64 GB/1 TB $4,199.99, 128 GB/2 TB with the 3840 x 2400 Tandem OLED $6,799.99. First shown at Computex on 1 Jun 2026. MSI announced preorders on 8 Oct through certified partners in select markets, and on 16 Oct 2026 NVIDIA named it among the RTX Spark laptops available globally. Ship dates varied by model: on 16 Oct the MSI US store had the 64 GB and 128 GB models in stock, while the 32 GB model (C1XMT-067USY) was out of stock with a 23 Oct ship date; Newegg listed 6 Nov for its 32 GB model. 140 W USB-C adapter; MSI states no chip power. In the UAE, MSI's blog of 15 Oct 2026 announced the launch, with the first wave sold only at Virgin Megastore.",
       "use_ar": "ذكاء اصطناعي محلي على حاسوب محمول قابل للتحويل بشاشة 16 بوصة وقلم",
       "bandwidth_tbs": 0.3,
       "bandwidth_note": "NVIDIA's figure for the 6,144-core N1X; not stated by the maker",
@@ -7081,9 +7193,9 @@
       "use": "Local AI and creative work on a 16-inch laptop",
       "id": "hp-omnibook-ultra-16",
       "announcement": "2026-06-01",
-      "release": "2026-10-07",
-      "release_kind": "Orders opened",
-      "source_reviewed": "2026-10-08",
+      "release": "2026-10-16",
+      "release_kind": "Released",
+      "source_reviewed": "2026-11-28",
       "architecture": "NVIDIA RTX Spark N1X (Grace Blackwell)",
       "power_w": null,
       "power_note": "Not documented in this edition",
@@ -7111,11 +7223,15 @@
           "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-microsoft-windows-event/"
         },
         {
+          "label": "NVIDIA newsroom, 16 Oct 2026: RTX Spark laptops, including HP OmniBook Ultra, available today",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs"
+        },
+        {
           "label": "NVIDIA RTX Spark page (partner laptop gallery and chip specifications)",
           "url": "https://www.nvidia.com/en-us/products/rtx-spark/"
         }
       ],
-      "notes": "HP.com sells two N1X versions: the 5,120-core GPU and 18-core CPU with 32 GB from $3,199.99, or the 6,144-core GPU and 20-core CPU with 32 GB ($3,619.99), 64 GB ($4,199.99) or 128 GB ($5,309.99), each with 1 TB; a 2 TB Gen5 SSD adds $850. Best Buy's 32 GB/1 TB model (16-bk0013dx) at $3,199.99 has the 6,144-core version. First previewed at Computex on 1 Jun 2026; available at HP.com and Best Buy from 16 Oct 2026. 140 W USB-C adapter; HP states no chip power. The smaller HP OmniBook X 14 (14-inch, 1.66 kg, same chip and memory options) starts at $2,999.99, also from 16 Oct. Not yet listed in the UAE: HP Middle East shows only Intel and AMD OmniBook models.",
+      "notes": "HP.com sells two N1X versions: the 5,120-core GPU and 18-core CPU with 32 GB from $3,199.99, or the 6,144-core GPU and 20-core CPU with 32 GB ($3,619.99), 64 GB ($4,199.99) or 128 GB ($5,309.99), each with 1 TB; a 2 TB Gen5 SSD adds $850. Best Buy's 32 GB/1 TB model (16-bk0013dx) at $3,199.99 has the 6,144-core version. First previewed at Computex on 1 Jun 2026. On 7 Oct HP said it expected the OmniBook Ultra 16 at HP.com on 16 Oct 2026, and also at Best Buy; on 16 Oct NVIDIA named HP's RTX Spark laptops among those available globally. 140 W USB-C adapter; HP states no chip power. The smaller HP OmniBook X 14 (14-inch, 1.66 kg, same chip and memory options) starts at $2,999.99, also from 16 Oct. No UAE listing when last checked (16 Oct 2026): HP Middle East showed only Intel and AMD OmniBook models.",
       "use_ar": "ذكاء اصطناعي محلي وأعمال إبداعية على حاسوب محمول بشاشة 16 بوصة",
       "bandwidth_tbs": 0.3,
       "bandwidth_note": "NVIDIA's figure for the 6,144-core N1X; not stated by the maker",
@@ -7163,9 +7279,9 @@
       "use": "Local AI and creative work on a 16-inch laptop",
       "id": "asus-proart-p16-h7607",
       "announcement": "2026-06-01",
-      "release": "2026-10-07",
-      "release_kind": "Orders opened",
-      "source_reviewed": "2026-10-08",
+      "release": "2026-10-16",
+      "release_kind": "Released",
+      "source_reviewed": "2026-11-28",
       "architecture": "NVIDIA RTX Spark N1X (Grace Blackwell)",
       "power_w": null,
       "power_note": "Not documented in this edition",
@@ -7197,11 +7313,15 @@
           "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-microsoft-windows-event/"
         },
         {
+          "label": "NVIDIA newsroom, 16 Oct 2026: RTX Spark laptops, including ASUS ProArt P14 and P16, available today",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs"
+        },
+        {
           "label": "NVIDIA RTX Spark page (partner laptop gallery and chip specifications)",
           "url": "https://www.nvidia.com/en-us/products/rtx-spark/"
         }
       ],
-      "notes": "ASUS specification pages list the 6,144-core GPU and 20-core CPU version of N1X with 24 to 128 GB and 512 GB to 2 TB; NVIDIA Marketplace shows some models with the 5,120-core version, which ASUS does not confirm. Best Buy preorder prices, checked 8 Oct 2026: 24 GB/512 GB $2,799.99, 32 GB/1 TB $3,399.99, 128 GB/2 TB $6,999.99 (the ASUS Store shows the 128 GB model as coming soon at the same price). Unveiled at Computex on 1 Jun 2026; global preorders opened 7 Oct and the first US units arrive 16 Oct. The smaller ProArt P14 (14-inch, 1.48 kg, 24 to 128 GB) starts at $2,599.99, the \"from\" price in ASUS's press release. ASUS has Middle East specification pages for both, but no UAE price or date yet.",
+      "notes": "ASUS specification pages list the 6,144-core GPU and 20-core CPU version of N1X with 24 to 128 GB and 512 GB to 2 TB; NVIDIA Marketplace shows some models with the 5,120-core version, which ASUS does not confirm. Best Buy preorder prices, checked 8 Oct 2026: 24 GB/512 GB $2,799.99, 32 GB/1 TB $3,399.99, 128 GB/2 TB $6,999.99 (the ASUS Store showed the 128 GB model as coming soon at the same price). Unveiled at Computex on 1 Jun 2026. Global preorders opened 7 Oct, and ASUS said the first US units would arrive on 16 Oct 2026, the day NVIDIA named the ProArt P14 and P16 among the RTX Spark laptops available globally. In the US, ASUS sells the 24 to 48 GB models at the ASUS eShop and Best Buy, the 64 and 128 GB models mainly at the ASUS eShop and Best Buy, and the 128 GB model also at Micro Center. The smaller ProArt P14 (14-inch, 1.48 kg, 24 to 128 GB) starts at $2,599.99, the \"from\" price in ASUS's press release. In the UAE, the ASUS eShop (sold by Tartan) listed the 32 GB/1 TB model at AED 16,499 on 16 Oct 2026.",
       "use_ar": "ذكاء اصطناعي محلي وأعمال إبداعية على حاسوب محمول بشاشة 16 بوصة",
       "bandwidth_tbs": 0.3,
       "bandwidth_note": "NVIDIA's figure for the 6,144-core N1X; not stated by the maker",
@@ -7257,9 +7377,9 @@
       "use": "Local AI and creative work on a 16-inch laptop",
       "id": "dell-xps-16-creator-edition",
       "announcement": "2026-05-31",
-      "release": "2026-10-07",
-      "release_kind": "Orders opened",
-      "source_reviewed": "2026-10-08",
+      "release": "2026-10-16",
+      "release_kind": "Released",
+      "source_reviewed": "2026-11-28",
       "architecture": "NVIDIA RTX Spark N1X (Grace Blackwell)",
       "power_w": null,
       "power_note": "Not documented in this edition",
@@ -7273,6 +7393,10 @@
         {
           "label": "Dell blog: XPS 16 Creator Edition, preorder on Best Buy from $3,799.99",
           "url": "https://www.dell.com/en-us/blog/dell-xps-16-creator-edition-where-nvidia-rtx-spark-meets-premium-design"
+        },
+        {
+          "label": "Dell.com: New XPS 16 Creator Edition (configurations and prices)",
+          "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/xps16dx16263"
         },
         {
           "label": "Dell: XPS laptops (Creator Edition size and weight)",
@@ -7291,14 +7415,18 @@
           "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-microsoft-windows-event/"
         },
         {
+          "label": "NVIDIA newsroom, 16 Oct 2026: RTX Spark laptops, including Dell XPS 16, available today",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs"
+        },
+        {
           "label": "NVIDIA RTX Spark page (partner laptop gallery and chip specifications)",
           "url": "https://www.nvidia.com/en-us/products/rtx-spark/"
         }
       ],
-      "notes": "Dell says the XPS 16 Creator Edition comes with up to the 6,144-core GPU and 20-core CPU, up to 128 GB and up to 4 TB, but the only model on sale on 8 Oct 2026 has the 5,120-core GPU and 18-core CPU with 32 GB and 512 GB, at $3,799.99 on Best Buy (preorder from 7 Oct, release date 16 Oct). First named in NVIDIA's RTX Spark launch release on 31 May 2026. Dell says Dell.com sales follow soon and has not yet published a full specification page. Dell states no chip power; NVIDIA rates the laptop N1X at 45-80 W. NVIDIA's RTX Spark page calls it \"Dell XPS 16\". Not yet listed in the UAE: Dell names the US only.",
+      "notes": "Dell says the XPS 16 Creator Edition comes with up to the 6,144-core GPU and 20-core CPU, up to 128 GB and up to 4 TB. Best Buy preorders opened on 7 Oct 2026 for the 5,120-core GPU and 18-core CPU model with 32 GB and 512 GB, at $3,799.99, with a release date of 16 Oct. On 16 Oct NVIDIA named the Dell XPS 16 among the RTX Spark laptops available globally. On 28 Nov 2026 Dell.com lists four configurations with Buy Now buttons; Dell has not said when Dell.com sales began. Dell.com prices: 18-core N1X with 32 GB/512 GB $3,799.99, or 20-core N1X with 32 GB/1 TB $3,999.99, 64 GB/1 TB $4,499.99 or 128 GB/2 TB $6,599.99; the last two are sale prices against Dell's \"Estimated Value\" of $4,799.99 and $6,999.99. First named in NVIDIA's RTX Spark launch release on 31 May 2026. Dell states no chip power; NVIDIA rates the laptop N1X at 45-80 W. NVIDIA's RTX Spark pages call it \"Dell XPS 16\". No UAE listing when last checked (16 Oct 2026): Dell names the US only.",
       "use_ar": "ذكاء اصطناعي محلي وأعمال إبداعية على حاسوب محمول بشاشة 16 بوصة",
       "bandwidth_tbs": 0.3,
-      "bandwidth_note": "NVIDIA's figure for the 6,144-core N1X, which 128 GB needs; the 32 GB model on sale has the 5,120-core version",
+      "bandwidth_note": "NVIDIA's figure for the 6,144-core N1X, which Dell's 20-core models use; the 18-core models have the 5,120-core version; not stated by the maker",
       "ai_compute": "Up to 1 petaflop FP4 (NVIDIA figure for N1X)",
       "interconnect": "3x USB4 40 Gbps Type-C (DisplayPort 2.1), HDMI 2.1b, SD reader; Wi-Fi 7",
       "form_factor": "16-inch laptop, 3200 x 2000 tandem OLED touchscreen at 20-120 Hz; from 2.02 kg (4.45 lb); 352.6 x 238.0 x 17.8 mm",
@@ -7351,9 +7479,9 @@
       "use": "Local AI and creative work on a 15-inch laptop",
       "id": "lenovo-yoga-pro-9n",
       "announcement": "2026-06-01",
-      "release": "2026-10-07",
-      "release_kind": "Orders opened",
-      "source_reviewed": "2026-10-08",
+      "release": "2026-10-16",
+      "release_kind": "Released",
+      "source_reviewed": "2026-11-28",
       "architecture": "NVIDIA RTX Spark N1X (Grace Blackwell)",
       "power_w": 80,
       "power_note": "Power rating",
@@ -7377,11 +7505,15 @@
           "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-microsoft-windows-event/"
         },
         {
+          "label": "NVIDIA newsroom, 16 Oct 2026: RTX Spark laptops, including Lenovo Yoga Pro 9n, available today",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs"
+        },
+        {
           "label": "NVIDIA RTX Spark page (partner laptop gallery and chip specifications)",
           "url": "https://www.nvidia.com/en-us/products/rtx-spark/"
         }
       ],
-      "notes": "Lenovo's US store and NVIDIA call it \"Lenovo Pro 9n\". Lenovo US configurator, checked 8 Oct 2026: 18-core CPU with 32 GB and 512 GB from $2,999.99 (NVIDIA pairs the 18-core CPU with the 5,120-core GPU), or 20-core CPU with 64 GB and 1 TB ($4,249.99) or 128 GB and 2 TB ($6,099.99). Lenovo's press release rates the chip at 80 W in this laptop. First named on 1 Jun 2026 in NVIDIA's RTX Spark launch gallery and by Lenovo; full details at IFA on 3 Sep 2026 without prices; preorder at Lenovo US, release date 16 Oct 2026. The separate Lenovo Yoga 9n 2-in-1 (16-inch convertible, 1.94 kg, up to 64 GB, 70 W) starts at $2,999.99 at Lenovo ($3,099.99 at Best Buy for 32 GB/1 TB), also from 16 Oct. Not yet listed in the UAE.",
+      "notes": "Lenovo's US store and NVIDIA's RTX Spark page call it \"Lenovo Pro 9n\"; NVIDIA's 16 Oct release calls it \"Lenovo Yoga Pro 9n\". Lenovo US configurator, checked 8 Oct 2026: 18-core CPU with 32 GB and 512 GB from $2,999.99 (NVIDIA pairs the 18-core CPU with the 5,120-core GPU), or 20-core CPU with 64 GB and 1 TB ($4,249.99) or 128 GB and 2 TB ($6,099.99). Lenovo's press release rates the chip at 80 W in this laptop. First named on 1 Jun 2026 in NVIDIA's RTX Spark launch gallery and by Lenovo; full details at IFA on 3 Sep 2026 without prices. Lenovo US took preorders with a release date of 16 Oct 2026, and that day NVIDIA named it among the RTX Spark laptops available globally. On 16 Oct Lenovo quoted delivery from 6 to 10 Nov for configured units. The separate Lenovo Yoga 9n 2-in-1 (16-inch convertible, 1.94 kg, up to 64 GB, 70 W) starts at $2,999.99 at Lenovo ($3,099.99 at Best Buy for 32 GB/1 TB); NVIDIA's 16 Oct lineup does not name it. No UAE listing when last checked (16 Oct 2026).",
       "use_ar": "ذكاء اصطناعي محلي وأعمال إبداعية على حاسوب محمول بشاشة 15 بوصة",
       "bandwidth_tbs": 0.3,
       "bandwidth_note": "NVIDIA's figure for the 6,144-core N1X; not stated by the maker",
@@ -8725,8 +8857,8 @@
       "id": "rubin-gpu",
       "announcement": "2026-01-05",
       "release": "2026-H2",
-      "release_kind": "Partner rollout expected",
-      "source_reviewed": "2026-09-28",
+      "release_kind": "Partner rollout",
+      "source_reviewed": "2026-11-28",
       "architecture": "Rubin",
       "power_w": null,
       "power_note": "Not documented in this edition",
@@ -8752,14 +8884,22 @@
         {
           "label": "NVIDIA newsroom: Vera Rubin in full production (2026-05-31)",
           "url": "https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory"
+        },
+        {
+          "label": "NVIDIA newsroom: Vera Rubin NVL72 generally available on OCI (2026-10-27)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure"
+        },
+        {
+          "label": "NVIDIA newsroom: Q3 FY2027 results, Vera Rubin NVL72 shipping (2026-11-17)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
         }
       ],
-      "notes": "Per-GPU entry for NVIDIA's Rubin GPU, separate from the Vera Rubin NVL72 rack and from Rubin CPX; the announcement date is the CES 2026 Rubin platform launch, though Rubin GPUs appeared in earlier NVIDIA releases (e.g. Rubin CPX, 2025-09-09). NVIDIA publishes no per-GPU power figure, says production shipments begin in fall 2026 (2026-05-31), and the price is an analyst estimate, not a list price.",
+      "notes": "Per-GPU entry for NVIDIA's Rubin GPU, separate from the Vera Rubin NVL72 rack and from Rubin CPX; the announcement date is the CES 2026 Rubin platform launch, though Rubin GPUs appeared in earlier NVIDIA releases (e.g. Rubin CPX, 2025-09-09). Rubin GPUs reach customers inside systems such as Vera Rubin NVL72 and HGX Rubin NVL8: NVIDIA's Q3 FY2027 results (2026-11-17) say it began shipping Vera Rubin NVL72, with racks running at partners including CoreWeave, Google Cloud, Microsoft Azure, Oracle Cloud Infrastructure and Nebius, and the first general availability was Vera Rubin NVL72 on Oracle Cloud Infrastructure on 2026-10-27. NVIDIA's HGX and DGX Rubin NVL8 tables list 2 TB HBM4 for 8 GPUs, less than 8 × 288 GB, without explanation. NVIDIA publishes no per-GPU power figure, and the price is an analyst estimate, not a list price.",
       "use_ar": "الذكاء الاصطناعي الوكيل / تدريب النماذج الكبيرة",
-      "bandwidth_tbs": 22,
-      "bandwidth_note": "Up to 22 TB/s per GPU (HGX page, preliminary; NVIDIA technical blog); the Vera Rubin NVL72 spec table lists 19.2 TB/s per GPU",
+      "bandwidth_tbs": 19.2,
+      "bandwidth_note": "19.2 TB/s per GPU (Vera Rubin NVL72 spec table; NVIDIA's Oct 2026 Vera Rubin datasheet lists 38.5 TB/s per 2-GPU superchip); the HGX page's individual GPU table and NVIDIA's technical blog (2026-07-21) still list up to 22 TB/s, the earlier preliminary figure",
       "ai_compute": "NVFP4 inference 50 PFLOPS (sparse); NVFP4 training 35 PFLOPS (dense)",
-      "interconnect": "NVLink 6, 3.6 TB/s per GPU (HGX page; the Vera Rubin NVL72 table lists 3 TB/s)",
+      "interconnect": "NVLink 6, 3 TB/s per GPU (Vera Rubin NVL72 table and Vera Rubin datasheet; the HGX page's individual GPU table and NVIDIA's 2026-07-21 technical blog still list 3.6 TB/s)",
       "form_factor": "SXM (HGX Rubin NVL8) or Vera Rubin Superchip (2 GPUs + 1 Vera CPU) in NVL72",
       "cooling": null,
       "msrp_usd": null,
@@ -9119,18 +9259,18 @@
       "level": "Data center",
       "type": "Server class",
       "model": "HGX Rubin NVL8",
-      "memory": "2.3 TB HBM4 (8 × 288 GB)",
+      "memory": "2 TB HBM4 (8 Rubin GPUs)",
       "use": "Next-generation 8-GPU baseboard",
       "id": "hgx-rubin-nvl8",
       "announcement": "2026-01-05",
       "release": "2026-H2",
       "release_kind": "Partner rollout expected",
-      "source_reviewed": "2026-09-28",
+      "source_reviewed": "2026-11-28",
       "architecture": "Rubin",
       "power_w": null,
       "power_note": "Not documented in this edition",
       "memory_scope": "System total",
-      "memory_gb": 2304.0,
+      "memory_gb": 2000,
       "sources": [
         {
           "label": "Timeline source",
@@ -9143,14 +9283,18 @@
         {
           "label": "NVIDIA Vera Rubin platform page (image)",
           "url": "https://www.nvidia.com/en-us/data-center/technologies/rubin/"
+        },
+        {
+          "label": "NVIDIA newsroom: OCI plans HGX Rubin NVL8 (2026-10-27)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure"
         }
       ],
-      "notes": "Announced; NVIDIA marks all HGX Rubin NVL8 specs as preliminary and subject to change. Paired with a Vera CPU it is configured as HGX Vera Rubin NVL8. System and rack memory should not be compared directly with single-GPU VRAM.",
+      "notes": "NVIDIA's HGX page and its October 2026 Vera Rubin datasheet now list 2 TB HBM4, 130 TB/s, 270 PFLOPS NVFP4 training, 24 TB/s NVLink Switch and 1.8 TB/s networking, without the preliminary label, in place of the preliminary 2.3 TB, 176 TB/s, 280 PFLOPS, 28.8 TB/s and 1.6 TB/s recorded on 2026-09-28; the HGX page's individual Rubin GPU table still lists 288 GB and 22 TB/s per GPU, which does not match the 2 TB board total. Paired with a Vera CPU it is configured as HGX Vera Rubin NVL8. Oracle Cloud Infrastructure plans to introduce HGX Rubin NVL8 (announced 2026-10-27, no date); NVIDIA has announced no general availability. System and rack memory should not be compared directly with single-GPU VRAM.",
       "use_ar": "لوحة من الجيل القادم بثمانية معالجات رسومية",
-      "bandwidth_tbs": 176,
-      "bandwidth_note": "176 TB/s HBM4 total (22 TB/s per GPU); preliminary",
-      "ai_compute": "NVFP4 inference 400 PFLOPS (sparse); NVFP4 training 280 PFLOPS (dense)",
-      "interconnect": "NVLink 6: 3.6 TB/s per GPU, 28.8 TB/s NVLink Switch bandwidth; 1.6 TB/s networking",
+      "bandwidth_tbs": 130,
+      "bandwidth_note": "130 TB/s HBM4 total (NVIDIA HGX page and Vera Rubin datasheet, Oct 2026; replaces the earlier preliminary 176 TB/s)",
+      "ai_compute": "NVFP4 inference 400 PFLOPS (sparse); NVFP4 training 270 PFLOPS (dense); FP8/FP6 training 130 PFLOPS (dense)",
+      "interconnect": "NVLink 6: 24 TB/s NVLink Switch bandwidth (3 TB/s between GPUs); 1.8 TB/s networking (bi-directional)",
       "form_factor": "8-GPU SXM baseboard (x86 or Vera CPU host)",
       "cooling": null,
       "msrp_usd": null,
@@ -9168,18 +9312,18 @@
       "level": "Data center",
       "type": "System",
       "model": "DGX Rubin NVL8",
-      "memory": "2.3 TB HBM4 total (8 × 288 GB)",
+      "memory": "2 TB HBM4 total (8 Rubin GPUs)",
       "use": "Liquid-cooled 8-GPU system",
       "id": "dgx-rubin-nvl8",
       "announcement": "2026-01-05",
       "release": "2026-H2",
       "release_kind": "Vendor availability window",
-      "source_reviewed": "2026-09-28",
+      "source_reviewed": "2026-11-28",
       "architecture": "Rubin",
       "power_w": 24000,
       "power_note": "Power rating",
       "memory_scope": "System total",
-      "memory_gb": 2304.0,
+      "memory_gb": 2000,
       "sources": [
         {
           "label": "Timeline source",
@@ -9190,7 +9334,7 @@
           "url": "https://www.nvidia.com/en-us/data-center/dgx-rubin-nvl8/"
         },
         {
-          "label": "NVIDIA DGX Rubin NVL8 datasheet",
+          "label": "NVIDIA DGX Rubin NVL8 datasheet (Oct 2026)",
           "url": "https://resources.nvidia.com/en-us-dgx-systems/dgx-rubin-nvl8-datasheet"
         },
         {
@@ -9198,16 +9342,16 @@
           "url": "https://blogs.nvidia.com/blog/dgx-superpod-rubin/"
         },
         {
-          "label": "NVIDIA HGX platform page (Rubin GPU memory)",
+          "label": "NVIDIA HGX platform page (HGX Rubin NVL8 specs)",
           "url": "https://www.nvidia.com/en-us/data-center/hgx/"
         }
       ],
-      "notes": "Announced NVIDIA system with 8 Rubin GPUs and two Xeon 6776P CPUs; specs are preliminary (system power listed as ~24 kW), and NVIDIA's HGX Rubin NVL8 table marks the same 400 PFLOPS NVFP4 inference figure as sparse. System and rack memory should not be compared directly with single-GPU VRAM.",
+      "notes": "NVIDIA system with 8 Rubin GPUs and two Xeon 6776P CPUs in a 2RU liquid-cooled chassis, about 24 kW. NVIDIA's spec table and October 2026 datasheet now list 2 TB, 130 TB/s, 270 PFLOPS NVFP4 training and 24 TB/s NVLink, replacing the preliminary 2.3 TB, 176 TB/s, 280 PFLOPS and 28.8 TB/s (the page's feature text still says 176 TB/s, and the datasheet page summary still says 280 PFLOPS). NVIDIA says DGX SuperPOD with DGX Rubin NVL8 systems will be available in the second half of 2026 and has announced no shipping date. System and rack memory should not be compared directly with single-GPU VRAM.",
       "use_ar": "نظام بثمانية معالجات رسومية مبرّد بالسائل",
-      "bandwidth_tbs": 176,
-      "bandwidth_note": "176 TB/s HBM system total; preliminary",
-      "ai_compute": "NVFP4 inference 400 PFLOPS; NVFP4 training 280 PFLOPS (dense)",
-      "interconnect": "NVLink 6, 28.8 TB/s total per system; 8x ConnectX-9 up to 800 Gb/s",
+      "bandwidth_tbs": 130,
+      "bandwidth_note": "130 TB/s HBM system total (DGX Rubin NVL8 spec table and datasheet, Oct 2026)",
+      "ai_compute": "NVFP4 inference 400 PFLOPS (sparse); NVFP4 training 270 PFLOPS (dense); FP8/FP6 training 130 PFLOPS (dense)",
+      "interconnect": "NVLink 6, 24 TB/s total per system; 8x ConnectX-9 up to 800 Gb/s; 1x BlueField-4 DPU (2x 400G dual-port, up to 400 Gb/s per port)",
       "form_factor": "2RU rackmount system",
       "cooling": "Liquid",
       "msrp_usd": null,
@@ -10302,9 +10446,304 @@
           }
         ]
       }
+    },
+    {
+      "vendor": "AMD",
+      "level": "Rack scale",
+      "type": "GPU",
+      "model": "Instinct MI450X",
+      "memory": "288 GB HBM4",
+      "use": "Helios rack accelerator (288 GB option)",
+      "use_ar": "مسرّع رف Helios (خيار 288 جيجابايت)",
+      "id": "instinct-mi450x",
+      "announcement": "2026-11-12",
+      "release": null,
+      "release_kind": "Not established",
+      "source_reviewed": "2026-11-28",
+      "architecture": "CDNA 5",
+      "power_w": null,
+      "power_note": "Not documented in this edition",
+      "memory_scope": "Per GPU",
+      "memory_gb": 288,
+      "sources": [
+        {
+          "label": "Timeline source",
+          "url": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/"
+        },
+        {
+          "label": "AMD Instinct MI450X product page",
+          "url": "https://www.amd.com/en/products/accelerators/instinct/mi400/mi450x.html"
+        },
+        {
+          "label": "Datasheet (AMD Instinct MI450X brochure: 72 GPUs per Helios rack, 4 per compute tray, CPU-GPU link)",
+          "url": "https://www.amd.com/content/dam/amd/en/documents/products/accelerators/instinct/amd-instinct-mi450x-brochure.pdf"
+        },
+        {
+          "label": "AMD Helios rackscale solution page (72 MI455X or MI450X GPUs)",
+          "url": "https://www.amd.com/en/products/rackscale-solutions/helios.html"
+        }
+      ],
+      "notes": "Per-GPU entry for the AMD Instinct MI450X, which AMD says is designed specifically for the AMD Helios rack (72 GPUs per rack, four per compute tray) as a lower-memory alternative to the MI455X. AMD states it has 288 GB of HBM4 (8 stacks, against 12 stacks and 432 GB on MI455X) with the same core compute, memory bandwidth and scale-up and scale-out connectivity as MI455X. AMD lists a launch date of 12 November 2026 but gives no shipping or availability date, no power figure and no price. AMD's Q3 2026 results (3 November 2026, before MI450X was introduced) use 'MI450 Series' as a family name and name MI455X as the GPU that began shipping in volume; they say nothing about MI450X. Dates describe the vendor milestone, not current stock. A later date does not imply higher AI performance.",
+      "bandwidth_tbs": 23.3,
+      "bandwidth_note": "23.3 TB/s peak per GPU (product page and datasheet, same as MI455X); the Helios page's compute-tray text separately lists 19.6 TB/s per GPU for 'MI455X or MI450X'",
+      "ai_compute": "OCP MXFP4 40.3 PFLOPS (peak; no sparsity stated); FP8 20.1 PFLOPS",
+      "interconnect": "UALoE scale-up 3.6 TB/s bi-directional; UALink scale-out 600 GB/s; Infinity Fabric CPU-to-GPU 256 GB/s (datasheet)",
+      "form_factor": "Enhanced Accelerator Module (EAM)",
+      "cooling": "Liquid",
+      "msrp_usd": null,
+      "image": {
+        "url": "https://www.amd.com/content/dam/amd/en/images/products/data-centers/amd-instinct-mi450x/5699052-amd-instinct-mi450x-product-1.jpg",
+        "page": "https://www.amd.com/en/products/accelerators/instinct/mi400/mi450x.html",
+        "credit": "AMD",
+        "shows": "AMD Instinct MI450X GPU package render, lidded front view with AMD Instinct logo",
+        "file": "images/instinct-mi450x.webp"
+      },
+      "price": null
+    },
+    {
+      "vendor": "AMD",
+      "level": "Data center",
+      "type": "GPU",
+      "model": "Instinct MI430X",
+      "memory": "432 GB HBM4",
+      "use": "Sovereign AI and HPC: FP64 simulation plus AI",
+      "use_ar": "الذكاء الاصطناعي السيادي والحوسبة عالية الأداء: محاكاة FP64 مع الذكاء الاصطناعي",
+      "id": "instinct-mi430x",
+      "announcement": "2026-07-23",
+      "release": null,
+      "release_kind": "Not established",
+      "source_reviewed": "2026-11-28",
+      "architecture": "CDNA 5",
+      "power_w": null,
+      "power_note": "Not documented in this edition",
+      "memory_scope": "Per GPU",
+      "memory_gb": 432,
+      "sources": [
+        {
+          "label": "Timeline source (AMD newsroom, 23 Jul 2026: MI400 Series launched at Advancing AI 2026, including MI430X)",
+          "url": "https://newsroom.amd.com/news/aai-2026-mi400-instinct-update/"
+        },
+        {
+          "label": "AMD Instinct MI430X product page (288 TFLOPS FP64, 9.2 PFLOPS FP4/MXFP4, 432 GB HBM4, 23.3 TB/s, 256 WGP; expected in 2027)",
+          "url": "https://www.amd.com/en/products/accelerators/instinct/mi400/mi430x.html"
+        },
+        {
+          "label": "AMD Instinct MI400 Series page (portfolio, MI430X FAQ and image)",
+          "url": "https://www.amd.com/en/products/accelerators/instinct/mi400.html"
+        },
+        {
+          "label": "AMD blog, 12 Nov 2026: Exascale Was the Beginning (CDNA 5; four-GPU Infinity Fabric node, up to 384 GB/s per GPU)",
+          "url": "https://www.amd.com/en/blogs/2026/exascale-was-the-beginning-amd-instinct--mi430x-gpus.html"
+        },
+        {
+          "label": "AMD newsroom, 12 Nov 2026: MI430X memory and bandwidth",
+          "url": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/"
+        },
+        {
+          "label": "AMD newsroom, 16 Nov 2026 (SC26): MI430X in LUMI-AI and Alice Recoque",
+          "url": "https://newsroom.amd.com/news/sc26-amd-expands-frontier-scientific-computing/"
+        },
+        {
+          "label": "AMD press release, 27 Oct 2025: MI430X first named for the ORNL Discovery supercomputer",
+          "url": "https://ir.amd.com/news-events/press-releases/detail/1264/amd-powers-u-s-sovereign-ai-factory-supercomputers-accelerating-an-open-american-ai-stack"
+        }
+      ],
+      "notes": "AMD's MI400 Series GPU for sovereign AI and HPC, launched with MI455X at Advancing AI 2026 on 23 July 2026; AMD first named it on 27 October 2025 for the ORNL Discovery supercomputer. AMD expects it to be available in 2027 and publishes no power, form factor or cooling figures. Built on CDNA 5, it has the same 432 GB HBM4, 23.3 TB/s and 256 work group processors as MI455X, but a far lower AI peak (9.2 vs 40.3 PFLOPS FP4/MXFP4) in exchange for 288 TFLOPS of hardware FP64. In a node, four MI430X GPUs are fully connected to each other and to a 6th Gen EPYC (Venice) SP7 host over Infinity Fabric, with no switch. Announced systems: ORNL Discovery (US), Alice Recoque (France), Herder (HLRS, Germany) and LUMI-AI (Finland). Dates describe the vendor milestone, not current stock. A later date does not imply higher AI performance.",
+      "bandwidth_tbs": 23.3,
+      "bandwidth_note": "Peak theoretical (AMD). One answer in AMD's MI400 Series FAQ prints 2.3 TB/s, which conflicts with the 23.3 TB/s on the MI430X page, in AMD's 12 Nov 2026 release and in AMD's 12 Nov 2026 blog",
+      "ai_compute": "FP4/MXFP4 9.2 PFLOPS peak (sparsity not stated); FP64 288 TFLOPS (hardware-based peak)",
+      "interconnect": "AMD Infinity Fabric: four GPUs fully connected with an EPYC SP7 host, no switch; up to 384 GB/s unidirectional per GPU (AMD)",
+      "form_factor": null,
+      "cooling": null,
+      "msrp_usd": null,
+      "image": {
+        "url": "https://www.amd.com/content/dam/amd/en/images/products/data-centers/5086250-instinct-mi430X-ubb.png",
+        "page": "https://www.amd.com/en/products/accelerators/instinct/mi400.html",
+        "credit": "AMD",
+        "shows": "Four AMD Instinct GPU packages on a baseboard under cold plates with coolant hoses (image alt text: AMD Instinct MI430X GPU)",
+        "file": "images/instinct-mi430x.webp"
+      },
+      "price": null
+    },
+    {
+      "vendor": "AMD",
+      "level": "Personal",
+      "type": "Platform",
+      "model": "Ryzen AI Max+ PRO 495",
+      "memory": "Up to 192 GB LPDDR5x unified",
+      "use": "Local AI on workstation laptops and compact desktops",
+      "use_ar": "ذكاء اصطناعي محلي على حواسيب محطات العمل المحمولة والمكتبية الصغيرة",
+      "id": "ryzen-ai-max-pro-495",
+      "announcement": "2026-05-20",
+      "release": "2026-Q3",
+      "release_kind": "Vendor availability window",
+      "source_reviewed": "2026-11-28",
+      "architecture": "Zen 5 / RDNA 3.5",
+      "power_w": 55,
+      "power_note": "Default TDP; configurable 45-120 W (cTDP)",
+      "memory_scope": "Shared CPU + GPU",
+      "memory_gb": 192,
+      "sources": [
+        {
+          "label": "Timeline source (AMD blog, 20 May 2026: Ryzen AI Max PRO 400 Series announced, OEM availability in Q3 2026)",
+          "url": "https://www.amd.com/en/blogs/2026/amd-powers-next-generation-agent-computers-with-new-ryzen-ai-hal.html"
+        },
+        {
+          "label": "AMD Ryzen AI Max+ PRO 495 product page (specifications)",
+          "url": "https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-max-pro-400-series/amd-ryzen-ai-max-plus-pro-495.html"
+        },
+        {
+          "label": "AMD newsroom, 23 Jul 2026 (Advancing AI 2026): Ryzen AI Max PRO 400 in Ryzen AI Halo and OEM systems later this year",
+          "url": "https://newsroom.amd.com/news/aai-2026-client-computing-update/"
+        }
+      ],
+      "notes": "Top model of the Ryzen AI Max PRO 400 Series (former codename Gorgon Halo), the successor to Ryzen AI Max PRO 300 parts such as the PRO 395: 16 Zen 5 cores, Radeon 8065S graphics with 40 compute units and up to 192 GB of LPDDR5x-8533 shared by CPU and GPU, of which AMD says up to 160 GB can be dedicated graphics memory (AMD claims enough for 300B-parameter models at 4-bit). The PRO 490 (12 cores) and PRO 485 (8 cores) use Radeon 8050S (32 CUs) and also take 192 GB. AMD said on 20 May 2026 that the series would come from OEMs including HP and Lenovo in Q3 2026, and on 23 July 2026 that developer platforms with it would come in the Ryzen AI Halo and OEM systems later in 2026; no specific shipping system was checked for this edition. AMD publishes no chip price. System memory should not be compared directly with single-GPU VRAM.",
+      "bandwidth_tbs": null,
+      "bandwidth_note": "AMD lists 256-bit LPDDR5x-8533 but no GB/s figure",
+      "ai_compute": "Up to 132 TOPS overall (NPU up to 55 TOPS), precision not stated; FP16 up to 61 TFLOPS",
+      "interconnect": "PCIe 4.0 (16 lanes, platform I/O); 2x native USB4 40 Gbps",
+      "form_factor": "Laptop / desktop APU (SoC, FP11)",
+      "cooling": null,
+      "msrp_usd": null,
+      "image": {
+        "url": "https://www.amd.com/content/dam/amd/en/images/products/processors/ryzen/4773250-ryzen-ai-max-pro-400-product.jpg",
+        "page": "https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-max-pro-400-series/amd-ryzen-ai-max-plus-pro-495.html",
+        "credit": "AMD",
+        "shows": "Ryzen AI Max PRO 400 Series chip package render (series image used on the 495 page)",
+        "file": "images/ryzen-ai-max-pro-495.webp"
+      },
+      "price": null
+    },
+    {
+      "vendor": "NVIDIA",
+      "maker": "ASUS",
+      "level": "Personal",
+      "type": "System",
+      "model": "ASUS ProArt GR1X",
+      "memory": "64 or 128 GB LPDDR5X unified",
+      "use": "Always-on local AI agents on a Windows mini PC",
+      "use_ar": "وكلاء ذكاء اصطناعي محليون يعملون على مدار الساعة على حاسوب ويندوز صغير",
+      "id": "asus-proart-gr1x",
+      "announcement": "2026-06-01",
+      "release": "2026-11-18",
+      "release_kind": "Released",
+      "source_reviewed": "2026-11-28",
+      "architecture": "NVIDIA RTX Spark N1X (Grace Blackwell)",
+      "power_w": 140,
+      "power_note": "TDP handled by the cooler (ASUS); 240 W adapter",
+      "memory_scope": "Shared CPU + GPU",
+      "memory_gb": 128,
+      "sources": [
+        {
+          "label": "ASUS press release, 18 Nov 2026: ProArt GR1X now available in 64 and 128 GB",
+          "url": "https://press.asus.com/news/press-releases/asus-announces-availability-proart-gr1x-rtx-spark-mini-pc/"
+        },
+        {
+          "label": "ASUS: ProArt GR1X technical specifications",
+          "url": "https://www.asus.com/displays-desktops/mini-pcs/proart-mini-pc-series/proart-gr1x-mini-pc/techspec/"
+        },
+        {
+          "label": "ASUS: ProArt GR1X product page",
+          "url": "https://www.asus.com/displays-desktops/mini-pcs/proart-mini-pc-series/proart-gr1x-mini-pc/"
+        },
+        {
+          "label": "ASUS press release, 1 Jun 2026 (Computex): ProArt Mini PC with RTX Spark unveiled",
+          "url": "https://press.asus.com/news/press-releases/asus-proart-p16-p14-mini-pc-nvidia-rtx-spark-computex-2026/"
+        },
+        {
+          "label": "NVIDIA Blog, 18 Nov 2026: RTX Spark compact desktops from ASUS, Dell and MSI on sale",
+          "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/"
+        },
+        {
+          "label": "NVIDIA RTX Spark page (N1X specifications; 140 W desktop TDP)",
+          "url": "https://www.nvidia.com/en-us/products/rtx-spark/"
+        }
+      ],
+      "notes": "First shown by ASUS at Computex on 1 June 2026 as the ProArt Mini PC (same 150 x 150 x 51 mm chassis, availability then given as fall 2026). ASUS announced availability on 18 November 2026 in 64 GB and 128 GB configurations, with pricing and availability varying by region, the same day NVIDIA said RTX Spark compact desktops from ASUS, Dell and MSI were on sale. It uses the 6,144-core GPU and 20-core CPU N1X, which NVIDIA rates at 140 W in desktops versus 45-80 W in laptops. ASUS rates it for 120B-parameter LLMs with up to 1 million tokens of context and up to four 4K displays (HDMI up to 8K). ASUS states no price in its release, and prices were not checked for this edition. The 128 GB is shared CPU/GPU memory and should not be compared directly with single-GPU VRAM. Cooling: dual fans, four heat pipes.",
+      "bandwidth_tbs": 0.3,
+      "bandwidth_note": "300 GB/s stated by ASUS (LPDDR5X-9400), shared by CPU and GPU",
+      "ai_compute": "Up to 1 petaflop FP4 (sparsity not stated)",
+      "interconnect": "1x 10GbE RJ45; 4x USB 3.2 Gen 2x2 Type-C (3 with DisplayPort Alt Mode, 1 with PD input); HDMI 2.1; Wi-Fi 7, Bluetooth 5.4; NVLink-C2C (CPU-GPU)",
+      "form_factor": "Mini PC, 150 x 150 x 51 mm (1.1 L), 1.48 kg, black or silver; two M.2 NVMe slots (PCIe 5.0/4.0), 1 to 4 TB",
+      "cooling": "Air",
+      "msrp_usd": null,
+      "image": {
+        "url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/11-18-Local-AI-Blog-copy-1.jpg",
+        "page": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
+        "credit": "NVIDIA",
+        "shows": "ASUS ProArt GR1X mini PCs in silver (lying flat) and black (standing upright)",
+        "file": "images/asus-proart-gr1x.webp"
+      },
+      "price": null
+    },
+    {
+      "vendor": "NVIDIA",
+      "maker": "MSI",
+      "level": "Personal",
+      "type": "System",
+      "model": "MSI EdgeMesa N AI+",
+      "memory": "Up to 128 GB LPDDR5X unified",
+      "use": "Local AI agents and development on a 1.3-litre Windows desktop",
+      "use_ar": "وكلاء ذكاء اصطناعي محليون وتطوير على حاسوب ويندوز مكتبي بحجم 1.3 لتر",
+      "id": "msi-edgemesa-n-ai-plus",
+      "announcement": null,
+      "release": "2026-11-18",
+      "release_kind": "Released",
+      "source_reviewed": "2026-11-28",
+      "architecture": "NVIDIA RTX Spark N1X (Grace Blackwell)",
+      "power_w": 140,
+      "power_note": "Sustained TDP per MSI; 240 W AC adapter",
+      "memory_scope": "Shared CPU + GPU",
+      "memory_gb": 128,
+      "sources": [
+        {
+          "label": "MSI news, 18 Nov 2026: EdgeMesa N AI+ Series introduced (with specification table)",
+          "url": "https://www.msi.com/news/detail/MSI-Unveils-EdgeMesa-N-AI--Series--Powering-the-Future-of-AI-Teammates-150172"
+        },
+        {
+          "label": "MSI: EdgeMesa N AI+ product page",
+          "url": "https://www.msi.com/Edge-AI-PC/EdgeMesa-N-AI-plus"
+        },
+        {
+          "label": "NVIDIA Blog, 18 Nov 2026: RTX Spark compact desktops from ASUS, Dell and MSI on sale",
+          "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/"
+        },
+        {
+          "label": "NVIDIA RTX Spark page (N1X specifications; 140 W desktop TDP)",
+          "url": "https://www.nvidia.com/en-us/products/rtx-spark/"
+        },
+        {
+          "label": "Memory bandwidth (NVIDIA RTX Spark porting guide)",
+          "url": "https://docs.nvidia.com/rtx-spark/rtx-spark-porting-guide/latest/overview.html"
+        }
+      ],
+      "notes": "Introduced by MSI on 18 November 2026, the day NVIDIA said RTX Spark compact desktops from ASUS, Dell and MSI were available for purchase; MSI's earlier announcement date was not verified for this edition. MSI's table says up to a 6,144-core GPU and 20-core CPU, and NVIDIA lists only that N1X version (140 W) for desktops. Cooling is a vapor chamber with dual turbo fans that MSI says sustains 140 W TDP for 24/7 agent use; one M.2 NVMe slot; drives up to four displays. MSI states no price or memory configurations below its up-to-128 GB figure in its release, and prices were not checked for this edition. The 128 GB is shared CPU/GPU memory and should not be compared directly with single-GPU VRAM. Cooling: vapor chamber with dual fans.",
+      "bandwidth_tbs": 0.3,
+      "bandwidth_note": "NVIDIA's figure for the 6,144-core N1X; not stated by the maker",
+      "ai_compute": "Up to 1 petaflop FP4 (sparsity not stated)",
+      "interconnect": "1x 10 Gb LAN (RJ45); 4x USB 20 Gbps Type-C (3 with DisplayPort Alt Mode 2.1, 1 for power input); HDMI 2.1 (FRL); Wi-Fi 7, Bluetooth 5.4; NVLink-C2C (CPU-GPU)",
+      "form_factor": "Compact desktop, 1.3 L aluminium chassis, 1.32 kg net; one M.2 NVMe slot",
+      "cooling": "Air",
+      "msrp_usd": null,
+      "image": {
+        "url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/MSI-EdgeMesa-N-AI-Series.png",
+        "page": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
+        "credit": "NVIDIA",
+        "shows": "MSI EdgeMesa N AI+ front view: silver aluminium chassis with MSI logo and perforated grille",
+        "file": "images/msi-edgemesa-n-ai-plus.webp"
+      },
+      "price": null
     }
   ],
   "changes": [
+    {
+      "at": "2026-11-28",
+      "summary": "Status updates from official NVIDIA and AMD sources: Vera Rubin NVL72 generally available (Oracle Cloud, 27 Oct 2026) and Rubin GPUs shipping; HGX and DGX Rubin NVL8 specifications from NVIDIA's current pages; Instinct MI455X shipping in volume since Q3 2026, with Helios partner shipments expected in Q4 2026; RTX Spark N1X and the six RTX Spark laptops on sale since 16 Oct 2026; DGX Spark 64 GB available from partners; DGX Station (GB300) in partner rollout since Q2 2026, now with NVIDIA's current 748 GB and 1,600 W figures."
+    },
+    {
+      "at": "2026-11-28",
+      "summary": "Added AMD Instinct MI450X (12 Nov 2026), AMD Instinct MI430X, AMD Ryzen AI Max+ PRO 495, and the first RTX Spark mini PCs, ASUS ProArt GR1X and MSI EdgeMesa N AI+ (on sale 18 Nov 2026), each checked against official pages."
+    },
     {
       "at": "2026-10-16",
       "summary": "Prices rechecked on 16 Oct 2026 for 110 of 114 priced products, US and UAE, from official stores and major retailers; 83 ranges changed and 27 were confirmed unchanged, each checked twice. No current figure was found for Instinct MI325X, DGX Spark 64 GB (on sale from 23 Oct), B300 and Vera Rubin NVL144 CPX, so their earlier prices stay with their dates."
