@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T20:21:00+04:00",
+  "generated_at": "2026-11-29T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -11862,6 +11862,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-11-28T20:21:00+04:00",
       "cover": "images/qahwa/week-09-day-57--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-57--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 9,
+      "topic": "basics",
+      "title": {
+        "en": "A language engine keeps a copy of every page it trained on.",
+        "ar": "المحرّك اللغوي يحتفظ بنسخة من كل صفحة تدرّب عليها."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "A language engine keeps a copy of ==every page it trained on.==",
+            "body": "Answer: Myth ❌ Training adjusts the engine's internal weights; it does not save the pages. That is why it cannot show you the original."
+          },
+          "ar": {
+            "title": "المحرّك اللغوي يحتفظ بنسخة من ==كل صفحة تدرّب عليها.==",
+            "body": "الجواب: خرافة ❌ التدريب يعدّل أوزان المحرّك الداخلية ولا يخزّن الصفحات. ولهذا لا يستطيع أن يعرض لك الأصل."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-11-29T07:45:00+04:00",
+      "cover": "images/qahwa/week-09-day-57--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
