@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T03:14:07+00:00",
+ "updated_at": "2026-11-29T18:50:58+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -782,17 +782,6 @@
    "params_b": 9.27,
    "params_source": "huggingface",
    "moe": true
-  },
-  {
-   "id": "moonshotai/kimi-k2",
-   "name": "MoonshotAI: Kimi K2 0711",
-   "hf": "moonshotai/Kimi-K2-Instruct",
-   "context": 131072,
-   "created": 1752263252,
-   "open": true,
-   "params_b": 1026.41,
-   "params_source": "huggingface",
-   "moe": false
   },
   {
    "id": "moonshotai/kimi-k2-0905",
