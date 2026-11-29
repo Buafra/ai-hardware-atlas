@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T07:45:00+04:00",
+  "generated_at": "2026-11-29T08:03:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -11897,6 +11897,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-11-29T07:45:00+04:00",
       "cover": "images/qahwa/week-09-day-57--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-57--1-learn-lesson-41",
+      "kind": "lesson",
+      "lesson": 41,
+      "code": "L41",
+      "week": 9,
+      "topic": "basics",
+      "title": {
+        "en": "Where its knowledge comes from",
+        "ar": "من أين يأتي ما يعرفه؟"
+      },
+      "summary": {
+        "en": "Language engines are trained on huge collections of text: web pages, books, articles, code and more. Most companies do not publish the full list of what went in.",
+        "ar": "تتدرّب المحرّكات اللغوية على مجموعات ضخمة من النصوص: صفحات ويب وكتب ومقالات وأكواد وغيرها. ومعظم الشركات لا تنشر القائمة الكاملة لما استُخدم."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Where its knowledge ==comes from==",
+            "body": "It was trained on an enormous amount of text — and it keeps none of it."
+          },
+          "ar": {
+            "title": "من أين يأتي ==ما يعرفه؟==",
+            "body": "تدرّب على كمّ هائل من النصوص — ولا يحتفظ بها."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "What it was trained on",
+            "body": "Language engines are trained on ==huge collections of text==: web pages, books, articles, code and more. Most companies do not publish the full list of what went in."
+          },
+          "ar": {
+            "title": "على ماذا تدرّب؟",
+            "body": "تتدرّب المحرّكات اللغوية على ==مجموعات ضخمة من النصوص==: صفحات ويب وكتب ومقالات وأكواد وغيرها. ومعظم الشركات لا تنشر القائمة الكاملة لما استُخدم."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "It does not keep a copy",
+            "body": "Training does not store the pages. It adjusts millions of internal numbers — ==the weights== — until the engine is better at predicting the next token. The text itself is not inside it."
+          },
+          "ar": {
+            "title": "لا يحتفظ بنسخة",
+            "body": "التدريب لا يخزّن الصفحات. إنه يعدّل ملايين الأرقام الداخلية — ==الأوزان== — حتى يصبح المحرّك أفضل في توقّع الرمز التالي. والنص نفسه ليس داخله."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "That is why it cannot cite",
+            "body": "Ask where a sentence came from and it will often ==produce a source that looks right== and does not exist. It has no index of its training data. A tool that actually searches the web is a different thing — there the link is real, so open it."
+          },
+          "ar": {
+            "title": "لهذا لا يستطيع الإسناد",
+            "body": "اسأله من أين جاءت جملة، فيأتيك غالباً ==بمصدر يبدو صحيحاً== وهو غير موجود. لا يملك فهرساً لبيانات تدريبه. أما الأداة التي تبحث في الويب فعلاً فأمر آخر — هناك يكون الرابط حقيقياً، فافتحه."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "What went in shows up in the answers",
+            "body": "An engine trained mostly on English writes better English. Subjects its data covered thinly come back as ==thin, general answers== — and it rarely warns you that this is one of them."
+          },
+          "ar": {
+            "title": "ما دخل يظهر في الإجابات",
+            "body": "المحرّك الذي تدرّب على الإنجليزية أكثر يكتبها أفضل. والمواضيع التي غطّتها بياناته بشكل ضعيف تعود ==بإجابات ضعيفة وعامة== — ونادراً ما ينبّهك إلى أن هذا أحدها."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Who owns the text is still being argued",
+            "body": "Writers, publishers and artists have taken AI companies to court over training data, and several companies now pay for licences instead. ==The rules are still being written.=="
+          },
+          "ar": {
+            "title": "ملكية النصوص ما زالت محل خلاف",
+            "body": "رفع كتّاب وناشرون وفنانون قضايا على شركات الذكاء الاصطناعي بسبب بيانات التدريب، وعدة شركات تدفع اليوم مقابل تراخيص بدلاً من ذلك. ==والقواعد ما زالت تُكتب.=="
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "Training is ==learning to taste==, not storing the beans",
+            "body": "A barista who has tasted thousands of cups can judge a new one — without a single old cup left on the shelf."
+          },
+          "ar": {
+            "title": "التدريب ==تعلُّم التذوّق== لا تخزين الحبوب",
+            "body": "الباريستا الذي تذوّق آلاف الفناجين يحكم على فنجان جديد — دون أن يبقى فنجان قديم واحد على الرف."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "The engine has a copy of the internet inside it.",
+            "fact": "It keeps patterns, not pages — which is exactly why it cannot show you the original."
+          },
+          "ar": {
+            "myth": "المحرّك يحتفظ بنسخة من الإنترنت داخله.",
+            "fact": "يحتفظ بالأنماط لا بالصفحات — ولهذا تحديداً لا يستطيع أن يعرض لك الأصل."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Answer my question, then tell me honestly which parts you are confident about and which parts I should verify myself, and why."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "أجب عن سؤالي، ثم أخبرني بصراحة أي الأجزاء أنت واثق منها وأي الأجزاء يجب أن أتحقق منها بنفسي، ولماذا."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Ask for the source — ==then open it yourself=="
+          },
+          "ar": {
+            "title": "اطلب المصدر — ==ثم افتحه بنفسك=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Answer my question, then tell me honestly which parts you are confident about and which parts I should verify myself, and why.",
+        "ar": "أجب عن سؤالي، ثم أخبرني بصراحة أي الأجزاء أنت واثق منها وأي الأجزاء يجب أن أتحقق منها بنفسي، ولماذا.",
+        "code": "L41"
+      },
+      "permalink": "https://www.instagram.com/p/DgT7W6-FtG2/",
+      "published_at": "2026-11-29T08:03:00+04:00",
+      "cover": "images/qahwa/week-09-day-57--1-learn-lesson-41.webp",
       "related_concepts": []
     }
   ]
