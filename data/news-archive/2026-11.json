@@ -3,6 +3,62 @@
  "policy_version": 1,
  "items": [
   {
+   "id": "fbec8c41af6b",
+   "source": "indy-ar-new",
+   "lang": "ar",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-11-27T18:28:06+00:00",
+   "title": "العجز التجاري الأميركي يتسع 10.7% مع طفرة واردات الذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://www.independentarabia.com/node/663861/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%B9%D8%AC%D8%B2-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D8%AA%D8%B3%D8%B9-107-%D9%85%D8%B9-%D8%B7%D9%81%D8%B1%D8%A9-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1",
+   "summary_en": "The US goods trade deficit widened 10.7%, or $14.4 billion, to $149.5 billion in October, the Commerce Department's Census Bureau said on Friday. Economists polled by Reuters had expected $133 billion. Goods imports jumped $21.1 billion to $365.3 billion, while exports rose $6.7 billion to $215.8 billion. The text ties the increase to the continuing buildout of AI infrastructure, which needs electronics, chips and servers from global supply chains and kept pushing imports higher. It says this could again cut into fourth-quarter economic growth. The economy grew at a 4.3% annual rate last quarter, and trade has not added to GDP growth for four straight quarters.",
+   "summary_ar": "اتسع العجز في تجارة السلع الأميركية بنسبة 10.7%، أي بمقدار 14.4 مليار دولار، ليبلغ 149.5 مليار دولار في أكتوبر، بحسب مكتب الإحصاء التابع لوزارة التجارة الأميركية يوم الجمعة. وكان اقتصاديون استطلعت Reuters آراءهم يتوقعون عجزاً قدره 133 مليار دولار. وقفزت واردات السلع 21.1 مليار دولار إلى 365.3 مليار دولار، بينما ارتفعت الصادرات 6.7 مليار دولار إلى 215.8 مليار دولار. ويربط النص هذه الزيادة بالتوسع المستمر في بناء البنية التحتية للذكاء الاصطناعي، التي تحتاج إلى معدات إلكترونية ورقائق وخوادم من سلاسل توريد عالمية، وقد دفعت الواردات إلى الارتفاع. ويشير النص إلى أن ذلك قد يقتطع مجدداً جزءاً من نمو الربع الرابع. ونما الاقتصاد الأميركي بمعدل سنوي 4.3% في الربع الماضي، ولم تسهم التجارة في نمو الناتج المحلي خلال الأرباع الأربعة الأخيرة.",
+   "excerpt": "اتسع العجز التجاري الأميركي للسلع بصورة حاد في أكتوبر (تشرين الأول) الماضي، مع استمرار التوسع في بناء البنية التحتية للذكاء الاصطناعي، الذي واصل دفع الواردات للارتفاع بوتيرة سريعة، مما قد يضع التجارة على مسار يؤدي مرة أخرى إلى اقتطاع جزء من النمو الاقتصادي في الربع الرابع."
+  },
+  {
+   "id": "f9b3534bc6bc",
+   "source": "aitnews",
+   "lang": "ar",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-11-27T13:16:42+00:00",
+   "title": "وكيل ذكاء اصطناعي يشتري البيتزا بالدفع المباشر من حساب مصرفي في بريطانيا",
+   "title_ar": null,
+   "url": "https://aitnews.com/2026/11/27/%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d8%af%d9%81%d8%b9-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%81%d9%8a/",
+   "summary_en": "Press reports on Friday described a UK trial in which an AI agent bought food for a real customer from Papa John's and paid straight from the customer's bank account, with no payment card. Lloyds bank, payments firm TrueLayer and the restaurant chain ran it within an AI testing programme overseen by the Financial Conduct Authority. TrueLayer calls it a first of its kind in the UK. The agent ordered nine small margherita pizzas, and the customer approved the payment in the banking app. It relied on open banking and Lloyds' variable recurring payments, with spending limits per transaction and per month. The FCA says taking part is not an approval, and no rollout date was given.",
+   "summary_ar": "كشفت تقارير صحفية يوم الجمعة عن تجربة في المملكة المتحدة اشترى فيها وكيل ذكاء اصطناعي طعاماً لصالح عميل حقيقي من سلسلة Papa John's، وسدّد الثمن مباشرةً من حساب العميل المصرفي دون بطاقة دفع. أُجريت التجربة بالتعاون بين بنك Lloyds وشركة TrueLayer المتخصصة في المدفوعات والسلسلة نفسها، ضمن برنامج لاختبار تطبيقات الذكاء الاصطناعي تشرف عليه هيئة السلوك المالي البريطانية. وتصف TrueLayer العملية بأنها الأولى من نوعها في بريطانيا. طلب الوكيل تسع قطع بيتزا مارغريتا صغيرة، ووافق العميل على الدفع عبر التطبيق المصرفي. واعتمدت العملية على المصرفية المفتوحة والمدفوعات المتكررة متغيرة القيمة لدى البنك، مع حدود للإنفاق في كل معاملة وشهرياً. وتؤكد الهيئة أن المشاركة في البرنامج لا تعني الاعتماد، ولم يُحدد موعد للإتاحة العامة.",
+   "excerpt": "اختبرت ترو لير وبنك لويدز وبابا جونز في بريطانيا عملية شراء نفذها وكيل ذكاء اصطناعي بالدفع مباشرةً من حساب مصرفي، ضمن تفويض وحدود إنفاق محددة."
+  },
+  {
+   "id": "10ecec461123",
+   "source": "aitnews",
+   "lang": "ar",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-11-27T13:14:28+00:00",
+   "title": "مون شوت تتيح للباحثين أرصدة ذكاء اصطناعي تصل إلى 20 ألف دولار",
+   "title_ar": null,
+   "url": "https://aitnews.com/2026/11/27/%d9%85%d9%88%d9%86-%d8%b4%d9%88%d8%aa-%d8%a3%d8%b1%d8%b5%d8%af%d8%a9-%d9%83%d9%8a%d9%85%d9%8a-%d9%84%d9%84%d8%a8%d8%a7%d8%ad%d8%ab%d9%8a%d9%86/",
+   "summary_en": "China's Moonshot AI has opened applications for a global programme called Kimi for Science, which gives selected researchers and research teams credits of up to $20,000 for using its Kimi models through the API. The programme targets researchers in natural sciences, engineering and related fields. The company says the maximum equals roughly seven billion tokens, and that the credits cover model usage rather than being cash grants. Participants also receive technical support and early access to new models. Applicants must describe their research background, the scientific task, data sources and how they would use Kimi and verify results. The first round closes on 8 December 2026, and the company has not said how many projects it will choose or what the total budget is.",
+   "summary_ar": "فتحت شركة Moonshot AI الصينية باب التقديم لبرنامج عالمي باسم Kimi for Science، يمنح باحثين وفرقاً بحثية مختارة أرصدة تصل إلى 20 ألف دولار لاستخدام نماذج Kimi عبر الواجهة البرمجية (API). ويستهدف البرنامج الباحثين في العلوم الطبيعية والهندسة والتخصصات المتداخلة. وتقدّر الشركة أن الحد الأقصى يعادل نحو سبعة مليارات من «الوحدات اللغوية»، موضحةً أن الأرصدة مخصصة لتغطية تكلفة استخدام النماذج وليست منحاً نقدية. ويحصل المشاركون أيضاً على دعم تقني ووصول مبكر إلى النماذج الجديدة. ويُطلب من المتقدمين توضيح خلفياتهم البحثية والمهمة العلمية ومصادر البيانات وكيفية توظيف Kimi والتحقق من النتائج. وتنتهي مهلة الدفعة الأولى في 8 ديسمبر 2026، ولم تعلن الشركة عدد المشروعات المختارة ولا الميزانية الإجمالية للبرنامج.",
+   "excerpt": "فتحت مون شوت باب التقديم لبرنامج Kimi for Science، الذي يتيح للباحثين أرصدة لاستخدام نماذج كيمي تصل إلى 20 ألف دولار، إلى جانب دعم تقني وفرص للتعاون البحثي."
+  },
+  {
+   "id": "7a42e39d43ab",
+   "source": "aitnews",
+   "lang": "ar",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-11-27T13:12:33+00:00",
+   "title": "جريت وول تكشف عن نظام تشغيل موحد بالذكاء الاصطناعي للسيارات الذكية",
+   "title_ar": null,
+   "url": "https://aitnews.com/2026/11/27/%d8%ac%d8%b1%d9%8a%d8%aa-%d9%88%d9%88%d9%84-%d9%86%d8%b8%d8%a7%d9%85-%d8%aa%d8%b4%d8%ba%d9%8a%d9%84-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa/",
+   "summary_en": "Chinese carmaker Great Wall Motor unveiled the Coffee AIOS 4 operating system on Friday at the Guangzhou International Auto Show. It brings driver assistance, the smart cabin and vehicle services into one AI-based software architecture. A central agent called Master Agent analyses data from across the car and coordinates functions such as steering, braking and power distribution. The company says it can recognise who is speaking, remember past conversations and handle vague requests. Jiang Haipeng, the company's intelligent technology chief, said the average distance between critical driver interventions is 100 km, with a target of 1000 km in 2027. These are company figures, not independent assessments. No model list or commercial release date was announced.",
+   "summary_ar": "كشفت شركة Great Wall Motor الصينية لصناعة السيارات يوم الجمعة، خلال معرض قوانغتشو الدولي للسيارات، عن نظام التشغيل Coffee AIOS 4 الذي يجمع مساعدة القيادة والمقصورة الذكية وخدمات المركبة ضمن بنية برمجية موحدة تعتمد على الذكاء الاصطناعي. ويقوم وكيل مركزي باسم Master Agent بتحليل البيانات الواردة من أجزاء السيارة والتنسيق بين وظائفها، ومنها التوجيه والكبح وتوزيع القدرة. وتقول الشركة إن النظام يتعرف على الشخص الذي يتحدث، ويتذكر محادثات سابقة، ويفهم الطلبات غير المحددة بدقة. وقال جيانغ هايبنغ، مسؤول التقنيات الذكية في الشركة، إن متوسط المسافة بين حالات تدخل السائق الحرجة يبلغ 100 كيلومتر، وإن الهدف رفعه إلى 1000 كيلومتر في 2027، وهي أرقام أعلنتها الشركة وليست تقييماً مستقلاً. ولم تُعلن قائمة الطرازات ولا موعد الإتاحة التجارية.",
+   "excerpt": "كشفت جريت وول عن Coffee AIOS 4، وهو نظام يجمع مساعدة القيادة والمقصورة الذكية وخدمات المركبة وإدارة الطاقة تحت إشراف وكيل ذكاء اصطناعي مركزي."
+  },
+  {
    "id": "8f4be92e1154",
    "source": "indy-ar-new",
    "lang": "ar",
@@ -101,6 +157,20 @@
    "excerpt": "In the final episode of a five-part series marking etisalat’s 50th anniversary, UAE residents show how life moved from handwritten records to smartphones and AI"
   },
   {
+   "id": "3ce2da6a6269",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-26T21:48:45+00:00",
+   "title": "توسيع الذكاء الاصطناعي في أعمال «أبوظبي للاستثمار»",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/news/uae/1567960",
+   "summary_en": "The board of directors of the Abu Dhabi Investment Authority held its second meeting of 2026, chaired by Sheikh Tahnoon bin Zayed Al Nahyan, Deputy Ruler of Abu Dhabi and the authority's chairman. Sheikh Mansour bin Zayed Al Nahyan and Sheikh Khaled bin Mohamed bin Zayed Al Nahyan, Crown Prince of Abu Dhabi, attended. The board discussed the authority's performance in 2026, its outlook and developments in regional and global markets, and was briefed on how its departments develop and use AI. In a post on X, Sheikh Tahnoon said the talks covered expanding AI in the authority's work and its role in improving analysis tools and investment management, supporting efficiency and decision quality.",
+   "summary_ar": "عقد مجلس إدارة جهاز أبوظبي للاستثمار اجتماعه الثاني لعام 2026 برئاسة الشيخ طحنون بن زايد آل نهيان، نائب حاكم أبوظبي ورئيس مجلس إدارة الجهاز، وبحضور الشيخ منصور بن زايد آل نهيان والشيخ خالد بن محمد بن زايد آل نهيان، ولي عهد أبوظبي. وناقش المجلس أداء الجهاز خلال عام 2026 وتوقعات الأداء المستقبلية وآخر المستجدات في الأسواق الإقليمية والعالمية، كما اطلع على تطوير الذكاء الاصطناعي واستخدامه في دوائر الجهاز. وقال الشيخ طحنون في تدوينة على منصة «إكس» إن النقاش شمل التوسع في توظيف الذكاء الاصطناعي في أعمال الجهاز ودوره في تطوير أدوات التحليل وإدارة الاستثمارات، بما يدعم كفاءة الأداء وجودة القرارات.",
+   "excerpt": "بحضور سمو الشيخ منصور بن زايد آل نهيان، نائب رئيس الدولة نائب رئيس مجلس الوزراء رئيس ديوان الرئاسة، وسمو الشيخ خالد بن"
+  },
+  {
    "id": "1adb4cb0f4fc",
    "source": "indy-ar-new",
    "lang": "ar",
@@ -127,6 +197,20 @@
    "summary_en": "German enterprise software company SAP is considering cutting at least 10,000 jobs as part of a restructuring meant to prepare its business for a shift toward AI, Bloomberg reported on 26 November, citing people familiar with the talks. That equals about 9% of a workforce of more than 110,000, and the final number could change after talks with employee representatives. Management has asked departments to identify cuts, with particular attention to product development, engineering and sales. SAP did not confirm a specific plan and said it constantly reviews its organisational structure. Reuters said it could not independently verify the report. The text adds that job cuts do not necessarily mean equal layoffs and that the report does not show AI systems will directly replace staff.",
    "summary_ar": "تدرس شركة SAP الألمانية للبرمجيات المؤسسية خطة لإلغاء 10 آلاف وظيفة على الأقل ضمن إعادة هيكلة تهدف إلى تهيئة أعمالها للتحول نحو الذكاء الاصطناعي، وفقاً لما أوردته وكالة «بلومبرغ» في 26 نوفمبر نقلاً عن أشخاص مطلعين على المناقشات. وتعادل هذه الوظائف نحو 9% من القوى العاملة التي يتجاوز عددها 110 آلاف موظف، وقد يتغير الرقم النهائي بعد التفاوض مع ممثلي العاملين. وطلبت الإدارة من الأقسام تحديد فرص خفض الوظائف، مع اهتمام خاص بفرق تطوير المنتجات والهندسة والمبيعات. ولم تؤكد SAP وجود خطة محددة، وقالت إنها تراجع هيكلها التنظيمي باستمرار، فيما ذكرت «رويترز» أنها لم تتمكن من التحقق من التقرير بصورة مستقلة. ويشير النص إلى أن إلغاء الوظائف لا يعني بالضرورة تسريح عدد مماثل من العاملين، وأن التقرير لا يثبت أن أنظمة الذكاء الاصطناعي ستحل محلهم مباشرة.",
    "excerpt": "تدرس شركة SAP الألمانية إعادة هيكلة قد تطال نحو 9% من قوتها العاملة، وفقًا لبلومبرغ، في حين لم تحسم الشركة عدد الوظائف المعنية أو تؤكد اعتماد الخطة."
+  },
+  {
+   "id": "7e69e25001ac",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-11-26T19:31:46+00:00",
+   "title": "Former OpenAI researcher says the Riemann proof matters less than the fact that an AI system can produce it",
+   "title_ar": "باحث سابق في OpenAI: إثبات فرضية ريمان أقل أهمية من قدرة نظام ذكاء اصطناعي على إنتاجه",
+   "url": "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/",
+   "summary_en": "Scott Aaronson, a University of Texas at Austin professor and former OpenAI researcher, has published a blog post on what recent AI breakthroughs in mathematics could mean. He writes that a proof of the Riemann hypothesis would probably not change daily life, but that the ability of AI to produce such work could have \"staggering implications for everyday life\". He walks through OpenAI results on matrix multiplication and the Fourier transform that add lower bounds, showing where improvements hit a hard limit. He says he now feels a proof of P ≠ NP is not far off. He also says he is \"virtually certain\" that AI labs hold \"one or more bombshells\" in cryptography, though he has no details.",
+   "summary_ar": "نشر سكوت آرونسون، أستاذ في جامعة تكساس في أوستن وباحث سابق في OpenAI، مقالة في مدونته يتناول فيها ما قد تعنيه الإنجازات الأخيرة للذكاء الاصطناعي في الرياضيات. ويرى أن إثبات فرضية ريمان لن يغيّر الحياة اليومية على الأرجح، لكن قدرة الذكاء الاصطناعي على إنتاج عمل كهذا قد تترك آثاراً هائلة على الحياة اليومية. ويستعرض نتائج لـOpenAI في ضرب المصفوفات وتحويل فورييه أضافت حدوداً دنيا توضح النقطة التي تتوقف عندها إمكانات التحسين. ويقول إنه يشعر الآن بأن إثبات P ≠ NP ليس بعيداً. كما يقول إنه شبه متأكد من أن مختبرات الذكاء الاصطناعي تخفي مفاجآت كبيرة في مجال التشفير، من دون أن تتوافر لديه تفاصيل.",
+   "excerpt": "Complexity theorist and former OpenAI researcher Scott Aaronson argues that AI's recent math breakthroughs matter far beyond academia. The possible consequences, he writes, range from reshaping the global economy to threatening all life on Earth."
   },
   {
    "id": "0c1476f9203c",
@@ -1585,6 +1669,20 @@
    "excerpt": "بعد أيام من استقالته من منصبه رئيساً تنفيذيا لشركة \"إنفيديا\" المتخصصة في صناعة الرقائق الإلكترونية، عاد أو أُعيد جنسن هوانغ لقيادة الشركة وسط احتفاء في أسواق المال التي شهدت انتعاش أسهم التكنولوجيا، بعد الخسائر التي منيت بها الجمعة الماضية، وحققت أسهم \"إنفيديا\" قفزة لافتة في…"
   },
   {
+   "id": "754f867302b7",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-11-24T18:30:42+00:00",
+   "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+   "title_ar": "أسهم Anthropic تهبط دون سعر الطرح العام الأولي، في إشارة مقلقة لشركات الذكاء الاصطناعي الناشئة",
+   "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+   "summary_en": "Anthropic's stock fell below its IPO price of $83 on Tuesday, trading as low as $76 a share by midday, down nearly 12% from Monday's close. The drop came less than a week after the company debuted on Nasdaq at $111.50 a share. The article says falling below the IPO price is often seen as a negative signal, and that investors and VCs are watching the shares as a barometer of how public markets value the AI sector. It adds that continued weak trading could pressure private startup valuations and weaken IPO prospects for other AI companies. Nvidia also fell more than 7% by midday, giving back part of a gain of more than 30% on Monday after Jensen Huang was reinstated as CEO.",
+   "summary_ar": "تراجع سهم Anthropic يوم الثلاثاء إلى ما دون سعر طرحه العام الأولي البالغ 83 دولاراً، وبلغ 76 دولاراً للسهم عند أدنى مستوى بحلول منتصف النهار، بانخفاض يقارب 12% عن إغلاق الاثنين. وجاء التراجع بعد أقل من أسبوع على إدراج الشركة في بورصة ناسداك بسعر 111.50 دولاراً للسهم. ويذكر التقرير أن الهبوط دون سعر الطرح يُعد غالباً إشارة سلبية، وأن المستثمرين وصناديق رأس المال المغامر يتابعون أداء السهم بوصفه مؤشراً على نظرة الأسواق العامة إلى قطاع الذكاء الاصطناعي. ويضيف أن استمرار ضعف التداول قد يضغط على تقييمات الشركات الناشئة الخاصة ويضعف فرص طرح شركات ذكاء اصطناعي أخرى. كما انخفض سهم NVIDIA أكثر من 7% بحلول منتصف النهار، متخلياً عن جزء من مكاسب تجاوزت 30% سجلها الاثنين بعد إعادة «جينسن هوانغ» إلى منصب الرئيس التنفيذي.",
+   "excerpt": "Anthropic’s post-IPO slump could put pressure on AI startup valuations."
+  },
+  {
    "id": "cb0d7372f9a0",
    "source": "techcrunch-ai",
    "lang": "en",
@@ -1653,6 +1751,20 @@
    "summary_en": "The Nasdaq and the S&P 500 fell on Tuesday as investors pulled back from AI-linked shares after Monday's Nvidia-led rally, ahead of inflation data. Nvidia dropped 8.4% a day after jumping 31.5%, which had added nearly $1 trillion to its market value. The Philadelphia Semiconductor index fell 9.2%, CoreWeave and Nebius lost about 13% each, and Anthropic slid 13.4% to $76, below its $83 IPO price. At 11:36 a.m. ET the Nasdaq was down 2.47% and the S&P 500 down 1.20%, while defensive sectors rose. Wednesday's PCE inflation report is the last major data before the Fed's December meeting, and traders fully price in a 25-basis-point hike.",
    "summary_ar": "تراجع مؤشرا Nasdaq وS&P 500 يوم الثلاثاء مع ابتعاد المستثمرين عن أسهم الشركات المرتبطة بالذكاء الاصطناعي بعد موجة الصعود التي قادتها NVIDIA يوم الاثنين، وذلك قبل صدور بيانات التضخم. وهبط سهم NVIDIA بنسبة 8.4% بعد يوم من قفزة بلغت 31.5% أضافت إلى قيمتها السوقية نحو تريليون دولار. وانخفض مؤشر Philadelphia Semiconductor بنسبة 9.2%، وخسر سهما CoreWeave وNebius نحو 13% لكل منهما، وتراجع سهم Anthropic بنسبة 13.4% إلى 76 دولاراً، أي دون سعر اكتتابه البالغ 83 دولاراً. وعند الساعة 11:36 صباحاً بتوقيت نيويورك كان Nasdaq منخفضاً 2.47% وS&P 500 منخفضاً 1.20%، بينما ارتفعت القطاعات الدفاعية. ويُعد تقرير التضخم PCE يوم الأربعاء آخر بيانات رئيسية قبل اجتماع مجلس الاحتياطي الفيدرالي في ديسمبر، ويسعّر المتداولون بالكامل رفعاً للفائدة بمقدار 25 نقطة أساس.",
    "excerpt": "Anthropic's shares tumbled 13.4% to $76, well below their $83 IPO price, as the AI startup's blockbuster debut failed to rekindle enthusiasm for the AI trade"
+  },
+  {
+   "id": "c7d2da5c582f",
+   "source": "verge-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-11-24T17:17:09+00:00",
+   "title": "Tidal will start banning AI-generated music next month",
+   "title_ar": "Tidal ستبدأ حظر الموسيقى المولّدة بالذكاء الاصطناعي الشهر المقبل",
+   "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
+   "summary_en": "Tidal will officially ban AI-generated music on December 9th, according to its music lead Robert Andersen. The platform expects to delete around 29 million AI-generated songs and to reject an estimated 80,000 to 85,000 tracks per day. The step follows its recent decision to label and demonetise tracks identified as 100 percent AI-generated. Andersen said a more drastic measure was needed because 43 percent of tracks delivered to the platform in the last 90 days were AI-made, and 96% of AI songs get zero plays. Bandcamp banned AI music earlier this year, while Spotify, YouTube and Deezer use labels, removals or filters, and Apple Music plans labels.",
+   "summary_ar": "ستحظر منصة Tidal رسمياً الموسيقى المولّدة بالذكاء الاصطناعي في 9 ديسمبر، بحسب مسؤول الموسيقى فيها «روبرت أندرسن». وتتوقع المنصة حذف نحو 29 مليون أغنية مولّدة بالذكاء الاصطناعي، ورفض ما يُقدّر بين 80 و85 ألف مقطوعة يومياً. وتأتي الخطوة بعد قرارها الأخير بوسم المقاطع التي تُصنَّف على أنها مولّدة بالذكاء الاصطناعي بنسبة 100 في المئة وحرمانها من الأرباح. وقال «أندرسن» إن الأمر استدعى إجراءً أشد لأن 43 في المئة من المقاطع المسلّمة إلى المنصة خلال آخر 90 يوماً كانت من إنتاج الذكاء الاصطناعي، وإن 96% من هذه الأغاني لا تحصد أي استماع. وكانت Bandcamp قد حظرت هذه الموسيقى في وقت سابق من العام، بينما تعتمد Spotify وYouTube وDeezer الوسوم أو الحذف أو الفلترة، وتخطط Apple Music لإطلاق وسوم.",
+   "excerpt": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen."
   },
   {
    "id": "59ad6bc74d45",
@@ -4116,7 +4228,7 @@
    "url": "https://www.khaleejtimes.com/business/tech/us-investigation-nvidia-accounting-practices",
    "summary_en": "US securities regulators are investigating the accounting practices of Nvidia, according to US media, deepening the turmoil at the AI chip giant after its chief executive resigned. The New York Times said the SEC inquiry is at an early stage, and it could end without charges. Questions about Nvidia's disclosures have grown amid scrutiny of its dealings with Megaspeed, a Singapore-based company investigated over suspected shipments of restricted AI chips to China. Jensen Huang resigned earlier this month after revelations of extramarital affairs, and Colette Kress is interim CEO. Nvidia shares fell 14 per cent on Friday, more than 20 per cent over the week. Donald Trump urged a second chance for Huang, but chairman Harvey Jones ruled out his return.",
    "summary_ar": "تحقق الجهات الأميركية المنظمة للأوراق المالية في الممارسات المحاسبية لشركة NVIDIA، بحسب وسائل إعلام أميركية، ما يفاقم الاضطراب في عملاق رقائق الذكاء الاصطناعي بعد استقالة رئيسه التنفيذي. وذكرت صحيفة «نيويورك تايمز» أن تحقيق لجنة الأوراق المالية والبورصات في مراحله الأولى، وأنه قد ينتهي من دون توجيه اتهامات. وتزايدت الأسئلة حول إفصاحات الشركة المالية وسط تدقيق في تعاملاتها مع Megaspeed، وهي شركة مقرها سنغافورة يجري التحقيق معها بشأن شحنات يُشتبه في أنها تضم رقائق ذكاء اصطناعي خاضعة للقيود إلى الصين. واستقال «جنسن هوانغ» مطلع الشهر بعد الكشف عن علاقات خارج الزواج، وتولت «كوليت كريس» منصب الرئيس التنفيذي بالإنابة. وهبطت أسهم الشركة 14 في المئة يوم الجمعة، وأكثر من 20 في المئة خلال الأسبوع. ودعا «دونالد ترامب» إلى منح هوانغ فرصة ثانية، لكن رئيس مجلس الإدارة «هارفي جونز» استبعد عودته.",
-   "excerpt": "The Securities and Exchange Commission (SEC) inquiry is in its early stages, The New York Times reported Saturday, citing people briefed on the investigation."
+   "excerpt": null
   },
   {
    "id": "9b39b3a67251",
@@ -4598,7 +4710,7 @@
    "id": "99c3f9b9227d",
    "source": "sharjah24-en",
    "lang": "en",
-   "uae": true,
+   "uae": false,
    "topic": "uae",
    "published": "2026-11-21T12:13:00+00:00",
    "title": "SDPW marks World Quality Day with AI workshop",
@@ -4606,7 +4718,7 @@
    "url": "https://sharjah24.ae/en/Articles/2026/11/21/mm14",
    "summary_en": "SDPW marked World Quality Day with an event at Al Majaz Theatre that included a workshop on the role of artificial intelligence in developing institutional performance and achieving excellence. The workshop highlighted the link between modern technologies and quality, and the value of AI tools for institutional development. The programme also featured competitions, newsletters and awareness materials meant to embed quality in employees' daily practice. An illustrated series stressed that finishing tasks quickly is not enough without accuracy and efficiency. The department said the event reflects its aim of making quality a shared responsibility and encouraging staff to use modern technologies to improve performance.",
    "summary_ar": "أحيت SDPW اليوم العالمي للجودة بفعالية أقيمت في مسرح المجاز، تضمنت ورشة عمل حول دور الذكاء الاصطناعي في تطوير الأداء المؤسسي وتحقيق التميز. وسلطت الورشة الضوء على الصلة بين التقنيات الحديثة والجودة، وعلى أهمية استخدام أدوات الذكاء الاصطناعي في دعم التطوير المؤسسي. وشمل البرنامج أيضاً مسابقات ونشرات ومواد توعوية تهدف إلى ترسيخ مفاهيم الجودة في الممارسات اليومية للموظفين. وأكدت سلسلة مصورة أن إنجاز المهام بسرعة لا يكفي من دون الدقة والكفاءة. وذكرت الدائرة أن الفعالية تأتي ضمن التزامها بجعل الجودة مسؤولية مشتركة وتشجيع الموظفين على استخدام التقنيات الحديثة لتحسين الأداء.",
-   "excerpt": "The Sharjah Department of Public Works marked World Quality Day with an event at Al Majaz Theatre, highlighting the importance of quality, institutional…"
+   "excerpt": null
   },
   {
    "id": "e5ca790e4b34",

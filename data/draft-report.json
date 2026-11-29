@@ -1,14 +1,9 @@
 {
-  "at": "2026-11-28T18:23:12+00:00",
+  "at": "2026-11-29T03:14:08+00:00",
   "created": [],
   "waiting": [],
-  "in_pull_request": [
-    "NVIDIA Vera Rubin NVL72",
-    "AMD Instinct MI450X"
-  ],
-  "pull_requests": [
-    3
-  ],
+  "in_pull_request": [],
+  "pull_requests": [],
   "usage": {
     "requests": 0,
     "input_tokens": 0,
