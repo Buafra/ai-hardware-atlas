@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T18:47:47+00:00",
+  "at": "2026-11-30T03:27:58+00:00",
   "health": {
     "successful_sources": 285,
     "failed_sources": 11,
@@ -10,27 +10,27 @@
     {
       "url": "https://forums.developer.nvidia.com/t/introducing-the-jetson-orin-nx-series-and-jetson-agx-orin-developer-kit-availability/209139",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-11-29T18:47:47+00:00"
+      "at": "2026-11-30T03:27:58+00:00"
     },
     {
       "url": "https://forums.developer.nvidia.com/t/jetson-orin-modules-and-developer-kit-announcements/209137",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-11-29T18:47:47+00:00"
+      "at": "2026-11-30T03:27:58+00:00"
     },
     {
       "url": "https://forums.developer.nvidia.com/t/release-date-for-jetson-agx-orin-64gb-developer-kit/254524",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-11-29T18:47:47+00:00"
+      "at": "2026-11-30T03:27:58+00:00"
     },
     {
       "url": "https://www.nvidia.com/en-us/data-center/technologies/rubin/",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-11-29T18:47:47+00:00"
+      "at": "2026-11-30T03:27:58+00:00"
     },
     {
       "url": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-11-29T18:47:47+00:00"
+      "at": "2026-11-30T03:27:58+00:00"
     }
   ],
   "errors": {
