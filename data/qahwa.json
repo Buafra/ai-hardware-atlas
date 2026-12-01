@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T08:04:00+04:00",
+  "generated_at": "2026-12-01T08:04:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12167,6 +12167,141 @@
       "permalink": "https://www.instagram.com/p/DgWgJ1NEQQK/",
       "published_at": "2026-11-30T08:04:00+04:00",
       "cover": "images/qahwa/week-09-day-58--1-learn-lesson-42.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-59--1-learn-lesson-43",
+      "kind": "lesson",
+      "lesson": 43,
+      "code": "L43",
+      "week": 9,
+      "topic": "basics",
+      "title": {
+        "en": "Arithmetic and calendars — the two things it quietly fails",
+        "ar": "الحساب والتواريخ — أكثر ما يخطئ فيه بهدوء"
+      },
+      "summary": {
+        "en": "A language engine answers a sum the same way it answers anything: by predicting the next token. Small, familiar sums come out right because they appeared in the training text. Long ones drift.",
+        "ar": "المحرّك اللغوي يجيب عن مسألة حسابية كما يجيب عن أي شيء: بتوقّع الرمز التالي. العمليات الصغيرة المألوفة تخرج صحيحة لأنها وردت في نصوص التدريب. والطويلة تنحرف."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Arithmetic and calendars: ==what it fails quietly==",
+            "body": "Two everyday tasks it gets wrong without ever sounding unsure."
+          },
+          "ar": {
+            "title": "الحساب والتواريخ: ==ما يخطئ فيه بهدوء==",
+            "body": "مهمتان يوميتان يخطئ فيهما دون أن يبدو متردداً للحظة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "It is predicting, not calculating",
+            "body": "A language engine answers a sum the same way it answers anything: by ==predicting the next token==. Small, familiar sums come out right because they appeared in the training text. Long ones drift."
+          },
+          "ar": {
+            "title": "إنه يتنبأ، لا يحسب",
+            "body": "المحرّك اللغوي يجيب عن مسألة حسابية كما يجيب عن أي شيء: ==بتوقّع الرمز التالي==. العمليات الصغيرة المألوفة تخرج صحيحة لأنها وردت في نصوص التدريب. والطويلة تنحرف."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Unless it runs a real tool",
+            "body": "Most paid assistants can now hand the sum to ==a calculator or a few lines of code==. When that happens the number is reliable. When it does not, you are reading a guess — and the two look identical on screen."
+          },
+          "ar": {
+            "title": "إلا إذا شغّل أداة حقيقية",
+            "body": "أغلب المساعدات المدفوعة تستطيع اليوم تمرير العملية إلى ==آلة حاسبة أو بضعة أسطر برمجية==. وحين يحدث ذلك يكون الرقم موثوقاً. وحين لا يحدث فأنت تقرأ تخميناً — والاثنان متطابقان على الشاشة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Dates are the same problem",
+            "body": "Days between two dates, which weekday a date falls on, adding months to a deadline — all of it is arithmetic dressed as language. And it may not even know ==what today is==."
+          },
+          "ar": {
+            "title": "التواريخ هي المشكلة نفسها",
+            "body": "عدد الأيام بين تاريخين، وأي يوم من الأسبوع يوافق تاريخاً، وإضافة شهور إلى موعد نهائي — كله حساب في ثوب لغة. وقد لا يعرف أصلاً ==ما هو تاريخ اليوم==."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Hijri and Gregorian need a real calendar",
+            "body": "Converting between the two is not a pattern you can guess from text — it needs ==an actual calendar==, and in some months it depends on the sighting. Treat any converted date from an assistant as a draft until you check it."
+          },
+          "ar": {
+            "title": "الهجري والميلادي يحتاجان تقويماً حقيقياً",
+            "body": "التحويل بينهما ليس نمطاً يُخمَّن من النصوص — بل يحتاج ==تقويماً فعلياً==، وفي بعض الشهور يتوقف على الرؤية. فعامل أي تاريخ محوَّل من مساعد ذكي كمسوّدة حتى تتحقق منه."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "The rule for any number that matters",
+            "body": "Ask it to ==use a tool and show the exact expression it ran==. If it cannot, make it lay out the steps so you can check them — and for money, medicine or a deadline, verify the number somewhere else."
+          },
+          "ar": {
+            "title": "القاعدة لأي رقم مهم",
+            "body": "اطلب منه أن ==يستخدم أداة ويعرض العملية التي نفّذها بالضبط==. وإن لم يستطع فاجعله يفصّل الخطوات لتراجعها — وفي المال أو الدواء أو موعد نهائي، تحقق من الرقم من مصدر آخر."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "A bill estimated in the head ==is not the till==",
+            "body": "A good barista can guess your total and be close. Close is fine for a guess, and not fine for a receipt."
+          },
+          "ar": {
+            "title": "حساب الفاتورة ذهنياً ==ليس آلة الدفع==",
+            "body": "الباريستا الماهر يقدّر مجموعك ويقترب. والاقتراب يكفي للتقدير، ولا يكفي للإيصال."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "If it shows its working, the answer must be right.",
+            "fact": "The working can be invented alongside the answer. A tool result, or your own check, is the proof."
+          },
+          "ar": {
+            "myth": "إذا عرض خطوات الحل فالجواب صحيح حتماً.",
+            "fact": "الخطوات قد تُختلق مع الجواب نفسه. والدليل هو نتيجة أداة حقيقية أو تحققك أنت."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Work this out using a calculator or code, not from memory. Show me the exact expression you ran and its result, and say clearly whether a tool was used."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "احسب هذا باستخدام آلة حاسبة أو كود، لا من الذاكرة. اعرض لي العملية التي نفّذتها بالضبط ونتيجتها، وقل بوضوح هل استُخدمت أداة أم لا."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "A number that matters? ==Make it show the tool=="
+          },
+          "ar": {
+            "title": "رقم مهم؟ ==اطلب منه أن يُظهر الأداة=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Work this out using a calculator or code, not from memory. Show me the exact expression you ran and its result, and say clearly whether a tool was used.",
+        "ar": "احسب هذا باستخدام آلة حاسبة أو كود، لا من الذاكرة. اعرض لي العملية التي نفّذتها بالضبط ونتيجتها، وقل بوضوح هل استُخدمت أداة أم لا.",
+        "code": "L43"
+      },
+      "permalink": "https://www.instagram.com/p/DgZE---keNF/",
+      "published_at": "2026-12-01T08:04:00+04:00",
+      "cover": "images/qahwa/week-09-day-59--1-learn-lesson-43.webp",
       "related_concepts": []
     }
   ]
