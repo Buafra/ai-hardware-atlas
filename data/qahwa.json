@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T08:04:00+04:00",
+  "generated_at": "2026-12-01T19:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12302,6 +12302,42 @@
       "permalink": "https://www.instagram.com/p/DgZE---keNF/",
       "published_at": "2026-12-01T08:04:00+04:00",
       "cover": "images/qahwa/week-09-day-59--1-learn-lesson-43.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-58--3-check-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 9,
+      "topic": "basics",
+      "title": {
+        "en": "An AI assistant reads your words letter by letter.",
+        "ar": "مساعد الذكاء الاصطناعي يقرأ كلماتك حرفاً حرفاً."
+      },
+      "summary": {
+        "en": "Myth or fact?",
+        "ar": "خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "en": {
+            "title": "An AI assistant reads your words ==letter by letter.==",
+            "hint": "Vote",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "مساعد الذكاء الاصطناعي يقرأ كلماتك ==حرفاً حرفاً.==",
+            "hint": "صوّت",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-01T19:45:00+04:00",
+      "cover": "images/qahwa/week-09-day-58--3-check-story.webp",
       "related_concepts": []
     }
   ]
