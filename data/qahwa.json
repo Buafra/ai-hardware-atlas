@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T19:45:00+04:00",
+  "generated_at": "2026-12-02T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12338,6 +12338,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-01T19:45:00+04:00",
       "cover": "images/qahwa/week-09-day-58--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-58--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 9,
+      "topic": "basics",
+      "title": {
+        "en": "An AI assistant reads your words letter by letter.",
+        "ar": "مساعد الذكاء الاصطناعي يقرأ كلماتك حرفاً حرفاً."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "An AI assistant reads your words ==letter by letter.==",
+            "body": "Answer: Myth ❌ Your text is cut into tokens first, and a token is usually bigger than a letter. That is why counting letters and reversing words go wrong."
+          },
+          "ar": {
+            "title": "مساعد الذكاء الاصطناعي يقرأ كلماتك ==حرفاً حرفاً.==",
+            "body": "الجواب: خرافة ❌ نصّك يُقطَّع إلى رموز أولاً، والرمز عادةً أكبر من الحرف. ولهذا يخطئ في عدّ الحروف وعكس الكلمات."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-02T07:45:00+04:00",
+      "cover": "images/qahwa/week-09-day-58--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
