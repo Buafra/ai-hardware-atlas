@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T23:36:32+00:00",
+ "updated_at": "2026-12-02T08:09:54+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -10,6 +10,17 @@
    "created": 1738696718,
    "open": true,
    "params_b": 8.03,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "amazon/ergo-1.0",
+   "name": "Amazon Ergo",
+   "hf": "Amazon-FMR/Ergo",
+   "context": 1048576,
+   "created": 1796147413,
+   "open": true,
+   "params_b": 1105.55,
    "params_source": "huggingface",
    "moe": false
   },
@@ -363,17 +374,6 @@
    "open": true,
    "params_b": 127.92,
    "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "inclusionai/ling-3.2-flash",
-   "name": "inclusionAI: Ling 3.2 Flash",
-   "hf": "inclusionAI/Ling-3.2-flash",
-   "context": 1048576,
-   "created": 1794591958,
-   "open": true,
-   "params_b": null,
-   "params_source": null,
    "moe": false
   },
   {
@@ -1345,17 +1345,6 @@
    "moe": false
   },
   {
-   "id": "sao10k/l3.1-euryale-70b",
-   "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-   "hf": "Sao10K/L3.1-70B-Euryale-v2.2",
-   "context": 131072,
-   "created": 1724803200,
-   "open": true,
-   "params_b": 70.0,
-   "params_source": "name",
-   "moe": false
-  },
-  {
    "id": "stepfun/step-3.7-flash",
    "name": "StepFun: Step 3.7 Flash",
    "hf": "stepfun-ai/Step-3.7-Flash",
@@ -1716,6 +1705,17 @@
    "open": true,
    "params_b": 321.32,
    "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "z-ai/glm-5.4",
+   "name": "Z.ai: GLM 5.4",
+   "hf": "zai-org/GLM-5.4",
+   "context": 1048576,
+   "created": 1796186836,
+   "open": true,
+   "params_b": null,
+   "params_source": null,
    "moe": false
   },
   {
@@ -2203,33 +2203,11 @@
    "moe": false
   },
   {
-   "id": "google/gemini-2.5-flash",
-   "name": "Google: Gemini 2.5 Flash",
-   "hf": null,
-   "context": 1048576,
-   "created": 1750172488,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
    "id": "google/gemini-2.5-flash-lite",
    "name": "Google: Gemini 2.5 Flash Lite",
    "hf": null,
    "context": 1048576,
    "created": 1753200276,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "google/gemini-2.5-pro",
-   "name": "Google: Gemini 2.5 Pro",
-   "hf": null,
-   "context": 1048576,
-   "created": 1750169544,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -2896,17 +2874,6 @@
    "moe": false
   },
   {
-   "id": "openai/gpt-4-turbo",
-   "name": "OpenAI: GPT-4 Turbo (batch)",
-   "hf": null,
-   "context": 128000,
-   "created": 1712620800,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
    "id": "openai/gpt-4.1",
    "name": "OpenAI: GPT-4.1",
    "hf": null,
@@ -3022,17 +2989,6 @@
    "hf": null,
    "context": 400000,
    "created": 1760447986,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "openai/gpt-5-image-mini",
-   "name": "OpenAI: GPT-5 Image Mini",
-   "hf": null,
-   "context": 400000,
-   "created": 1760624583,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -3479,33 +3435,11 @@
    "moe": false
   },
   {
-   "id": "openai/o3-mini",
-   "name": "OpenAI: o3 Mini (batch)",
-   "hf": null,
-   "context": 200000,
-   "created": 1738351721,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
    "id": "openai/o3-pro",
    "name": "OpenAI: o3 Pro",
    "hf": null,
    "context": 200000,
    "created": 1749598352,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "openai/o4-mini",
-   "name": "OpenAI: o4 Mini (batch)",
-   "hf": null,
-   "context": 200000,
-   "created": 1744820942,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -3875,6 +3809,17 @@
    "moe": false
   },
   {
+   "id": "scaledown/toolcall",
+   "name": "ScaleDown: Toolcall",
+   "hf": null,
+   "context": 1000000,
+   "created": 1796133865,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
    "id": "x-ai/grok-4.20",
    "name": "SpaceXSI: Grok 4.20",
    "hf": null,
@@ -3975,7 +3920,7 @@
   },
   {
    "id": "upstage/solar-mini-4-5",
-   "name": "Upstage: Solar Mini 4.5 (Preview)",
+   "name": "Upstage: Solar Mini 4.5",
    "hf": null,
    "context": 524288,
    "created": 1795562304,
