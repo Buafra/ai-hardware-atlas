@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T07:45:00+04:00",
+  "generated_at": "2026-12-02T08:04:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12373,6 +12373,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-02T07:45:00+04:00",
       "cover": "images/qahwa/week-09-day-58--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-60--1-learn-lesson-44",
+      "kind": "lesson",
+      "lesson": 44,
+      "code": "L44",
+      "week": 9,
+      "topic": "basics",
+      "title": {
+        "en": "When the data carries unfairness",
+        "ar": "حين تحمل البيانات ظلماً"
+      },
+      "summary": {
+        "en": "The training text was written by people, over many years, and not evenly. Whoever wrote the most is represented the most — and every assumption in that writing is a pattern the engine can pick up.",
+        "ar": "نصوص التدريب كتبها بشر على مدى سنوات طويلة، وبشكل غير متوازن. فمن كتب أكثر حضوره أكبر — وكل افتراض في تلك الكتابة نمط قد يلتقطه المحرّك."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "When the data ==carries unfairness==",
+            "body": "It learned from what people wrote — including what was unfair in it."
+          },
+          "ar": {
+            "title": "حين تحمل البيانات ==ظلماً==",
+            "body": "تعلّم مما كتبه الناس — بما في ذلك ما كان ظالماً فيه."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Where it comes from",
+            "body": "The training text was written by people, over many years, and not evenly. Whoever wrote the most is represented the most — and ==every assumption in that writing is a pattern the engine can pick up==."
+          },
+          "ar": {
+            "title": "من أين يأتي؟",
+            "body": "نصوص التدريب كتبها بشر على مدى سنوات طويلة، وبشكل غير متوازن. فمن كتب أكثر حضوره أكبر — و==كل افتراض في تلك الكتابة نمط قد يلتقطه المحرّك==."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "What it looks like in practice",
+            "body": "Default assumptions about who does which job. Weaker, flatter output in ==languages and dialects that were thinly represented==. Image tools that keep returning one kind of face for a generic description."
+          },
+          "ar": {
+            "title": "كيف يظهر عملياً؟",
+            "body": "افتراضات جاهزة عمّن يشغل أي وظيفة. ومخرجات أضعف وأبهت في ==اللغات واللهجات قليلة الحضور في البيانات==. وأدوات صور تعيد الوجه نفسه كلما كان الوصف عاماً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Where it actually costs someone",
+            "body": "Sorting job applications, scoring a request, drafting a reason for a refusal — anywhere a ==decision about a person== is involved, a pattern picked up from old text stops being a curiosity and starts being a cost."
+          },
+          "ar": {
+            "title": "أين يكلّف إنساناً فعلاً؟",
+            "body": "فرز طلبات التوظيف، وتقييم طلب، وصياغة سبب رفض — في كل موضع فيه ==قرار يخص إنساناً==، يتحوّل النمط المأخوذ من نصوص قديمة من طرفة إلى تكلفة يدفعها أحدهم."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "It is tested for — and not solved",
+            "body": "Providers do filter their data and test their models for this, and newer models are measurably better than older ones. ==Better is not the same as fixed==, and no provider claims it is."
+          },
+          "ar": {
+            "title": "يُختبر — ولم يُحَل",
+            "body": "الشركات تنقّي بياناتها وتختبر نماذجها لهذا الغرض، والنماذج الأحدث أفضل من سابقاتها بشكل ملموس. لكن ==الأفضل ليس المحلول==، ولا تدّعي أي شركة غير ذلك."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "So what do you do?",
+            "body": "Never let it decide about a person on its own. Test it on ==real cases where you already know the right answer==. Ask for the reasons behind a judgement, not just the judgement — and keep a named human accountable for the outcome."
+          },
+          "ar": {
+            "title": "ماذا تفعل إذن؟",
+            "body": "لا تدعه يقرر بشأن إنسان وحده. جرّبه على ==حالات حقيقية تعرف جوابها الصحيح مسبقاً==. واطلب أسباب الحكم لا الحكم وحده — وأبقِ مسؤولاً بشرياً محدداً عن النتيجة."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "An inherited recipe ==carries the old kitchen==",
+            "body": "It brings the skill and the habits together. You still taste it yourself before you serve it to anyone."
+          },
+          "ar": {
+            "title": "الوصفة الموروثة ==تحمل معها المطبخ القديم==",
+            "body": "تأتي بالمهارة والعادات معاً. وتبقى أنت من يتذوّقها قبل أن يقدّمها لأحد."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "A machine is neutral, because it has no opinions of its own.",
+            "fact": "It reproduces the patterns in its training data. Neutrality is something you have to test for, not something you get for free."
+          },
+          "ar": {
+            "myth": "الآلة محايدة لأنها لا تملك آراء خاصة.",
+            "fact": "إنها تعيد إنتاج أنماط بيانات تدريبها. والحياد شيء تختبره، لا شيء تحصل عليه مجاناً."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Here is a short job description. Before you suggest anything, list every assumption you are making about the ideal candidate, and mark which came from my text and which came from you."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "هذا وصف وظيفي قصير. قبل أن تقترح أي شيء، اذكر كل افتراض تبنيه عن المرشح المثالي، وبيّن أيها جاء من نصّي وأيها جاء منك."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Deciding about a person? ==Ask for the reasons=="
+          },
+          "ar": {
+            "title": "قرار يخصّ إنساناً؟ ==اطلب الأسباب=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Here is a short job description. Before you suggest anything, list every assumption you are making about the ideal candidate, and mark which came from my text and which came from you.",
+        "ar": "هذا وصف وظيفي قصير. قبل أن تقترح أي شيء، اذكر كل افتراض تبنيه عن المرشح المثالي، وبيّن أيها جاء من نصّي وأيها جاء منك.",
+        "code": "L44"
+      },
+      "permalink": "https://www.instagram.com/p/Dgbpwailkr_/",
+      "published_at": "2026-12-02T08:04:00+04:00",
+      "cover": "images/qahwa/week-09-day-60--1-learn-lesson-44.webp",
       "related_concepts": []
     }
   ]
