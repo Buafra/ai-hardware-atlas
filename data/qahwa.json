@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T19:45:00+04:00",
+  "generated_at": "2026-12-03T20:20:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12750,6 +12750,42 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-03T19:45:00+04:00",
       "cover": "images/qahwa/week-09-day-60--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-61--3-check-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 9,
+      "topic": "basics",
+      "title": {
+        "en": "It is connected to the internet, so it knows what happened today.",
+        "ar": "إنه متصل بالإنترنت، إذن يعرف ما حدث اليوم."
+      },
+      "summary": {
+        "en": "Myth or fact?",
+        "ar": "خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "en": {
+            "title": "It is connected to the internet, so ==it knows what happened today.==",
+            "hint": "Vote",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "إنه متصل بالإنترنت، إذن ==يعرف ما حدث اليوم.==",
+            "hint": "صوّت",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-03T20:20:00+04:00",
+      "cover": "images/qahwa/week-09-day-61--3-check-story.webp",
       "related_concepts": []
     }
   ]
