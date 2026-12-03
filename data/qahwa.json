@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T07:45:00+04:00",
+  "generated_at": "2026-12-03T08:04:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12579,6 +12579,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-03T07:45:00+04:00",
       "cover": "images/qahwa/week-09-day-59--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-61--1-learn-lesson-45",
+      "kind": "lesson",
+      "lesson": 45,
+      "code": "L45",
+      "week": 9,
+      "topic": "basics",
+      "title": {
+        "en": "It does not know today",
+        "ar": "إنه لا يعرف اليوم"
+      },
+      "summary": {
+        "en": "Every model was trained up to a point in time and then stopped. Anything that happened after that simply is not in it. The engine is not out of date by accident; it has an edge, and that edge has a date.",
+        "ar": "كل نموذج تدرّب حتى لحظة معينة ثم توقف. وكل ما جرى بعدها ليس فيه ببساطة. المحرّك ليس قديماً بالصدفة؛ له حدّ، ولهذا الحدّ تاريخ."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "It does not ==know today==",
+            "body": "Its knowledge stops at a date — and it will not always tell you where."
+          },
+          "ar": {
+            "title": "إنه لا ==يعرف اليوم==",
+            "body": "معرفته تتوقف عند تاريخ — ولن يخبرك دائماً أين."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Training has a cut-off",
+            "body": "Every model was trained up to a point in time and then stopped. Anything that happened after that ==simply is not in it==. The engine is not out of date by accident; it has an edge, and that edge has a date."
+          },
+          "ar": {
+            "title": "للتدريب تاريخ توقف",
+            "body": "كل نموذج تدرّب حتى لحظة معينة ثم توقف. وكل ما جرى بعدها ==ليس فيه ببساطة==. المحرّك ليس قديماً بالصدفة؛ له حدّ، ولهذا الحدّ تاريخ."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "It often does not know the date either",
+            "body": "Unless the app passes today's date in, the engine has ==no clock==. Some assistants quietly assume the year their training ended is the year you are in — which is how an answer arrives a year out of step."
+          },
+          "ar": {
+            "title": "وغالباً لا يعرف التاريخ كذلك",
+            "body": "ما لم يمرّر له التطبيق تاريخ اليوم، فالمحرّك ==بلا ساعة==. وبعض المساعدات تفترض بهدوء أن سنة انتهاء تدريبها هي سنتك أنت — وهكذا تصلك إجابة متأخرة سنة كاملة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "This is the engine behind \"confident and wrong\"",
+            "body": "Prices, app versions, who holds a position, whether a rule took effect, what a company announced last month — these change after the cut-off, and the old answer still ==arrives in the same confident voice==."
+          },
+          "ar": {
+            "title": "هذا هو محرّك «واثق ومخطئ»",
+            "body": "الأسعار وإصدارات التطبيقات ومن يشغل منصباً وهل دخلت قاعدة حيّز التنفيذ وما أعلنته شركة الشهر الماضي — كلها تتغير بعد تاريخ التوقف، والإجابة القديمة ==تصلك بالنبرة الواثقة نفسها==."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Searching changes the picture",
+            "body": "When an assistant actually fetches a page, the information is current and ==the link is real==. So look for the link. An answer about this week with no source attached came from memory, not from the web."
+          },
+          "ar": {
+            "title": "البحث يغيّر الصورة",
+            "body": "حين يجلب المساعد صفحة فعلاً، تكون المعلومة حديثة و==الرابط حقيقياً==. فابحث عن الرابط. أي إجابة عن هذا الأسبوع بلا مصدر مرفق جاءت من الذاكرة لا من الويب."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "The habit that fixes it",
+            "body": "For anything time-sensitive, put ==[today's date]== at the top of your prompt and ask it to search and show its links. Then open one. It takes a few seconds and it catches the whole category of error."
+          },
+          "ar": {
+            "title": "العادة التي تعالج هذا",
+            "body": "في أي شيء مرتبط بالوقت، ضع ==[تاريخ اليوم]== في أول أمرك واطلب منه أن يبحث ويعرض روابطه. ثم افتح أحدها. ثوانٍ قليلة تمسك هذا النوع من الخطأ كله."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "A menu printed ==last season==",
+            "body": "Everything on it was true the day it went to the printer. The prices on the wall are the ones you pay."
+          },
+          "ar": {
+            "title": "قائمة طُبعت ==الموسم الماضي==",
+            "body": "كل ما فيها كان صحيحاً يوم ذهبت إلى المطبعة. والأسعار المعلّقة على الجدار هي ما تدفعه."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "It is connected to the internet, so it knows the latest.",
+            "fact": "Only when it actually searches — and many answers never do. No link means it answered from memory."
+          },
+          "ar": {
+            "myth": "إنه متصل بالإنترنت، إذن يعرف آخر المستجدات.",
+            "fact": "فقط حين يبحث فعلاً — وكثير من الإجابات لا تبحث. وغياب الرابط يعني أنه أجاب من الذاكرة."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Today is [today's date]. Search for current information on this topic and give me the links you actually opened. If you did not search, say so plainly at the top."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "اليوم هو [تاريخ اليوم]. ابحث عن معلومات حديثة في هذا الموضوع وأعطني الروابط التي فتحتها فعلاً. وإن لم تبحث فقل ذلك بوضوح في البداية."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Asking about now? ==Give it the date and ask for links=="
+          },
+          "ar": {
+            "title": "تسأل عن الآن؟ ==أعطه التاريخ واطلب الروابط=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Today is [today's date]. Search for current information on this topic and give me the links you actually opened. If you did not search, say so plainly at the top.",
+        "ar": "اليوم هو [تاريخ اليوم]. ابحث عن معلومات حديثة في هذا الموضوع وأعطني الروابط التي فتحتها فعلاً. وإن لم تبحث فقل ذلك بوضوح في البداية.",
+        "code": "L45"
+      },
+      "permalink": "https://www.instagram.com/p/DgeOku4EdQx/",
+      "published_at": "2026-12-03T08:04:00+04:00",
+      "cover": "images/qahwa/week-09-day-61--1-learn-lesson-45.webp",
       "related_concepts": []
     }
   ]
