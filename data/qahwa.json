@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T19:45:00+04:00",
+  "generated_at": "2026-12-03T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12544,6 +12544,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-02T19:45:00+04:00",
       "cover": "images/qahwa/week-09-day-59--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-59--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 9,
+      "topic": "basics",
+      "title": {
+        "en": "If it shows its working, the answer must be right.",
+        "ar": "إذا عرض خطوات الحل فالجواب صحيح حتماً."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "If it shows its working, ==the answer must be right.==",
+            "body": "Answer: Myth ❌ The steps can be invented alongside the answer. Ask it to use a calculator or code and show the expression it actually ran."
+          },
+          "ar": {
+            "title": "إذا عرض خطوات الحل ==فالجواب صحيح حتماً.==",
+            "body": "الجواب: خرافة ❌ الخطوات قد تُختلق مع الجواب. اطلب منه استخدام آلة حاسبة أو كود وعرض العملية التي نفّذها فعلاً."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-03T07:45:00+04:00",
+      "cover": "images/qahwa/week-09-day-59--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
