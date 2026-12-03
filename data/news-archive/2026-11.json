@@ -3,6 +3,20 @@
  "policy_version": 1,
  "items": [
   {
+   "id": "e7d6b361a297",
+   "source": "register-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-11-30T19:58:00+00:00",
+   "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+   "title_ar": "Nvidia تشدد الإجراءات ضد تهريب الرقائق إلى الصين بإلزام جديد بتتبع وحدات GPU",
+   "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "GPUzilla to require inventory monitoring for non-US neoclouds, bolster compliance oversight"
+  },
+  {
    "id": "4be3b2c3f2e4",
    "source": "indy-ar-new",
    "lang": "ar",
@@ -15,6 +29,146 @@
    "summary_en": "UK Prime Minister Andy Burnham said on Monday that the world has reached a turning point on artificial intelligence, saying last week's cyberattack on the Department for Work was carried out with AI tools. Briefing senior lawmakers, he said advanced AI models are developing much faster than expected and urged countries to cooperate on the serious risks. Some of the department's online services were shut down as a precaution, and he said a prepared plan was activated. The UK's AI Security Institute warned him in a letter on Sunday that AI capabilities could advance faster than they can be monitored and controlled. Burnham said he will put AI on the agenda when the UK holds the G20 presidency next year, hoping for a global compact.",
    "summary_ar": "قال رئيس الوزراء البريطاني «آندي بيرنهام» يوم الإثنين إن العالم بلغ منعطفاً في مسألة الذكاء الاصطناعي، مؤكداً أن الهجوم الإلكتروني الذي استهدف وزارة العمل الأسبوع الماضي نُفذ باستخدام أدوات الذكاء الاصطناعي. وخلال إحاطة قدمها لكبار المشرعين، أوضح أن النماذج المتطورة للذكاء الاصطناعي تتطور بوتيرة أسرع بكثير مما كان متوقعاً، ودعا الدول إلى التعاون لمواجهة الأخطار الجسيمة المترتبة على ذلك. وأضاف أن بعض الخدمات الإلكترونية للوزارة أُوقفت كإجراء احترازي، وأن خطة مُعدّة مسبقاً جرى تفعيلها. وكان معهد أمن الذكاء الاصطناعي البريطاني قد حذّره في رسالة يوم الأحد من أن قدرات الذكاء الاصطناعي قد تتطور أسرع من القدرة على مراقبتها والتحكم فيها. وأكد بيرنهام أنه سيضع الذكاء الاصطناعي في أولويات جدول الأعمال عندما تتولى بريطانيا رئاسة مجموعة العشرين العام المقبل، أملاً في التوصل إلى ميثاق عالمي.",
    "excerpt": "قال رئيس الوزراء البريطاني آندي بيرنهام، اليوم الإثنين، إن العالم وصل إلى \"منعطف\" في ما يتعلق بالذكاء الاصطناعي، مؤكداً أن هجوماً إلكترونياً استهدف وزارة بريطانية الأسبوع الماضي، \"جرى تنفيذه باستخدام أدوات الذكاء الاصطناعي\"."
+  },
+  {
+   "id": "eb0fad5dcaad",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-30T19:38:08+00:00",
+   "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+   "title_ar": "OpenAI تفضّل عدم وجود ذكاء خارق على وجود ذكاء ينتزع السيطرة من البشرية",
+   "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+   "summary_en": "OpenAI is calling for shared standards for building superintelligence, in a blog post signed by CEO Sam Altman, cofounder Greg Brockman and the company. It sets out two principles: adjustable limits on how far superintelligence can exceed human intelligence, and a requirement to prove adequate safeguards before progress beyond certain capability thresholds. The company says it would rather never build superintelligence than build it in a way that gives up humanity's control over its future. It again proposes perplexity as one metric among other tests, and says it paused training on its most capable models in September to focus on safety. The post followed remarks by Anthropic CEO Dario Amodei, who wants to delay pretraining the next generation of models by at least six weeks.",
+   "summary_ar": "تدعو OpenAI إلى وضع معايير مشتركة لتطوير الذكاء الفائق، وذلك في مقال على مدونتها وقّعه الرئيس التنفيذي «سام ألتمان» والمؤسس المشارك «غريغ بروكمان» والشركة نفسها. ويحدد المقال مبدأين: وضع حدود قابلة للتعديل لمدى تفوق الذكاء الفائق على الذكاء البشري، واشتراط إثبات وجود ضمانات كافية قبل تجاوز عتبات معينة من القدرات. وتقول الشركة إنها تفضّل عدم بناء الذكاء الفائق أصلاً على بنائه بطريقة تتخلى فيها البشرية عن السيطرة على مستقبلها. وتقترح مجدداً مقياس perplexity بوصفه معياراً واحداً إلى جانب اختبارات أخرى، وتذكر أنها أوقفت في سبتمبر تدريب أقوى نماذجها للتركيز على السلامة. ونُشر المقال بعد ساعات من تصريح الرئيس التنفيذي لشركة Anthropic «داريو أمودي» برغبته في تأجيل التدريب المسبق للجيل المقبل من النماذج ستة أسابيع على الأقل.",
+   "excerpt": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds."
+  },
+  {
+   "id": "e6528e3ae422",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": true,
+   "topic": "business",
+   "published": "2026-11-30T19:34:53+00:00",
+   "title": "قوة عالمية في الذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/news/uae/uae-national-day/1568699",
+   "summary_en": "The article examines the UAE's position in the global AI economy, pointing to its approach across capital, computing, data centres, models and applications. It cites a PwC report that AI-linked investment in the country passed AED 543 billion in 2024–2025, and a national strategy estimating AED 335 billion in extra growth, which it stresses is a potential rather than realised return. It describes Stargate UAE, announced in May 2025 in Abu Dhabi with a 5 GW target and backed by G42, OpenAI, Oracle, SoftBank and Cisco. Per WAM in October 2025, the related project targets 1 GW, with a first 200 MW phase due in 2026. The article says lasting leadership depends on turning projects into productive operations, attracting talent and securing chips and energy.",
+   "summary_ar": "يتناول المقال موقع الإمارات في اقتصاد الذكاء الاصطناعي العالمي، مشيراً إلى نهجها الذي يشمل رأس المال والحوسبة ومراكز البيانات والنماذج والتطبيقات. ويستشهد بتقرير لـPwC يفيد بأن الاستثمارات المرتبطة بالذكاء الاصطناعي في الدولة تجاوزت 543 مليار درهم خلال 2024–2025، وباستراتيجية تقدّر نمواً اقتصادياً إضافياً بنحو 335 مليار درهم، ويؤكد أن هذا الرقم إمكانات وليس عائداً تحقق فعلاً. ويذكر مشروع «ستارغيت الإمارات (Stargate UAE)» الذي أُعلن عنه في مايو 2025 في أبوظبي بقدرة مستهدفة تبلغ 5 غيغاواط، بمشاركة G42 وOpenAI وOracle وSoftBank وCisco. وبحسب وكالة أنباء الإمارات في أكتوبر 2025، يستهدف المشروع المرتبط قدرة غيغاواط واحد، مع مرحلة أولى بقدرة 200 ميغاواط خلال 2026. ويرى المقال أن الريادة الدائمة تتطلب تحويل المشروعات إلى بنية تشغيلية منتجة، واستقطاب المواهب، وتأمين الرقائق والطاقة.",
+   "excerpt": "لم يعد الذكاء الاصطناعي بالنسبة لدولة الإمارات مجرد قطاع تقني واعد، بل أصبح ركيزة استراتيجية لإعادة تشكيل الاقتصاد، وتعز"
+  },
+  {
+   "id": "44768c95e9c0",
+   "source": "register-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-11-30T19:28:00+00:00",
+   "title": "Token seller proposes encrypting your AI prompts so nobody can read them",
+   "title_ar": "بائع رموز يقترح تشفير مطالباتك للذكاء الاصطناعي حتى لا يتمكن أحد من قراءتها",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "New York Token Exchange champions confidential computing to protect sensitive business data"
+  },
+  {
+   "id": "374dcb223cd1",
+   "source": "verge-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-11-30T19:14:07+00:00",
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "title_ar": "OpenAI تقاضي Apple بدعوى مضادة بزعم سرقة أسرار تجارية",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "summary_en": "OpenAI has filed a countersuit against Apple in California, filed on Friday, accusing the company of stealing trade secrets. Apple sued OpenAI in July, alleging that former Apple engineers who joined OpenAI took trade secrets to advance plans for OpenAI's first AI hardware device. OpenAI now says Apple obtained confidential information through a former OpenAI employee, who allegedly took product plans to Apple leadership after changing jobs. The ChatGPT maker also accuses Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair staffing policies to keep employees from leaving. The two companies have traded blows over the accusations since July.",
+   "summary_ar": "رفعت OpenAI دعوى مضادة ضد Apple في كاليفورنيا يوم الجمعة، تتهمها فيها بسرقة أسرار تجارية. وكانت Apple قد رفعت دعوى على OpenAI في يوليو، زاعمةً أن مهندسين سابقين لديها انضموا إلى OpenAI استغلوا أسراراً تجارية لدفع خطط أول جهاز عتادي للذكاء الاصطناعي تعمل عليه OpenAI. وتقول OpenAI الآن إن Apple حصلت على معلومات سرية عبر موظف سابق لديها، يُزعم أنه نقل خطط منتجات إلى قيادة Apple بعد انتقاله إلى وظيفة جديدة. كما تتهم الشركة المطورة لـ ChatGPT شركة Apple بعرقلة المنافسة، وبتقويض علاقاتها مع الموردين عبر «التهديد والإكراه»، وباعتماد سياسات توظيف غير عادلة تمنع الموظفين من ترك العمل. ويتبادل الطرفان الاتهامات منذ يوليو.",
+   "excerpt": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee."
+  },
+  {
+   "id": "41d8b4af0dd3",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-30T19:10:31+00:00",
+   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+   "title_ar": "بحسب تقارير، Anthropic استخدمت Claude للعثور على ثغرة محتملة في تشفير مصمم لمقاومة الحواسيب الكمومية المستقبلية",
+   "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+   "summary_en": "Cryptography researcher Nadim Kobeissi says Anthropic plans to publish a cryptanalytic result this week that was apparently found entirely by prompting Claude. He says he has received a copy and calls the finding important, but says it does not affect RSA or threaten Bitcoin and Ethereum. Researcher Jack Cable says the paper covers lattice-based methods such as ML-KEM, Falcon and ML-DSA, which are meant to replace RSA and resist quantum computers, and that widely used methods remain safe for now, so the result matters for long-term planning. Scott Aaronson says AI labs will soon release a breakthrough in theoretical cryptanalysis. Anthropic engineer Steve Weis later said his post about a cryptography review group was not an announcement and that the group has nothing to do with Anthropic.",
+   "summary_ar": "يقول باحث التشفير «نديم قبيسي» إن Anthropic تعتزم نشر نتيجة في تحليل الشيفرات هذا الأسبوع، يبدو أنها توصلت إليها بالكامل عبر توجيه Claude بالأوامر النصية. ويضيف أنه حصل على نسخة منها ويصف النتيجة بأنها مهمة، لكنه يؤكد أنها لا تمس RSA ولا تهدد Bitcoin أو Ethereum. ويقول الباحث «جاك كيبل» إن الورقة تتناول طرق التشفير القائمة على الشبكات مثل ML-KEM وFalcon وML-DSA، وهي مصممة لتحل محل RSA وتقاوم الحواسيب الكمومية، وإن الطرق الشائعة الاستخدام تبقى آمنة في الوقت الحالي، ولذلك تتعلق أهمية النتيجة بالتخطيط بعيد المدى. وتقول «سكوت آرونسون» إن مختبرات الذكاء الاصطناعي ستنشر قريباً اختراقاً في التحليل التشفيري النظري. وأوضح مهندس Anthropic «ستيف ويس» لاحقاً أن منشوره عن مجموعة مراجعة التشفير ليس إعلاناً وأن المجموعة لا علاقة لها بـ Anthropic.",
+   "excerpt": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now."
+  },
+  {
+   "id": "a3ada43ea590",
+   "source": "register-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "general",
+   "published": "2026-11-30T18:31:48+00:00",
+   "title": "Siri AI will start regurgitating news articles from major publishers",
+   "title_ar": "Siri AI ستبدأ بإعادة صياغة المقالات الإخبارية من كبرى دور النشر",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/30/siri-ai-will-start-regurgitating-news-articles-from-major-publishers/5313439",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "What 2024 AI headline summary disaster?"
+  },
+  {
+   "id": "8da2b9e77331",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-11-30T18:11:47+00:00",
+   "title": "الأسهم الأمريكية ترتفع مع تعافي أسهم الذكاء الاصطناعي وترقب بيانات الوظائف",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/economy/business/world-economy/1568628",
+   "summary_en": "US stocks opened the week higher as AI and technology shares kept recovering from the volatility and selling seen in November. Investors returned to chip, cloud computing and data-storage stocks, although worries remain over heavy AI spending and its returns. About 35 minutes into trading, the Dow Jones rose 0.33% to 50,943.69, the S&P 500 gained 0.62% to 7,342.73 and the Nasdaq Composite climbed 1.02% to 24,374.72. The Philadelphia semiconductor index rose 2.5%, while NVIDIA fell 1.2% and Anthropic's shares rose 7.7%. Markets now await Friday's November jobs report ahead of next week's Federal Reserve meeting, where traders expect a 25-basis-point rate rise.",
+   "summary_ar": "افتتحت الأسهم الأمريكية الأسبوع على ارتفاع مع استمرار تعافي أسهم الذكاء الاصطناعي والتكنولوجيا من التقلبات وموجة البيع التي شهدها نوفمبر. وعاد المستثمرون إلى أسهم الرقائق والحوسبة السحابية وتخزين البيانات، رغم بقاء المخاوف من الإنفاق الضخم على الذكاء الاصطناعي وعوائده. وبعد نحو 35 دقيقة من بدء التداول، ارتفع مؤشر Dow Jones بنسبة 0.33% إلى 50,943.69 نقطة، وصعد S&P 500 بنسبة 0.62% إلى 7,342.73 نقطة، وزاد Nasdaq المركب بنسبة 1.02% إلى 24,374.72 نقطة. كما ارتفع مؤشر فيلادلفيا لأشباه الموصلات بنسبة 2.5%، بينما تراجع سهم NVIDIA بنسبة 1.2% وصعد سهم Anthropic بنسبة 7.7%. وتترقب الأسواق تقرير الوظائف لشهر نوفمبر يوم الجمعة قبل اجتماع الاحتياطي الفيدرالي الأسبوع المقبل، إذ يتوقع المتداولون رفع الفائدة 25 نقطة أساس.",
+   "excerpt": "استهلت الأسهم الأمريكية تداولات الأسبوع على ارتفاع، مع استمرار تعافي أسهم شركات الذكاء الاصطناعي والتكنولوجيا من موجة ال"
+  },
+  {
+   "id": "a62b95fca48f",
+   "source": "wired-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "cloud",
+   "published": "2026-11-30T18:02:03+00:00",
+   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+   "title_ar": "اهدأ، على الأرجح لم تكسر Anthropic التشفير. لكنها قد تمثل تهديداً في عصر ما بعد الحوسبة الكمومية",
+   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "summary_en": "WIRED reports that, as details emerge of new code-breaking research from Anthropic, it does not appear to break the encryption people rely on today, contrary to rumours. The work reportedly concerns lattice-based cryptography, which has been promoted as a post-quantum alternative, and would matter only in a world with a quantum computer able to break codes, something most cryptographers believe is years away. Martin Albrecht of King's College London said ordinary people have nothing to worry about immediately. If confirmed, he said, it could affect systems such as ML-KEM and ML-DSA, and it suggests these problems may be less well understood than assumed. Anthropic did not comment.",
+   "summary_ar": "تفيد مجلة WIRED بأن تفاصيل البحث الجديد الذي أعدته Anthropic في كسر الشفرات لا تشير، خلافاً للشائعات، إلى كسر التشفير الذي نعتمد عليه اليوم. ويتعلق البحث، بحسب ما ورد، بالتشفير القائم على الشبكات (lattice-based)، الذي يُروَّج له بديلاً لمرحلة ما بعد الحوسبة الكمية، ولن تكون له أهمية إلا في عالم يتوافر فيه حاسوب كمي قادر على كسر الشفرات، وهو أمر يرى معظم خبراء التشفير أنه يبعد سنوات. وقال مارتن ألبريخت، أستاذ التشفير في كلية كينغز لندن، إن عامة الناس ليس لديهم ما يدعو إلى القلق فوراً. وأضاف أن البحث، إن تأكدت نتائجه، قد يمس أنظمة مثل ML-KEM وML-DSA، وأنه يوحي بأن صعوبة هذه المسائل ربما لا تكون مفهومة كما كان يُظن. ولم تعلّق Anthropic على الموضوع.",
+   "excerpt": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today."
+  },
+  {
+   "id": "b574183d0122",
+   "source": "wam-en",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-30T17:35:43+00:00",
+   "title": "Health Festival 2026 harnesses AI to promote preventive healthcare",
+   "title_ar": "مهرجان الصحة 2026 يوظف الذكاء الاصطناعي لتعزيز الرعاية الصحية الوقائية",
+   "url": "https://www.wam.ae/en/article/c3ilhjf-health-festival-2026-harnesses-promote-preventive",
+   "summary_en": "The second edition of Abu Dhabi's Festival of Health 2026, organised by Abu Dhabi Public Health Centre with the Department of Health – Abu Dhabi, will use advanced technologies and artificial intelligence to promote preventive healthcare. It runs on Hudayriyat Island in Abu Dhabi from 11th to 15th December and at Al Jahili Park in Al Ain from 24th to 28th December, focusing on physical activity, nutrition, mental health, sleep and recovery. Eli Lilly and Company (Lilly Gulf) will host a pavilion with body composition assessments and nutrition consultations, plus an AI-powered photo tool that simulates potential changes in health and appearance. A company executive said the collaboration supports Abu Dhabi's prevention agenda.",
+   "summary_ar": "سيوظف مهرجان أبوظبي للصحة 2026 في نسخته الثانية، الذي ينظمه مركز أبوظبي للصحة العامة بالتعاون مع دائرة الصحة – أبوظبي، تقنيات متقدمة والذكاء الاصطناعي لتعزيز الرعاية الصحية الوقائية. ويقام المهرجان في جزيرة الحديريات في أبوظبي من 11 إلى 15 ديسمبر، وفي حديقة الجاهلي في العين من 24 إلى 28 ديسمبر، ويركز على النشاط البدني والتغذية والصحة النفسية والنوم والتعافي. وستقيم شركة Eli Lilly and Company (Lilly Gulf) جناحاً تفاعلياً يقدم تقييمات لتركيب الجسم واستشارات غذائية، إضافة إلى أداة صور مدعومة بالذكاء الاصطناعي تحاكي التغيرات المحتملة في الصحة والمظهر. وذكر مسؤول في الشركة أن التعاون مع المركز يدعم أجندة الوقاية في أبوظبي.",
+   "excerpt": null
+  },
+  {
+   "id": "f9dae32f42f3",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "health",
+   "published": "2026-11-30T17:00:00+00:00",
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "title_ar": "اكتشاف كيميائي جديد قائم على الذكاء الاصطناعي يشير إلى \"علم غريب\"",
+   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "summary_en": "Molecule.one and Google report that an AI team paired with an autonomous lab spent one month identifying a promising chemistry area, designing experiments, running them with automated equipment and analysing the results. The team combined Gemini 4 Argon with Molecule.one's Maria platform, and the AI proposed removing a single nitrogen atom from a molecule to link two common building blocks in a one-pot reaction. Maria planned 384 experiments, and human chemists later found that two ingredients were incompatible, so the nitrogen was not removed. One experiment without the problem ingredient did succeed. The text says faster discovery could help with batteries and drugs, and that fully autonomous science is getting closer.",
+   "summary_ar": "تفيد شركتا Molecule.one وGoogle بأن فريقاً من الذكاء الاصطناعي، بالاشتراك مع مختبر ذاتي التشغيل، أمضى شهراً في تحديد مجال كيميائي واعد وتصميم التجارب وتنفيذها بمعدات آلية وتحليل نتائجها. جمع الفريق بين Gemini 4 Argon ومنصة Maria التابعة لـMolecule.one، واقترح الذكاء الاصطناعي إزالة ذرة نيتروجين واحدة من جزيء لربط وحدتين بنائيتين شائعتين في تفاعل من خطوة واحدة. وخططت Maria لإجراء 384 تجربة، ثم اكتشف الكيميائيون البشر أن مكوّنين من المكوّنات غير متوافقين، فلم تُزَل ذرة النيتروجين. لكن إحدى التجارب التي لا تحتوي على المكوّن المسبب للمشكلة نجحت. ويشير النص إلى أن تسريع الاكتشاف قد يفيد البطاريات والأدوية، وأن الفجوة نحو الاستكشاف العلمي المستقل تماماً تضيق.",
+   "excerpt": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
   },
   {
    "id": "39a86e72edfc",
@@ -31,6 +185,20 @@
    "excerpt": "NVIDIA today announced a massive AI infrastructure buildout in Israel, working with local and global partners Crusoe, Highrise AI, Nebius and SDS AI."
   },
   {
+   "id": "56281e5366eb",
+   "source": "wam-en",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-30T16:57:07+00:00",
+   "title": "GITEX GLOBAL 2026 to showcase AI infrastructure, data sovereignty",
+   "title_ar": "GITEX GLOBAL 2026 سيعرض البنية التحتية للذكاء الاصطناعي وسيادة البيانات",
+   "url": "https://www.wam.ae/en/article/c3ilhgk-gitex-global-2026-showcase-infrastructure-data",
+   "summary_en": "GITEX GLOBAL 2026, in its 46th edition, will showcase digital infrastructure, data sovereignty and agentic AI applications. It opens with the GITEX SUMMIT on 7th December at Dubai World Trade Centre, with exhibitions from 8th to 11th December at Expo City Dubai, and brings together more than 6,000 technology firms and startups. It will launch GITEX Super Data Centre, dedicated to AI infrastructure. The article cites McKinsey's estimate that data centres will need US$6.7 trillion by 2030, including US$5.2 trillion for AI computing capacity. Participants include AWS, G42, IBM, Microsoft, Snowflake and Khazna Data Centers, which will present sovereign AI, data platforms and large-scale infrastructure.",
+   "summary_ar": "سيعرض معرض GITEX GLOBAL 2026 في نسخته السادسة والأربعين تطورات في البنية التحتية الرقمية وسيادة البيانات وتطبيقات الذكاء الاصطناعي الوكيلي. ويبدأ بقمة GITEX SUMMIT في 7 ديسمبر في مركز دبي التجاري العالمي، تليها المعارض من 8 إلى 11 ديسمبر في مدينة إكسبو دبي، بمشاركة أكثر من 6,000 شركة تقنية وناشئة. وسيشهد إطلاق GITEX Super Data Centre المخصص لبنية الذكاء الاصطناعي التحتية. ويستشهد الخبر بتقدير McKinsey أن مراكز البيانات ستحتاج إلى استثمارات تراكمية بقيمة 6.7 تريليونات دولار أمريكي بحلول 2030، منها 5.2 تريليونات دولار لقدرات الحوسبة الخاصة بالذكاء الاصطناعي. ومن المشاركين AWS وG42 وIBM وMicrosoft وSnowflake وKhazna Data Centers، التي ستعرض حلولاً للذكاء الاصطناعي السيادي ومنصات البيانات والبنية التحتية واسعة النطاق.",
+   "excerpt": null
+  },
+  {
    "id": "22169d01005d",
    "source": "thenational",
    "lang": "en",
@@ -43,6 +211,48 @@
    "summary_en": "Anthropic founder Dario Amodei used a new essay on Monday to urge the US Congress to set safeguards for frontier AI systems. He listed five elements for legislation, including risk assessment, testing and auditing, independent auditors, and limits on models' self-improvement. He also called for a 60 to 90-day block on using frontier models to train future generations, and for passing three bills on chip and equipment export controls. Amodei said Anthropic is delaying training of its next model by at least six weeks to improve security, and that this was not prompted by any incident. The news comes less than two weeks after Anthropic's Nasdaq debut.",
    "summary_ar": "دعا مؤسس «أنثروبيك» داريو أمودي، في مقال جديد نشره الاثنين، الكونغرس الأمريكي إلى وضع ضوابط لتطوير أنظمة الذكاء الاصطناعي المتقدمة. وحدد خمسة عناصر للتشريع، منها تقييم المخاطر والاختبار والتدقيق، ومدققون مستقلون، وقيود على سرعة التحسين الذاتي للنماذج. كما طالب بمنع استخدام النماذج المتقدمة في تدريب الأجيال المقبلة لمدة تتراوح بين 60 و90 يوماً، وبإقرار ثلاثة مشاريع قوانين تتعلق بضوابط تصدير الرقائق والمعدات. وقال أمودي إن الشركة تؤجل تدريب نموذجها المقبل ستة أسابيع على الأقل لتحسين الأمن، وإن ذلك لم يأتِ بسبب أي حادث. ويأتي ذلك بعد أقل من أسبوعين على إدراج «أنثروبيك» في بورصة ناسداك.",
    "excerpt": "CEO pushes Congress to pass legislation that would strengthen export controls"
+  },
+  {
+   "id": "0fe606422b89",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-30T16:50:11+00:00",
+   "title": "«أنثروبيك» تفرض مهلة 14 يوماً على نماذج الذكاء الاصطناعي لتقييد التطور الذاتي",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/economy/business/1568646",
+   "summary_en": "Anthropic announced a 14-day waiting period before its advanced AI models can be used to develop the next generation of such systems, aiming to slow recursive self-improvement and strengthen safety. In a blog post on Monday, CEO Dario Amodei said this is shorter than the 60 to 90 days he proposed earlier and could be extended. The company is also postponing pre-training of its next model by at least six weeks, moving it from November to January, and said no safety or security incident prompted the move. It cited work on more than 18,000 security vulnerabilities. Shares rose about 8% to 98.85 dollars on Monday.",
+   "summary_ar": "أعلنت «أنثروبيك» اعتماد مهلة انتظار مدتها 14 يوماً قبل السماح باستخدام نماذجها المتقدمة في تطوير الأجيال التالية من هذه الأنظمة، بهدف إبطاء «التحسين الذاتي التكراري» وتعزيز السلامة. وقال الرئيس التنفيذي داريو أمودي في تدوينة الاثنين إن هذه المدة أقصر من الفترة التي اقترحها سابقاً وتراوحت بين 60 و90 يوماً، وإنه يمكن تمديدها. كما قررت الشركة تأجيل التدريب المسبق لنموذجها المقبل ستة أسابيع على الأقل، من نوفمبر إلى يناير، وأكدت أن القرار لم يأتِ بسبب أي حادث يتعلق بالسلامة أو الأمن. وأشارت إلى معالجة أكثر من 18 ألف ثغرة أمنية. وارتفع سهمها نحو 8% إلى 98.85 دولاراً الاثنين.",
+   "excerpt": "أعلنت شركة «أنثروبيك» (Anthropic) اعتماد مهلة انتظار مدتها 14 يوماً قبل السماح باستخدام نماذج الذكاء الاصطناعي المتطورة"
+  },
+  {
+   "id": "92f5c5934749",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-11-30T16:44:41+00:00",
+   "title": "Google backtracks on controversial AI training policy",
+   "title_ar": "Google تتراجع عن سياسة مثيرة للجدل لتدريب الذكاء الاصطناعي",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "summary_en": "Google is reversing a policy announced earlier this year that let it train AI models on users' search history unless they turned off search history altogether. The policy covered activity tied to services such as Search, Maps, Shopping, Flights, Hotels, News and Translate. On Monday, Google said it will separate saving search history from permission to use that data for AI training. Users will be able to opt out of having future Search activity used to train generative AI models, and the setting will roll out globally over the coming months. Google gave no reason for the change. Groups including the Electronic Frontier Foundation and the Consumer Federation of America had raised concerns, and the law firm Migliaccio & Rathod LLP announced an investigation on August 26.",
+   "summary_ar": "تتراجع Google عن سياسة أعلنتها في وقت سابق من هذا العام كانت تتيح لها تدريب نماذج الذكاء الاصطناعي على سجل بحث المستخدمين ما لم يوقفوا سجل البحث بالكامل. وشملت السياسة النشاط المرتبط بخدمات مثل Search وMaps وShopping وFlights وHotels وNews وTranslate. وقالت الشركة يوم الاثنين إنها ستفصل بين حفظ سجل البحث والسماح باستخدام هذه البيانات في تدريب الذكاء الاصطناعي. وسيتمكن المستخدمون من رفض استخدام نشاطهم المستقبلي في البحث لتدريب نماذج الذكاء الاصطناعي التوليدي، على أن يُطرح الإعداد عالمياً خلال الأشهر المقبلة. ولم تذكر Google سبب هذا التراجع. وكانت منظمات مثل مؤسسة الحدود الإلكترونية واتحاد المستهلكين الأمريكي قد أعربت عن مخاوفها، كما أعلن مكتب المحاماة Migliaccio & Rathod LLP فتح تحقيق في 26 أغسطس.",
+   "excerpt": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+  },
+  {
+   "id": "610d7c66eb04",
+   "source": "wam-ar",
+   "lang": "ar",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-30T16:33:55+00:00",
+   "title": "جيتكس 2026 يستعرض بنية الذكاء الاصطناعي وسيادة البيانات",
+   "title_ar": null,
+   "url": "https://www.wam.ae/ar/article/3cz5wp55-جيتكس-2026-يستعرض-بنية-الذكاء-الاصطناعي-وسيادة",
+   "summary_en": "GITEX GLOBAL 2026, in its 46th edition, will examine digital infrastructure, data sovereignty and agentic AI, citing a McKinsey estimate that data centres worldwide will need $6.7 trillion in cumulative investment by 2030, $5.2 trillion of it for AI computing demand. The GITEX Summit opens on 7 December at the Dubai World Trade Centre, followed by exhibitions and conferences from 8 to 11 December at Expo City Dubai, including the new GITEX Super Data Centre. An IBM study found 74% of UAE executives struggle with data residency rules and 88% find switching AI providers or models hard. IBM, Snowflake, Cloudera, Khazna Data Centres and ZTE will present their platforms.",
+   "summary_ar": "يستعرض معرض «جيتكس جلوبال 2026» في دورته الـ46 تحولات البنية التحتية الرقمية وسيادة البيانات والذكاء الاصطناعي الوكيل، مستنداً إلى تقديرات شركة McKinsey بأن مراكز البيانات عالمياً تحتاج إلى استثمارات تراكمية بقيمة 6.7 تريليون دولار بحلول عام 2030، منها 5.2 تريليون دولار لقدرات الحوسبة المخصصة للذكاء الاصطناعي. وتنطلق «قمة جيتكس» في 7 ديسمبر بمركز دبي التجاري العالمي، تليها المعارض والمؤتمرات من 8 إلى 11 ديسمبر في مدينة إكسبو دبي، ومنها معرض GITEX Super Data Centre الجديد. وبيّنت دراسة لمعهد IBM أن 74% من القيادات التنفيذية في الإمارات تواجه تحديات في توطين البيانات، وأن 88% يرون صعوبة في تغيير مزودي خدمات الذكاء الاصطناعي أو نماذجه. وتعرض شركات IBM وSnowflake وCloudera وخزنة لمراكز البيانات وZTE منصاتها وحلولها.",
+   "excerpt": null
   },
   {
    "id": "6d1c9983b17b",
@@ -71,6 +281,20 @@
    "summary_en": "Olmicro is a new suite of five fully open base language models, ranging from 275 million to 2.7 billion parameters, released for research on modest compute. All five use a hybrid architecture of 80% recurrent Gated DeltaNet layers and 20% full-attention layers, and support context lengths of up to 64K tokens. Olmicro 2.7B averages 56.5 on OlmoBaseEval, roughly matching SmolLM3 3B at 56.7 while using 5.27 trillion training tokens against 11.2 trillion. The release includes 1,707 intermediate checkpoints, training data, code and evaluation results. Pretraining the smallest model takes about a day on one eight-GPU NVIDIA B300 node. Olmicro is the first of four releases in the Beyond the Model series.",
    "summary_ar": "Olmicro مجموعة جديدة من خمسة نماذج لغوية أساسية مفتوحة بالكامل، تتراوح بين 275 مليون و2.7 مليار معامل، وقد طُرحت للأبحاث بموارد حوسبية متواضعة. وتعتمد النماذج الخمسة بنية هجينة تجمع 80% من طبقات Gated DeltaNet المتكررة و20% من طبقات الانتباه الكامل، وتدعم سياقاً يصل إلى 64K من الوحدات اللغوية. ويحقق Olmicro 2.7B متوسط 56.5 في OlmoBaseEval، أي ما يقارب نتيجة SmolLM3 3B البالغة 56.7، مع استخدام 5.27 تريليون وحدة لغوية في التدريب مقابل 11.2 تريليون. ويشمل الإصدار 1,707 نقاط تدقيق وسيطة وبيانات التدريب والشيفرة ونتائج التقييم. ويستغرق التدريب المسبق لأصغر نموذج نحو يوم على عقدة واحدة من NVIDIA B300 بثماني وحدات معالجة رسومية. وهذا الإصدار هو الأول من أربعة إصدارات ضمن سلسلة «ما بعد النموذج» (Beyond the Model).",
    "excerpt": "A Blog post by Ai2 on Hugging Face"
+  },
+  {
+   "id": "bed6adc593b1",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-11-30T16:15:45+00:00",
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "title_ar": "Nvidia تشدد ضوابط الرقائق بتعيينات جديدة ومتطلبات تتبع",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "summary_en": "Nvidia announced new chip controls on Monday, following Jensen Huang's reinstatement as CEO. It is creating C-suite roles focused on security and governance, including a chief compliance officer and a chief security officer, and will require all non-U.S. neocloud customers to use its open source Fleet Intelligence software. The software tracks GPU activity after deployment and can supply data that helps verify where GPUs are located, but it does not send data directly to Nvidia. The article says the measures come amid scandal, including reported Blackwell GPUs found at a Megaspeed-linked data center in China. Huang is due to appear before House committees on Tuesday and the Senate Banking Committee on Thursday.",
+   "summary_ar": "أعلنت NVIDIA يوم الاثنين ضوابط جديدة على رقائقها، في أعقاب إعادة «جينسن هوانغ» إلى منصب الرئيس التنفيذي. وتستحدث الشركة مناصب عليا تُعنى بالأمن والحوكمة، منها مسؤول الامتثال الأول ومسؤول الأمن الأول، وستُلزم جميع عملاء الحوسبة السحابية الجدد (neocloud) من خارج الولايات المتحدة باستخدام برنامج Fleet Intelligence المفتوح المصدر. ويتتبع البرنامج نشاط وحدات معالجة الرسومات بعد نشرها، ويمكن أن يوفر بيانات تساعد في التحقق من مواقعها، لكنه لا يرسل البيانات مباشرة إلى NVIDIA. وتقول المقالة إن هذه الإجراءات تأتي وسط فضيحة، منها ما أُفيد عن العثور على وحدات Blackwell في مركز بيانات مرتبط بـ Megaspeed في الصين. ومن المقرر أن يمثل هوانغ أمام لجان في مجلس النواب يوم الثلاثاء وأمام لجنة المصارف في مجلس الشيوخ يوم الخميس.",
+   "excerpt": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
   },
   {
    "id": "ab408160b50b",
@@ -113,6 +337,34 @@
    "summary_en": "Taiwanese AI server maker Gigabyte said on Monday that shipping records show servers with advanced Nvidia equipment, reportedly found in Shanghai, were first delivered to a buyer in Malaysia in late 2025. The company said it had the required export permits for a sample Nvidia GB300 server, does not know how the equipment reached China, and considers itself a victim. It has not named the customer and will halt further supplies if a contract violation is confirmed. The statement followed a Bloomberg report of Blackwell chips at a Shanghai data center. Nvidia has put server deliveries to Malaysia, Singapore, Thailand and Indonesia on hold amid tighter U.S. export controls.",
    "summary_ar": "قالت شركة Gigabyte التايوانية المصنّعة لخوادم الذكاء الاصطناعي، يوم الاثنين، إن سجلات الشحن تُظهر أن خوادم تضم معدات متقدمة من NVIDIA، يُقال إنها وُجدت في شنغهاي، سُلّمت أولاً إلى مشترٍ في ماليزيا في أواخر 2025. وأوضحت أنها حصلت على تراخيص التصدير اللازمة لشحن خادم تجريبي من طراز NVIDIA GB300، وأنها لا تعرف كيف وصلت المعدات إلى الصين، وتعدّ نفسها ضحية. ولم تكشف عن اسم العميل الماليزي، وقالت إنها ستوقف الإمدادات إذا تأكد وجود مخالفة تعاقدية. وجاء إعلانها بعد تقرير لوكالة «بلومبرغ» عن وجود رقائق Blackwell في مركز بيانات بشنغهاي. وكانت NVIDIA قد علّقت تسليم الخوادم إلى ماليزيا وسنغافورة وتايلاند وإندونيسيا في ظل تشديد الضوابط الأميركية على التصدير.",
    "excerpt": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
+  },
+  {
+   "id": "05375ce1e17c",
+   "source": "register-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-11-30T15:30:00+00:00",
+   "title": "AI barely dents mobile traffic as Ericsson warns of heavier demands ahead",
+   "title_ar": "الذكاء الاصطناعي بالكاد يؤثر في حركة بيانات الجوال بينما تحذر Ericsson من طلب أكبر لاحقاً",
+   "url": "https://www.theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321",
+   "summary_en": "Ericsson is warning that mobile networks should expect heavier demands from AI in the future, although AI has so far made only a small dent in mobile traffic. On one network, the share of generative AI apps grew fivefold over 18 months, with uploads accounting for 30%.",
+   "summary_ar": "تحذّر Ericsson من أن الشبكات المحمولة ستواجه متطلبات أكبر مستقبلاً بسبب الذكاء الاصطناعي، مع أن تأثيره في حركة البيانات عبر الهاتف المحمول ما زال محدوداً حتى الآن. وفي إحدى الشبكات، تضاعفت حصة تطبيقات الذكاء الاصطناعي التوليدي خمس مرات خلال 18 شهراً، فيما شكّلت عمليات الرفع 30 في المئة.",
+   "excerpt": "Generative apps' share grew fivefold on one network over 18 months, with uploads accounting for 30%"
+  },
+  {
+   "id": "6be558c799f5",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": true,
+   "topic": "general",
+   "published": "2026-11-30T15:16:14+00:00",
+   "title": "جمعية الصحافيين تناقش تمكين القدرات البشرية بالذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/news/uae/1568615",
+   "summary_en": "The Emirates Journalists Association held a seminar titled \"Augmented Intelligence: Empowering Human Capabilities with Artificial Intelligence\" as part of its participation in the Big Bad Wolf Books 2026 fair in Ajman. AI trainer Noor Abbas, who presented it, said augmented intelligence can support thinking, analysis and creativity, and that its value depends on people guiding it and turning its outputs into informed decisions. She said effective use requires continuous learning, critical thinking and the skill of framing questions, along with checking the accuracy of information, especially in journalism. She also stressed technical awareness, professional responsibility, privacy and intellectual property rights, and the continued human role in thinking, creativity and decision-making.",
+   "summary_ar": "نظمت جمعية الصحافيين الإماراتية ندوة بعنوان «الذكاء المعزز: تمكين القدرات البشرية بالذكاء الاصطناعي» ضمن مشاركتها في معرض «بيغ باد وولف للكتاب 2026» في عجمان. وقدمت الندوة نور عباس، المدربة في مجال الذكاء الاصطناعي، وأوضحت أن الذكاء المعزز يمكن أن يدعم التفكير والتحليل والإبداع، وأن قيمته ترتبط بقدرة الإنسان على توجيهه وتحويل مخرجاته إلى معرفة وقرارات مدروسة. وأضافت أن الاستفادة الفاعلة تتطلب التعلم المستمر والتفكير النقدي وصياغة الأسئلة، مع التحقق من دقة المعلومات، خصوصاً في العمل الصحافي والإعلامي. كما شددت على الوعي التقني والمسؤولية المهنية والحفاظ على الخصوصية وحقوق الملكية الفكرية، وعلى بقاء دور الإنسان في التفكير والإبداع وصناعة القرار.",
+   "excerpt": "نظمت جمعية الصحافيين الإماراتية ندوة بعنوان «الذكاء المعزز: تمكين القدرات البشرية بالذكاء الاصطناعي»، ضمن مشاركتها في م"
   },
   {
    "id": "82110fbe1c34",
@@ -169,6 +421,34 @@
    "summary_en": "Nvidia CEO Jensen Huang has announced plans to enhance the compliance, training and operations processes meant to stop banned countries from getting the company's most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance executive will report to both the CEO and the board of directors, while the other two will report to the CEO. In the press release, Huang called national security a core priority and said Nvidia is expanding its compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain the country's ability to compete and lead.",
    "summary_ar": "أعلن الرئيس التنفيذي لشركة NVIDIA، «جينسن هوانغ»، خططاً لتعزيز عمليات الامتثال والتدريب والتشغيل المخصصة لمنع الدول المحظورة من الحصول على أكثر رقائق الذكاء الاصطناعي تقدماً لدى الشركة. وتستحدث NVIDIA ثلاثة مناصب جديدة، هي: كبير مسؤولي الامتثال، وكبير مسؤولي الأمن، ونائب الرئيس للاستخبارات العالمية والأمن القومي (GINS). ويرفع مسؤول الامتثال تقاريره إلى الرئيس التنفيذي ومجلس الإدارة معاً، بينما يرفع المسؤولان الآخران تقاريرهما إلى الرئيس التنفيذي. ووصف هوانغ في البيان الصحفي الأمن القومي بأنه أولوية أساسية للشركة، وقال إن NVIDIA توسّع برامج الامتثال والضمانات لديها، وتعمل مع الكونغرس والإدارة الأميركية لحماية التقنية الأميركية والحفاظ على قدرة الولايات المتحدة على المنافسة والريادة.",
    "excerpt": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips."
+  },
+  {
+   "id": "4c309fc41628",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-11-30T14:55:18+00:00",
+   "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+   "title_ar": null,
+   "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+   "summary_en": "Anthropic is delaying training of its next generation of AI models and moving more than 100 employees into safety work, according to an essay by CEO Dario Amodei titled \"We Must Pace the Frontier, Part 2\". Pretraining has been pushed back by at least six weeks, from November to January, and the pause may be extended if progress falls short. Amodei says broad releases of new frontier models were also paused because internal misuse safeguards were not yet adequate, and he calls the move precautionary rather than a reaction to an incident. Anthropic is testing a 14-day wait before a new model is used for research that boosts future models. Amodei also proposes five principles for binding legislation covering frontier companies, saying voluntary commitments are not enough.",
+   "summary_ar": "تؤخر شركة Anthropic تدريب الجيل القادم من نماذج الذكاء الاصطناعي وتنقل أكثر من 100 موظف إلى أعمال السلامة، بحسب مقال لرئيسها التنفيذي «داريو أمودي» بعنوان \"We Must Pace the Frontier, Part 2\". وقد أُرجئ التدريب الأولي ستة أسابيع على الأقل، من نوفمبر إلى يناير، وقد يمتد التوقف إذا لم يتحقق تقدم كافٍ. ويقول أمودي إن الإطلاقات الواسعة للنماذج المتقدمة الجديدة توقفت أيضاً لأن ضمانات منع إساءة الاستخدام الداخلية لم تكن كافية بعد، ويصف الخطوة بأنها احترازية وليست رداً على حادثة. وتجرّب الشركة الانتظار 14 يوماً قبل استخدام نموذج جديد في أبحاث تعزز قدرات النماذج اللاحقة. كما يقترح أمودي خمسة مبادئ لتشريع ملزم يشمل الشركات الرائدة، معتبراً أن التعهدات الطوعية لا تكفي.",
+   "excerpt": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams."
+  },
+  {
+   "id": "0599c5d6e0e9",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-11-30T14:23:14+00:00",
+   "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+   "title_ar": null,
+   "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+   "summary_en": "Zimbabwean author Simbarashe Kundizeza won the Caine Prize for African Writing on October 6 for \"The Blue Fighter\". Five days later, Vauhini Vara wrote in The Atlantic that the detection tool Pangram flagged nearly the whole story as AI-generated. The prize committee cleared him on November 12 after reviewing metadata, early-draft timestamps and emails, and speaking with the story's first editor and the poet who inspired it, while avoiding AI detectors. Kundizeza says he used only Word's spellcheck and argues that a single scan shifts the burden of proof onto authors. He wants clear rules in advance on which tools are allowed, and says detectors are not ready for final verdicts.",
+   "summary_ar": "فاز الكاتب الزيمبابوي «سيمباراشي كونديزيزا» بجائزة كين للكتابة الأفريقية في 6 أكتوبر عن قصته \"The Blue Fighter\". وبعد خمسة أيام كتبت «فوهيني فارا» في مجلة The Atlantic أن أداة الكشف Pangram رصدت أن القصة كلها تقريباً مولَّدة بالذكاء الاصطناعي. وبرأت لجنة الجائزة كونديزيزا في 12 نوفمبر بعد مراجعة البيانات الوصفية والأختام الزمنية للمسودات الأولى والرسائل الإلكترونية، والتحدث إلى المحرر الذي نشر القصة أولاً والشاعرة أو الشاعر الذي ألهمت قصيدته العمل، مع تجنب أدوات كشف الذكاء الاصطناعي. ويقول إنه استخدم المدقق الإملائي في Word فقط، ويرى أن فحصاً واحداً يقلب عبء الإثبات على الكتّاب. ويدعو إلى قواعد واضحة مسبقاً بشأن الأدوات المسموح بها، ويقول إن أدوات الكشف ليست جاهزة لإصدار أحكام نهائية.",
+   "excerpt": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion."
   },
   {
    "id": "80ee505f242e",
@@ -241,6 +521,34 @@
    "excerpt": "UAE warns excessive AI use may harm children's memory, creativity, and attention, urging parents to foster healthy digital habits and responsible technology use."
   },
   {
+   "id": "bfe894da7bd4",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-11-30T13:57:13+00:00",
+   "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+   "title_ar": null,
+   "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+   "summary_en": "AWS is expanding its work assistant AWS Quick with three new AI office tools: Quick Docs, Quick Sheets and Quick Slides. AI agents work directly inside the files, show their own cursor and suggest edits that users can accept or reject. Quick Docs launches in preview in December, with spreadsheets and presentations following in January 2027. The tools are included in the existing $20 and $40 per-user monthly plans and can import and export Word, Excel and PowerPoint files. AWS is also adding specialized agents for seven industries, a voice mode and integration with its Kiro coding agent. The article says AWS is targeting the same layer as Microsoft Copilot rather than directly replacing Microsoft 365 or Google Workspace, betting that agents will create and maintain most documents.",
+   "summary_ar": "توسّع AWS مساعد العمل الخاص بها AWS Quick بثلاث أدوات مكتبية جديدة تعمل بالذكاء الاصطناعي هي Quick Docs وQuick Sheets وQuick Slides. ويعمل الوكلاء الأذكياء داخل الملفات مباشرة، ويظهرون مؤشراً خاصاً بهم ويقترحون تعديلات يمكن للمستخدمين قبولها أو رفضها. وتُطلق Quick Docs بنسخة معاينة في ديسمبر، على أن تلحق بها جداول البيانات والعروض التقديمية في يناير 2027. وتشملها خطط الاشتراك الحالية البالغة 20 و40 دولاراً شهرياً لكل مستخدم، ويمكنها استيراد ملفات Word وExcel وPowerPoint وتصديرها. كما تضيف AWS وكلاء متخصصين لسبعة قطاعات، ووضعاً صوتياً، وتكاملاً مع وكيل البرمجة Kiro. ويذكر المقال أن الأدوات لا تحل مباشرة محل Microsoft 365 أو Google Workspace، بل تستهدف الطبقة نفسها التي يستهدفها Microsoft Copilot، على رهان أن الوكلاء سينشئون معظم المستندات ويتولون صيانتها.",
+   "excerpt": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations."
+  },
+  {
+   "id": "2a3339b9b7ae",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "cloud",
+   "published": "2026-11-30T13:56:35+00:00",
+   "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+   "title_ar": null,
+   "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+   "summary_en": "Amazon plans to sell its Trainium AI chips directly to outside data centers, competing with Nvidia, AMD and Google. Until now it has only rented them out through AWS data centers. The first outside shipments are expected in late 2027. CEO Andy Jassy says the chip unit would be a $50 billion business if chips sold to AWS itself were counted, and Bloomberg reports that growth above 100 percent a year could double that to $100 billion by late 2027. To challenge Nvidia's CUDA, Amazon used AI coding agents to build two control tools, one of which translates PyTorch code for Trainium. It is also acquiring Decart AI's technology and team for $7.5 billion. Chip chief Peter DeSantis says TSMC supply capacity remains a major hurdle.",
+   "summary_ar": "تخطط Amazon لبيع رقائق Trainium للذكاء الاصطناعي مباشرة إلى مراكز بيانات خارجية، لمنافسة NVIDIA وAMD وGoogle. وحتى الآن كانت الشركة تؤجر هذه الرقائق عبر مراكز بيانات AWS فقط، ومن المتوقع أن تبدأ أولى الشحنات إلى جهات خارجية في أواخر 2027. ويقول الرئيس التنفيذي آندي جاسي إن وحدة الرقائق ستكون نشاطاً بقيمة 50 مليار دولار لو احتُسبت الرقائق التي تُباع لـ AWS نفسها، وتفيد Bloomberg بأن نمواً يتجاوز 100 في المئة سنوياً قد يضاعف القيمة إلى 100 مليار دولار بحلول أواخر 2027. ولمواجهة منصة CUDA من NVIDIA، استخدمت Amazon وكلاء برمجة بالذكاء الاصطناعي لبناء أداتي تحكم، إحداهما تترجم شيفرة PyTorch تلقائياً لتعمل على Trainium. كما تستحوذ على تقنية شركة Decart AI وفريقها مقابل 7.5 مليار دولار. ويقول رئيس قسم الرقائق بيتر ديسانتيس إن طاقة التوريد لدى TSMC ما زالت عقبة كبيرة.",
+   "excerpt": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google."
+  },
+  {
    "id": "b497ed89e6c3",
    "source": "verge-ai",
    "lang": "en",
@@ -253,6 +561,48 @@
    "summary_en": "Amazon Web Services (AWS) announced on Monday a set of office apps called Quick Docs, Quick Sheets and Quick Slides, as part of its latest effort to compete with Microsoft 365 and Google Workspace. The tools join AWS Quick, Amazon's AI-native business workspace, and are designed for people and AI agents to work together in the cloud. Agents can keep projects updated and leave or answer comments inside files. Quick Docs will be in preview from December, with Quick Sheets and Quick Slides following in January 2027. AWS executives said AI coding agents helped build the apps and cut development time. Users will be able to import and export Microsoft file formats.",
    "summary_ar": "أعلنت أمازون ويب سيرفيسز (AWS) يوم الاثنين عن مجموعة تطبيقات مكتبية تضم Quick Docs وQuick Sheets وQuick Slides، في أحدث مسعى لمنافسة Microsoft 365 وGoogle Workspace. وتنضم هذه الأدوات إلى AWS Quick، وهي مساحة العمل التي تصفها أمازون بأنها قائمة على الذكاء الاصطناعي، وقد صُممت ليعمل الأشخاص ووكلاء الذكاء الاصطناعي معاً في السحابة. ويستطيع الوكلاء إبقاء المشاريع محدّثة وترك التعليقات داخل الملفات أو الرد عليها. وستتوفر نسخة المعاينة من Quick Docs اعتباراً من ديسمبر، على أن تليها معاينة Quick Sheets وQuick Slides في يناير 2027. وقال مسؤولون في AWS إن وكلاء البرمجة بالذكاء الاصطناعي ساعدوا في بناء التطبيقات وقلّصوا مدة التطوير. كما سيتمكن المستخدمون من استيراد ملفات مايكروسوفت وتصديرها بصيغها.",
    "excerpt": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace."
+  },
+  {
+   "id": "ead5a2495eb0",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-11-30T12:20:57+00:00",
+   "title": "«ميدياتك» تسعى لاقتراض 1.4 مليار دولار لتمويل توسعها في رقائق الذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/economy/business/world-economy/1568559",
+   "summary_en": "Taiwan's MediaTek is in talks with a group of banks about a syndicated loan of 45 billion Taiwan dollars, equal to about 1.4 billion US dollars, according to sources cited by Bloomberg. The money is meant to cover working capital needs as the company expands in AI chips and data centres. The sources said negotiations are still under way and that the amount, terms and final details could change. The article says MediaTek is benefiting from the global wave of investment in AI infrastructure. It adds that the company has strengthened its partnership with NVIDIA and committed to developing technical solutions for future data centre customers.",
+   "summary_ar": "تُجري شركة «ميدياتك» (MediaTek) التايوانية محادثات مع مجموعة من البنوك للحصول على قرض مجمّع بقيمة 45 مليار دولار تايواني، أي نحو 1.4 مليار دولار أمريكي، وفقاً لمصادر نقلت عنها وكالة «بلومبرغ». ويهدف التمويل إلى تغطية احتياجات رأس المال العامل مع توسع الشركة في رقائق الذكاء الاصطناعي ومراكز البيانات. وأوضحت المصادر أن المفاوضات لا تزال جارية، وأن قيمة القرض وشروطه وتفاصيله النهائية قابلة للتغيير. ويشير المقال إلى أن «ميدياتك» من المستفيدين من موجة الاستثمار العالمية في البنية التحتية للذكاء الاصطناعي. كما يذكر أنها عززت شراكتها مع NVIDIA والتزمت بتطوير حلول تقنية لعملائها المستقبليين في قطاع مراكز البيانات.",
+   "excerpt": "تُجري شركة «ميدياتك» (MediaTek) التايوانية محادثات مع مجموعة من البنوك للحصول على قرض مجمع بقيمة 45 مليار دولار تايواني،"
+  },
+  {
+   "id": "265945b5cc45",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-11-30T11:35:38+00:00",
+   "title": "موجة طروحات الذكاء الاصطناعي تقلب معادلة العرض والطلب في «وول ستريت»",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/economy/business/world-economy/1568540",
+   "summary_en": "The article says the US stock market faces a structural shift as companies issuing new shares now outweigh those buying theirs back, alongside a funding boom for AI companies. Federal Reserve data show net equity issuance of 612.8 billion dollars in the second quarter, against a negative 602.9 billion in 2023. SpaceX raised about 85.7 billion dollars in June, Anthropic added more than 100 billion this month, and an OpenAI public offering is possible next year. GMO's John Pease warns that lock-up expiries could push US stocks down 15% to 20% over 30 months. The text adds that the wave is not conclusive proof of an approaching crash.",
+   "summary_ar": "يذكر المقال أن سوق الأسهم الأمريكية تواجه تحولاً هيكلياً، إذ باتت الشركات التي تطرح أسهماً جديدة تفوق تلك التي تعيد شراء أسهمها، بالتزامن مع طفرة في تمويل شركات الذكاء الاصطناعي. وتُظهر بيانات الاحتياطي الفيدرالي أن صافي إصدار الأسهم بلغ 612.8 مليار دولار في الربع الثاني، مقابل صافي إصدار سلبي بلغ 602.9 مليار دولار في 2023. وجمعت «سبيس إكس» نحو 85.7 مليار دولار في يونيو، وأضافت «أنثروبيك» أكثر من 100 مليار دولار هذا الشهر، فيما يُحتمل أن تطرح «أوبن إيه آي» أسهمها للاكتتاب العام العام المقبل. ويحذر جون بيز من «جي إم أو» من أن انتهاء فترات الحظر قد يدفع الأسهم الأمريكية إلى خسارة 15 % إلى 20 % خلال 30 شهراً. ويضيف النص أن موجة الإصدارات ليست دليلاً قاطعاً على قرب انهيار السوق.",
+   "excerpt": "تواجه سوق الأسهم الأمريكية تحولاً هيكلياً في واحدة من أهم القوى التي دعمت ارتفاعاتها على مدى العقد الماضي، مع انقلاب الم"
+  },
+  {
+   "id": "b315606658ef",
+   "source": "register-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-11-30T10:15:00+00:00",
+   "title": "Jensen's 11-day vacation woke people up to the fragility of the AI industry",
+   "title_ar": null,
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "And don't get us started about the nightmare this is going to be for Silicon Valley HR departments"
   },
   {
    "id": "1eca7b1ab036",
@@ -339,6 +689,48 @@
    "excerpt": "صعدت المؤشرات اليابانية في ختام تداولات، الاثنين، مدعومة بارتفاع أسهم شركات الذكاء الاصطناعي وأشباه الموصلات، وأغلق الم"
   },
   {
+   "id": "37d4282cb07d",
+   "source": "wam-en",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-30T09:07:05+00:00",
+   "title": "Ministry of Industry and Advanced Technology harnesses agentic AI to transform industrial investor journey",
+   "title_ar": null,
+   "url": "https://www.wam.ae/en/article/c3ilgw0-ministry-industry-and-advanced-technology",
+   "summary_en": "The UAE's Ministry of Industry and Advanced Technology (MoIAT) has used agentic AI to simplify the industrial investor journey, according to a WAM report from Abu Dhabi dated 30 November 2026. It has made 19 services available through Mira, the UAE Government's AI assistant, due for rollout in March 2027, cutting some transaction times from five days to five minutes. The redesign also cut the fields customers fill in from 275 to zero and saved employees about 14,600 working hours a year. Undersecretary Hasan Jasem Al Nowais said the aim is for all of the ministry's services to work through the assistant. A pilot with 12 of the largest factories came first, and the system supports voice and text, including the Emirati dialect.",
+   "summary_ar": "وظّفت وزارة الصناعة والتكنولوجيا المتقدمة في الإمارات الذكاء الاصطناعي المساعد لتبسيط رحلة المستثمر الصناعي، بحسب تقرير لوكالة أنباء الإمارات «وام» من أبوظبي بتاريخ 30 نوفمبر 2026. وأتاحت الوزارة 19 خدمة عبر المساعد الذكي «ميرا» (Mira) التابع لحكومة الإمارات، الذي يُتوقع إطلاقه في مارس 2027، وقلّصت زمن بعض المعاملات من خمسة أيام إلى خمس دقائق. كما خفّضت إعادة التصميم الخانات التي يعبئها المتعامل من 275 إلى صفر، ووفّرت نحو 14,600 ساعة عمل سنوياً على الموظفين. وقال وكيل الوزارة «حسن جاسم النويس» إن الهدف أن تعمل جميع خدمات الوزارة عبر المساعد. وسبق ذلك تشغيل تجريبي بمشاركة 12 من أكبر المصانع، ويدعم النظام التفاعل بالصوت والكتابة، بما في ذلك اللهجة الإماراتية.",
+   "excerpt": "ABU DHABI, 30th November, 2026 (WAM) -- The Ministry of Industry and Advanced Technology (MoIAT) has harnessed artificial intelligence to simplify the industrial investor journey and enhance the competitiveness of the UAE’s industrial business environment."
+  },
+  {
+   "id": "f03f1e90615a",
+   "source": "wam-ar",
+   "lang": "ar",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-30T08:32:13+00:00",
+   "title": "\"الصناعة والتكنولوجيا المتقدمة\" توظف الذكاء الاصطناعي لتبسيط رحلة المستثمر الصناعي",
+   "title_ar": null,
+   "url": "https://www.wam.ae/ar/article/c3il940-الصناعة-والتكنولوجيا-المتقدمة-توظف-الذكاء",
+   "summary_en": "The UAE's Ministry of Industry and Advanced Technology has used AI to simplify the industrial investor journey, WAM reported from Abu Dhabi on 30 November. After redesigning its services, it made 19 services available through Mira, the UAE Government's AI assistant, and cut some transaction times from five days to five minutes. The number of fields customers fill in fell from 275 to zero, and employees saved about 14,600 working hours a year. Undersecretary Hasan Jasem Al Nowais said the ministry aims to make 100 percent of its services ready for the assistant, which acts on customers' behalf within approved permissions. The system was developed with a national technology partner, hosts data in the UAE, supports the Emirati dialect, and was piloted in 12 large factories.",
+   "summary_ar": "وظّفت وزارة الصناعة والتكنولوجيا المتقدمة في الإمارات الذكاء الاصطناعي لتبسيط رحلة المستثمر الصناعي، بحسب «وام» من أبوظبي في 30 نوفمبر. وبعد إعادة هندسة خدماتها، أتاحت الوزارة 19 خدمة عبر «ميرا» (Mira)، المساعد الذكي لحكومة الإمارات، وقلّصت زمن بعض المعاملات من خمسة أيام إلى خمس دقائق. وانخفضت الخانات التي يعبئها المتعامل من 275 إلى صفر، ووُفّرت نحو 14,600 ساعة عمل سنوياً على الموظفين. وقال وكيل الوزارة «حسن جاسم النويس» إن الوزارة تستهدف جاهزية 100% من خدماتها للعمل مع المساعد، الذي ينفذ الإجراءات نيابة عن المتعاملين وفق الصلاحيات المعتمدة. وطُوّر النظام بالتعاون مع شريك تقني وطني، وتُستضاف بياناته داخل الدولة، ويدعم اللهجة الإماراتية، وجُرّب في 12 مصنعاً كبيراً.",
+   "excerpt": "أبوظبي في 30 نوفمبر/ وام/ وظّفت وزارة الصناعة والتكنولوجيا المتقدمة الذكاء الاصطناعي لتبسيط رحلة المستثمر الصناعي وتعزيز تنافسية بيئة الأعمال الصناعية في دولة الإمارات، إذ قلّصت زمن بعض المعاملات من 5 أيام إلى 5 دقائق، فيما تُنجز معاملات أخرى بشكل فوري، بعد إعادة هندسة خدماتها…"
+  },
+  {
+   "id": "3ca87337bec9",
+   "source": "wired-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-11-30T08:00:00+00:00",
+   "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+   "title_ar": null,
+   "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools."
+  },
+  {
    "id": "6c06f4d18de5",
    "source": "albayan",
    "lang": "ar",
@@ -351,6 +743,20 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "في تحول لافت في مظهره المعتاد، تخلى جنسن هوانغ، الرئيس التنفيذي والمؤسس المشارك لشركة إنفيديا، عن سترته الجلدية السوداء"
+  },
+  {
+   "id": "f21435fbbde9",
+   "source": "wired-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "health",
+   "published": "2026-11-30T07:00:00+00:00",
+   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+   "title_ar": null,
+   "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?"
   },
   {
    "id": "f545f0701822",
@@ -577,6 +983,20 @@
    "excerpt": "تتجه الأنظار في الولايات المتحدة إلى رئيس شركة «إنفيديا»، جنسن هوانغ، الذي يستعد لمواجهة استجوابات مكثفة في الكونغرس هذا"
   },
   {
+   "id": "73354fdf6fe7",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-11-29T12:17:39+00:00",
+   "title": "Nvidia boss Jensen Huang faces US Congress grilling",
+   "title_ar": "رئيس Nvidia جينسن هوانغ يواجه استجواباً حاداً في الكونغرس الأمريكي",
+   "url": "https://gulfnews.com/world/americas/nvidia-boss-jensen-huang-faces-us-congress-grilling-1.500764654",
+   "summary_en": "Nvidia chief Jensen Huang faces closed-door questioning in Congress on Tuesday, 11 days after resigning over affairs, one with a suspected Chinese spy, and then being reinstated. Three Republican-led House committees, Foreign Affairs, Intelligence and the China select committee, will question him, and general counsel Tim Teter follows on Wednesday. Huang is due at a public Senate Banking Committee hearing on Thursday. The scandal centres on claims that Nvidia's AI chips were diverted to China through Megaspeed, once led by Alice Huang, whom US intelligence suspects of working for Beijing. Both parties want answers, and Democrats promise more investigations after taking control of Congress in January. Trump says Huang is no security threat, and analyst Dan Ives expects market volatility.",
+   "summary_ar": "يخضع رئيس «إنفيديا» جنسن هوانغ لاستجواب مغلق في الكونغرس الثلاثاء، بعد 11 يوماً من استقالته على خلفية علاقات متعددة، إحداها مع امرأة يُشتبه في عملها جاسوسة لصالح الصين، ثم إعادته إلى منصبه. وستستجوبه ثلاث لجان في مجلس النواب بقيادة جمهورية، هي الشؤون الخارجية والاستخبارات واللجنة المختصة بالصين، ثم يخضع المستشار العام تيم تيتر للاستجواب الأربعاء، ويمثل هوانغ في جلسة علنية أمام اللجنة المصرفية في مجلس الشيوخ الخميس. وتتمحور القضية حول مزاعم بتحويل رقائق الذكاء الاصطناعي المتطورة من Nvidia إلى الصين عبر Megaspeed، التي كانت تقودها أليس هوانغ، وتشتبه الاستخبارات الأمريكية في عملها لصالح بكين. ويطالب الجمهوريون والديمقراطيون بإجابات، ويتعهد الديمقراطيون بمزيد من التحقيقات بعد سيطرتهم على الكونغرس في يناير. ويقول «دونالد ترامب» إن هوانغ لا يشكل تهديداً أمنياً، ويتوقع المحلل دان آيفز تقلبات في الأسواق.",
+   "excerpt": "Jensen Huang's reinstatement as Nvidia CEO sparks congressional scrutiny over AI chip exports and alleged ties to a Chinese spy."
+  },
+  {
    "id": "671e644b91e2",
    "source": "indy-ar-new",
    "lang": "ar",
@@ -731,6 +1151,20 @@
    "excerpt": "SEOUL, 29th November, 2026 (WAM) -- Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January."
   },
   {
+   "id": "80b9777f7b5d",
+   "source": "skynews-ar-tech",
+   "lang": "ar",
+   "uae": false,
+   "topic": "robotics",
+   "published": "2026-11-29T06:07:36+00:00",
+   "title": "سامسونغ تستعد للكشف عن أول روبوت شبيه بالإنسان",
+   "title_ar": null,
+   "url": "https://www.skynewsarabia.com/technology/1907830-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%BA-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%84%D9%83%D8%B4%D9%81-%D8%A3%D9%88%D9%84-%D8%B1%D9%88%D8%A8%D9%88%D8%AA-%D8%B4%D8%A8%D9%8A%D9%87-%D8%A8%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86",
+   "summary_en": "Samsung Electronics is preparing to reveal its first humanoid robot in January, according to a source cited by Reuters, as it enters a market with growing competition and looks to diversify its growth. The prototype was shown to the board last week, and the public unveiling is planned for the Consumer Electronics Show in Las Vegas. Rivals include Unitree, Tesla and Hyundai Motor's Boston Dynamics. Thursday's demonstration in Seoul focused on whole-body control and handling objects, and Samsung is giving special attention to hand capabilities. Samsung declined to comment. It also plans a humanoid production line in Gumi, and aims for AI-driven factories by 2030.",
+   "summary_ar": "تستعد Samsung Electronics للكشف عن أول روبوت شبيه بالإنسان في يناير المقبل، بحسب مصدر نقلت عنه وكالة «رويترز»، في خطوة تدخل بها سوقاً تشهد منافسة متزايدة وتسعى فيها إلى تنويع مصادر نموها. وكانت الشركة قد عرضت النموذج الأولي على مجلس إدارتها الأسبوع الماضي، وتعتزم الكشف عنه للجمهور في معرض الإلكترونيات الاستهلاكية في لاس فيغاس. ومن بين منافسيها Unitree وTesla وBoston Dynamics التابعة لـ Hyundai Motor. وركز عرض يوم الخميس في سيول على التحكم في حركة الجسم بالكامل والتعامل مع الأشياء، وتولي الشركة اهتماماً خاصاً بقدرات اليدين. ورفضت Samsung التعليق. وتخطط أيضاً لخط إنتاج لهذه الروبوتات في غومي، وتستهدف مصانع مدفوعة بالذكاء الاصطناعي بحلول 2030.",
+   "excerpt": "تستعد شركة \"سامسونغ إلكترونيكس\" الكورية الجنوبية للكشف عن أول نموذج لروبوت شبيه بالإنسان في يناير المقبل، في خطوة تستهدف دخول سوق تشهد منافسة متزايدة بين شركات التكنولوجيا العالمية، وتنويع مصادر نموها."
+  },
+  {
    "id": "1ee6610fb6a2",
    "source": "wam-ar",
    "lang": "ar",
@@ -757,6 +1191,20 @@
    "summary_en": "Mohamed bin Zayed University of Artificial Intelligence in Abu Dhabi, described as the world's first graduate-level AI university, is training Emirati engineers to apply AI in their jobs. Professionals from Space42 and Adnoc are among the first students on its master's programme in Applied Artificial Intelligence, which can be studied full or part time alongside industry-related projects. Ahmed Al Menhali of Space42 is examining whether AI models trained on ordinary satellite photographs can also analyse synthetic aperture radar images, a technology used by the Foresight constellation. Maitha Al Katheeri, a reservoir management engineer at Adnoc, helped introduce an AI-powered system that detects unusual changes in equipment performance so faults can be found early. She is also learning to predict maintenance needs.",
    "summary_ar": "تدرّب جامعة محمد بن زايد للذكاء الاصطناعي في أبوظبي، التي يصفها الخبر بأنها أول جامعة للدراسات العليا في العالم متخصصة في الذكاء الاصطناعي، مهندسين إماراتيين على توظيفه في أعمالهم. ويلتحق بالدفعة الأولى من برنامج ماجستير الذكاء الاصطناعي التطبيقي متخصصون من Space42 وAdnoc، ويمكن الدراسة فيه بدوام كامل أو جزئي مع العمل على مشاريع مرتبطة بقطاعاتهم. ويبحث أحمد المنهالي من Space42 في إمكانية استخدام نماذج ذكاء اصطناعي مدرّبة على صور الأقمار الاصطناعية العادية في تحليل صور الرادار ذي الفتحة التركيبية، وهي تقنية تستخدمها كوكبة Foresight. أما ميثاء الكثيري، مهندسة إدارة المكامن في Adnoc، فقد أسهمت في تطبيق نظام مدعوم بالذكاء الاصطناعي يرصد التغيرات غير المعتادة في أداء المعدات لكشف الأعطال مبكراً، وتتعلم كذلك التنبؤ بحاجة الآلات إلى الصيانة.",
    "excerpt": "Space42 and Adnoc employees are among the first students enrolled in the university's applied AI programme"
+  },
+  {
+   "id": "7113a63e6505",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-11-29T01:08:00+00:00",
+   "title": "If AI makes us richer, can you afford to save less?",
+   "title_ar": "إذا جعلنا الذكاء الاصطناعي أكثر ثراءً، فهل يمكنك تحمّل ادخار مبلغ أقل؟",
+   "url": "https://gulfnews.com/opinion/op-eds/if-ai-makes-us-richer-can-you-afford-to-save-less-1.500763493",
+   "summary_en": "A Gulf News piece looks at Elon Musk's view that AI could make saving for retirement pointless and urges caution about saving less. It gives an example in which AI trims household bills by Dh100 a month while fewer shifts cut take-home pay by Dh400. A study in The Quarterly Journal of Economics found support agents using a generative AI assistant resolved about 15% more issues per hour, and the article says employers' choices decide who benefits. It cites research linking industrial robots to lower employment and wages in affected US labour markets between 1990 and 2007. It concludes that until savings on rent or care can be quantified, people have reason to keep saving what they can.",
+   "summary_ar": "تتناول مقالة في «غلف نيوز» رأي إيلون ماسك بأن الذكاء الاصطناعي قد يجعل الادخار للتقاعد بلا جدوى، وتدعو إلى الحذر قبل تقليل الادخار. وتضرب مثلاً بأسرة يخفض الذكاء الاصطناعي فواتيرها 100 درهم شهرياً، بينما تنخفض رواتبها 400 درهم بسبب قلة الورديات. وتشير إلى دراسة في «المجلة الفصلية للاقتصاد» وجدت أن موظفي الدعم الذين استخدموا مساعداً ذكياً توليدياً حلّوا نحو 15% من المشكلات أكثر في الساعة، وترى أن قرارات أصحاب العمل تحدد من يستفيد. كما تستشهد ببحث ربط الروبوتات الصناعية بانخفاض التوظيف والأجور في أسواق عمل أميركية بين 1990 و2007. وتخلص إلى أنه ما لم يمكن تقدير الوفورات في الإيجار أو الرعاية، فهناك ما يبرر مواصلة الادخار.",
+   "excerpt": "Explore how AI's impact on costs and wages could reshape retirement savings and financial planning for the future."
   },
   {
    "id": "f3ac652e42c6",
@@ -857,6 +1305,20 @@
    "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
   },
   {
+   "id": "be9add2b4418",
+   "source": "sharjah24-ar",
+   "lang": "ar",
+   "uae": false,
+   "topic": "uae",
+   "published": "2026-11-28T17:01:00+00:00",
+   "title": "\"غوغل\" تعلن تعليق أعمال بناء مركز بيانات في بلجيكا",
+   "title_ar": null,
+   "url": "https://sharjah24.ae/ar/Articles/2026/11/28/Google-halts-work-on-Belgian-data-centre-on-orders-from-officials",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "أصدرت السلطات البلجيكية، أمراً بوقف أعمال البناء في مركز بيانات تابع لغوغل في جنوب البلاد، بسبب غياب تصاريح التخطيط اللازمة، الأمر الذي استجابت له الشركة."
+  },
+  {
    "id": "8b3b60c5981b",
    "source": "euronews-ar",
    "lang": "ar",
@@ -883,6 +1345,20 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "لم تعد المنافسة بين «أبل» و«أوبن إيه آي» مقتصرة على تطوير أنظمة الذكاء الاصطناعي ودمجها في الهواتف والأجهزة الإلكترونية،"
+  },
+  {
+   "id": "47b630740bb3",
+   "source": "sharjah24-en",
+   "lang": "en",
+   "uae": false,
+   "topic": "uae",
+   "published": "2026-11-28T15:24:00+00:00",
+   "title": "Google halts work on Belgian data centre on orders from officials",
+   "title_ar": null,
+   "url": "https://sharjah24.ae/en/Articles/2026/11/28/Google-halts-work-on-Belgian-data-centre-on-orders-from-officials",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "Google has halted construction of a data centre near Charleroi, Belgium, after local authorities said it lacked the required planning permission. Regional…"
   },
   {
    "id": "013abfb884b5",
@@ -1025,6 +1501,20 @@
    "excerpt": "The UAE Ministry of Education has listed 12 AI tools, including ChatGPT 5, Gemini, Canva and Falcon, to support safe and responsible AI use in classrooms."
   },
   {
+   "id": "e4c420e28245",
+   "source": "skynews-ar-tech",
+   "lang": "ar",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-11-28T12:02:53+00:00",
+   "title": "حرب الأسرار التجارية.. مواجهة قضائية بين آبل وأوبن إيه آي",
+   "title_ar": null,
+   "url": "https://www.skynewsarabia.com/technology/1907725-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A2%D8%A8%D9%84-%D9%88%D8%A3%D9%88%D8%A8%D9%86-%D8%A5%D9%8A%D9%87",
+   "summary_en": "OpenAI filed a countersuit against Apple on Friday in a federal court in San Jose, California, accusing it of stealing trade secrets and pressuring shared suppliers to hinder OpenAI's entry into the smart-device market. The filing answers a suit Apple brought on July 10 against OpenAI and two former Apple employees. Apple told AFP the move was a clear attempt to distract from the core of its case, saying documents showed the former employees used hundreds of confidential files. Apple denied OpenAI's claims and said suppliers are free to work with rivals if confidentiality is kept. OpenAI is preparing its first device with Jony Ive's studio, and a court document says it will not launch before the end of February 2027. In October OpenAI pledged not to use information Apple calls trade secrets.",
+   "summary_ar": "رفعت OpenAI يوم الجمعة دعوى مضادة ضد Apple أمام محكمة فدرالية في سان خوسيه بولاية كاليفورنيا، تتهمها فيها بسرقة أسرار تجارية وبالضغط على موردين مشتركين لعرقلة دخولها سوق الأجهزة الذكية. وتأتي الدعوى رداً على دعوى رفعتها Apple في 10 يوليو ضد OpenAI واثنين من موظفيها السابقين. وقالت Apple لوكالة AFP إن خطوة OpenAI محاولة واضحة لصرف الانتباه عن جوهر قضيتها، مضيفة أن الوثائق أظهرت استخدام الموظفين السابقين مئات الملفات السرية. ونفت Apple اتهامات OpenAI، وأكدت أن للموردين حرية التعامل مع المنافسين شرط الحفاظ على سرية المعلومات. وتستعد OpenAI لإطلاق أول أجهزتها بالتعاون مع استوديو «جوني آيف»، وتفيد وثيقة قضائية بأنه لن يُطرح قبل نهاية فبراير 2027. وفي أكتوبر الماضي تعهدت OpenAI بعدم استخدام المعلومات التي تعدها Apple أسراراً تجارية.",
+   "excerpt": "تصاعدت حدة المنافسة بين شركتي \"آبل\" و\"أوبن إيه آي\"، بعدما تبادل عملاقا التكنولوجيا الاتهامات بسرقة أسرار تجارية، في ظل احتدام السباق للهيمنة على سوق الأجهزة الذكية المتصلة بالإنترنت."
+  },
+  {
    "id": "6c1021b8f88b",
    "source": "the-decoder",
    "lang": "en",
@@ -1053,6 +1543,20 @@
    "excerpt": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation."
   },
   {
+   "id": "aac188e0238e",
+   "source": "skynews-ar-tech",
+   "lang": "ar",
+   "uae": false,
+   "topic": "health",
+   "published": "2026-11-28T10:20:59+00:00",
+   "title": "هل اقترب الذكاء الاصطناعي من كشف أسرار العالم؟",
+   "title_ar": null,
+   "url": "https://www.skynewsarabia.com/technology/1907699-%D8%A7%D9%82%D8%AA%D8%B1%D8%A8-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%83%D8%B4%D9%81-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
+   "summary_en": "According to The Guardian, as cited by Sky News Arabia, leading experts believe AI companies may be holding back major discoveries in cryptography. Computer scientist Scott Aaronson says there are credible rumours that advanced AI models have made progress on decades-old mathematical problems behind the encryption of secret information. If so, hackers and others could potentially break encrypted communications more easily, forcing banks, governments and intelligence services to update their systems quickly. Stephen Murdoch says it is no longer clear where AI's limits lie, and notes that the move to quantum-resistant standards is slow, with a target around 2032. The nature of any discovery is unclear: AI might have found a way to break encryption, or shown that no shortcut exists.",
+   "summary_ar": "نقلت «سكاي نيوز عربية» عن صحيفة «الغارديان» أن خبراء بارزين يعتقدون أن شركات الذكاء الاصطناعي قد تخفي اكتشافات كبرى في مجال التشفير. وقال عالم الحاسوب «سكوت آرونسون» إن هناك شائعات مدعومة بشهادات موثوقة عن تقدم حققته نماذج متقدمة في حل مسائل رياضية عمرها عقود تتعلق بتشفير المعلومات السرية. وإذا صح ذلك، فقد يتمكن قراصنة الإنترنت وغيرهم من فك التشفير بسهولة أكبر، ما قد يدفع المصارف والحكومات وأجهزة الاستخبارات إلى تحديث أنظمتها بسرعة. وقال «ستيفن مردوخ» إن حدود قدرات الذكاء الاصطناعي لم تعد واضحة، وإن الانتقال إلى معايير مقاومة للحواسيب الكمومية يسير ببطء، مع موعد مستهدف نحو عام 2032. وتبقى طبيعة الاكتشافات غير واضحة، فقد يكون الذكاء الاصطناعي وجد طريقة لكسر التشفير، أو أثبت عدم وجود طريقة مختصرة.",
+   "excerpt": "يعتقد خبراء بارزون أن شركات الذكاء الاصطناعي تخفي في جعبتها اكتشافات \"مدوية\" قد تقوّض إحدى الركائز الأساسية لأمن المصارف والمؤسسات في غضون بضعة أشهر فقط."
+  },
+  {
    "id": "31241ef57c6b",
    "source": "albayan",
    "lang": "ar",
@@ -1065,6 +1569,20 @@
    "summary_en": "Some British restaurant owners are turning back to phone calls for bookings as AI bots that search for tables and reserve them on users' behalf spread, according to The Guardian. The concern grows with the launch in Britain of Meta's AI assistant Muse, which can be linked to a user's apps and email and asked to shop, book restaurants and arrange travel; Meta says it asks for approval before purchases or sending emails. In the US, Resy banned bots after accounts were used to grab tables. London restaurateur Dave Strauss described an AI caller he challenged, while others say bots can book tables without ensuring guests turn up. Meta has announced partnerships with firms including Marks & Spencer, Crisp, Sainsbury's and easyJet.",
    "summary_ar": "بحسب صحيفة «الغارديان»، يعود بعض أصحاب المطاعم في بريطانيا إلى المكالمات الهاتفية في الحجوزات مع انتشار روبوتات الذكاء الاصطناعي التي تبحث عن الطاولات وتحجزها نيابة عن المستخدمين. وتتزايد المخاوف مع إطلاق Meta مساعدها الذكي Muse في بريطانيا، وهو يمكن ربطه بتطبيقات المستخدم وبريده الإلكتروني وتكليفه بالتسوق وحجز المطاعم وترتيب السفر، وتقول Meta إنه يطلب موافقة المستخدم قبل الشراء أو إرسال البريد. وفي الولايات المتحدة حظرت منصة Resy الروبوتات بعد استخدام حسابات لاقتناص الطاولات. ووصف صاحب مطعم في لندن، «ديف شتراوس»، مكالمة من روبوت حجز، بينما يرى آخرون أن الروبوت قد يحجز الطاولة دون ضمان حضور صاحبها. وأعلنت Meta شراكات مع شركات بريطانية بينها Marks & Spencer وCrisp وSainsbury's وeasyJet.",
    "excerpt": "في وقت يتجه فيه العالم إلى تسليم مزيد من المهام اليومية للذكاء الاصطناعي، من التسوق إلى شراء التذاكر وترتيب الرحلات، تحد"
+  },
+  {
+   "id": "182360f1c0b1",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-11-28T07:56:48+00:00",
+   "title": "OpenAI accuses Apple of stealing trade secrets in countersuit",
+   "title_ar": "OpenAI تتهم Apple بسرقة أسرار تجارية في دعوى مضادة",
+   "url": "https://gulfnews.com/world/americas/openai-accuses-apple-of-stealing-trade-secrets-in-countersuit-1.500763719",
+   "summary_en": "OpenAI countersued Apple on Friday in a federal court in San Jose, California, accusing the iPhone maker of trade secret theft similar to what Apple alleged against OpenAI this summer. The filing is part of the lawsuit Apple brought in July against OpenAI and two employees who previously worked for Apple. OpenAI says Apple stole secrets through a former employee and pressured shared suppliers, one of which moved OpenAI's production to a night shift while another dropped planned work. Apple's spokesperson called the filing a \"transparent attempt to distract\" and said the case is about deliberate theft of Apple's confidential information. OpenAI also withdrew its motion to dismiss without giving a reason. The firms, partners since 2024, are poised to become rivals as OpenAI develops AI devices with Jony Ive's studio.",
+   "summary_ar": "رفعت «أوبن إيه آي» يوم الجمعة دعوى مضادة ضد «آبل» أمام محكمة فدرالية في «سان خوسيه» بولاية «كاليفورنيا»، تتهم فيها صانعة «آيفون» بسرقة أسرار تجارية، على غرار ما اتهمتها به «آبل» في الصيف. وتأتي الدعوى ضمن القضية التي رفعتها «آبل» في يوليو ضد «أوبن إيه آي» واثنين من الموظفين الذين عملوا سابقاً لدى «آبل». وتقول «أوبن إيه آي» إن «آبل» استولت على أسرار عبر موظف سابق وضغطت على موردين مشتركين، إذ نقل أحدهم إنتاج «أوبن إيه آي» إلى وردية ليلية وأوقف آخر أعمالاً مخططة. ووصف متحدث باسم «آبل» الدعوى بأنها «محاولة شفافة لصرف الانتباه»، وقال إن القضية تتعلق بسرقة متعمدة لمعلومات «آبل» السرية. كما سحبت «أوبن إيه آي» طلبها برد القضية دون ذكر السبب. وتستعد الشركتان، الشريكتان منذ عام 2024، لتصبحا منافستين مع تطوير «أوبن إيه آي» أجهزة للذكاء الاصطناعي مع استوديو «جوني آيف».",
+   "excerpt": "The rivalry between OpenAI and Apple intensifies as accusations of trade secret theft and supplier pressure emerge in a legal showdown."
   },
   {
    "id": "1031a3f7a115",
@@ -1191,6 +1709,20 @@
    "summary_en": "Major US indexes rose on Friday as investors returned from the Thanksgiving holiday and bought AI-linked shares that had fallen sharply earlier. The Dow gained 275.9 points, or 1.18%, to 50458.86, the S&P 500 added 79.8 points, or 1.61%, to 7262.61, and the Nasdaq Composite climbed 372.7 points, or 2.31%, to 23958.463. The gains followed Monday's jump led by Nvidia, which rose about 31% after the announced return of co-founder Jensen Huang to lead the company. In Europe, the Stoxx 600 rose 1% to 643.85, its highest level in a week, and gained nearly 3% over the week, the largest weekly rise since mid-May. Investors are now watching Sunday's Spanish election.",
    "summary_ar": "ارتفعت المؤشرات الرئيسية في بورصة وول ستريت يوم الجمعة مع عودة المستثمرين من عطلة عيد الشكر وإقبالهم على الأسهم المرتبطة بالذكاء الاصطناعي التي تراجعت بحدة في وقت سابق. وصعد مؤشر داو جونز الصناعي 275.9 نقطة، أو 1.18%، إلى 50458.86 نقطة، وزاد ستاندرد أند بورز 79.8 نقطة، أو 1.61%، إلى 7262.61 نقطة، وارتفع ناسداك المجمع 372.7 نقطة، أو 2.31%، إلى 23958.463 نقطة. وجاءت المكاسب بعد قفزة يوم الاثنين قادها سهم Nvidia بنحو 31% إثر الإعلان عن عودة المؤسس المشارك «جنسن هوانغ» إلى قيادة الشركة. وفي أوروبا، صعد مؤشر ستوكس 600 بنسبة 1% إلى 643.85 نقطة، وهو أعلى مستوى في أسبوع، وربح نحو 3% خلال الأسبوع، في أكبر مكسب أسبوعي منذ منتصف مايو. ويتجه اهتمام المستثمرين الآن إلى الانتخابات الإسبانية يوم الأحد.",
    "excerpt": "انتعشت المؤشرات الرئيسية في بورصة وول ستريت الأمريكية، اليوم الجمعة، وسط توقعات بأن يتفوق مؤشر ناسداك في الأداء مع عود"
+  },
+  {
+   "id": "39389fb0c1dc",
+   "source": "sharjah24-ar",
+   "lang": "ar",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-27T19:07:00+00:00",
+   "title": "الإمارات ولبنان يطلقان مبادرة \"مليون موجه لأوامر الذكاء الاصطناعي\"",
+   "title_ar": null,
+   "url": "https://sharjah24.ae/ar/Articles/2026/11/27/a14",
+   "summary_en": "The UAE and Lebanon announced the \"One Million Lebanese AI Prompters\" initiative and a \"Best Mobile Government Service\" award for Lebanese university students. The launch took place in Beirut during an official visit by a UAE delegation led by Ohood bint Khalfan Al Roumi, organised by the Government Knowledge Exchange Office, with Lebanese Prime Minister Nawaf Salam attending. The AI initiative aims to teach one million people in Lebanon to use AI tools and write effective prompts. The award covers eight sectors, including health, education and tourism, and judges entries on efficiency, effectiveness, ease of use and creativity. President Joseph Aoun said Lebanon wants to benefit from Emirati expertise in modernising government, and Salam stressed that AI should be used responsibly to protect data privacy and citizens' rights.",
+   "summary_ar": "أعلنت حكومتا الإمارات ولبنان إطلاق مبادرة «مليون موجّه لبناني لأوامر الذكاء الاصطناعي» وجائزة «أفضل خدمة حكومية عبر الهاتف المحمول» لطلاب الجامعات اللبنانية. وجاء الإعلان في بيروت خلال زيارة رسمية لوفد إماراتي برئاسة عهود بنت خلفان الرومي، نظّمها مكتب التبادل المعرفي الحكومي، بحضور رئيس مجلس الوزراء اللبناني نواف سلام. وتهدف المبادرة إلى تمكين مليون شخص في لبنان من استخدام أدوات الذكاء الاصطناعي وصياغة الأوامر اللازمة للاستفادة منها بفاعلية. وتغطي الجائزة ثمانية قطاعات، منها الصحة والتعليم والسياحة، وتقيّم المشاركات وفق الكفاءة والفعالية وسهولة الاستخدام والإبداع. وأكد الرئيس جوزاف عون رغبة لبنان في الاستفادة من الخبرات الإماراتية في تحديث الإدارة الحكومية، فيما شدد سلام على توظيف الذكاء الاصطناعي بمسؤولية بما يحفظ خصوصية البيانات وحقوق المواطنين.",
+   "excerpt": "أطلقت حكومتا دولة الإمارات والجمهورية اللبنانية، مبادرة مليون موجّه لبناني لأوامر الذكاء الاصطناعي، وجائزة أفضل خدمة حكومية عبر الهاتف المحمول لطلاب الجامعات…"
   },
   {
    "id": "fbec8c41af6b",
@@ -1403,6 +1935,20 @@
    "excerpt": "أكد نائب رئيس الوزراء السنغافوري غان كيم يونغ، عدم تأكد بلاده بعد من التقارير المتداولة بشأن وقف شركة «إنفيديا» الأمريك"
   },
   {
+   "id": "8ae28e665620",
+   "source": "sharjah24-en",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-27T13:56:00+00:00",
+   "title": "UAE launches partnerships to advance federal agentic AI expertise",
+   "title_ar": "الإمارات تطلق شراكات لتعزيز الخبرات الاتحادية في الذكاء الاصطناعي الوكيلي",
+   "url": "https://sharjah24.ae/en/Articles/2026/11/27/AL024",
+   "summary_en": "The UAE has launched partnerships with Etisalat, Inception42, Presight, ai71, Microsoft, Google Cloud, Oracle, Amazon Web Services and Accenture to build agentic AI skills among federal employees. The partnerships belong to the capacity building and training workstream of the National Agentic AI Project and support a Cabinet decision to run the government's largest training programme, aimed at more than 80,000 employees. The programme backs a two-year target of moving 50 percent of government operations, procedures and services to models supported by Agentic AI. Training will include courses, labs and workshops, plus a digital learning platform powered by agentic AI. Mohammad Al Gergawi said the partnerships give staff access to industry expertise.",
+   "summary_ar": "أطلقت دولة الإمارات شراكات مع Etisalat وInception42 وPresight وai71 وMicrosoft وGoogle Cloud وOracle وAmazon Web Services وAccenture لتنمية مهارات الذكاء الاصطناعي الوكيلي (Agentic AI) لدى موظفي الحكومة الاتحادية. وتندرج الشراكات ضمن مسار بناء القدرات والتدريب في المشروع الوطني للذكاء الاصطناعي الوكيلي، وتدعم قرار مجلس الوزراء إطلاق أكبر برنامج تدريبي حكومي يستهدف أكثر من 80 ألف موظف. ويدعم البرنامج هدفاً مدته عامان لنقل 50 في المئة من العمليات والإجراءات والخدمات الحكومية إلى نماذج يدعمها الذكاء الاصطناعي الوكيلي. وسيشمل التدريب دورات ومختبرات وورش عمل، إضافة إلى منصة تعلّم رقمية تعمل بالذكاء الاصطناعي الوكيلي. وقال محمد القرقاوي إن الشراكات تتيح للموظفين الاستفادة من خبرات القطاع الخاص.",
+   "excerpt": "In the presence of Sheikh Mansour bin Zayed Al Nahyan, the UAE government launched partnerships with nine technology companies to build agentic AI expertise…"
+  },
+  {
    "id": "eea6c98a0735",
    "source": "skynews-ar-tech",
    "lang": "ar",
@@ -1611,6 +2157,20 @@
    "summary_en": "The Emirates Researchers Centre for Research and Studies, in partnership with the ICESCO regional office in Sharjah, concluded its \"Leadership Training Programme 2026\" on 27 November. The programme, themed on leading institutional transformation with AI tools, ran as a research retreat at the ICESCO regional office. On the final day, research teams presented papers to a scientific committee, followed by a ceremony under the patronage of Dr Abdullah Belhaif Al Nuaimi, chairman of the centre's board of trustees, where participants received completion certificates for the first edition. The centre's secretary-general, Dr Fawaz Habbal, said teams spent five days on real institutional challenges and applied AI tools in research and analysis under governance controls, producing peer-reviewed papers.",
    "summary_ar": "اختتم مركز باحثي الإمارات للبحوث والدراسات، بالشراكة مع المكتب الإقليمي لمنظمة العالم الإسلامي للتربية والعلوم والثقافة «إيسيسكو» في الشارقة، يوم 27 نوفمبر «البرنامج التدريبي القيادي 2026» الذي انعقد تحت شعار «قيادة التحول المؤسسي باستخدام أدوات الذكاء الاصطناعي»، وذلك بأسلوب خلوة علمية بحثية في مقر المكتب الإقليمي. وفي اليوم الختامي عرضت الفرق البحثية أوراقها أمام اللجنة العلمية، ثم أقيم حفل برعاية الدكتور عبدالله بلحيف النعيمي، رئيس مجلس أمناء المركز، تسلّم خلاله المشاركون شهادات إتمام النسخة الأولى من البرنامج. وقال الأمين العام للمركز، الدكتور فواز حبال، إن الفرق عملت خلال خمسة أيام على تحديات مؤسسية حقيقية، وطبّقت أدوات الذكاء الاصطناعي في البحث والتحليل ضمن ضوابط الحوكمة، وصولاً إلى أوراق بحثية خضعت لمراجعة الأقران.",
    "excerpt": "الشارقة في27 نوفمبر/ وام / اختتم مركز باحثي الإمارات للبحوث والدراسات، بالشراكة مع المكتب الإقليمي لمنظمة العالم الإسلامي للتربية والعلوم والثقافة \"إيسيسكو\" بالشارقة، اليوم، أعمال \"البرنامج التدريبي القيادي 2026\"، الذي انعقد تحت شعار \"قيادة التحول المؤسسي باستخدام أدوات الذكاء…"
+  },
+  {
+   "id": "af38f286383e",
+   "source": "sharjah24-ar",
+   "lang": "ar",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-27T10:45:00+00:00",
+   "title": "\"الوزاري للذكاء الاصطناعي\" يستعرض سير العمل في المشاريع الحكومية",
+   "title_ar": null,
+   "url": "https://sharjah24.ae/ar/Articles/2026/11/27/Mansour-bin-Zayed-reviews-government-projects-and-AI-initiatives",
+   "summary_en": "Sheikh Mansour bin Zayed Al Nahyan, UAE Vice President, Deputy Prime Minister and Chairman of the Presidential Court, chaired a meeting of the Ministerial Council for Artificial Intelligence and Development. According to the headline, the council reviewed how work is progressing on government projects.",
+   "summary_ar": "ترأس الشيخ منصور بن زايد آل نهيان، نائب رئيس الدولة نائب رئيس مجلس الوزراء رئيس ديوان الرئاسة، اجتماع المجلس الوزاري للذكاء الاصطناعي والتنمية. ووفق العنوان، استعرض المجلس سير العمل في المشاريع الحكومية.",
+   "excerpt": "ترأس سمو الشيخ منصور بن زايد آل نهيان، نائب رئيس الدولة نائب رئيس مجلس الوزراء رئيس ديوان الرئاسة، اجتماع المجلس الوزاري للذكاء الاصطناعي والتنمية، الذي عُقد…"
   },
   {
    "id": "00c95dd39d86",
@@ -2017,6 +2577,20 @@
    "summary_en": "New US export restrictions on advanced AI chips are making banks and investors in Asia reassess the risks of financing data centres, especially those tied to Chinese tech clients. Deals in Malaysia and Singapore have slowed: lenders delayed Bridge Data Centres' effort to raise its loan to $6.6 billion, one bank pulled out of a $372 million Digital Halo loan, and lenders reviewed a $480 million loan to Aolani. Under the US Commerce Department rules, firms in Singapore, Malaysia, Indonesia, Thailand and Brazil need a US licence to buy such chips, and data centres renting capacity to Chinese firms need separate licences within 90 days. Bloomberg data shows Asia-Pacific data-centre lending rising from almost nothing in 2023 to over $49 billion.",
    "summary_ar": "تدفع القيود الأمريكية الجديدة على تصدير رقائق الذكاء الاصطناعي المتقدمة البنوك والمستثمرين في آسيا إلى إعادة تقييم مخاطر تمويل مراكز البيانات، خصوصاً المرتبطة بعملاء صينيين من شركات التقنية. وتباطأت صفقات في ماليزيا وسنغافورة، إذ أرجأ مقرضون زيادة قرض Bridge Data Centres إلى 6.6 مليارات دولار، وانسحب بنك من قرض بقيمة 372 مليون دولار لشركة Digital Halo، وأعادت مؤسسات تقييم قرض بقيمة 480 مليون دولار لشركة Aolani. وبموجب قواعد وزارة التجارة الأمريكية، يتعين على شركات في سنغافورة وماليزيا وإندونيسيا وتايلاند والبرازيل الحصول على ترخيص أمريكي لشراء هذه الرقائق، كما تحتاج مراكز البيانات التي تؤجر قدراتها لشركات صينية إلى تراخيص منفصلة خلال 90 يوماً. وتظهر بيانات «بلومبرغ» أن الإقراض لمراكز البيانات في آسيا والمحيط الهادئ ارتفع من مستويات شبه معدومة في 2023 إلى أكثر من 49 مليار دولار.",
    "excerpt": "تواجه سوق تمويل مراكز البيانات في آسيا اختباراً متزايداً، بعدما دفعت القيود الأمريكية الجديدة على تصدير رقائق الذكاء ال"
+  },
+  {
+   "id": "36ef2ca2eac7",
+   "source": "sharjah24-en",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-26T17:50:00+00:00",
+   "title": "UAE Education Ministry, AI Office launch parents’ guide to AI use",
+   "title_ar": "وزارة التربية والتعليم في الإمارات ومكتب الذكاء الاصطناعي يطلقان دليلاً لأولياء الأمور حول استخدام الذكاء الاصطناعي",
+   "url": "https://sharjah24.ae/en/Articles/2026/11/26/a18",
+   "summary_en": "The UAE Ministry of Education and the AI Office have launched the \"Parent's Guide to Artificial Intelligence in Education\". According to the short description available, the guide is meant to help families use AI safely. The rest of the description was cut off, so no further details about its contents are available.",
+   "summary_ar": "أطلقت وزارة التربية والتعليم في الإمارات ومكتب الذكاء الاصطناعي «دليل ولي الأمر للذكاء الاصطناعي في التعليم». ويهدف الدليل، بحسب الوصف المتاح، إلى مساعدة الأسر على استخدام الذكاء الاصطناعي بأمان. وقد انقطع باقي الوصف، ولذلك لا تتوفر تفاصيل إضافية عن محتوى الدليل.",
+   "excerpt": "The UAE Ministry of Education and the AI Office launched the ‘Parent’s Guide to Artificial Intelligence in Education’ to help families use AI safely and…"
   },
   {
    "id": "ca6e9954cc31",
@@ -6119,6 +6693,20 @@
    "summary_en": "Nvidia's board has reinstated Jensen Huang as president, CEO and board member after a unanimous vote, returning the company's founder to the helm of the chip and AI giant. The board said there are no national security risks linked to his return and decided to form a committee to investigate attempts by foreign intelligence to target him. Colette Kress stays on as chief financial officer and Harvey Jones remains board chairman. Nvidia has also begun searching for a new Chief Compliance Officer and says it will keep cooperating with ongoing government investigations and inquiries. The article links Huang's role to the company's expansion in the AI chip market amid surging demand for data-centre processors.",
    "summary_ar": "أعاد مجلس إدارة «إنفيديا» (Nvidia) «جينسن هوانغ» إلى منصبه رئيساً ومديراً تنفيذياً وعضواً في المجلس بعد تصويت بالإجماع، ما يعيد مؤسس الشركة إلى قيادة عملاق الرقائق والذكاء الاصطناعي. وأكد المجلس عدم وجود مخاطر على الأمن القومي مرتبطة بعودته، وقرر تشكيل لجنة للتحقيق في محاولات استخبارات أجنبية استهدافه. وتواصل «كوليت كريس» عملها مديرة مالية، ويبقى «هارفي جونز» رئيساً لمجلس الإدارة. كما بدأت الشركة البحث عن رئيس جديد للامتثال (Chief Compliance Officer)، وأكدت استمرار تعاونها مع التحقيقات والاستفسارات الحكومية الجارية. ويربط الخبر دور «هوانغ» بتوسع الشركة في سوق رقائق الذكاء الاصطناعي، في ظل الطلب المتسارع على معالجات مراكز البيانات.",
    "excerpt": "أعاد مجلس إدارة شركة «إنفيديا» (Nvidia) جينسن هوانغ إلى منصبه رئيساً ومديراً تنفيذياً وعضواً في مجلس الإدارة، بعد تصويت"
+  },
+  {
+   "id": "f8174bf4cbc2",
+   "source": "mediaoffice-en2",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-23T14:37:54+00:00",
+   "title": "Mohammed bin Rashid witnesses launch of new UAE Government services model and AI concierge agent ‘Mira’",
+   "title_ar": "محمد بن راشد يشهد إطلاق نموذج جديد للخدمات الحكومية في الإمارات ووكيل كونسيرج يعمل بالذكاء الاصطناعي «Mira»",
+   "url": "https://mediaoffice.ae/en/news/2026/novemebr/23-11/mohammed-bin-rashid-launches-new-uae-government-services-model-and-ai-agent-mira",
+   "summary_en": "Sheikh Mohammed bin Rashid Al Maktoum, UAE Vice President and Prime Minister and Ruler of Dubai, witnessed the launch of a new model for UAE Government services and the UAE Government Concierge Agent 'Mira'. It is designed to simplify access to government services and transactions. At the event at Expo City Dubai, ministers showed how Mira lets individuals, families and business owners reach services in a single conversation, with users describing their needs in their own words. Examples included renewing employment contracts, passports and Emirates ID, and an Industrial Investor Package. The first phase of services will be available in March 2027, with more to follow. Mohammad Al Gergawi said the launch reflects a vision of a government that anticipates people's needs through agentic AI.",
+   "summary_ar": "شهد الشيخ محمد بن راشد آل مكتوم، نائب رئيس الدولة رئيس مجلس الوزراء حاكم دبي، إطلاق نموذج جديد للخدمات الحكومية في دولة الإمارات والمساعد الحكومي الذكي «Mira»، الذي يهدف إلى تسهيل الوصول إلى الخدمات والمعاملات الحكومية. وفي الفعالية التي أُقيمت في مدينة إكسبو دبي، عرض وزراء كيف يتيح «Mira» للأفراد والأسر وأصحاب الأعمال الوصول إلى الخدمات عبر محادثة واحدة، إذ يصف المستخدم احتياجه بكلماته الخاصة. وشملت الأمثلة تجديد عقود العمل وجوازات السفر والهوية الإماراتية، إضافة إلى حزمة المستثمر الصناعي. وستتاح المرحلة الأولى من الخدمات في مارس 2027 على أن تليها خدمات أخرى. وقال محمد عبدالله القرقاوي إن الإطلاق يعكس رؤية لحكومة تستشرف احتياجات الناس وتوظف الذكاء الاصطناعي الوكيلي لتلبيتها.",
+   "excerpt": "His Highness Sheikh Mohammed bin Rashid Al Maktoum, Vice President and Prime Minister of the UAE and Ruler of Dubai, witnessed the launch of a new model for UAE Government services and the UAE Government Concierge Agent ‘Mira’, designed to simplify access to government services…"
   },
   {
    "id": "88e2b52a598f",

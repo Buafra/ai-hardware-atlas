@@ -1,8 +1,6 @@
 {
-  "at": "2026-12-02T08:09:54+00:00",
-  "created": [
-    "NVIDIA Kyber Galaxy (Vera Rubin NVL72 Space Computing Platform)"
-  ],
+  "at": "2026-12-03T12:45:08+00:00",
+  "created": [],
   "waiting": [],
   "in_pull_request": [
     "NVIDIA Kyber Galaxy (Vera Rubin NVL72 Space Computing Platform)"
@@ -11,9 +9,9 @@
     4
   ],
   "usage": {
-    "requests": 1,
-    "input_tokens": 6431,
-    "output_tokens": 439,
-    "estimated_usd": 0.0173
+    "requests": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_usd": 0.0
   }
 }

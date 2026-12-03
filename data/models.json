@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T08:09:54+00:00",
+ "updated_at": "2026-12-03T12:45:07+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -236,6 +236,17 @@
   {
    "id": "deepseek/deepseek-v4.1-flash-1017",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "hf": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "context": 1048576,
+   "created": 1792225624,
+   "open": true,
+   "params_b": 763.21,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
    "hf": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
    "context": 1048576,
    "created": 1792225624,
@@ -762,17 +773,6 @@
    "moe": false
   },
   {
-   "id": "moonshotai/kimi-k2-0905",
-   "name": "MoonshotAI: Kimi K2 0905",
-   "hf": "moonshotai/Kimi-K2-Instruct-0905",
-   "context": 262144,
-   "created": 1757021147,
-   "open": true,
-   "params_b": 1026.41,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
    "id": "moonshotai/kimi-k2.5",
    "name": "MoonshotAI: Kimi K2.5",
    "hf": "moonshotai/Kimi-K2.5",
@@ -1268,11 +1268,11 @@
    "moe": false
   },
   {
-   "id": "recursive/flint-v1.0",
-   "name": "Recursive: Flint",
-   "hf": "RecursiveSI/flint",
+   "id": "recursive/flint-v1.1",
+   "name": "Recursive: Flint 1.1",
+   "hf": "RecursiveSI/flint-v1.1",
    "context": 262144,
-   "created": 1792622765,
+   "created": 1796248465,
    "open": true,
    "params_b": 39.79,
    "params_source": "huggingface",
@@ -1352,17 +1352,6 @@
    "created": 1779985069,
    "open": true,
    "params_b": 201.37,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "stepfun/step-5-preview",
-   "name": "StepFun: Step 5 Preview",
-   "hf": "stepfun-ai/Step-5-Preview",
-   "context": 262144,
-   "created": 1791462849,
-   "open": true,
-   "params_b": 604.34,
    "params_source": "huggingface",
    "moe": false
   },
@@ -1634,7 +1623,7 @@
    "id": "z-ai/glm-4.7",
    "name": "Z.ai: GLM 4.7",
    "hf": "zai-org/GLM-4.7",
-   "context": 204800,
+   "context": 202752,
    "created": 1766378014,
    "open": true,
    "params_b": 358.34,
@@ -1699,6 +1688,17 @@
   {
    "id": "z-ai/glm-5.3-flash",
    "name": "Z.ai: GLM 5.3 Flash",
+   "hf": "zai-org/GLM-5.3-Flash",
+   "context": 1048576,
+   "created": 1787752741,
+   "open": true,
+   "params_b": 321.32,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "z-ai/glm-5.3-flash:tee",
+   "name": "Z.ai: GLM 5.3 Flash (TEE)",
    "hf": "zai-org/GLM-5.3-Flash",
    "context": 1048576,
    "created": 1787752741,
@@ -2139,6 +2139,17 @@
   {
    "id": "~deepseek/deepseek-flash-latest",
    "name": "DeepSeek: DeepSeek Flash Latest",
+   "hf": null,
+   "context": 1048576,
+   "created": 1789399150,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest:tee",
+   "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
    "hf": null,
    "context": 1048576,
    "created": 1789399150,
@@ -3721,6 +3732,17 @@
    "moe": false
   },
   {
+   "id": "~recursive/flint-latest",
+   "name": "Recursive: Flint Latest",
+   "hf": null,
+   "context": 262144,
+   "created": 1796252847,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
    "id": "relace/relace-apply-3",
    "name": "Relace: Relace Apply 3",
    "hf": null,
@@ -3908,17 +3930,6 @@
    "moe": false
   },
   {
-   "id": "upstage/solar-mini4",
-   "name": "Upstage: Solar Mini 4",
-   "hf": null,
-   "context": 524288,
-   "created": 1790160358,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
    "id": "upstage/solar-mini-4-5",
    "name": "Upstage: Solar Mini 4.5",
    "hf": null,
@@ -4042,6 +4053,17 @@
   {
    "id": "~z-ai/glm-flash-latest",
    "name": "Z.ai: GLM Flash Latest",
+   "hf": null,
+   "context": 1048576,
+   "created": 1787817633,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "~z-ai/glm-flash-latest:tee",
+   "name": "Z.ai: GLM Flash Latest (TEE)",
    "hf": null,
    "context": 1048576,
    "created": 1787817633,
