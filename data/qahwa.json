@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T20:20:00+04:00",
+  "generated_at": "2026-12-04T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12786,6 +12786,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-03T20:20:00+04:00",
       "cover": "images/qahwa/week-09-day-61--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-60--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 9,
+      "topic": "basics",
+      "title": {
+        "en": "A machine is neutral because it has no opinions.",
+        "ar": "الآلة محايدة لأنها لا تملك آراء."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "A machine is neutral because ==it has no opinions.==",
+            "body": "Answer: Myth ❌ It reproduces the patterns in its training data. Neutrality is something you test for, not something you get for free."
+          },
+          "ar": {
+            "title": "الآلة محايدة لأنها ==لا تملك آراء.==",
+            "body": "الجواب: خرافة ❌ إنه يعيد إنتاج أنماط بيانات تدريبه. والحياد شيء تختبره، لا شيء تحصل عليه مجاناً."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-04T07:45:00+04:00",
+      "cover": "images/qahwa/week-09-day-60--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
