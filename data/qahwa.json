@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T08:01:00+04:00",
+  "generated_at": "2026-12-04T21:01:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12922,6 +12922,62 @@
       "permalink": "https://www.instagram.com/p/DggzEFnkb9I/",
       "published_at": "2026-12-04T08:01:00+04:00",
       "cover": "images/qahwa/week-09-day-63--1-recap-carousel.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-62--3-challenge-story",
+      "kind": "challenge",
+      "lesson": null,
+      "code": null,
+      "week": 9,
+      "topic": "challenge",
+      "title": {
+        "en": "Catch it getting something wrong",
+        "ar": "اضبطه وهو يخطئ"
+      },
+      "summary": {
+        "en": "Count letters in a long word · a long multiplication with no tool · days between two dates · a price or a version from this month",
+        "ar": "عدّ حروف كلمة طويلة · ضرب طويل بلا أداة · عدد الأيام بين تاريخين · سعر أو إصدار من هذا الشهر"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Challenge 9: ==Catch it getting something wrong==",
+            "body": "Use this week's four weak spots — letters, arithmetic, dates, and anything after the cut-off."
+          },
+          "ar": {
+            "title": "التحدّي 9: ==اضبطه وهو يخطئ==",
+            "body": "استخدم نقاط الضعف الأربع هذا الأسبوع — الحروف، والحساب، والتواريخ، وكل ما بعد تاريخ التوقف."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Pick your trap",
+            "body": "Count letters in a long word · a long multiplication with no tool · days between two dates · a price or a version from this month"
+          },
+          "ar": {
+            "title": "اختر فخّك",
+            "body": "عدّ حروف كلمة طويلة · ضرب طويل بلا أداة · عدد الأيام بين تاريخين · سعر أو إصدار من هذا الشهر"
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Then show the proof",
+            "body": "Screenshot the wrong answer next to the right one. Tell us which trap you used — and whether it admitted the mistake when you pushed back."
+          },
+          "ar": {
+            "title": "ثم اعرض الدليل",
+            "body": "صوّر الإجابة الخاطئة بجانب الصحيحة. وأخبرنا أي فخّ استخدمت — وهل اعترف بالخطأ حين راجعته."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-04T21:01:00+04:00",
+      "cover": "images/qahwa/week-09-day-62--3-challenge-story.webp",
       "related_concepts": []
     }
   ]
