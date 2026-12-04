@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T07:50:00+04:00",
+  "generated_at": "2026-12-04T08:01:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12856,6 +12856,72 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-04T07:50:00+04:00",
       "cover": "images/qahwa/week-09-day-61--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-63--1-recap-carousel",
+      "kind": "recap",
+      "lesson": null,
+      "code": null,
+      "week": 9,
+      "topic": "recap",
+      "title": {
+        "en": "Week 9 recap",
+        "ar": "ملخص الأسبوع التاسع"
+      },
+      "summary": {
+        "en": "Under the hood: what it is made of, and where that shows.",
+        "ar": "تحت الغطاء: مما صُنع، وأين يظهر ذلك."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Week 9 ==in a few cards==",
+            "body": "Under the hood: what it is made of, and where that shows."
+          },
+          "ar": {
+            "title": "الأسبوع التاسع ==في بطاقات==",
+            "body": "تحت الغطاء: مما صُنع، وأين يظهر ذلك."
+          }
+        },
+        {
+          "type": "bullets",
+          "en": {
+            "title": "What we learned",
+            "items": [
+              "Training keeps patterns, not pages — so it cannot show you where an answer came from",
+              "Your text is cut into tokens before it arrives, which is why counting letters fails",
+              "It predicts rather than calculates, so numbers and dates need a real tool",
+              "Patterns in the training text include unfair ones; never let it decide about a person alone",
+              "Its knowledge stops at a date, and it usually does not know what today is"
+            ]
+          },
+          "ar": {
+            "title": "ما تعلّمناه",
+            "items": [
+              "التدريب يحتفظ بالأنماط لا بالصفحات — لذلك لا يستطيع أن يريك مصدر الإجابة",
+              "نصّك يُقطَّع إلى رموز قبل أن يصله، ولهذا يفشل عدّ الحروف",
+              "إنه يتنبأ ولا يحسب، فالأرقام والتواريخ تحتاج أداة حقيقية",
+              "أنماط نصوص التدريب فيها ما هو ظالم؛ لا تدعه يقرر بشأن إنسان وحده",
+              "معرفته تتوقف عند تاريخ، وغالباً لا يعرف ما هو اليوم"
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Save the week — ==it explains most of its mistakes=="
+          },
+          "ar": {
+            "title": "احفظ الأسبوع — ==فهو يفسّر أغلب أخطائه=="
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/p/DggzEFnkb9I/",
+      "published_at": "2026-12-04T08:01:00+04:00",
+      "cover": "images/qahwa/week-09-day-63--1-recap-carousel.webp",
       "related_concepts": []
     }
   ]
