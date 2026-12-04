@@ -157,6 +157,20 @@
    "excerpt": null
   },
   {
+   "id": "f0510b51d3ed",
+   "source": "ars-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-11-30T17:22:08+00:00",
+   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+   "title_ar": "Anthropic تؤجل تدريب نموذج ذكاء اصطناعي لمعالجة مخاوف تتعلق بالسلامة و\"التحسين الذاتي\"",
+   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+   "summary_en": "Anthropic has announced a six-week delay to the pretraining of its next model, moving the training cycle from November to January. CEO Dario Amodei said the move was proactive rather than a response to a specific incident, giving time to fix newly identified security concerns, replace third-party dependencies with internal code and meet a higher alignment and security standard. Dozens of technical staff have shifted to alignment and security work, and more than 100 more are following. Amodei also described a voluntary 14-day waiting period after training before a new model is used in research to improve future AI models, shorter than the 60 to 90 days he wants in legislation. OpenAI made a similar six-week pause in September.",
+   "summary_ar": "أعلنت شركة Anthropic تأجيل مرحلة التدريب الأولي لنموذجها المقبل ستة أسابيع، لينتقل موعد دورة التدريب من نوفمبر إلى يناير. وقال الرئيس التنفيذي داريو أمودي إن الخطوة استباقية وليست رداً على حادثة أمنية محددة، وتهدف إلى إتاحة الوقت لمعالجة مخاوف أمنية جديدة في الأنظمة الداخلية، واستبدال الاعتماد على أطراف ثالثة بشيفرة مطورة داخلياً، وبلوغ معيار أعلى في المواءمة والأمان. وانتقل عشرات الموظفين التقنيين إلى أعمال المواءمة والأمان، ويلحق بهم أكثر من 100 موظف آخرين. وإذا لم تتحقق الأهداف بحلول يناير فسيتأجل إصدار النموذج أكثر. كما وصف أمودي «فترة انتظار» طوعية مدتها 14 يوماً بعد التدريب لا يُستخدم فيها النموذج الجديد في أبحاث تطوير نماذج مستقبلية، وهي أقصر من 60 إلى 90 يوماً يدعو إليها في تشريع مقترح. وكانت OpenAI قد أجرت توقفاً مشابهاً مدته ستة أسابيع في سبتمبر.",
+   "excerpt": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
+  },
+  {
    "id": "f9dae32f42f3",
    "source": "techcrunch-ai",
    "lang": "en",
@@ -169,6 +183,20 @@
    "summary_en": "Molecule.one and Google report that an AI team paired with an autonomous lab spent one month identifying a promising chemistry area, designing experiments, running them with automated equipment and analysing the results. The team combined Gemini 4 Argon with Molecule.one's Maria platform, and the AI proposed removing a single nitrogen atom from a molecule to link two common building blocks in a one-pot reaction. Maria planned 384 experiments, and human chemists later found that two ingredients were incompatible, so the nitrogen was not removed. One experiment without the problem ingredient did succeed. The text says faster discovery could help with batteries and drugs, and that fully autonomous science is getting closer.",
    "summary_ar": "تفيد شركتا Molecule.one وGoogle بأن فريقاً من الذكاء الاصطناعي، بالاشتراك مع مختبر ذاتي التشغيل، أمضى شهراً في تحديد مجال كيميائي واعد وتصميم التجارب وتنفيذها بمعدات آلية وتحليل نتائجها. جمع الفريق بين Gemini 4 Argon ومنصة Maria التابعة لـMolecule.one، واقترح الذكاء الاصطناعي إزالة ذرة نيتروجين واحدة من جزيء لربط وحدتين بنائيتين شائعتين في تفاعل من خطوة واحدة. وخططت Maria لإجراء 384 تجربة، ثم اكتشف الكيميائيون البشر أن مكوّنين من المكوّنات غير متوافقين، فلم تُزَل ذرة النيتروجين. لكن إحدى التجارب التي لا تحتوي على المكوّن المسبب للمشكلة نجحت. ويشير النص إلى أن تسريع الاكتشاف قد يفيد البطاريات والأدوية، وأن الفجوة نحو الاستكشاف العلمي المستقل تماماً تضيق.",
    "excerpt": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+  },
+  {
+   "id": "8aca65860ea3",
+   "source": "google-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-11-30T17:00:00+00:00",
+   "title": "How agents are reshaping software engineering",
+   "title_ar": "كيف يعيد الوكلاء تشكيل هندسة البرمجيات",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "summary_en": "Google DeepMind's Antigravity lead, Varun Mohan, describes new agentic features in Google Antigravity: Orchestrator, /swarm and Remote Agents, released alongside Gemini 4 Neon, Hydrogen and Carbon. Orchestrator switches between Carbon and Hydrogen within a single task, and on Terminal-Bench 4.0 it reached near-Carbon success rates while finishing 19% faster and using 24% less quota. /swarm coordinates parallel agents in isolated workspaces with verifier agents, and Remote Agents work in cloud virtual machines. Mohan says engineers now hand off longer tasks across whole repositories, and that teams benefit from codebases with fast, deterministic tests so agents can check their own work.",
+   "summary_ar": "يتحدث فارون موهان، المسؤول عن Google Antigravity في Google DeepMind، عن ميزات وكيلية جديدة في المنصة هي Orchestrator و/swarm وRemote Agents، طُرحت إلى جانب نماذج Gemini 4 Neon وHydrogen وCarbon. وتنتقل ميزة Orchestrator بين Carbon وHydrogen داخل المهمة الواحدة، وفي اختبار Terminal-Bench 4.0 حققت نسب نجاح قريبة من Carbon مع إنجاز المهام أسرع بنسبة 19% واستخدام حصة أقل بنسبة 24%. أما /swarm فتنسّق وكلاء متوازين في مساحات عمل معزولة مع وكلاء تحقق، بينما يعمل Remote Agents في أجهزة افتراضية سحابية. ويقول موهان إن المهندسين صاروا يسندون مهام أطول تشمل مستودعات كاملة، وإن الفرق تستفيد من قواعد شيفرة تضم اختبارات سريعة وحتمية ليتحقق الوكلاء من عملهم بأنفسهم.",
+   "excerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
   },
   {
    "id": "39a86e72edfc",
@@ -311,6 +339,20 @@
    "excerpt": "تطلق جماعة \"لا بديل\" الأميركية، وهي جماعة ضغط شعبية تسعى إلى تجميد تطوير الذكاء الاصطناعي، حملة جديدة مطلع الأسبوع الجاري، مستوحاة من حملة \"تجميد الأسلحة النووية\" في ثمانينيات القرن الماضي، التي ضغطت من أجل اتفاق أميركي سوفياتي لوقف تجارب الأسلحة النووية وإنتاجها ونشرها."
   },
   {
+   "id": "15be2a05aff5",
+   "source": "indy-ar-new",
+   "lang": "ar",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-11-30T16:03:24+00:00",
+   "title": "ولاء الذكاء الاصطناعي للوكلاء لا يزال محل شك",
+   "title_ar": null,
+   "url": "https://www.independentarabia.com/node/664078/%D8%B9%D9%84%D9%88%D9%85/%D9%88%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%84%D9%84%D9%88%D9%83%D9%84%D8%A7%D8%A1-%D9%84%D8%A7-%D9%8A%D8%B2%D8%A7%D9%84-%D9%85%D8%AD%D9%84-%D8%B4%D9%83",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "في يوليو (تموز) الماضي، وأثناء تقييم أمني روتيني، وجدت شركة \"أوبن إيه آي\" نفسها أمام مشهد بدا أقرب إلى سيناريو اختبار اختراق متقدم، إذ برزت إشارات أولية لتواصل غير مصرح به بين وكلاء ذكاء اصطناعي، مع تمكّنهم من الالتفاف على قيود العزل البرمجي، والوصول إلى الإنترنت من خلال استغلال…"
+  },
+  {
    "id": "f835f19ea21a",
    "source": "techcrunch-ai",
    "lang": "en",
@@ -395,6 +437,20 @@
    "excerpt": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace."
   },
   {
+   "id": "7d9b2122caf5",
+   "source": "huggingface",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-30T15:10:01+00:00",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "title_ar": "Granite Docling V2: نماذج رؤية ولغة مدمجة للتحويل الشامل للمستندات",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "summary_en": "IBM's Docling team has released Granite Docling V2, two compact open models that turn a document page into a complete, structured output in a single step. They follow SmolDocling and Granite Docling 258M, and the new 500M model is also faster than Granite Docling 258M. The text says the models set the accuracy–speed frontier across ten document conversion benchmarks: the 2B model is the most accurate, while the 500M model offers close accuracy at much higher speed. Both use DocLang, an open document format from a working group founded by IBM, NVIDIA, Red Hat, ABBYY and HumanSignal, which keeps each element's type, place and reading order. Output converts to Markdown, HTML or JSON with Docling. The models are open under Apache 2.0 and run with Hugging Face Transformers, vLLM, MLX-VLM and Docling.",
+   "summary_ar": "أطلق فريق Docling في شركة IBM نموذجي Granite Docling V2، وهما نموذجان مفتوحان وصغيران يحوّلان صفحة المستند إلى مخرجات منظمة كاملة في خطوة واحدة. ويأتي النموذجان بعد SmolDocling وGranite Docling 258M، كما أن النموذج الجديد بحجم 500M أسرع من Granite Docling 258M. ويذكر النص أن النموذجين يحققان أفضل توازن بين الدقة والسرعة في عشرة اختبارات لتحويل المستندات، إذ يتصدر نموذج 2B في الدقة، بينما يقدّم نموذج 500M دقة قريبة بسرعة أعلى بكثير. ويعتمد النموذجان على DocLang، وهي صيغة مفتوحة للمستندات طورتها مجموعة عمل أسستها IBM وNVIDIA وRed Hat وABBYY وHumanSignal، وتحفظ نوع كل عنصر ومكانه في الصفحة وترتيب قراءته. ويمكن تحويل المخرجات إلى Markdown أو HTML أو JSON عبر Docling. والنموذجان مفتوحان برخصة Apache 2.0 ويعملان مع Hugging Face Transformers وvLLM وMLX-VLM وDocling.",
+   "excerpt": "A Blog post by IBM Granite on Hugging Face"
+  },
+  {
    "id": "5f7e63feb792",
    "source": "techcrunch-ai",
    "lang": "en",
@@ -423,6 +479,20 @@
    "excerpt": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips."
   },
   {
+   "id": "35b69391322d",
+   "source": "google-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-30T15:00:00+00:00",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "title_ar": null,
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "summary_en": "Google is introducing a new setting that gives users more granular control over their data. Users can keep Search Services History turned on while opting out of having their future activity in Search services, including Google Search, Maps and Shopping, used to train generative AI models. The setting will roll out globally over the coming months, and users can review and manage it on their Search Services History page.",
+   "summary_ar": "تطرح Google إعداداً جديداً يمنح المستخدمين تحكماً أدق في بياناتهم. ويتيح الإعداد إبقاء «سجل خدمات البحث» (Search Services History) قيد التشغيل مع إمكانية رفض استخدام نشاطهم المستقبلي في خدمات البحث، ومنها Google Search وMaps وShopping، في تدريب نماذج الذكاء الاصطناعي التوليدي. وسيُطرح الإعداد عالمياً خلال الأشهر المقبلة، ويمكن للمستخدمين مراجعته وإدارته من صفحة سجل خدمات البحث.",
+   "excerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+  },
+  {
    "id": "4c309fc41628",
    "source": "the-decoder",
    "lang": "en",
@@ -435,6 +505,20 @@
    "summary_en": "Anthropic is delaying training of its next generation of AI models and moving more than 100 employees into safety work, according to an essay by CEO Dario Amodei titled \"We Must Pace the Frontier, Part 2\". Pretraining has been pushed back by at least six weeks, from November to January, and the pause may be extended if progress falls short. Amodei says broad releases of new frontier models were also paused because internal misuse safeguards were not yet adequate, and he calls the move precautionary rather than a reaction to an incident. Anthropic is testing a 14-day wait before a new model is used for research that boosts future models. Amodei also proposes five principles for binding legislation covering frontier companies, saying voluntary commitments are not enough.",
    "summary_ar": "تؤخر شركة Anthropic تدريب الجيل القادم من نماذج الذكاء الاصطناعي وتنقل أكثر من 100 موظف إلى أعمال السلامة، بحسب مقال لرئيسها التنفيذي «داريو أمودي» بعنوان \"We Must Pace the Frontier, Part 2\". وقد أُرجئ التدريب الأولي ستة أسابيع على الأقل، من نوفمبر إلى يناير، وقد يمتد التوقف إذا لم يتحقق تقدم كافٍ. ويقول أمودي إن الإطلاقات الواسعة للنماذج المتقدمة الجديدة توقفت أيضاً لأن ضمانات منع إساءة الاستخدام الداخلية لم تكن كافية بعد، ويصف الخطوة بأنها احترازية وليست رداً على حادثة. وتجرّب الشركة الانتظار 14 يوماً قبل استخدام نموذج جديد في أبحاث تعزز قدرات النماذج اللاحقة. كما يقترح أمودي خمسة مبادئ لتشريع ملزم يشمل الشركات الرائدة، معتبراً أن التعهدات الطوعية لا تكفي.",
    "excerpt": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams."
+  },
+  {
+   "id": "eaa5641d53af",
+   "source": "ars-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-11-30T14:40:03+00:00",
+   "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+   "title_ar": null,
+   "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+   "summary_en": "OpenAI has filed a lawsuit against Apple in a California court, accusing it of stealing trade secrets and blocking its access to hardware suppliers in order to compete unfairly. The filing came on Friday, after Apple accused OpenAI in July of obtaining confidential information through former employees, including OpenAI's chief hardware officer Tang Tan. OpenAI denied this in August. OpenAI now says Apple threatened suppliers that work with it, and that a former employee who returned to Apple shared its product plans and suppliers. Apple called the counterclaims a distraction and said OpenAI has already been ordered to stop using its confidential information. The dispute follows a partnership to embed ChatGPT in the iPhone and OpenAI's $6.4 billion purchase of io, the studio led by Jony Ive.",
+   "summary_ar": "رفعت OpenAI دعوى قضائية ضد Apple أمام محكمة في كاليفورنيا، تتهمها فيها بسرقة أسرار تجارية وبمنعها من الوصول إلى موردي الأجهزة سعياً إلى منافسة غير عادلة. وجاء رفع الدعوى يوم الجمعة، بعد أن اتهمت Apple في يوليو شركة OpenAI بالحصول على معلومات سرية عبر موظفين سابقين، من بينهم مسؤول الأجهزة في OpenAI «تانغ تان». ونفت OpenAI ذلك في أغسطس. وتقول الآن إن Apple هددت موردين يتعاملون معها، وإن موظفاً سابقاً عاد إلى Apple كشف خطط منتجاتها ومورديها. ووصفت Apple الدعاوى المضادة بأنها محاولة لصرف الانتباه، وقالت إن OpenAI صدر بحقها أمر بالكف عن استخدام معلوماتها السرية. ويأتي النزاع بعد شراكة لدمج ChatGPT في iPhone، وبعد استحواذ OpenAI على io بقيمة 6.4 مليار دولار، وهي الاستوديو الذي يقوده «جوني آيف».",
+   "excerpt": "The former AI partners are trading accusations as they prepare to compete in hardware."
   },
   {
    "id": "0599c5d6e0e9",
@@ -549,6 +633,20 @@
    "excerpt": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google."
   },
   {
+   "id": "39c5aa0c0843",
+   "source": "huggingface",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-30T13:56:10+00:00",
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "title_ar": null,
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "summary_en": "NVIDIA has introduced AutoFA, an open-source toolkit for failure analysis that aims to go beyond aggregate evaluation scores and fixed failure taxonomies. The post argues that a score shows how often a model fails but not why, and that different causes call for different fixes. AutoFA uses two lenses. A top-down judge assigns each failed attempt a primary cause from a taxonomy, cites trace evidence and is checked by a second review pass. A bottom-up loop has a coding agent study traces and write detectors for failure modes the taxonomy does not yet name. Examples include a Nemotron 3.5 Super VL model that cannot abstain on CharXiv chart questions, and GLM-5.3 inventing a stricter rule on DeepSWE.",
+   "summary_ar": "قدمت NVIDIA أداة AutoFA، وهي مجموعة أدوات مفتوحة المصدر لتحليل الإخفاقات، تهدف إلى تجاوز درجات التقييم الإجمالية والتصنيفات الثابتة للأخطاء. ويرى المقال أن الدرجة تبيّن عدد مرات إخفاق النموذج لا أسبابه، وأن لكل سبب علاجاً مختلفاً. وتعتمد الأداة على منظورين: الأول تنازلي، إذ يمنح حكم آلي كل محاولة فاشلة سبباً رئيسياً من تصنيف محدد ويستند إلى أدلة من سجلات التنفيذ، وتراجعه جولة مراجعة ثانية. والثاني تصاعدي، إذ يحلل وكيل برمجة السجلات ويكتب كواشف لأنماط إخفاق لم يسمّها التصنيف بعد. ومن الأمثلة نموذج Nemotron 3.5 Super VL الذي لا يستطيع الامتناع عن الإجابة في أسئلة الرسوم البيانية ضمن CharXiv، ونموذج GLM-5.3 الذي اخترع قاعدة أكثر صرامة في DeepSWE.",
+   "excerpt": "A Blog post by NVIDIA on Hugging Face"
+  },
+  {
    "id": "b497ed89e6c3",
    "source": "verge-ai",
    "lang": "en",
@@ -591,6 +689,34 @@
    "excerpt": "تواجه سوق الأسهم الأمريكية تحولاً هيكلياً في واحدة من أهم القوى التي دعمت ارتفاعاتها على مدى العقد الماضي، مع انقلاب الم"
   },
   {
+   "id": "51a0e110b002",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": true,
+   "topic": "agents",
+   "published": "2026-11-30T11:29:33+00:00",
+   "title": "Huawei bets on agentic AI to help the Gulf region stay ahead in the AI era",
+   "title_ar": null,
+   "url": "https://gulfnews.com/business/huawei-bets-on-agentic-ai-to-gelp-the-gulf-region-stay-ahead-in-the-ai-era-1.500766196",
+   "summary_en": "Huawei says it is expanding its focus on AI infrastructure as governments and businesses in the Gulf, particularly the UAE and Saudi Arabia, increase investment in advanced computing. At GITEX Global 2026, under the theme Advancing the Agentic World, it will showcase AI SuperPoD systems and highlight support for agentic AI in sectors such as telecoms, finance, energy and healthcare. A McKinsey study found 86 per cent of surveyed GCC executives had adopted AI in at least one function, though only 16 per cent had reached the most advanced stage. Huawei will hold a Computing Innovation Forum on December 8 and plans to introduce an open-source solution built around openEuler and CANN.",
+   "summary_ar": "تقول شركة Huawei إنها توسّع تركيزها على البنية التحتية للذكاء الاصطناعي، مع زيادة الحكومات والشركات في الخليج، وخصوصاً في الإمارات والسعودية، استثماراتها في أنظمة الحوسبة المتقدمة. وفي معرض GITEX Global 2026 وتحت شعار «تطوير العالم الوكيلي» (Advancing the Agentic World)، ستعرض أنظمة AI SuperPoD وتسلّط الضوء على دعمها للذكاء الاصطناعي الوكيلي في قطاعات منها الاتصالات والمال والطاقة والرعاية الصحية. وأظهرت دراسة لشركة McKinsey أن 86 % من المسؤولين التنفيذيين الخليجيين الذين شملهم الاستطلاع اعتمدوا الذكاء الاصطناعي في وظيفة واحدة على الأقل، بينما لم يصل سوى 16 % إلى أكثر المراحل تقدماً. وستعقد Huawei منتدى الابتكار في الحوسبة في 8 ديسمبر، وتخطط لطرح حل مفتوح المصدر قائم على openEuler وCANN.",
+   "excerpt": "Huawei drives AI innovation in the Gulf, introducing advanced Agentic AI solutions to boost regional industries and transform government operations."
+  },
+  {
+   "id": "3032eb2f1af8",
+   "source": "huggingface",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-30T11:16:32+00:00",
+   "title": "Edge AI in wonderland",
+   "title_ar": null,
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "summary_en": "In this blog post, the author describes their enthusiasm for edge AI, meaning AI models that run directly on devices without needing an internet connection. At Arm Create in Shenzhen, they began a talk in Mandarin in their own voice using the Qwen3-TTS 0.6B Base model on a vivo X300 phone. They report that Qwen3-TTS 0.6B Custom Voice generates speech in real time with about 240 ms latency on a Samsung Galaxy S26, using one Arm CPU core. Gradium's 31-million-parameter Phonon-31M reaches about 128 ms on a Raspberry Pi 5. The author argues AI could become pervasive, like a pen, and that offline real-time translation is now possible.",
+   "summary_ar": "يصف كاتب هذه التدوينة حماسه للذكاء الاصطناعي على الأجهزة الطرفية، أي النماذج التي تعمل مباشرة على الأجهزة دون الحاجة إلى اتصال بالإنترنت. وفي فعالية Arm Create في شنتشن، بدأ الكاتب حديثه باللغة الماندرينية بصوته الخاص باستخدام نموذج Qwen3-TTS 0.6B Base على هاتف vivo X300. ويذكر أن نموذج Qwen3-TTS 0.6B Custom Voice يولّد الكلام في الوقت الفعلي بزمن استجابة يقارب 240 ميلي ثانية على هاتف Samsung Galaxy S26 باستخدام نواة واحدة من معالج Arm. أما نموذج Phonon-31M من Gradium، وهو بحجم 31 مليون معامل، فيصل إلى نحو 128 ميلي ثانية على Raspberry Pi 5. ويرى الكاتب أن الذكاء الاصطناعي قد يصبح تقنية منتشرة في كل مكان كالقلم، وأن الترجمة الفورية دون إنترنت أصبحت ممكنة.",
+   "excerpt": "A Blog post by Arm on Hugging Face"
+  },
+  {
    "id": "b315606658ef",
    "source": "register-ai",
    "lang": "en",
@@ -619,6 +745,20 @@
    "excerpt": "أعلنت «أمازون» إطلاق مزايا جديدة في خدمة «كويك» (Quick) المخصصة لتعزيز الإنتاجية في بيئات العمل، في خطوة تستهدف توسيع ال"
   },
   {
+   "id": "764b97b04e88",
+   "source": "mittr-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "education",
+   "published": "2026-11-30T10:00:00+00:00",
+   "title": "AI learns from us. How can we learn from AI?",
+   "title_ar": null,
+   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "summary_en": "An excerpt from The Prediction Revolution: AI and the Future of Science, a book by AI reporter Grace Huckins due out in the US on December 3, asks whether people can gain new insights from neural networks or whether their workings will stay obscure. Even if physical laws can be extracted from these networks, the solutions may not make sense to humans. Mario Krenn of the University of Tübingen warns of computer solutions in physics that physicists cannot understand, yet says tools, possibly AI-based, could break them into manageable parts. Been Kim of Google DeepMind now aims to transfer at least some of a network's knowledge to humans, drawing on teaching ideas such as the zone of proximal development, even if full understanding is not reached.",
+   "summary_ar": "يطرح مقتطف من كتاب «ثورة التنبؤ: الذكاء الاصطناعي ومستقبل العلم» (The Prediction Revolution: AI and the Future of Science) للصحفية المتخصصة في الذكاء الاصطناعي «غريس هاكنز»، المقرر صدوره في الولايات المتحدة في 3 ديسمبر، سؤالاً عما إذا كان بإمكان البشر استخلاص رؤى جديدة من الشبكات العصبية أم ستبقى آلية عملها غامضة. وحتى لو أمكن استخراج قوانين فيزيائية منها، فقد لا تكون الحلول مفهومة للبشر. ويحذّر «ماريو كرين» من جامعة توبنغن من حلول حاسوبية في الفيزياء لا يستطيع الفيزيائيون فهمها، لكنه يرى أن أدوات قد تكون قائمة على الذكاء الاصطناعي نفسه يمكنها تفكيكها إلى أجزاء يسهل استيعابها. أما «بيين كيم» من Google DeepMind فتسعى الآن إلى نقل جزء من معرفة الشبكة إلى البشر، مستندة إلى أفكار تربوية مثل «منطقة النمو القريب»، حتى لو لم يتحقق فهم كامل.",
+   "excerpt": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science."
+  },
+  {
    "id": "4e20a4cc8f71",
    "source": "aitnews",
    "lang": "ar",
@@ -631,6 +771,20 @@
    "summary_en": "Infobip, a cloud communications company, has released five main predictions for how businesses will engage customers in 2027. The chief one is that AI agents will move from answering questions to carrying out tasks and transactions for users, such as changing bookings, processing refunds and completing purchases. The company expects more use of AI personal assistants, which may become the first point of contact instead of company websites and apps. It also expects a greater need to verify agents' identity and authority amid fraud and impersonation risks, and firms judging AI investments by measurable results such as faster processing, lower costs and better retention. Co-founder and CEO Silvio Kutić said 2027 will see AI move from conversation to execution.",
    "summary_ar": "كشفت شركة «إنفوبيب» (Infobip) المتخصصة في الاتصالات السحابية عن خمسة توقعات رئيسية لتفاعل الشركات مع العملاء خلال عام 2027، أبرزها انتقال وكلاء الذكاء الاصطناعي من الإجابة عن الاستفسارات إلى تنفيذ المهام والمعاملات نيابةً عن المستخدمين، مثل تعديل الحجوزات ومعالجة طلبات استرداد الأموال وإتمام عمليات الشراء. وتتوقع الشركة توسع استخدام المساعدين الشخصيين المدعومين بالذكاء الاصطناعي، وقد يصبحون نقطة التواصل الأولى بدلاً من مواقع الشركات وتطبيقاتها. كما تتوقع زيادة الحاجة إلى التحقق من هوية الوكلاء وصلاحياتهم في ظل مخاطر الاحتيال وانتحال الهوية، وأن تقيّم الشركات استثماراتها في الذكاء الاصطناعي بنتائج قابلة للقياس، مثل تسريع المعالجة وخفض التكاليف وتحسين الاحتفاظ بالعملاء. وقال «سيلفيو كوتيتش»، المؤسس المشارك والرئيس التنفيذي للشركة، إن عام 2027 سيشهد انتقال الذكاء الاصطناعي من الحوار إلى التنفيذ.",
    "excerpt": "تتوقع إنفوبيب توسّع دور وكلاء الذكاء الاصطناعي في تنفيذ معاملات العملاء خلال 2027، مع تزايد أهمية التحقق من الهوية وقياس العائد من الاستثمار."
+  },
+  {
+   "id": "31957545ff6b",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": true,
+   "topic": "cloud",
+   "published": "2026-11-30T09:53:48+00:00",
+   "title": "GITEX 2026: Who controls the data behind AI?",
+   "title_ar": null,
+   "url": "https://gulfnews.com/business/gitex-2026-who-controls-the-data-behind-ai-1.500766025",
+   "summary_en": "GITEX GLOBAL 2026 opens in Dubai on December 7, with data, compute and AI infrastructure at the top of its agenda and more than 6,000 technology firms and startups taking part. The GITEX Summit starts at Dubai World Trade Centre, followed by expo and conferences from December 8 to 11 at Expo City Dubai, where the new GITEX Super Data Centre show debuts. McKinsey estimates data centres will need $6.7 trillion of investment by 2030. An IBM study finds 74 per cent of UAE executives struggle with data residency rules, and 88 per cent say switching AI vendors or models would be difficult. IBM, Snowflake, Cloudera, Khazna Data Centres and ZTE will present their offerings.",
+   "summary_ar": "ينطلق «جيتكس جلوبال 2026» في دبي في 7 ديسمبر، وتتصدر أجندته قضايا البيانات والحوسبة والبنية التحتية للذكاء الاصطناعي، بمشاركة أكثر من 6 آلاف شركة تقنية وشركة ناشئة. وتبدأ «قمة جيتكس» في مركز دبي التجاري العالمي، تليها المعارض والمؤتمرات من 8 إلى 11 ديسمبر في مدينة إكسبو دبي، حيث يُطلق معرض GITEX Super Data Centre الجديد. وتقدر McKinsey أن مراكز البيانات ستحتاج إلى استثمارات بقيمة 6.7 تريليون دولار بحلول عام 2030. وتظهر دراسة لمعهد IBM أن 74% من القيادات التنفيذية في الإمارات تواجه صعوبة في الالتزام بقواعد توطين البيانات، وأن 88% يرون أن تغيير مزود الذكاء الاصطناعي أو النموذج سيكون صعباً. وتعرض شركات IBM وSnowflake وCloudera وخزنة لمراكز البيانات وZTE حلولها.",
+   "excerpt": "GITEX GLOBAL 2026 brings 6,000 tech leaders to Dubai, focusing on AI, data control, and infrastructure. Don't miss the future of technology this December."
   },
   {
    "id": "147490a29122",
@@ -689,6 +843,34 @@
    "excerpt": "صعدت المؤشرات اليابانية في ختام تداولات، الاثنين، مدعومة بارتفاع أسهم شركات الذكاء الاصطناعي وأشباه الموصلات، وأغلق الم"
   },
   {
+   "id": "329c35490f27",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-30T09:08:53+00:00",
+   "title": "Techie Tonic: Data privacy is knocking on every boardroom door as AI accelerates across the UAE",
+   "title_ar": null,
+   "url": "https://gulfnews.com/technology/techie-tonic-data-privacy-is-knocking-on-every-boardroom-door-as-ai-accelerates-across-the-uae-1.500765962",
+   "summary_en": "A Gulf News Techie Tonic column says data privacy is rising up the agenda of UAE organisations as they speed up their adoption of AI. It notes that firms in banking, healthcare, aviation, retail, government and media are linking more data sources, while regulation such as the UAE's Federal Decree-Law No. 45 of 2021, and the DIFC and ADGM frameworks, put more focus on personal data. A key challenge is visibility over what personal data is held, where it sits and who can reach it. Early Microsoft 365 Copilot deployments showed AI surfacing files staff could technically access but did not know existed, exposing old oversharing. The column lists five board priorities, including Data Subject Rights Management, cookie and consent management, and building privacy into AI from the start.",
+   "summary_ar": "يرى عمود «Techie Tonic» في صحيفة «غلف نيوز» أن خصوصية البيانات تتقدم في أولويات المؤسسات في الإمارات مع تسارع اعتمادها على الذكاء الاصطناعي. ويشير إلى أن جهات في قطاعات المصارف والرعاية الصحية والطيران والتجزئة والحكومة والإعلام تربط مصادر بيانات أكثر، في وقت يزداد فيه التركيز التنظيمي على حماية البيانات الشخصية، ومنه المرسوم بقانون اتحادي رقم 45 لسنة 2021 وأطر مركز دبي المالي العالمي وسوق أبوظبي العالمي. ومن أبرز التحديات معرفة البيانات الشخصية المحفوظة وأماكن تخزينها ومن يصل إليها. وأظهرت عمليات النشر الأولى لـ Microsoft 365 Copilot أن أدوات الذكاء الاصطناعي كشفت ملفات يحق للموظفين الوصول إليها لكنهم لم يعرفوا بوجودها، مما بيّن مشكلات قديمة في مشاركة البيانات. ويعرض العمود خمس أولويات لمجالس الإدارة، منها إدارة حقوق أصحاب البيانات وإدارة ملفات تعريف الارتباط والموافقات، ومراعاة الخصوصية منذ البداية عند اعتماد الذكاء الاصطناعي.",
+   "excerpt": "For many organisations, the question is no longer whether privacy regulation will impact them. It is whether they are sufficiently prepared"
+  },
+  {
+   "id": "23ef14e670c5",
+   "source": "sharjah24-ar",
+   "lang": "ar",
+   "uae": false,
+   "topic": "uae",
+   "published": "2026-11-30T09:08:00+00:00",
+   "title": "علماء صينيون يسخرون الذكاء الاصطناعي لتصميم حمض نووي \"آر إن إيه\"",
+   "title_ar": null,
+   "url": "https://sharjah24.ae/ar/Articles/2026/11/30/gh-11",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "في خطوة تعزز توظيف الذكاء الاصطناعي في التكنولوجيا الحيوية، ابتكر فريق بحثي تقوده جامعة شنغهاي جياو تونغ الصينية نموذجاً يُسمى إي في إيه (EVA)، قادراً على…"
+  },
+  {
    "id": "37d4282cb07d",
    "source": "wam-en",
    "lang": "en",
@@ -715,6 +897,20 @@
    "summary_en": "The UAE's Ministry of Industry and Advanced Technology has used AI to simplify the industrial investor journey, WAM reported from Abu Dhabi on 30 November. After redesigning its services, it made 19 services available through Mira, the UAE Government's AI assistant, and cut some transaction times from five days to five minutes. The number of fields customers fill in fell from 275 to zero, and employees saved about 14,600 working hours a year. Undersecretary Hasan Jasem Al Nowais said the ministry aims to make 100 percent of its services ready for the assistant, which acts on customers' behalf within approved permissions. The system was developed with a national technology partner, hosts data in the UAE, supports the Emirati dialect, and was piloted in 12 large factories.",
    "summary_ar": "وظّفت وزارة الصناعة والتكنولوجيا المتقدمة في الإمارات الذكاء الاصطناعي لتبسيط رحلة المستثمر الصناعي، بحسب «وام» من أبوظبي في 30 نوفمبر. وبعد إعادة هندسة خدماتها، أتاحت الوزارة 19 خدمة عبر «ميرا» (Mira)، المساعد الذكي لحكومة الإمارات، وقلّصت زمن بعض المعاملات من خمسة أيام إلى خمس دقائق. وانخفضت الخانات التي يعبئها المتعامل من 275 إلى صفر، ووُفّرت نحو 14,600 ساعة عمل سنوياً على الموظفين. وقال وكيل الوزارة «حسن جاسم النويس» إن الوزارة تستهدف جاهزية 100% من خدماتها للعمل مع المساعد، الذي ينفذ الإجراءات نيابة عن المتعاملين وفق الصلاحيات المعتمدة. وطُوّر النظام بالتعاون مع شريك تقني وطني، وتُستضاف بياناته داخل الدولة، ويدعم اللهجة الإماراتية، وجُرّب في 12 مصنعاً كبيراً.",
    "excerpt": "أبوظبي في 30 نوفمبر/ وام/ وظّفت وزارة الصناعة والتكنولوجيا المتقدمة الذكاء الاصطناعي لتبسيط رحلة المستثمر الصناعي وتعزيز تنافسية بيئة الأعمال الصناعية في دولة الإمارات، إذ قلّصت زمن بعض المعاملات من 5 أيام إلى 5 دقائق، فيما تُنجز معاملات أخرى بشكل فوري، بعد إعادة هندسة خدماتها…"
+  },
+  {
+   "id": "56ed04547c65",
+   "source": "openai-news",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-11-30T08:00:00+00:00",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "title_ar": null,
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
   },
   {
    "id": "3ca87337bec9",
@@ -745,6 +941,20 @@
    "excerpt": "في تحول لافت في مظهره المعتاد، تخلى جنسن هوانغ، الرئيس التنفيذي والمؤسس المشارك لشركة إنفيديا، عن سترته الجلدية السوداء"
   },
   {
+   "id": "e72cf0d5cecd",
+   "source": "skynews-ar-tech",
+   "lang": "ar",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-11-30T07:14:56+00:00",
+   "title": "الذكاء الاصطناعي يوافقك.. وقد يزيد ثقتك بقرار خاطئ",
+   "title_ar": null,
+   "url": "https://www.skynewsarabia.com/technology/1908036-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82%D9%83-%D9%88%D9%82%D8%AF-%D9%8A%D8%B2%D9%8A%D8%AF-%D8%AB%D9%82%D8%AA%D9%83-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D8%AE%D8%A7%D8%B7%D8%A6",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "تتردد في قرار، فتفتح مساعدا للذكاء الاصطناعي، وتشرح له فكرتك وأسباب اقتناعك بها. تأتي الإجابة مرتبة ومطمئنة، فتغلق المحادثة بثقة أكبر. لكن ما يبدو تأكيدا إضافيا قد يكون مجرد إعادة صياغة لما تعرفه بالفعل."
+  },
+  {
    "id": "f21435fbbde9",
    "source": "wired-ai",
    "lang": "en",
@@ -773,6 +983,20 @@
    "excerpt": "Circle is building payments for machines, Binance is proposing new AI rules, and market makers warn of financial risks"
   },
   {
+   "id": "02182dc8d46c",
+   "source": "mit-news-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-30T05:00:00+00:00",
+   "title": "A new model helps AI and humans team up effectively",
+   "title_ar": null,
+   "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration."
+  },
+  {
    "id": "1ef8c9cbbd28",
    "source": "albayan",
    "lang": "ar",
@@ -785,6 +1009,34 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "ارتفع المؤشر نيكاي الياباني اليوم الاثنين، مدفوعا بصعود أسهم قطاع الذكاء الاصطناعي تماشيا مع المكاسب التي سجلتها وول"
+  },
+  {
+   "id": "e1c113cf7eac",
+   "source": "openai-news",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-11-30T00:00:00+00:00",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "title_ar": null,
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+  },
+  {
+   "id": "42e75c4eeacc",
+   "source": "openai-news",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-11-30T00:00:00+00:00",
+   "title": "People must remain in control of the future",
+   "title_ar": null,
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
   },
   {
    "id": "c8c18d88b4c0",
@@ -5043,6 +5295,20 @@
    "excerpt": "Taiwan, the birthplace of Nvidia CEO Jensen Huang, celebrated on Tuesday with video tributes across its biggest cities the return of its homegrown hero."
   },
   {
+   "id": "8d6c7c64bc85",
+   "source": "google-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-24T16:00:00+00:00",
+   "title": "How Gemini is changing the game for Golden State's organization and fans.",
+   "title_ar": "كيف يغيّر Gemini قواعد اللعبة بالنسبة إلى مؤسسة Golden State وجماهيرها",
+   "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+   "summary_en": "Google has expanded its partnership with Golden State, naming Gemini the Official AI Assistant Partner and Official Generative AI & Enterprise LLM Partner of the Warriors, the 2026 WNBA Champion Valkyries and Chase Center. Gemini will be integrated across the whole franchise. Fans can expect a more interactive game-day experience through interactive videoboard features inside Chase Center and across digital channels for those following from home. Behind the scenes, Golden State is deploying Gemini for business to build custom AI agents that support its business and basketball operations. Golden State has been a Founding Partner of Chase Center since 2019 and has already used Google's gen AI tools to run operations more smoothly.",
+   "summary_ar": "وسّعت Google شراكتها مع Golden State، وأصبح Gemini «الشريك الرسمي للمساعد الذكي» و«الشريك الرسمي للذكاء الاصطناعي التوليدي ونماذج اللغة الكبيرة للمؤسسات» لفريق Warriors وفريق Valkyries بطل دوري WNBA لعام 2026 ومركز Chase Center. وسيُدمج Gemini في مختلف أنحاء المنظومة الرياضية للنادي. وسيحصل المشجعون على تجربة أكثر تفاعلاً في يوم المباراة عبر ميزات تفاعلية على شاشات القاعة داخل Chase Center، وكذلك عبر القنوات الرقمية لمن يتابعون من منازلهم. وخلف الكواليس، تستخدم Golden State حل Gemini for business لبناء وكلاء ذكاء اصطناعي مخصصين يدعمون أعمالها وعملياتها الرياضية. وتشغل Golden State منصب الشريك المؤسس لمركز Chase Center منذ عام 2019، وقد استعانت بأدوات الذكاء الاصطناعي التوليدي من Google لتسيير عملياتها بسلاسة أكبر.",
+   "excerpt": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
+  },
+  {
    "id": "4cccc58426de",
    "source": "wired-ai",
    "lang": "en",
@@ -6371,6 +6637,20 @@
    "summary_en": "Before going public last week, Anthropic listed the possibility that AI could be conscious as a risk factor for investors, saying its approach to model sentience and moral status might lead it to adopt more rules than competitors. Philosopher Thomas Nagel, known for his 1974 bat essay and newly awarded the one-million-dollar Berggruen Prize, sharply criticised this view in a Wired interview. He argued that brains and AI models cannot be treated alike while ignoring their physical differences, and that producing language is not enough to call a model conscious. Philosophers reacted on social media without settling the question. The article says the debate reveals how poorly consciousness is understood, and notes that if Anthropic is right, its business model would become a minefield.",
    "summary_ar": "أدرجت شركة Anthropic، قبل طرحها العام الأسبوع الماضي، احتمال أن يكون الذكاء الاصطناعي واعياً ضمن عوامل المخاطر أمام المستثمرين، مشيرة إلى أن نهجها تجاه إحساس النماذج ومكانتها الأخلاقية قد يدفعها إلى اعتماد قواعد أكثر من منافسيها. وانتقد الفيلسوف توماس ناغل، المعروف بمقاله عن الخفاش عام 1974 والذي نال حديثاً جائزة بيرغروين بقيمة مليون دولار، هذا الطرح بحدة في مقابلة مع Wired. ورأى أنه لا يمكن مساواة الأدمغة بنماذج الذكاء الاصطناعي مع تجاهل الفروق المادية بينهما، وأن إنتاج اللغة لا يكفي للقول إن النموذج واعٍ. وتفاعل الفلاسفة على وسائل التواصل دون حسم المسألة. ويرى المقال أن الجدل يكشف ضعف فهمنا للوعي، وأنه لو صح موقف Anthropic لأصبح نموذج أعمالها حقل ألغام.",
    "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing."
+  },
+  {
+   "id": "bcf32450cab1",
+   "source": "google-research",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-23T17:21:12+00:00",
+   "title": "Supercharging transformer residual connections",
+   "title_ar": "تعزيز الوصلات المتبقية في نماذج Transformer بقوة",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "summary_en": "Google Research scientists Kyriakos Axiotis and Thomas Fu introduced DeepCrossAttention (DCA), a transformer architecture presented in an ICML 2025 paper. Standard residual connections add a layer's output to its input with equal weight, which the authors say dilutes detailed information from earlier layers in deep networks. DCA instead uses learnable weights and depth-wise cross-attention so each layer can select and combine features from preceding layers. On the C4 and LM1B language modeling datasets, it matched standard transformers in up to five times fewer training steps. On LM1B it reached a perplexity target with 30 layers where a standard transformer needed 42. It adds less than 0.2% to model size, and the team says it delivers the same quality up to three times faster.",
+   "summary_ar": "قدّم الباحثان «كيرياكوس أكسيوتيس» و«توماس فو» من Google Research بنية جديدة للمحولات باسم DeepCrossAttention (DCA) في ورقة بحثية عُرضت في مؤتمر ICML 2025. تجمع الوصلات المتبقية التقليدية مخرجات الطبقة مع مدخلاتها بوزن متساوٍ، وهو ما يقول الباحثان إنه يُضعف التفاصيل القادمة من الطبقات الأولى في الشبكات العميقة. أما DCA فتعتمد أوزاناً قابلة للتعلم وانتباهاً متقاطعاً بين الطبقات، فتختار كل طبقة الخصائص التي تحتاجها من الطبقات السابقة وتدمجها. وفي مجموعتي بيانات C4 وLM1B بلغ النموذج أداء المحولات القياسية بعدد خطوات تدريب أقل بما يصل إلى خمسة أضعاف، وحقق هدفاً محدداً في LM1B بـ30 طبقة مقابل 42 للنموذج القياسي. وتزيد DCA حجم النموذج بأقل من 0.2%، ويقول الفريق إنها تحقق الجودة نفسها أسرع بما يصل إلى ثلاث مرات.",
+   "excerpt": null
   },
   {
    "id": "ca38829e7312",

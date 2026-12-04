@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T12:45:07+00:00",
+ "updated_at": "2026-12-04T11:15:56+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -908,7 +908,7 @@
    "id": "nvidia/nemotron-3.5-lightning",
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "hf": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-   "context": 1048576,
+   "context": 262144,
    "created": 1786452751,
    "open": true,
    "params_b": 31.58,
@@ -1326,7 +1326,7 @@
    "id": "ricursiveai/ripple-65b-preview",
    "name": "Ricursive: Ripple 65B Preview",
    "hf": "ricursiveAI/Ripple-65B-Preview",
-   "context": 1048576,
+   "context": 131072,
    "created": 1793818990,
    "open": true,
    "params_b": 64.78,
@@ -1353,6 +1353,17 @@
    "open": true,
    "params_b": 201.37,
    "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "stepfun/step-5",
+   "name": "StepFun: Step 5",
+   "hf": "stepfun-ai/Step-5",
+   "context": 1048576,
+   "created": 1796019325,
+   "open": true,
+   "params_b": null,
+   "params_source": null,
    "moe": false
   },
   {
@@ -1506,17 +1517,6 @@
    "created": 1785443117,
    "open": true,
    "params_b": 265.96,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "tngtech/deepseek-r1t2-chimera",
-   "name": "TNG: DeepSeek R1T2 Chimera",
-   "hf": "tngtech/DeepSeek-TNG-R1T2-Chimera",
-   "context": 131072,
-   "created": 1751986985,
-   "open": true,
-   "params_b": 684.49,
    "params_source": "huggingface",
    "moe": false
   },
@@ -2659,6 +2659,17 @@
    "hf": null,
    "context": 1048576,
    "created": 1791807945,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "minimax/minimax-m4",
+   "name": "MiniMax: MiniMax M4",
+   "hf": null,
+   "context": 1000000,
+   "created": 1796311489,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -3902,17 +3913,6 @@
    "hf": null,
    "context": 500000,
    "created": 1790007541,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "stepfun/step-5",
-   "name": "StepFun: Step 5",
-   "hf": null,
-   "context": 1000000,
-   "created": 1796019325,
    "open": false,
    "params_b": null,
    "params_source": null,
