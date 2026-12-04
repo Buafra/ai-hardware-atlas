@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T07:45:00+04:00",
+  "generated_at": "2026-12-04T07:50:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12821,6 +12821,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-04T07:45:00+04:00",
       "cover": "images/qahwa/week-09-day-60--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-61--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 9,
+      "topic": "basics",
+      "title": {
+        "en": "It is connected to the internet, so it knows what happened today.",
+        "ar": "إنه متصل بالإنترنت، إذن يعرف ما حدث اليوم."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "It is connected to the internet, so ==it knows what happened today.==",
+            "body": "Answer: Myth ❌ Only when it actually searches. If no link is attached, the answer came from training that stopped at a date."
+          },
+          "ar": {
+            "title": "إنه متصل بالإنترنت، إذن ==يعرف ما حدث اليوم.==",
+            "body": "الجواب: خرافة ❌ فقط حين يبحث فعلاً. وإن لم يُرفق رابط فالإجابة جاءت من تدريب توقف عند تاريخ."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-04T07:50:00+04:00",
+      "cover": "images/qahwa/week-09-day-61--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
