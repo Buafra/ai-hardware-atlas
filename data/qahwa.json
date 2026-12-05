@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T21:01:00+04:00",
+  "generated_at": "2026-12-05T08:02:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -12978,6 +12978,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-04T21:01:00+04:00",
       "cover": "images/qahwa/week-09-day-62--3-challenge-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-64--1-learn-lesson-46",
+      "kind": "lesson",
+      "lesson": 46,
+      "code": "L46",
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "From prompt to poster — an image you can actually use",
+        "ar": "من الأمر إلى ملصق — صورة تصلح للاستخدام"
+      },
+      "summary": {
+        "en": "Subject, setting, style, framing. A vague brief returns a generic picture — and a generic picture is the one that looks like every other AI image on the feed.",
+        "ar": "الموضوع، والمكان، والأسلوب، والتأطير. الوصف الغامض يعيد صورة عامة — والصورة العامة هي التي تشبه كل صور الذكاء الاصطناعي الأخرى في التطبيق."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "From a prompt to ==a poster you can use==",
+            "body": "The gap between a pretty image and a usable one is the brief."
+          },
+          "ar": {
+            "title": "من الأمر إلى ==ملصق تستطيع استخدامه==",
+            "body": "الفرق بين صورة جميلة وصورة صالحة للاستخدام هو الوصف."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Describe four things, not one",
+            "body": "Subject, setting, style, framing. ==A vague brief returns a generic picture== — and a generic picture is the one that looks like every other AI image on the feed."
+          },
+          "ar": {
+            "title": "صِف أربعة أشياء لا شيئاً واحداً",
+            "body": "الموضوع، والمكان، والأسلوب، والتأطير. ==الوصف الغامض يعيد صورة عامة== — والصورة العامة هي التي تشبه كل صور الذكاء الاصطناعي الأخرى في التطبيق."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Say where it will live",
+            "body": "A story, a feed post and a printed flyer are three different shapes. Give the ==aspect ratio and the use== in the prompt, and ask for empty space where your words will go."
+          },
+          "ar": {
+            "title": "قل أين ستُستخدم",
+            "body": "الستوري والمنشور والملصق المطبوع ثلاثة أشكال مختلفة. اذكر ==النسبة والاستخدام== في الأمر، واطلب مساحة فارغة تضع فيها كلماتك."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Do not ask it to write the words",
+            "body": "Text inside generated images is still the weak spot, and ==Arabic letters come out worst== — joined wrongly, reversed, or invented. Generate the picture, then add the words yourself in any design tool."
+          },
+          "ar": {
+            "title": "لا تطلب منه كتابة الكلمات",
+            "body": "النص داخل الصور المولَّدة ما زال نقطة الضعف، و==الحروف العربية أسوأ ما يخرج== — وصل خاطئ أو انعكاس أو حروف مخترعة. ولّد الصورة، ثم أضف الكلمات بنفسك في أي أداة تصميم."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Steer with one change at a time",
+            "body": "Rewriting the whole prompt after every attempt teaches you nothing. Change ==one thing==, look, keep what worked. Save the prompt of any image you liked — that saved line is the real asset."
+          },
+          "ar": {
+            "title": "وجّهه بتغيير واحد في كل مرة",
+            "body": "إعادة كتابة الأمر كله بعد كل محاولة لا تعلّمك شيئاً. غيّر ==شيئاً واحداً==، وانظر، واحتفظ بما نجح. واحفظ أمر أي صورة أعجبتك — فذلك السطر المحفوظ هو الثروة الحقيقية."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Three checks before you publish it",
+            "body": "Look at hands, edges and anything repeating. Make sure it does not resemble ==a real person or a real brand==. And read the tool's terms on commercial use before it goes on anything you sell."
+          },
+          "ar": {
+            "title": "ثلاثة فحوص قبل النشر",
+            "body": "انظر إلى الأيدي والحواف وأي شيء يتكرر. وتأكد أنها لا تشبه ==شخصاً حقيقياً أو علامة تجارية حقيقية==. واقرأ شروط الأداة بشأن الاستخدام التجاري قبل أن تضعها على شيء تبيعه."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "Latte art needs ==a steady pour==",
+            "body": "The milk is the same every time. What changes the pattern is the angle, the height and the speed — one of them at a time."
+          },
+          "ar": {
+            "title": "نقش القهوة يحتاج ==صبّاً ثابتاً==",
+            "body": "الحليب هو نفسه في كل مرة. ما يغيّر الشكل هو الزاوية والارتفاع والسرعة — واحدة في كل مرة."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "The longer the prompt, the better the image.",
+            "fact": "A clear brief beats a long one. Length adds noise; subject, setting, style and framing add control."
+          },
+          "ar": {
+            "myth": "كلما طال الأمر كانت الصورة أفضل.",
+            "fact": "الوصف الواضح أفضل من الطويل. الطول يضيف ضجيجاً، والموضوع والمكان والأسلوب والتأطير تضيف تحكماً."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Act as an art director. Ask me five short questions about subject, setting, style, framing and where the image will be used — then write me the finished image prompt in English."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "تصرّف كمدير فني. اسألني خمسة أسئلة قصيرة عن الموضوع والمكان والأسلوب والتأطير ومكان استخدام الصورة — ثم اكتب لي أمر الصورة النهائي بالإنجليزية."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Generate the picture — ==add the words yourself=="
+          },
+          "ar": {
+            "title": "ولّد الصورة — ==وأضف الكلمات بنفسك=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Act as an art director. Ask me five short questions about subject, setting, style, framing and where the image will be used — then write me the finished image prompt in English.",
+        "ar": "تصرّف كمدير فني. اسألني خمسة أسئلة قصيرة عن الموضوع والمكان والأسلوب والتأطير ومكان استخدام الصورة — ثم اكتب لي أمر الصورة النهائي بالإنجليزية.",
+        "code": "L46"
+      },
+      "permalink": "https://www.instagram.com/p/DgjYAwbEUG1/",
+      "published_at": "2026-12-05T08:02:00+04:00",
+      "cover": "images/qahwa/week-10-day-64--1-learn-lesson-46.webp",
       "related_concepts": []
     }
   ]
