@@ -31,6 +31,20 @@
    "excerpt": "قال رئيس الوزراء البريطاني آندي بيرنهام، اليوم الإثنين، إن العالم وصل إلى \"منعطف\" في ما يتعلق بالذكاء الاصطناعي، مؤكداً أن هجوماً إلكترونياً استهدف وزارة بريطانية الأسبوع الماضي، \"جرى تنفيذه باستخدام أدوات الذكاء الاصطناعي\"."
   },
   {
+   "id": "f6ff7729c503",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-11-30T19:43:16+00:00",
+   "title": "Nvidia's Jensen Huang faces Congress: three big questions",
+   "title_ar": "جensen Huang من Nvidia يمثل أمام الكونغرس: ثلاثة أسئلة كبرى",
+   "url": "https://gulfnews.com/world/americas/nvidias-jensen-huang-faces-congress-three-big-questions-1.500766762",
+   "summary_en": "Nvidia CEO Jensen Huang faces questioning from US lawmakers this week over a scandal linked to China. He is due to be questioned behind closed doors by two House committees on Tuesday and to testify publicly before the Senate Banking Committee on Thursday. Huang resigned after reports of affairs, including one with Alice Huang, who is suspected of spying for Beijing, and Nvidia reinstated him 11 days later. US investigators suspect her former company, Megaspeed International, sent Nvidia's advanced chips to China in breach of export rules; the firm says it is looking into the matter and China denies the spying claims. Republican chairmen want answers on chip smuggling and its help to China's military and AI capabilities, while the Trump administration says Huang is not suspected of wrongdoing.",
+   "summary_ar": "يواجه الرئيس التنفيذي لشركة Nvidia «جنسن هوانغ» هذا الأسبوع استجواباً من مشرعين أميركيين على خلفية فضيحة مرتبطة بالصين. ومن المقرر أن تستجوبه لجنتان في مجلس النواب خلف أبواب مغلقة يوم الثلاثاء، على أن يدلي بشهادته علناً أمام لجنة الشؤون المصرفية في مجلس الشيوخ يوم الخميس. وكان هوانغ قد استقال بعد تقارير عن علاقات متعددة، بينها علاقة مع «أليس هوانغ» المشتبه في تجسسها لصالح بكين، ثم أعادته Nvidia إلى منصبه بعد 11 يوماً. ويشتبه محققون أميركيون في أن شركة Megaspeed International التي كانت تديرها أليس هوانغ في سنغافورة أرسلت رقائق Nvidia المتقدمة إلى الصين بما يخالف قواعد التصدير، وتقول الشركة إنها تبحث في الأمر، بينما تنفي الصين اتهامات التجسس. ويريد رؤساء اللجان الجمهوريون إجابات عن تهريب المنتجات واستفادة الجيش الصيني وقدراته في الذكاء الاصطناعي منها، في حين تقول إدارة «دونالد ترامب» إن هوانغ ليس مشتبهاً به في أي مخالفة.",
+   "excerpt": "Nvidia CEO Jensen Huang faces Congress over espionage scandal tied to China, raising national security concerns and shaking global markets."
+  },
+  {
    "id": "eb0fad5dcaad",
    "source": "the-decoder",
    "lang": "en",
@@ -57,6 +71,20 @@
    "summary_en": "The article examines the UAE's position in the global AI economy, pointing to its approach across capital, computing, data centres, models and applications. It cites a PwC report that AI-linked investment in the country passed AED 543 billion in 2024–2025, and a national strategy estimating AED 335 billion in extra growth, which it stresses is a potential rather than realised return. It describes Stargate UAE, announced in May 2025 in Abu Dhabi with a 5 GW target and backed by G42, OpenAI, Oracle, SoftBank and Cisco. Per WAM in October 2025, the related project targets 1 GW, with a first 200 MW phase due in 2026. The article says lasting leadership depends on turning projects into productive operations, attracting talent and securing chips and energy.",
    "summary_ar": "يتناول المقال موقع الإمارات في اقتصاد الذكاء الاصطناعي العالمي، مشيراً إلى نهجها الذي يشمل رأس المال والحوسبة ومراكز البيانات والنماذج والتطبيقات. ويستشهد بتقرير لـPwC يفيد بأن الاستثمارات المرتبطة بالذكاء الاصطناعي في الدولة تجاوزت 543 مليار درهم خلال 2024–2025، وباستراتيجية تقدّر نمواً اقتصادياً إضافياً بنحو 335 مليار درهم، ويؤكد أن هذا الرقم إمكانات وليس عائداً تحقق فعلاً. ويذكر مشروع «ستارغيت الإمارات (Stargate UAE)» الذي أُعلن عنه في مايو 2025 في أبوظبي بقدرة مستهدفة تبلغ 5 غيغاواط، بمشاركة G42 وOpenAI وOracle وSoftBank وCisco. وبحسب وكالة أنباء الإمارات في أكتوبر 2025، يستهدف المشروع المرتبط قدرة غيغاواط واحد، مع مرحلة أولى بقدرة 200 ميغاواط خلال 2026. ويرى المقال أن الريادة الدائمة تتطلب تحويل المشروعات إلى بنية تشغيلية منتجة، واستقطاب المواهب، وتأمين الرقائق والطاقة.",
    "excerpt": "لم يعد الذكاء الاصطناعي بالنسبة لدولة الإمارات مجرد قطاع تقني واعد، بل أصبح ركيزة استراتيجية لإعادة تشكيل الاقتصاد، وتعز"
+  },
+  {
+   "id": "cd5dc519b343",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-30T19:30:11+00:00",
+   "title": "UAE uses AI to cut industrial transactions from five days to five minutes",
+   "title_ar": "الإمارات تستخدم الذكاء الاصطناعي لتقليص المعاملات الصناعية من خمسة أيام إلى خمس دقائق",
+   "url": "https://gulfnews.com/business/uae-uses-ai-to-cut-industrial-transactions-from-five-days-to-five-minutes-1.500766766",
+   "summary_en": "The UAE's Ministry of Industry and Advanced Technology (MoIAT) is using AI to simplify industrial services, cutting some transactions from five days to five minutes. It has grouped 15 services under its Industrial Investor Package, and 19 services are available through Mira, the government's AI-powered assistant, which is scheduled to launch across government entities in March 2027. Investors can describe needs by voice or text, including in Emirati dialect, and the system identifies the relevant procedures. The ministry reports 275 data fields eliminated, customs exemption preparation falling from 15 minutes to one, and 14,600 working hours saved yearly. It tested the services with 12 large factories. In June 2026 it also outlined plans for agentic AI.",
+   "summary_ar": "تستخدم وزارة الصناعة والتكنولوجيا المتقدمة في الإمارات الذكاء الاصطناعي لتبسيط الخدمات الصناعية، ما خفّض زمن إنجاز بعض المعاملات من خمسة أيام إلى خمس دقائق. وجمعت الوزارة 15 خدمة ضمن «حزمة المستثمر الصناعي»، فيما تتوافر 19 خدمة عبر «ميرا (Mira)»، المساعد الذكي الحكومي المقرر إطلاقه في الجهات الحكومية في مارس 2027. ويستطيع المستثمرون وصف احتياجاتهم صوتاً أو كتابة، بما في ذلك باللهجة الإماراتية، ثم يحدد النظام الإجراءات المناسبة. وتذكر الوزارة إلغاء 275 حقلاً من البيانات، وانخفاض زمن إعداد طلب الإعفاء الجمركي من 15 دقيقة إلى دقيقة واحدة، وتوفير 14,600 ساعة عمل سنوياً. واختُبرت الخدمات مع 12 من كبرى المصانع، كما أعلنت الوزارة في يونيو 2026 خططاً لاستخدام الذكاء الاصطناعي الوكيلي.",
+   "excerpt": "AI tools simplify procedures, cut paperwork and save 14,600 working hours annually"
   },
   {
    "id": "44768c95e9c0",
@@ -3545,6 +3573,20 @@
    "excerpt": "Nvidia turmoil and US policy uncertainty could give regional technology companies an edge"
   },
   {
+   "id": "e1dc044251dd",
+   "source": "kt-tech",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-11-26T02:00:00+00:00",
+   "title": "Asia’s AI ambitions face growing risks as US tech outages expose digital vulnerabilities",
+   "title_ar": "طموحات آسيا في مجال الذكاء الاصطناعي تواجه مخاطر متزايدة مع كشف الأعطال التقنية في الولايات المتحدة عن نقاط ضعف رقمية",
+   "url": "https://www.khaleejtimes.com/world/asia/asias-ai-ambitions-face-growing-risks-as-us-tech-outages-expose-digital-vulnerabilities",
+   "summary_en": "A series of disruptions across US aviation, banking, email and government agencies, including the NSA, has raised questions about the resilience of Asia's digital and AI ambitions, according to experts. They urge businesses to check whether providers can withstand outages, recover data and keep payments running. Rayad Kamal Ayub pointed to November's Microsoft outage, whose final report describes a latent defect, with some improvements stretching into 2027. Nathaniel Norman said fixes also need scrutiny, and Lochlan Ward called for independent recovery tests. The experts also noted Trump's threat over overseas data centres and US licensing rules covering certain advanced chips going to Singapore, Malaysia and Indonesia.",
+   "summary_ar": "قال خبراء إن سلسلة من الاضطرابات التي طالت قطاعات الطيران والمصارف والبريد الإلكتروني والجهات الحكومية في الولايات المتحدة، ومنها وكالة الأمن القومي (NSA)، أثارت تساؤلات حول مرونة الطموحات الرقمية والذكائية في آسيا. ويدعو الخبراء الشركات إلى التحقق من قدرة مزوديها على تحمل الأعطال واستعادة البيانات وإبقاء المدفوعات والعمليات قيد التشغيل. وأشار «رياد كمال أيوب» إلى انقطاع Microsoft في نوفمبر، الذي يصف تقريره النهائي خللاً كامناً، مع امتداد بعض التحسينات إلى عام 2027. وقال «ناثانيال نورمان» إن الإصلاحات نفسها تحتاج إلى تدقيق، بينما دعا «لوكلان وارد» إلى اختبارات تعافٍ مستقلة. كما أشار الخبراء إلى تهديد «دونالد ترامب» بشأن مراكز البيانات في الخارج، وإلى قواعد ترخيص أمريكية تشمل رقائق متقدمة محددة متجهة إلى سنغافورة وماليزيا وإندونيسيا.",
+   "excerpt": "The challenge is not simply adopting new technologies but ensuring they remain reliable, secure and operational when systems come under pressure."
+  },
+  {
    "id": "9acf83ef2fa5",
    "source": "kt-uae",
    "lang": "en",
@@ -3867,6 +3909,20 @@
    "excerpt": "أعلنت لجنة الاتصالات الاتحادية الأمريكية اليوم الأربعاء أنها سمحت لشركة سبيس إكس المملوكة للملياردير إيلون ماسك بنشر مل"
   },
   {
+   "id": "040b9138c790",
+   "source": "google-research",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-25T17:10:27+00:00",
+   "title": "Verifiable Social Reasoning for LLM Assistants",
+   "title_ar": "استدلال اجتماعي قابل للتحقق لمساعدي النماذج اللغوية الكبيرة",
+   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+   "summary_en": "Google Research has introduced a framework for measuring how well AI assistants understand social situations that users describe from their own point of view. Researchers Zorik Gekhman and Amir Taubenfeld built it on multi-agent simulations. A target agent with a hidden motive interacts with other agents, including one representing the user, who then asks the assistant to infer that motive, so the correct answer is known by design. Tests on 12 LLMs showed that relying on the user's subjective account makes social reasoning harder. Models were sensitive to how users framed events, needed more detail than humans to reach correct predictions, and did not fully use clarification questions. The framework and a dataset of over 20K examples have been open-sourced, and Google is using them to inform its own model development.",
+   "summary_ar": "قدّمت Google Research إطار تقييم يقيس مدى فهم المساعدات الذكية للمواقف الاجتماعية التي يرويها المستخدمون من وجهة نظرهم الشخصية. بنى الباحثان زوريك غيخمان وأمير تاوبنفلد الإطار على محاكاة متعددة الوكلاء، حيث يتفاعل وكيل مستهدف له دافع خفي مع وكلاء آخرين، بينهم وكيل يمثّل المستخدم، ثم يستشير هذا الأخير المساعد الذكي ليستنتج الدافع، وبذلك تكون الإجابة الصحيحة معروفة بحكم التصميم. وأظهر اختبار 12 نموذجاً لغوياً كبيراً أن الاعتماد على رواية المستخدم الذاتية يجعل الاستدلال الاجتماعي أصعب. كما تأثرت النماذج بطريقة صياغة المستخدم للأحداث، واحتاجت إلى تفاصيل أكثر مما يحتاجه البشر للوصول إلى توقعات صحيحة، ولم تستفد بالكامل من أسئلة التوضيح. وقد أتاحت الجهة الإطار ومجموعة بيانات تضم أكثر من 20 ألف مثال بصيغة مفتوحة المصدر، وتقول إنها تستخدمهما في تطوير نماذجها.",
+   "excerpt": null
+  },
+  {
    "id": "9a8b82e7f7b4",
    "source": "sharjah24-en",
    "lang": "en",
@@ -3921,6 +3977,20 @@
    "summary_en": "Jensen Huang's reinstatement as Nvidia CEO, backed by Donald Trump, has intensified a dispute in Washington over exports of advanced chips to China. Lawmakers from both parties and some officials object, and Republican Senator Tom Cotton said Huang's return does not end concerns about smuggling or remote access. The Commerce Department added Megaspeed, linked to its former executive Alice Huang, to its trade blacklist, while Congress is weighing three bills: the AI Overwatch Act, the Chip Security Act and the MATCH Act. Huang is due to appear before Congress next week. The article notes analysts' view that tighter limits could push China toward domestic chips and strain the trade truce.",
    "summary_ar": "أعادت عودة جنسن هوانغ إلى منصب الرئيس التنفيذي لشركة NVIDIA، بدعم من الرئيس دونالد ترامب، إشعال خلاف في واشنطن بشأن صادرات الرقائق المتقدمة إلى الصين. ويعترض على العودة مسؤولون ومشرعون من الحزبين، وقال السيناتور الجمهوري توم كوتون إنها لا تعني انتهاء المخاوف من التهريب أو الوصول عن بُعد. وأضافت وزارة التجارة الأمريكية شركة Megaspeed، المرتبطة بمديرتها التنفيذية السابقة أليس هوانغ، إلى القائمة السوداء التجارية، بينما يبحث الكونغرس ثلاثة مشروعات قوانين هي AI Overwatch Act وChip Security Act وMATCH Act. ومن المقرر أن يمثل هوانغ أمام الكونغرس الأسبوع المقبل. ويرى محللون، بحسب المقال، أن تشديد القيود قد يدفع الصين نحو الرقائق المحلية ويهدد الهدنة التجارية.",
    "excerpt": "أعادت عودة جنسن هوانغ إلى منصب الرئيس التنفيذي لشركة «إنفيديا» (Nvidia) إشعال المواجهة داخل واشنطن بشأن مستقبل صادرات ال"
+  },
+  {
+   "id": "952445edab7e",
+   "source": "kt-tech",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-25T16:35:24+00:00",
+   "title": "UAE firms focus on AI returns as market moves beyond pilot projects",
+   "title_ar": "شركات إماراتية تركز على عوائد الذكاء الاصطناعي مع تجاوز السوق مرحلة المشاريع التجريبية",
+   "url": "https://www.khaleejtimes.com/business/uae-firms-focus-on-ai-returns-as-market-moves-beyond-pilot-projects",
+   "summary_en": "Businesses in the UAE and the wider Gulf are moving from AI pilot projects and proofs of concept towards large-scale deployment, according to Shiju Varghese, President and Region Head for Middle East and Africa at Tata Consultancy Services (TCS). He says organisations want measurable business value and want to deploy AI responsibly and securely while meeting requirements on regulation, sovereignty and resilience. He expects government bodies and financial services to lead adoption, with energy, utilities, logistics and aviation also raising spending. He describes cybersecurity and responsible AI as foundational to digital transformation. Varghese sees the UAE as well placed to be a regional technology hub and names three trends for the next five years: more localisation of data and AI capabilities, broader integration of AI into daily operations, and continued infrastructure investment.",
+   "summary_ar": "تنتقل الشركات في الإمارات ومنطقة الخليج من مشاريع الذكاء الاصطناعي التجريبية وإثباتات المفهوم إلى النشر على نطاق واسع، بحسب شيجو فارغيز، رئيس شركة Tata Consultancy Services (TCS) ورئيس المنطقة للشرق الأوسط وأفريقيا. ويقول إن المؤسسات تبحث عن قيمة أعمال ملموسة، وتريد تطبيق الذكاء الاصطناعي بصورة مسؤولة وآمنة مع الالتزام بمتطلبات التنظيم والسيادة والمرونة. ويتوقع أن تقود الجهات الحكومية والخدمات المالية التبني، وأن تزيد قطاعات الطاقة والمرافق والخدمات اللوجستية والطيران إنفاقها. ويصف الأمن السيبراني والذكاء الاصطناعي المسؤول بأنهما أساس للتحول الرقمي. ويرى فارغيز أن الإمارات في موقع جيد لتكون مركزاً تقنياً إقليمياً، ويحدد ثلاثة اتجاهات للسنوات الخمس المقبلة: توطين أكبر للبيانات وقدرات الذكاء الاصطناعي، ودمجه على نطاق أوسع في العمليات اليومية، واستمرار الاستثمار في البنية التحتية.",
+   "excerpt": "Government, banking, energy and aviation sectors are expected to drive demand for trusted digital infrastructure, cybersecurity and sovereign AI capabilities"
   },
   {
    "id": "27215eeea49e",
@@ -8093,6 +8163,20 @@
    "summary_en": "South Korea's education minister, Choi Kyo-jin, announced his resignation on Sunday over an AI cheating scandal uncovered the previous week, just before the annual university entrance exam known as Suneung. The scandal followed an admission by the top scorer in a tax accountant exam that he used a tiny camera and a smartphone to get a near-perfect result. Officials responded with preventive steps, including blocking Wi-Fi networks. Choi said he took full responsibility, and President Lee Jae-myung accepted his resignation. Officials reported 111 violations involving electronic devices during Thursday's exams.",
    "summary_ar": "أعلن وزير التعليم في كوريا الجنوبية «تشوي كيو جين» استقالته يوم الأحد على خلفية فضيحة غش باستخدام الذكاء الاصطناعي كُشف عنها الأسبوع الماضي، قبيل امتحانات القبول الجامعي السنوية المعروفة باسم «سونانغ». وجاءت الفضيحة بعد اعتراف الحاصل على المركز الأول في امتحان لمحاسبي الضرائب بأنه استخدم كاميرا دقيقة وهاتفاً ذكياً لتحقيق نتيجة شبه كاملة. وسارع المسؤولون إلى اتخاذ تدابير وقائية، منها حجب شبكات الواي فاي. وقال تشوي إنه يتحمل المسؤولية كاملة، وقبل الرئيس «لي جاي ميونغ» استقالته. وأفاد مسؤولون برصد 111 مخالفة تتعلق باستخدام أجهزة إلكترونية خلال امتحانات الخميس.",
    "excerpt": "أعلن وزير التعليم في كوريا الجنوبية، اليوم الأحد، استقالته على خلفية فضيحة الغش باستخدام الذكاء الاصطناعي التي كُشف عنها الأسبوع الماضي قبيل إجراء امتحانات القبول الجامعي السنوية."
+  },
+  {
+   "id": "ab3af887f636",
+   "source": "aws-ml",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-11-22T01:59:13+00:00",
+   "title": "Meta ads is now available in AWS Quick",
+   "title_ar": "أصبحت إعلانات Meta متاحة الآن في AWS Quick",
+   "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
+   "summary_en": "AWS Quick has added a Meta ads AI connector that gives it access to Meta's ads Model Context Protocol (MCP) server operations. Meta advertisers can use natural language to create, manage and analyze campaigns, pull performance insights, build product catalogs and edit campaigns, while staying connected to the Meta ad management network. Quick can also combine this data with first- and third-party sources to produce dashboards, documents, slide decks and automated workflows. Setup is done under Customize › Connectors, by signing in with Facebook and choosing which accounts Quick can access. Because the connector can change ad accounts, Quick asks permission before actions such as creating a campaign or changing a budget. The post says Quick can be tried at no additional cost for 3 months.",
+   "summary_ar": "أضافت خدمة AWS Quick موصلاً للذكاء الاصطناعي خاصاً بإعلانات Meta يتيح لها الوصول إلى عمليات خادم بروتوكول سياق النموذج (MCP) الخاص بالإعلانات لدى Meta. ويستطيع المعلنون استخدام اللغة الطبيعية لإنشاء الحملات وإدارتها وتحليلها، واستخراج رؤى حول أداء الإعلانات، وإنشاء كتالوجات المنتجات وتعديل الحملات، مع بقائهم متصلين بشبكة إدارة الإعلانات في Meta. كما يمكن لـ Quick دمج هذه البيانات مع مصادر بيانات داخلية وخارجية لإنتاج لوحات معلومات ومستندات وعروض تقديمية وسير عمل آلية. ويتم الإعداد من خلال Customize › Connectors وتسجيل الدخول عبر Facebook واختيار الحسابات المسموح لـ Quick بالوصول إليها. ولأن الموصل قادر على تغيير الحسابات الإعلانية، يطلب Quick إذنك قبل إنشاء حملة أو تغيير ميزانية. ويذكر المنشور أن تجربة Quick متاحة دون تكلفة إضافية لمدة 3 أشهر.",
+   "excerpt": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns while staying connected to the Meta ad management network, and combine Meta ad data with first- and third-party sources to build dashboards…"
   },
   {
    "id": "f56f38f7d0ff",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T11:15:56+00:00",
+ "updated_at": "2026-12-05T03:49:09+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -443,17 +443,6 @@
    "moe": false
   },
   {
-   "id": "anthracite-org/magnum-v4-72b",
-   "name": "Magnum v4 72B",
-   "hf": "anthracite-org/magnum-v4-72b",
-   "context": 32768,
-   "created": 1729555200,
-   "open": true,
-   "params_b": 72.71,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
    "id": "meta-llama/llama-3.1-70b-instruct",
    "name": "Meta: Llama 3.1 70B Instruct",
    "hf": "meta-llama/Meta-Llama-3.1-70B-Instruct",
@@ -842,7 +831,7 @@
    "id": "gryphe/mythomax-l2-13b",
    "name": "MythoMax 13B",
    "hf": "Gryphe/MythoMax-L2-13b",
-   "context": 8192,
+   "context": 4096,
    "created": 1688256000,
    "open": true,
    "params_b": 13.0,
@@ -1257,6 +1246,17 @@
    "moe": false
   },
   {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "hf": "Qwen/Qwen4-35B-A3B",
+   "context": 1048576,
+   "created": 1796350868,
+   "open": true,
+   "params_b": 56.82,
+   "params_source": "huggingface",
+   "moe": true
+  },
+  {
    "id": "radixark/daisyrose-27b",
    "name": "RadixArk: DaisyRose 27B",
    "hf": "RadixArk/DaisyRose-27B",
@@ -1309,17 +1309,6 @@
    "open": true,
    "params_b": 20.91,
    "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "undi95/remm-slerp-l2-13b",
-   "name": "ReMM SLERP 13B",
-   "hf": "Undi95/ReMM-SLERP-L2-13B",
-   "context": 6144,
-   "created": 1689984000,
-   "open": true,
-   "params_b": 13.0,
-   "params_source": "name",
    "moe": false
   },
   {
@@ -1517,6 +1506,17 @@
    "created": 1785443117,
    "open": true,
    "params_b": 265.96,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "tngtech/deepseek-r1t2-chimera",
+   "name": "TNG: DeepSeek R1T2 Chimera",
+   "hf": "tngtech/DeepSeek-TNG-R1T2-Chimera",
+   "context": 131072,
+   "created": 1751986985,
+   "open": true,
+   "params_b": 684.49,
    "params_source": "huggingface",
    "moe": false
   },
@@ -1900,6 +1900,39 @@
    "hf": null,
    "context": 1000000,
    "created": 1777318492,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "name": "Anthropic: Claude Mythos 5",
+   "hf": null,
+   "context": 1000000,
+   "created": 1793287254,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "name": "Anthropic: Claude Mythos 5.1",
+   "hf": null,
+   "context": 1000000,
+   "created": 1793287252,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "name": "Anthropic: Claude Mythos 5.2",
+   "hf": null,
+   "context": 1000000,
+   "created": 1794189415,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -2577,17 +2610,6 @@
    "moe": false
   },
   {
-   "id": "mancer/weaver",
-   "name": "Mancer: Weaver (alpha)",
-   "hf": null,
-   "context": 8000,
-   "created": 1690934400,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
    "id": "meta/muse-ember",
    "name": "Meta: Muse Ember",
    "hf": null,
@@ -3220,6 +3242,17 @@
    "hf": null,
    "context": 1050000,
    "created": 1777051896,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "openai/gpt-5.6-cyber",
+   "name": "OpenAI: GPT-5.6 Cyber",
+   "hf": null,
+   "context": 400000,
+   "created": 1793287256,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -3913,6 +3946,17 @@
    "hf": null,
    "context": 500000,
    "created": 1790007541,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "stealth/tinsel-alpha",
+   "name": "Tinsel Alpha",
+   "hf": null,
+   "context": 1048576,
+   "created": 1796352012,
    "open": false,
    "params_b": null,
    "params_source": null,
