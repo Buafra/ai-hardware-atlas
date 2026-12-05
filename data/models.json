@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T03:49:09+00:00",
+ "updated_at": "2026-12-05T19:00:40+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -2879,39 +2879,6 @@
    "hf": null,
    "context": 1050000,
    "created": 1789130925,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "openai/gpt-3.5-turbo-0613",
-   "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-   "hf": null,
-   "context": 4095,
-   "created": 1706140800,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "openai/gpt-3.5-turbo-16k",
-   "name": "OpenAI: GPT-3.5 Turbo 16k",
-   "hf": null,
-   "context": 16385,
-   "created": 1693180800,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "openai/gpt-4",
-   "name": "OpenAI: GPT-4",
-   "hf": null,
-   "context": 8191,
-   "created": 1685232000,
    "open": false,
    "params_b": null,
    "params_source": null,

@@ -185,6 +185,20 @@
    "excerpt": null
   },
   {
+   "id": "201f8a1f2cef",
+   "source": "skynews-ar-tech",
+   "lang": "ar",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-11-30T17:24:58+00:00",
+   "title": "هل يحقق الذكاء الاصطناعي اختراقا في الفيزياء؟ علماء يجيبون",
+   "title_ar": null,
+   "url": "https://www.skynewsarabia.com/technology/1908173-%D9%8A%D8%AD%D9%82%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82%D8%A7-%D8%A7%D9%84%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1-%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D9%8A%D8%AC%D9%8A%D8%A8%D9%88%D9%86",
+   "summary_en": "An AI model from OpenAI solved 49 of 50 problems in a test of unpublished physics questions covering classical physics, quantum mechanics and cosmology. In some cases its answers differed from the experts' solutions, and researchers who rechecked their work found subtle calculation errors in some of their own. The model also helped physicist Nathaniel Craig with a maths problem linked to the Standard Model by suggesting another way to handle infinite quantities. In a separate experiment, ChatGPT and Claude produced a high-energy physics draft in hours, while checking it took weeks of human work. Physicist Suvrat Raju says current models lack \"scientific taste\", and physicists stress that experiment or observation must test any prediction.",
+   "summary_ar": "حل نموذج ذكاء اصطناعي من شركة OpenAI 49 مسألة من أصل 50 في اختبار ضم مسائل فيزيائية غير منشورة في الفيزياء الكلاسيكية وميكانيكا الكم وعلم الكونيات. وفي بعض الحالات اختلفت إجابات النموذج عن حلول الخبراء، وحين أعاد الباحثون فحص عملهم وجدوا أخطاء حسابية دقيقة في بعض حلولهم. كما ساعد النموذج الفيزيائي ناثانيال كريغ في مسألة رياضية تتصل بالنموذج القياسي، إذ اقترح طريقة أخرى للتعامل مع كميات تظهر بقيم لا نهائية. وفي تجربة أخرى أنجز ChatGPT وClaude مسودة بحثية في فيزياء الطاقة العالية خلال ساعات، بينما استغرق التحقق منها أسابيع من العمل البشري. ويرى الفيزيائي سوفارات راجو أن النماذج الحالية تفتقر إلى «الذوق العلمي»، ويؤكد الفيزيائيون أن التجربة أو الرصد هما اللذان يحسمان صحة أي تنبؤ.",
+   "excerpt": "حل نموذج ذكاء اصطناعي من شركة \"أوبن إيه آي\" 49 مسألة من أصل 50 في اختبار شمل مسائل غير منشورة في الفيزياء. وتكشف النتيجة قدرة هذه الأدوات على مساعدة الباحثين في حسابات معقدة، فيما يبقى السؤال مفتوحا: هل يمكن أن تقود إلى اكتشاف يغير فهمنا للطبيعة؟"
+  },
+  {
    "id": "f0510b51d3ed",
    "source": "ars-ai",
    "lang": "en",
@@ -1205,6 +1219,20 @@
    "summary_en": "Rocket, an Indian AI startup that competed with Lovable and Replit in vibe-coding tools, will shut down on December 31 and has urged users to download their code and data. A spokesperson said investors cancelled a planned funding round after co-founder and CEO Vishal Virani suffered a serious medical event in late September, leaving only a couple of months of runway. Moneycontrol had reported that due diligence found discrepancies in revenue figures, which Rocket disputed, saying the process was incomplete. The company, founded in 2021 as DhiWise, raised $15 million in a seed round led by Salesforce Ventures. An external agency will oversee the wind-down, and any remaining funds would go to employees.",
    "summary_ar": "ستغلق Rocket، وهي شركة هندية ناشئة في الذكاء الاصطناعي نافست Lovable وReplit في أدوات البرمجة بالأجواء (vibe coding)، أبوابها في 31 ديسمبر، وقد طلبت من مستخدميها تنزيل شيفراتهم وبياناتهم قبل ذلك. وقال متحدث باسم الشركة إن المستثمرين ألغوا جولة تمويل مخططة بعد تعرض المؤسس المشارك والرئيس التنفيذي فيشال فيراني لوعكة صحية خطيرة في أواخر سبتمبر، ولم يتبق للشركة سوى بضعة أشهر من السيولة. وكانت Moneycontrol قد ذكرت أن الفحص المالي كشف تناقضات في أرقام الإيرادات، وهو ما نفته الشركة قائلة إن العملية لم تكتمل. وتأسست الشركة عام 2021 باسم DhiWise، وجمعت 15 مليون دولار في جولة أولية قادتها Salesforce Ventures. وستشرف جهة خارجية على التصفية، وستوزَّع الأموال المتبقية على الموظفين.",
    "excerpt": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+  },
+  {
+   "id": "d3920d25fe44",
+   "source": "kt-tech",
+   "lang": "en",
+   "uae": false,
+   "topic": "robotics",
+   "published": "2026-11-29T14:41:18+00:00",
+   "title": "Samsung Electronics plans to unveil first humanoid robot in January",
+   "title_ar": null,
+   "url": "https://www.khaleejtimes.com/business/tech/samsung-electronics-plans-unveil-first-humanoid-robot-january",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "Samsung is focusing on hand manipulation, a key challenge for humanoid robots that must reliably grasp, turn and reposition objects to perform factory tasks."
   },
   {
    "id": "8b3104494f90",
