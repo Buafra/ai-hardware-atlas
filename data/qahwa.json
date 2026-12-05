@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T08:02:00+04:00",
+  "generated_at": "2026-12-05T19:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13113,6 +13113,43 @@
       "permalink": "https://www.instagram.com/p/DgjYAwbEUG1/",
       "published_at": "2026-12-05T08:02:00+04:00",
       "cover": "images/qahwa/week-10-day-64--1-learn-lesson-46.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-63--3-quiz-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 9,
+      "topic": "quiz",
+      "title": {
+        "en": "Which of these should you never trust it to do from memory?",
+        "ar": "أي هذه لا تثق به ليؤديه من الذاكرة أبداً؟"
+      },
+      "summary": {
+        "en": "Which one needs a real tool?",
+        "ar": "أيها يحتاج أداة حقيقية؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "chip": "quiz",
+          "en": {
+            "title": "Which of these should you ==never trust it to do from memory?==",
+            "hint": "Pick an answer",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "أي هذه ==لا تثق به ليؤديه من الذاكرة أبداً؟==",
+            "hint": "اختر من الخيارات",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-05T19:45:00+04:00",
+      "cover": "images/qahwa/week-09-day-63--3-quiz-story.webp",
       "related_concepts": []
     }
   ]
