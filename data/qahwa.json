@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T07:45:00+04:00",
+  "generated_at": "2026-12-06T08:04:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13185,6 +13185,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-06T07:45:00+04:00",
       "cover": "images/qahwa/week-09-day-63--3-quiz-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-65--1-learn-lesson-47",
+      "kind": "lesson",
+      "lesson": 47,
+      "code": "L47",
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "A short video from a one-page script",
+        "ar": "فيديو قصير من سكربت صفحة واحدة"
+      },
+      "summary": {
+        "en": "Four parts: a hook in the first seconds, one idea, one example, one closing line. Half a minute of speech is about seventy words — so the discipline is cutting, not writing.",
+        "ar": "أربعة أجزاء: خطّاف في الثواني الأولى، ثم فكرة واحدة، ثم مثال، ثم سطر ختامي. ونصف دقيقة كلام نحو سبعين كلمة — فالمهارة في الحذف لا في الكتابة."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "A short video from ==one page of script==",
+            "body": "The script is the work. The pictures are the easy part now."
+          },
+          "ar": {
+            "title": "فيديو قصير من ==صفحة سكربت واحدة==",
+            "body": "السكربت هو العمل. والصور صارت الجزء السهل."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Write the script before you open any tool",
+            "body": "Four parts: a hook in the first seconds, ==one idea==, one example, one closing line. Half a minute of speech is about seventy words — so the discipline is cutting, not writing."
+          },
+          "ar": {
+            "title": "اكتب السكربت قبل أن تفتح أي أداة",
+            "body": "أربعة أجزاء: خطّاف في الثواني الأولى، ثم ==فكرة واحدة==، ثم مثال، ثم سطر ختامي. ونصف دقيقة كلام نحو سبعين كلمة — فالمهارة في الحذف لا في الكتابة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Then give every line a picture",
+            "body": "One line, one shot. Write the shot next to the line before you generate anything — ==a shot list is what turns a script into a video==, and it is also what stops you generating forty clips you never use."
+          },
+          "ar": {
+            "title": "ثم أعطِ كل سطر صورة",
+            "body": "سطر واحد، لقطة واحدة. اكتب اللقطة بجانب السطر قبل أن تولّد شيئاً — ==قائمة اللقطات هي ما يحوّل السكربت إلى فيديو==، وهي أيضاً ما يمنعك من توليد أربعين مقطعاً لن تستخدمها."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Generated clips are short — plan around that",
+            "body": "Video tools return a few seconds at a time, and every second costs. Use them for ==inserts and b-roll==, and carry the rest with real footage, photos and plain text cards. Nobody can tell, and the bill is a fraction."
+          },
+          "ar": {
+            "title": "المقاطع المولَّدة قصيرة — خطط على هذا الأساس",
+            "body": "أدوات الفيديو تعيد ثوانٍ قليلة في المرة، وكل ثانية لها تكلفة. استخدمها ==للقطات الإدراج والخلفية==، واحمل الباقي بلقطات حقيقية وصور وبطاقات نصية بسيطة. لن يلاحظ أحد، والفاتورة جزء يسير."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Keeping one look across shots is the hard part",
+            "body": "The same person or product will drift between clips. Reuse ==one reference image and the same wording== in every shot, keep the clips short, and cut on movement so a small change reads as an edit."
+          },
+          "ar": {
+            "title": "أصعب ما فيه: ثبات الشكل بين اللقطات",
+            "body": "الشخص نفسه أو المنتج نفسه سينحرف بين مقطع وآخر. أعد استخدام ==صورة مرجعية واحدة والصياغة نفسها== في كل لقطة، وأبقِ المقاطع قصيرة، واقطع عند الحركة ليبدو الاختلاف الصغير مونتاجاً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Captions are not optional",
+            "body": "Most people watch with the sound off, so the words have to be on screen. Auto-captions still mangle Arabic — ==read every line before you publish==, and fix the names yourself."
+          },
+          "ar": {
+            "title": "الترجمة المكتوبة ليست اختياراً",
+            "body": "أغلب الناس يشاهدون بلا صوت، فلا بد أن تكون الكلمات على الشاشة. والترجمة التلقائية ما زالت تشوّه العربية — ==اقرأ كل سطر قبل النشر==، وصحّح الأسماء بنفسك."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "The recipe card goes up ==before service==",
+            "body": "Nobody invents the drink while the queue is waiting. You write the steps down, then you move fast."
+          },
+          "ar": {
+            "title": "بطاقة الوصفة تُعلَّق ==قبل الخدمة==",
+            "body": "لا أحد يخترع المشروب والطابور ينتظر. تكتب الخطوات أولاً، ثم تتحرك بسرعة."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "You type one sentence and get a finished video.",
+            "fact": "You get a clip. The script, the order, the captions and the cut are still yours — and they are what makes it watchable."
+          },
+          "ar": {
+            "myth": "تكتب جملة واحدة فتحصل على فيديو جاهز.",
+            "fact": "تحصل على مقطع. أما السكربت والترتيب والترجمة والمونتاج فتبقى لك — وهي ما يجعله يستحق المشاهدة."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Turn this idea into a thirty-second script: a hook, one idea, one example and a closing line. Keep it under seventy words and write a one-line shot note beside each line."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "حوّل هذه الفكرة إلى سكربت من ثلاثين ثانية: خطّاف، وفكرة واحدة، ومثال، وسطر ختامي. أبقِه تحت سبعين كلمة واكتب بجانب كل سطر وصف لقطة من سطر واحد."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Script first, shot list second — ==tools last=="
+          },
+          "ar": {
+            "title": "السكربت أولاً، ثم اللقطات — ==والأدوات أخيراً=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Turn this idea into a thirty-second script: a hook, one idea, one example and a closing line. Keep it under seventy words and write a one-line shot note beside each line.",
+        "ar": "حوّل هذه الفكرة إلى سكربت من ثلاثين ثانية: خطّاف، وفكرة واحدة، ومثال، وسطر ختامي. أبقِه تحت سبعين كلمة واكتب بجانب كل سطر وصف لقطة من سطر واحد.",
+        "code": "L47"
+      },
+      "permalink": "https://www.instagram.com/p/Dgl89IqClbk/",
+      "published_at": "2026-12-06T08:04:00+04:00",
+      "cover": "images/qahwa/week-10-day-65--1-learn-lesson-47.webp",
       "related_concepts": []
     }
   ]
