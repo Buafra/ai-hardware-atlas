@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T19:45:00+04:00",
+  "generated_at": "2026-12-06T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13150,6 +13150,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-05T19:45:00+04:00",
       "cover": "images/qahwa/week-09-day-63--3-quiz-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-09-day-63--3-quiz-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 9,
+      "topic": "quiz",
+      "title": {
+        "en": "Which of these should you never trust it to do from memory?",
+        "ar": "أي هذه لا تثق به ليؤديه من الذاكرة أبداً؟"
+      },
+      "summary": {
+        "en": "Answer: Which one needs a real tool?",
+        "ar": "الجواب: أيها يحتاج أداة حقيقية؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "answer",
+          "en": {
+            "title": "Which of these should you ==never trust it to do from memory?==",
+            "body": "Answer: Working out a bill ✅ Summaries and title ideas are language work, which is what it is built for. A number you will act on needs a calculator or code — and ask it to show the expression it ran."
+          },
+          "ar": {
+            "title": "أي هذه ==لا تثق به ليؤديه من الذاكرة أبداً؟==",
+            "body": "الجواب: حساب فاتورة ✅ التلخيص واقتراح العناوين عمل لغوي، وهو ما صُنع له. أما رقم ستتصرف بناءً عليه فيحتاج آلة حاسبة أو كوداً — واطلب منه أن يعرض العملية التي نفّذها."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-06T07:45:00+04:00",
+      "cover": "images/qahwa/week-09-day-63--3-quiz-story-answer.webp",
       "related_concepts": []
     }
   ]
