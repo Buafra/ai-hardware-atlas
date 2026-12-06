@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T19:00:40+00:00",
+ "updated_at": "2026-12-06T03:26:22+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -597,28 +597,6 @@
    "moe": false
   },
   {
-   "id": "mistralai/mistral-large-2407",
-   "name": "Mistral Large 2407",
-   "hf": "mistralai/Mistral-Large-Instruct-2407",
-   "context": 131072,
-   "created": 1731978415,
-   "open": true,
-   "params_b": 122.61,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "mistralai/devstral-2512",
-   "name": "Mistral: Devstral 2 2512",
-   "hf": "mistralai/Devstral-2-123B-Instruct-2512",
-   "context": 262144,
-   "created": 1765285419,
-   "open": true,
-   "params_b": 125.03,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
    "id": "mistralai/ministral-14b-2512",
    "name": "Mistral: Ministral 3 14B 2512",
    "hf": "mistralai/Ministral-3-14B-Instruct-2512",
@@ -738,17 +716,6 @@
    "params_b": 119.4,
    "params_source": "huggingface",
    "moe": false
-  },
-  {
-   "id": "mistralai/mixtral-8x22b-instruct",
-   "name": "Mistral: Mixtral 8x22B Instruct",
-   "hf": "mistralai/Mixtral-8x22B-Instruct-v0.1",
-   "context": 65536,
-   "created": 1713312000,
-   "open": true,
-   "params_b": 140.63,
-   "params_source": "huggingface",
-   "moe": true
   },
   {
    "id": "mistralai/voxtral-small-24b-2507",
@@ -2698,17 +2665,6 @@
    "moe": false
   },
   {
-   "id": "mistralai/mistral-large",
-   "name": "Mistral Large",
-   "hf": null,
-   "context": 128000,
-   "created": 1708905600,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
    "id": "mistralai/codestral-2508",
    "name": "Mistral: Codestral 2508",
    "hf": null,
@@ -2725,17 +2681,6 @@
    "hf": null,
    "context": 128000,
    "created": 1795135865,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "mistralai/mistral-saba",
-   "name": "Mistral: Saba",
-   "hf": null,
-   "context": 32768,
-   "created": 1739803239,
    "open": false,
    "params_b": null,
    "params_source": null,
