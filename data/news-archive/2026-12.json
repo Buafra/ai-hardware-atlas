@@ -3,6 +3,20 @@
  "policy_version": 1,
  "items": [
   {
+   "id": "d0e194289820",
+   "source": "indy-ar-new",
+   "lang": "ar",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-05T12:20:27+00:00",
+   "title": "نمو الاقتصاد العالمي يرتفع إلى 3.2% والذكاء الاصطناعي مقلق",
+   "title_ar": null,
+   "url": "https://www.independentarabia.com/node/664465/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9/%D9%86%D9%85%D9%88-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D8%A5%D9%84%D9%89-32-%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%85%D9%82%D9%84%D9%82",
+   "summary_en": "The OECD, based in Paris, says the global economy is growing faster than expected but is less able to absorb shocks as risks from the AI boom rise. It raised its growth forecasts to 3.2% this year and 3.3% in 2027, from 2.9% and 3% in September, with large upward revisions for the US, UK and India. AI investment is boosting US output and international trade, but the report also raises questions about AI companies. Persistently high energy prices, an equity correction and a higher risk premium could cut 2027 growth by 0.7 points. The OECD urges governments to help small firms adopt AI, strengthen competition and prepare for a possible hit to jobs.",
+   "summary_ar": "تقول منظمة التعاون الاقتصادي والتنمية، ومقرها باريس، إن الاقتصاد العالمي يتوسع بوتيرة أسرع من المتوقع، لكن قدرته على استيعاب الصدمات تتراجع مع تزايد الأخطار الناجمة عن طفرة الذكاء الاصطناعي. ورفعت المنظمة توقعاتها للنمو إلى 3.2 في المئة هذا العام و3.3 في المئة عام 2027، مقارنة بـ2.9 في المئة وثلاثة في المئة في سبتمبر، مع تعديلات تصاعدية كبيرة للولايات المتحدة والمملكة المتحدة والهند. ويعزز الاستثمار في الذكاء الاصطناعي الإنتاج الأميركي والتجارة الدولية، لكن التقرير يطرح تساؤلات حول شركات الذكاء الاصطناعي. وقد يؤدي استمرار ارتفاع أسعار الطاقة وتصحيح أسواق الأسهم وارتفاع علاوة المخاطرة إلى خفض نمو 2027 بمقدار 0.7 نقطة مئوية. وتدعو المنظمة الحكومات إلى مساعدة الشركات الصغيرة على تبني هذه التقنية، وتعزيز المنافسة، والاستعداد لضربة محتملة لفرص العمل.",
+   "excerpt": "قالت منظمة التعاون الاقتصادي والتنمية إن الاقتصاد العالمي يتوسع بوتيرة أسرع من المتوقع، لكن قدرته على استيعاب الصدمات تتضاءل مع تزايد الأخطار الناجمة عن طفرة الذكاء الاصطناعي."
+  },
+  {
    "id": "414d92d0ff48",
    "source": "indy-ar-new",
    "lang": "ar",
@@ -45,6 +59,20 @@
    "excerpt": "هوت الأسهم الأميركية بعدما جاءت بيانات التوظيف أضعف من المتوقع، وتصاعدت المخاوف في شأن الاستثمارات في الذكاء الاصطناعي، مما بدّد الآمال في ارتفاع الأسهم مع اقتراب نهاية العام، عقب أسابيع من التقلبات الحادة، وتراجع مؤشر \"ناسداك 100\" بما يصل إلى 2.6 في المئة، فيما انخفض مؤشر \"أس…"
   },
   {
+   "id": "f5aeb3ab3cfe",
+   "source": "thenational",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-04T22:54:18+00:00",
+   "title": "Nvidia misses SEC filing deadline due to issues with 'internal control over financial reporting'",
+   "title_ar": "NVIDIA تفوّت موعد تقديم إفصاحها إلى هيئة الأوراق المالية والبورصات الأمريكية بسبب مشكلات في «الرقابة الداخلية على التقارير المالية»",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/",
+   "summary_en": "Nvidia told the US Securities and Exchange Commission it would miss the deadline for its quarterly 10-Q filing, partly because of the ongoing investigation into CEO Jensen Huang. The company said it identified material weaknesses in its internal control over financial reporting. It is also re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules, and said Huang's recent testimony in Washington factored into the delay request. Nvidia shares fell 7.81% on Friday to close at $138.81. Huang admitted an extramarital affair with a technology executive some US officials say was spying for China, raising concerns about export law compliance. He resigned on November 12, and lawmakers from both parties were unhappy with his testimony.",
+   "summary_ar": "أبلغت NVIDIA هيئة الأوراق المالية والبورصات الأميركية بأنها ستتأخر عن موعد تقديم تقريرها الفصلي «10-Q»، ويعود ذلك جزئياً إلى التحقيق الجاري مع رئيسها التنفيذي «جنسن هوانغ». وقالت الشركة إنها رصدت نقاط ضعف جوهرية في ضوابطها الداخلية على التقارير المالية، وإنها تعيد تقييم شحنات معينة من المنتجات الخاضعة للرقابة في تايوان للتأكد من توافقها مع القواعد الأميركية. وأضافت أن شهادة هوانغ الأخيرة في واشنطن كانت من أسباب طلب التأجيل. وانخفض سهم الشركة 7.81 في المئة يوم الجمعة ليغلق عند 138.81 دولار. وكان هوانغ قد أقرّ بعلاقة خارج الزواج مع مديرة في قطاع التقنية يقول بعض المسؤولين الأميركيين إنها تتجسس لصالح الصين، ما أثار مخاوف بشأن الالتزام بقوانين التصدير. وقد استقال في 12 نوفمبر، وأبدى نواب من الحزبين خيبة أمل من إجاباته.",
+   "excerpt": "Company says CEO Jensen Huang's congressional testimony factored into decision to request delay"
+  },
+  {
    "id": "c1c7549dae97",
    "source": "alittihad-feed",
    "lang": "ar",
@@ -85,6 +113,20 @@
    "summary_en": "An opinion column republished by Al Ittihad says AI safety talks were planned alongside the meeting between Donald Trump and Xi Jinping at the APEC summit in Shenzhen. The Chinese statement only said the two countries should strengthen communication and prevent AI security risks, while Trump mentioned \"joint controls\" without details. Treasury Secretary Scott Bessent said they agreed to stop the technology operating autonomously in major military operations. The writer says Chinese firms are taking safety more seriously: Tencent published an 81-page technical document for HY4, DeepSeek had V4 Pro independently tested, and Moonshot reduced cybersecurity capabilities in Kimi K3.1 Pro. The column argues that the self-interest of both countries could bring progress without a treaty.",
    "summary_ar": "يذكر مقال رأي أعادت «الاتحاد» نشره أن محادثات سلامة الذكاء الاصطناعي كانت مقررة على هامش لقاء «دونالد ترامب» و«شي جين بينغ» في قمة أبيك بمدينة «شنتشن». واكتفى البيان الصيني بالقول إن على البلدين تعزيز التواصل ومنع المخاطر الأمنية للذكاء الاصطناعي، بينما تحدث ترامب عن «ضوابط مشتركة» دون تفاصيل. وقال وزير الخزانة «سكوت بيسنت» إنهما اتفقا على منع عمل التكنولوجيا باستقلالية في العمليات العسكرية الكبرى. وترى الكاتبة أن الشركات الصينية باتت تأخذ السلامة بجدية أكبر، فقد نشرت Tencent وثيقة فنية من 81 صفحة عن HY4، وأخضعت DeepSeek نموذج V4 Pro لاختبار مستقل، وخفضت Moonshot قدرات الأمن السيبراني في Kimi K3.1 Pro. ويرى المقال أن المصالح الذاتية للطرفين قد تحقق تقدماً دون معاهدة.",
    "excerpt": "لم يمض وقت طويل على النقاشات حول احتمال أن يشكل الذكاء الاصطناعي تهديداً للبشرية. لكن من الصعب أن تنافس موضوعات مثل السلامة تلك الدراما المثيرة التي تبدو كأنها صُنعت لهوليوود واستحوذت على جانب كبير من صناعة الذكاء الاصطناعي العالمية في الأسابيع الأخيرة."
+  },
+  {
+   "id": "6a964fdf8df0",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-04T19:11:44+00:00",
+   "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+   "title_ar": "أثرى مستثمري العالم يضعون الذكاء الاصطناعي في صميم رهاناتهم المستقبلية الأعلى مخاطرة",
+   "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+   "summary_en": "The UBS Billionaire Ambitions Report 2026 says global billionaire wealth rose nearly 25 percent to a record $19.7 trillion, and the number of billionaires grew 13 percent to 3,302. The report singles out 440 \"moonshot\" billionaires who hold $5.6 trillion and back ambitious, highly uncertain ventures. Nearly 40 percent of their capital targets AI, followed by climate and energy technology, and the US accounts for nearly two-thirds of this wealth. Respondents see AI as the biggest driver of wealth creation and positive social change, and nearly three-quarters plan to invest more in such projects over 15 years. Their top concern is that new technologies could quickly become obsolete.",
+   "summary_ar": "يفيد تقرير «طموحات المليارديرات 2026» الصادر عن UBS بأن ثروة المليارديرات عالمياً ارتفعت بنحو 25 في المئة إلى مستوى قياسي بلغ 19.7 تريليون دولار، وأن عددهم زاد 13 في المئة ليصل إلى 3302. ويبرز التقرير 440 مليارديراً من فئة «المشاريع الطموحة» يملكون 5.6 تريليون دولار ويدعمون مشاريع جريئة شديدة الغموض. ويتجه نحو 40 في المئة من رأسمالهم إلى الذكاء الاصطناعي، يليه مجال تقنيات المناخ والطاقة، وتستحوذ الولايات المتحدة على قرابة ثلثي هذه الثروة. ويعدّ المشاركون الذكاء الاصطناعي أكبر محرّك لخلق الثروة والتغيير الاجتماعي الإيجابي، ويخطط نحو ثلاثة أرباعهم لزيادة استثماراتهم في هذه المشاريع خلال 15 عاماً. وأبرز مخاوفهم أن تتقادم التقنيات الجديدة سريعاً.",
+   "excerpt": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI."
   },
   {
    "id": "3c97335517cf",
@@ -535,6 +577,20 @@
    "excerpt": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments."
   },
   {
+   "id": "868471174bd5",
+   "source": "verge-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-12-03T20:22:46+00:00",
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "title_ar": "شكوى حقوق إنسان ضد OpenAI بسبب انبعاثاتها الملوِّثة للمناخ",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "summary_en": "A complaint filed with the United Nations Human Rights Council alleges that OpenAI is failing to prevent human rights harms linked to climate change from its energy-hungry data centers. ClientEarth and the European think tank Leitmotiv sent it on December 1st to the council's special procedures body. The groups say OpenAI's plans to expand data center capacity through the end of the decade would create as much climate pollution in a year as Ireland and Norway combined. The complaint is not legally binding, but it could prompt a warning letter or investigation and later support lawsuits against AI companies. OpenAI said it has a responsibility to reduce its climate impact and wants to help utilities add clean energy.",
+   "summary_ar": "قُدّمت شكوى إلى مجلس حقوق الإنسان التابع للأمم المتحدة تزعم أن OpenAI لا تمنع الأضرار الحقوقية المرتبطة بتغيّر المناخ والناجمة عن مراكز البيانات الكثيفة الاستهلاك للطاقة. وأرسلت الشكوى في الأول من ديسمبر منظمة ClientEarth ومركز الأبحاث الأوروبي Leitmotiv إلى هيئة «الإجراءات الخاصة» في المجلس. وتقول الجهتان إن خطط OpenAI لتوسيع سعة مراكز البيانات حتى نهاية العقد ستولّد في سنة واحدة تلوثاً مناخياً يعادل ما تنتجه أيرلندا والنرويج معاً. والشكوى غير ملزمة قانونياً، لكنها قد تفضي إلى رسالة تحذير أو تحقيق، وقد تدعم لاحقاً دعاوى قضائية ضد شركات الذكاء الاصطناعي. وذكرت OpenAI أن عليها مسؤولية تقليل أثرها المناخي وأنها تريد مساعدة شركات المرافق على زيادة الطاقة النظيفة.",
+   "excerpt": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges."
+  },
+  {
    "id": "cb5d983504aa",
    "source": "euronews-ar",
    "lang": "ar",
@@ -841,6 +897,34 @@
    "summary_en": "Dubai's Islamic Affairs and Charitable Activities Department is presenting two projects that use artificial intelligence, one for running mosques and one for supporting the judging of Quranic recitations. They are shown at the 46th edition of GITEX Global 2026 in Dubai, running from 7 to 11 December, according to WAM on 3 December. The IACAD 24/7 smart management system covers more than 1,000 mosques with about 1.8 million prayers a year, anticipating operational needs, responding within seconds and monitoring attendance and field coverage. The Virtual Judging Assistant analyses recitations automatically and flags Tajweed rules, while the judges keep the final decision. The department says the projects respond to its teams' needs and follow the Dubai government's AI strategy.",
    "summary_ar": "تعرض دائرة الشؤون الإسلامية والعمل الخيري بدبي مشروعين يوظفان الذكاء الاصطناعي، الأول في إدارة المساجد والثاني في دعم تحكيم التلاوات القرآنية، وذلك خلال الدورة الـ46 من معرض GITEX Global 2026 في دبي التي تقام من 7 إلى 11 ديسمبر، بحسب وكالة أنباء الإمارات (وام) في 3 ديسمبر. يغطي نظام الإدارة الذكية IACAD 24/7 أكثر من 1000 مسجد تُقام فيها نحو 1.8 مليون صلاة سنوياً، ويستشرف الاحتياجات التشغيلية ويستجيب لها خلال ثوانٍ ويتابع الحضور والتغطية الميدانية. ويحلل «مساعد التحكيم الافتراضي» التلاوات آلياً ويرصد الأحكام التجويدية، مع بقاء القرار النهائي بيد المحكّمين. وتقول الدائرة إن المشروعين جاءا استجابةً لاحتياجات فرق العمل وانسجاماً مع استراتيجية حكومة دبي في الذكاء الاصطناعي.",
    "excerpt": "دبي في 3 ديسمبر / وام / تستعرض دائرة الشؤون الإسلامية والعمل الخيري بدبي مشروعين يوظفان تقنيات الذكاء الاصطناعي في إدارة المساجد ودعم تحكيم التلاوات القرآنية لرفع كفاءة العمليات وتطوير الخدمات، وذلك خلال مشاركتها في الدورة الـ46 من معرض \"جيتكس جلوبال 2026\" بدبي من 7 إلى 11…"
+  },
+  {
+   "id": "01e04018a78a",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-12-03T15:48:02+00:00",
+   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "title_ar": "وارن تهاجم هوانغ من NVIDIA بشأن مبيعات الرقائق إلى الصين وصلاته بترامب",
+   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "summary_en": "Senator Elizabeth Warren opened Thursday's Senate Banking Committee hearing with Nvidia CEO Jensen Huang with a harsh statement. The hearing centred on Huang's relationship with Alice Huang, an alleged Chinese spy, AI chip diversion to China, and his reinstatement as CEO. Warren accused him of putting profits ahead of national security, lying about chip sales and smuggling, and lobbying against export-control provisions in last year's defence bill. She also alleged that Trump's Commerce Department cleared Nvidia's exports and pointed to political donations, and said President Trump still owns tens of millions of dollars of Nvidia stock. She said Congress must pass laws to protect the country.",
+   "summary_ar": "افتتحت السيناتور إليزابيث وارن جلسة لجنة الخدمات المصرفية في مجلس الشيوخ يوم الخميس مع الرئيس التنفيذي لشركة Nvidia جينسن هوانغ ببيان حاد. وتركزت الجلسة على علاقة هوانغ بأليس هوانغ المشتبه في أنها جاسوسة صينية، وعلى تحويل رقائق الذكاء الاصطناعي إلى الصين، وعلى إعادته إلى منصب الرئيس التنفيذي. واتهمته وارن بتقديم الأرباح على الأمن القومي، وبالكذب بشأن مبيعات الرقائق والتهريب، وبممارسة ضغوط ضد بنود ضوابط التصدير في قانون الدفاع للعام الماضي. وزعمت أيضاً أن وزارة التجارة في عهد ترامب أجازت صادرات Nvidia، وأشارت إلى تبرعات سياسية، وقالت إن الرئيس دونالد ترامب ما زال يمتلك أسهماً في الشركة بقيمة عشرات الملايين من الدولارات. وقالت إن على الكونغرس إقرار قوانين لحماية البلاد.",
+   "excerpt": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal."
+  },
+  {
+   "id": "8bf746c01fd1",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-03T15:17:42+00:00",
+   "title": "Dew’s new web browser is an Arc alternative with AI agents",
+   "title_ar": "متصفح الويب الجديد من Dew بديل لـ Arc ويضم وكلاء ذكاء اصطناعي",
+   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "summary_en": "The Browser Company is shutting down its Arc browser later this month, and a new alternative called Dew has arrived with similar features plus AI agents for automating workflows. It was built by Mahyad Ghassemibouyaghchi, formerly co-founder and CEO of the SigmaOS browser. Dew offers a sidebar, pinned sites, workspaces, link previews, split-tab view and a command bar, and it uses AI to sort tabs and downloads into folders and to run research agents that can operate the browser. It is free with 500 AI credits per month, with paid plans from $20 for 2,000 credits, and the AI features can be switched off. It currently runs on Macs with Apple Silicon, Windows and Linux are on the roadmap, and the company plans to open-source it.",
+   "summary_ar": "ستغلق شركة The Browser Company متصفح Arc في وقت لاحق من هذا الشهر، وظهر بديل جديد باسم Dew يقدّم ميزات مشابهة مع وكلاء يعتمدون على الذكاء الاصطناعي لأتمتة سير العمل. طوّر المتصفح «ماهياد غسيمي بويغجي»، الشريك المؤسس والرئيس التنفيذي السابق لمتصفح SigmaOS. يوفّر Dew شريطاً جانبياً وتثبيتاً للمواقع ومساحات عمل ومعاينة للروابط وعرضاً مقسّماً للعلامات وشريط أوامر، ويستخدم الذكاء الاصطناعي لفرز العلامات والتنزيلات في مجلدات ولتشغيل وكلاء بحث قادرين على استخدام المتصفح. المتصفح مجاني مع 500 رصيد شهرياً، وتبدأ الخطط المدفوعة من 20 دولاراً مقابل 2,000 رصيد، ويمكن إيقاف ميزات الذكاء الاصطناعي. يعمل حالياً على أجهزة Mac بمعالجات Apple Silicon، ويشمل المخطط دعم Windows وLinux، وتنوي الشركة إتاحة شيفرته المفتوحة.",
+   "excerpt": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
   },
   {
    "id": "79ba6ee54a20",
@@ -2369,6 +2453,20 @@
    "excerpt": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs."
   },
   {
+   "id": "181ebe261a02",
+   "source": "ars-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-12-01T19:17:08+00:00",
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "title_ar": "انسَ المبالغة. إليكم ما تعنيه ورقة Anthropic البحثية حول التشفير فعلاً",
+   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "summary_en": "A research paper drafted with the help of Anthropic AI models, describing a new attack on encryption, caused alarm in the security world over a weekend before its release. When published, it described a highly theoretical quantum attack on MLWE (module learning with errors), the basis of the post-quantum standards ML-KEM and ML-DSA, rather than a practical method. Google's Sophie Schmieg said the attack would take longer than trying every possible key, and the article calls it no practical danger. Still, experts including Scott Aaronson say it shows MLWE is less hard than believed, since it runs in quasi-polynomial rather than exponential time. They expect cryptographers to rethink structured lattice schemes, while unstructured lattices are unaffected.",
+   "summary_ar": "أثار بحث أُعدّ بمساعدة نماذج الذكاء الاصطناعي من Anthropic ويصف هجوماً جديداً على التشفير قلقاً في أوساط الأمن خلال عطلة نهاية الأسبوع قبل نشره. وعند صدوره تبيّن أنه يصف هجوماً كمّياً نظرياً إلى حد بعيد على MLWE (التعلم الوحدوي مع الأخطاء)، وهي أساس معياري التشفير ما بعد الكمّي ML-KEM وML-DSA، وليس طريقة عملية لكسر التشفير. وقالت صوفي شميغ من Google إن الهجوم يستغرق وقتاً أطول من تجربة كل المفاتيح الممكنة، ويرى المقال أنه لا يشكل خطراً عملياً. ومع ذلك يرى خبراء، بينهم سكوت آرونسون، أنه يُظهر أن صعوبة MLWE أقل مما كان يُظن، إذ يعمل في زمن شبه كثير الحدود لا أسّي. ويتوقعون أن يعيد المختصون في التشفير النظر في المنظومات الشبكية المهيكلة، بينما لا تتأثر الشبكات غير المهيكلة.",
+   "excerpt": "New algorithm is wildly impractical. Here's why it matters anyway."
+  },
+  {
    "id": "5b3aeaed1591",
    "source": "register-ai",
    "lang": "en",
@@ -2437,6 +2535,20 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "Cloud biz picks DuckDB as its universal analytics SQL engine"
+  },
+  {
+   "id": "2e82fccf90ea",
+   "source": "nvidia-news",
+   "lang": "en",
+   "uae": false,
+   "topic": "robotics",
+   "published": "2026-12-01T18:00:22+00:00",
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "title_ar": "NVIDIA وAWS تطرحان Vera Rubin للإتاحة العامة على Amazon EC2 دعماً للذكاء الاصطناعي القائم على الوكلاء والذكاء الاصطناعي المادي",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "summary_en": "NVIDIA and AWS announced that Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available for model training, inference and agentic AI. P7-VeraRubin UltraServers deliver 2.3x the GPU compute of P6e-GB300 UltraServers, while P7-Rubin instances deliver 2.6x that of P6-B300 instances. The news, announced at AWS re:Invent, builds on a collaboration that plans for 2 million additional NVIDIA GPUs across AWS infrastructure in 2027-2028. Datadog is using Vera Rubin to scale training and inference for its AI models. The companies also announced software integrations, including NVIDIA Dynamo support in SageMaker HyperPod Inference, and Amazon Ergo, which NVIDIA benchmarks show running 10x faster on Vera Rubin than on GB300.",
+   "summary_ar": "أعلنت NVIDIA وAWS أن خوادم Amazon EC2 P7 UltraServers ومثيلاتها المدعومة بمنصة NVIDIA Vera Rubin، ومنها أنظمة Vera Rubin NVL72، أصبحت متاحة للجميع لتدريب النماذج والاستدلال وتطبيقات الذكاء الاصطناعي الوكيلي. وتوفر خوادم P7-VeraRubin UltraServers قدرة حوسبة رسومية تعادل 2.3 ضعف خوادم P6e-GB300، بينما توفر مثيلات P7-Rubin 2.6 ضعف مثيلات P6-B300. وجاء الإعلان خلال AWS re:Invent، ويبني على تعاون يتضمن نشر مليوني وحدة معالجة رسومية إضافية من NVIDIA في بنية AWS خلال 2027-2028. وتستخدم Datadog منصة Vera Rubin لتوسيع تدريب نماذجها وتشغيلها. كما أُعلن عن تكاملات برمجية، منها دعم NVIDIA Dynamo في Amazon SageMaker HyperPod Inference، ونموذج Amazon Ergo الذي تُظهر اختبارات NVIDIA أن أداءه على Vera Rubin أعلى 10 أضعاف مقارنة بـGB300.",
+   "excerpt": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI."
   },
   {
    "id": "34c5bbb61c7d",
@@ -2537,6 +2649,20 @@
    "excerpt": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow."
   },
   {
+   "id": "574d73863e27",
+   "source": "openai-news",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-01T16:30:00+00:00",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "title_ar": "OpenAI وAWS توسعان شراكتهما في re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "summary_en": "OpenAI announced an expanded partnership with AWS to help enterprises strengthen cyber defenses and move AI into production. Eligible AWS customers can now use GPT-6 Cyber, GPT-6 Sol and GPT-6 Luna on Amazon Bedrock through Daybreak, with GPT-6.2 Cyber coming soon, and JPMorgan Chase is using the Cyber models for red teaming and penetration testing. OpenAI is offering up to $25 million in AWS credits, with $50,000 per eligible customer in essential services industries, expiring March 31, 2027. The companies will also link AWS Continuum with Daybreak to help prioritise and test fixes for code vulnerabilities. In addition, they are launching a joint engineering program that places forward deployed engineers inside customers' own AWS environments.",
+   "summary_ar": "أعلنت OpenAI توسيع شراكتها مع AWS لمساعدة المؤسسات على تعزيز دفاعاتها السيبرانية ونقل الذكاء الاصطناعي إلى مرحلة الإنتاج. ويمكن لعملاء AWS المؤهلين الآن استخدام GPT-6 Cyber وGPT-6 Sol وGPT-6 Luna على Amazon Bedrock عبر Daybreak، على أن يصل GPT-6.2 Cyber قريباً، بينما يستخدم بنك JPMorgan Chase نماذج Cyber في اختبارات الفريق الأحمر واختبار الاختراق. وتقدم OpenAI ما يصل إلى 25 مليون دولار في شكل رصيد على AWS، بواقع 50 ألف دولار لكل عميل مؤهل في قطاعات الخدمات الأساسية، وينتهي الرصيد في 31 مارس 2027. كما ستربط الشركتان AWS Continuum مع Daybreak للمساعدة في ترتيب أولويات الثغرات البرمجية واختبار إصلاحاتها. وتطلقان كذلك برنامجاً هندسياً مشتركاً يضع مهندسين ميدانيين داخل بيئات AWS الخاصة بالعملاء.",
+   "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+  },
+  {
    "id": "9b095e42b08a",
    "source": "albayan",
    "lang": "ar",
@@ -2591,6 +2717,20 @@
    "summary_en": "A research team has released DR Tulu 2, an open deep research agent, together with DR-Anything, a framework that automatically builds simulated search environments for training such agents. The 4B-parameter DR-Tulu2-4B, built without distillation, sets a new state of the art among open agents on 9 of 10 benchmarks and beats Tongyi DeepResearch with a page summarizer by 9.7 points on average. Because search is moved offline, search API costs were $17.52 in simulation versus $4,548 on the live web, and training used a 128,000-token context and up to 150 tool calls. The model weights, methodology, infrastructure and environments are being released as part of the Beyond the Model event.",
    "summary_ar": "أطلق فريق بحثي DR Tulu 2، وهو وكيل مفتوح للبحث المعمّق، إلى جانب DR-Anything، وهو إطار يبني تلقائياً بيئات بحث محاكاة لتدريب هذه الوكلاء. ويحقق النموذج DR-Tulu2-4B، البالغ 4 مليارات مَعلمة ودون استخدام التقطير، مستوى جديداً هو الأفضل بين الوكلاء المفتوحة في 9 من 10 اختبارات، ويتفوق على Tongyi DeepResearch المزوّد بملخّص للصفحات بمعدل 9.7 نقطة. ولأن البحث يجري دون اتصال أثناء التدريب، بلغت تكلفة واجهات البحث 17.52 دولاراً في المحاكاة مقابل 4,548 دولاراً على الويب الحي، واستخدم التدريب نافذة سياق بحجم 128,000 من الوحدات اللغوية وحتى 150 استدعاءً للأدوات. وتُتاح أوزان النموذج والمنهجية والبنية التدريبية والبيئات ضمن فعالية «ما بعد النموذج» (Beyond the Model).",
    "excerpt": "A Blog post by Ai2 on Hugging Face"
+  },
+  {
+   "id": "9481c9bad7bc",
+   "source": "huggingface",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-01T15:50:26+00:00",
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "title_ar": "هندسة الإطار عبر الإعدادات: ما الذي علّمته VAKRA لـ CUGA",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "summary_en": "The team behind the open-source agent CUGA tested it on the VAKRA benchmark with GPT-OSS-120B, improving the agent's harness rather than the model. The changes were native function calling, a configurable tool shortlister and a final-answer pipeline, all offered as reusable settings. CUGA now beats a LangGraph ReAct agent using the same model on all four VAKRA capabilities, and its multihop success rate rose from 19% to 52.8%. On the hardest capability, multihop tasks under policy, it scored 33.4% against 28.8% for GPT-5.5 with a ReAct agent, though scores there remain low. The authors note the results come from one benchmark and one model.",
+   "summary_ar": "اختبر الفريق المطوّر للوكيل المفتوح المصدر CUGA هذا الوكيل على اختبار VAKRA باستخدام GPT-OSS-120B، فحسّن بنية تشغيل الوكيل بدلاً من تغيير النموذج. وشملت التعديلات استدعاء الدوال الأصلي، ومرشِّحاً قابلاً للضبط لاختيار الأدوات، ومسار إجابة نهائية، وكلها متاحة كإعدادات قابلة لإعادة الاستخدام. ويتفوق CUGA الآن على وكيل LangGraph ReAct المبني على النموذج نفسه في القدرات الأربع لـVAKRA، وارتفع معدل نجاحه في المهام متعددة الخطوات من 19% إلى 52.8%. وفي القدرة الرابعة، وهي المهام متعددة الخطوات ضمن سياسات، سجّل 33.4% مقابل 28.8% لوكيل ReAct المبني على GPT-5.5، مع أن النتائج في هذه القدرة ما زالت منخفضة. ويشير الكاتبون إلى أن النتائج مستمدة من اختبار واحد ونموذج واحد.",
+   "excerpt": "A Blog post by IBM Research on Hugging Face"
   },
   {
    "id": "0e520abf19de",
@@ -2803,6 +2943,20 @@
    "excerpt": "رسمت وزارة التربية والتعليم ملامح شراكة تكاملية بين الأسرة والمدرسة لإعداد أجيال قادرة على التعامل مع تقنيات الذكاء الا"
   },
   {
+   "id": "4fde79c0584d",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-01T12:54:39+00:00",
+   "title": "UAE tightens rules on AI use to prevent misuse of national symbols and deepfakes",
+   "title_ar": "الإمارات تشدد القواعد المنظمة لاستخدام الذكاء الاصطناعي لمنع إساءة استخدام الرموز الوطنية والتزييف العميق",
+   "url": "https://gulfnews.com/uae/ajman/uae-tightens-rules-on-ai-use-to-prevent-misuse-of-national-symbols-and-deepfakes-1.500767686",
+   "summary_en": "Ajman Police has warned the public against using artificial intelligence to alter or create images, videos or vehicle decals that depict national symbols or public figures. It also asked people to respect UAE sensibilities and avoid content that offends public decency or conflicts with local customs and traditions. The advisory, issued on Dec 1, aims to promote compliance with media content standards and help people avoid legal consequences. The article places it against the backdrop of the unchecked use of Grok, which produced defaming fake images; in the US, Grok and its operators face legal action, while the UAE's step is described as pre-emptive. It also mentions a media disinformation monitoring system announced earlier in the year and existing advertising rules on national outfits, dialect and cultural symbols.",
+   "summary_ar": "حذّرت شرطة عجمان الجمهور من استخدام الذكاء الاصطناعي في تعديل أو إنشاء صور أو مقاطع فيديو أو ملصقات للمركبات تُظهر رموزاً وطنية أو شخصيات عامة. كما دعت إلى مراعاة الحساسيات في دولة الإمارات وتجنب أي محتوى يخدش الحياء العام أو يتعارض مع العادات والتقاليد المحلية. وصدر التحذير في الأول من ديسمبر بهدف تعزيز الالتزام بمعايير المحتوى الإعلامي ومساعدة الناس على تجنب العواقب القانونية. ويربط المقال ذلك باستخدام Grok دون ضوابط، الذي أدى إلى إنتاج صور مزيفة مسيئة؛ ففي الولايات المتحدة تواجه Grok والجهات المشغّلة له إجراءات قانونية، أما الخطوة الإماراتية فوصفها المقال بأنها استباقية. ويذكر أيضاً نظاماً لرصد التضليل الإعلامي أُعلن عنه في وقت سابق من العام، وقواعد قائمة للإعلانات تخص الأزياء الوطنية واللهجة الإماراتية والرموز الثقافية.",
+   "excerpt": "UAE tightens AI rules to prevent misuse of national symbols, deepfakes, and offensive content, ensuring compliance with media standards and local traditions."
+  },
+  {
    "id": "09f724c34990",
    "source": "albayan",
    "lang": "ar",
@@ -2885,6 +3039,20 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "تواجه شركة «أوبن إيه آي» صعوبات في استكمال جولة تمويل جديدة تستهدف جمع ما يصل إلى 20 مليار دولار، في ظل تزايد تحفظات الم"
+  },
+  {
+   "id": "ab532c9e298e",
+   "source": "skynews-ar-tech",
+   "lang": "ar",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-01T11:03:40+00:00",
+   "title": "بصورة واحدة للوجه.. الذكاء الاصطناعي يقدر خطر الوفاة",
+   "title_ar": null,
+   "url": "https://www.skynewsarabia.com/technology/1908348-%D8%A8%D8%B5%D9%88%D8%B1%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D9%84%D9%84%D9%88%D8%AC%D9%87-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D9%82%D8%AF%D8%B1-%D8%AE%D8%B7%D8%B1-%D8%A7%D9%84%D9%88%D9%81%D8%A7%D8%A9",
+   "summary_en": "Researchers at the University of Copenhagen in Denmark have developed an artificial intelligence model that can estimate a patient's risk of death by analysing a single photograph of the face. In some tests, the model outperformed the traditional methods that hospital emergency departments use to assess how serious a patient's condition is.",
+   "summary_ar": "طوّر باحثون في جامعة كوبنهاغن الدنماركية نموذجاً للذكاء الاصطناعي قادراً على تقدير خطر وفاة المريض من خلال تحليل صورة واحدة لوجهه. وتفوّق النموذج في بعض الاختبارات على الأساليب التقليدية التي تستخدمها أقسام الطوارئ في المستشفيات لتقييم خطورة الحالات المرضية.",
+   "excerpt": "طوّر باحثون في جامعة كوبنهاغن الدنماركية نموذجا للذكاء الاصطناعي قادرا على تقدير خطر وفاة المريض من خلال تحليل صورة واحدة لوجهه. وتفوّق النموذج في بعض الاختبارات على الأساليب التقليدية المستخدمة في أقسام الطوارئ بالمستشفيات لتقييم خطورة الحالات المرضية."
   },
   {
    "id": "b9da48a799dd",
@@ -3011,6 +3179,20 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "تتزايد المخاوف من تحول الذكاء الاصطناعي إلى أداة أكثر فاعلية في تنفيذ الهجمات السيبرانية، مع رصد الحكومة الكندية اختراقا"
+  },
+  {
+   "id": "0c87a819f543",
+   "source": "nvidia-news",
+   "lang": "en",
+   "uae": false,
+   "topic": "robotics",
+   "published": "2026-12-01T10:00:52+00:00",
+   "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "title_ar": "NVIDIA تطور الشبكات اللاسلكية لتكون منصات للذكاء الاصطناعي المادي",
+   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "summary_en": "NVIDIA has announced Aerial Sense, a new open source portfolio that extracts information from 5G and future 6G signals to detect, track and locate objects without dedicated radar hardware. It includes software, developer tools, datasets and sample applications, and NVIDIA estimates up to 1.4x better detection accuracy than non-accelerated methods. Booz Allen is piloting shared AI-RAN infrastructure at 10 government field sites. At AEG Dignity Health Sports Park, a pilot with T-Mobile, Nokia and Vaidio uses it to manage parking. Northeastern University and NVIDIA also plan an AI-native 6G supercomputing testbed, Colosseum 2.0, which Northeastern estimates could serve up to 3,000 researchers in its first three years.",
+   "summary_ar": "أعلنت NVIDIA عن Aerial Sense، وهي مجموعة جديدة مفتوحة المصدر تستخلص معلومات من إشارات الجيل الخامس والجيل السادس مستقبلاً لرصد الأجسام وتتبعها وتحديد مواقعها دون الحاجة إلى معدات رادار مخصصة. وتضم المجموعة برمجيات وأدوات للمطورين ومجموعات بيانات وتطبيقات نموذجية، وتقدّر NVIDIA أن دقة الكشف تتحسن حتى 1.4 ضعف مقارنة بالطرق غير المسرّعة. وتجرّب شركة Booz Allen بنية AI-RAN مشتركة في 10 مواقع ميدانية حكومية. وفي ملعب AEG Dignity Health Sports Park تُستخدم التقنية في تجربة مع T-Mobile وNokia وVaidio لإدارة مواقف السيارات. كما تخطط جامعة نورث إيسترن وNVIDIA لإنشاء منصة اختبار حاسوبية فائقة للجيل السادس تحمل اسم Colosseum 2.0، وتقدّر الجامعة أنها قد تخدم حتى 3,000 باحث في أول ثلاث سنوات.",
+   "excerpt": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world."
   },
   {
    "id": "b2d05ee9dd69",

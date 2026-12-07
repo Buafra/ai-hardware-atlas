@@ -17,6 +17,20 @@
    "excerpt": "GPUzilla to require inventory monitoring for non-US neoclouds, bolster compliance oversight"
   },
   {
+   "id": "9127e30ec259",
+   "source": "sharjah24-ar",
+   "lang": "ar",
+   "uae": false,
+   "topic": "uae",
+   "published": "2026-11-30T19:55:00+00:00",
+   "title": "\"أنثروبيك\" ترجئ تدريب نموذجها الأحدث للذكاء الاصطناعي 6 أسابيع",
+   "title_ar": null,
+   "url": "https://sharjah24.ae/ar/Articles/2026/11/30/Anthropic-delays-next-AI-model-by-six-weeks-to-shore-up-safety",
+   "summary_en": "Anthropic has announced it is postponing the training of its next AI model by at least six weeks, with the aim of strengthening security and safety measures. The company also put forward proposals for regulating the AI sector, though the available text does not spell out what they contain.",
+   "summary_ar": "أعلنت شركة Anthropic تأجيل تدريب نموذجها المقبل للذكاء الاصطناعي لستة أسابيع على الأقل، بهدف تعزيز إجراءات الأمن والسلامة. كما طرحت الشركة مقترحات لتنظيم قطاع الذكاء الاصطناعي، دون أن يوضح النص المتاح تفاصيلها.",
+   "excerpt": "أعلنت شركة أنثروبيك، تأجيل تدريب نموذجها المقبل للذكاء الاصطناعي لستة أسابيع على الأقل، بهدف تعزيز إجراءات الأمن والسلامة، وطرحت مقترحات لتنظيم قطاع الذكاء…"
+  },
+  {
    "id": "f50d2113aa02",
    "source": "sharjah24-en",
    "lang": "en",
@@ -24,10 +38,10 @@
    "topic": "uae",
    "published": "2026-11-30T19:54:00+00:00",
    "title": "Anthropic delays next AI model by six weeks to shore up safety",
-   "title_ar": null,
+   "title_ar": "Anthropic تؤجل نموذجها المقبل للذكاء الاصطناعي ستة أسابيع لتعزيز السلامة",
    "url": "https://sharjah24.ae/en/Articles/2026/11/30/Anthropic-delays-next-AI-model-by-six-weeks-to-shore-up-safety",
-   "summary_en": null,
-   "summary_ar": null,
+   "summary_en": "Anthropic, a California-based company, has delayed its next AI model by six weeks, with the delay running until January. Amodei wrote that the main aim is to gain time to better protect the model's weights from theft and to improve its alignment so it does not go off the rails after training. He said no safety or security incident prompted the decision, and the delay will be extended if the company is not satisfied with progress by then. He described the time as very substantial in a race where leading US firms are rarely more than a few months apart. Anthropic has reassigned dozens of employees to security, safeguards and alignment, and is moving over 100 more.",
+   "summary_ar": "أعلنت شركة Anthropic، ومقرها كاليفورنيا، تأجيل إطلاق نموذجها المقبل للذكاء الاصطناعي ستة أسابيع، على أن يستمر التأجيل حتى يناير. وكتب «أمودي» أن الهدف الرئيسي هو كسب الوقت لحماية أوزان النموذج من السرقة على نحو أفضل، وتحسين مواءمته كي لا يخرج عن السيطرة بعد التدريب. وأكد أن القرار لم يأتِ إثر أي حادثة تتعلق بالسلامة أو الأمن، وأن التأجيل سيمتد إذا لم ترضَ الشركة عن التقدم المحرز بحلول ذلك الموعد. ووصف المهلة بأنها كبيرة جداً في سباق نادراً ما تتجاوز فيه الفجوة بين كبرى الشركات الأمريكية بضعة أشهر. وقد نقلت Anthropic عشرات الموظفين إلى مجالات الأمن والحماية والمواءمة، وتنقل أكثر من 100 آخرين.",
    "excerpt": "Anthropic has postponed training its next state-of-the-art artificial intelligence model by at least six weeks to tighten security and safety, Chief Executive…"
   },
   {
@@ -140,7 +154,7 @@
    "url": "https://sharjah24.ae/ar/Articles/2026/11/30/AL018",
    "summary_en": "British Prime Minister Andy Burnham said on Monday that he had warned that the capabilities of artificial intelligence could develop faster than humans can oversee and control them. The available text is cut off after this point, so it gives no further detail on his remarks.",
    "summary_ar": "قال رئيس وزراء بريطانيا «آندي بيرنام»، يوم الاثنين، إنه حذّر من أن قدرات الذكاء الاصطناعي قد تتطور بوتيرة أسرع من قدرة البشر على الإشراف عليها والتحكم فيها. ويتوقف النص المتاح عند هذه النقطة، ولذلك لا يتضمن تفاصيل إضافية عن تصريحاته.",
-   "excerpt": "قال رئيس وزراء بريطانيا آندي بيرنام، الاثنين، إنه حذر من أن قدرات الذكاء الاصطناعي قد تتطور بوتيرة أسرع من قدرة البشر على الإشراف عليها والتحكم فيها، مما ينذر…"
+   "excerpt": null
   },
   {
    "id": "41d8b4af0dd3",
@@ -1242,11 +1256,11 @@
    "topic": "uae",
    "published": "2026-11-29T15:49:00+00:00",
    "title": "Children’s educational software choices matter more in the AI age",
-   "title_ar": null,
+   "title_ar": "خيارات البرمجيات التعليمية للأطفال أكثر أهمية في عصر الذكاء الاصطناعي",
    "url": "https://sharjah24.ae/en/Articles/2026/11/29/Childrens-educational-software-choices-matter-more-in-the-AI-age",
    "summary_en": "The article says artificial intelligence is increasingly reaching primary school children through educational apps they already use. It refers to two experiments carried out at McGill University in which teachers gave slightly different responses. The available text is cut off, so it does not say what the experiments found.",
    "summary_ar": "يذكر المقال أن الذكاء الاصطناعي يصل بصورة متزايدة إلى تلاميذ المرحلة الابتدائية عبر التطبيقات التعليمية التي يستخدمونها أصلاً. ويشير إلى تجربتين أُجريتا في جامعة ماكغيل، قدّم فيهما المعلمون تقييمات مختلفة بعض الشيء. والنص المتاح مقتطع، ولذلك لا يوضح ما توصلت إليه التجربتان.",
-   "excerpt": "AI is increasingly reaching primary school children through educational apps they already use. In two McGill University experiments, teachers gave slightly…"
+   "excerpt": null
   },
   {
    "id": "ab5e1d380a43",
@@ -1494,11 +1508,11 @@
    "topic": "uae",
    "published": "2026-11-29T06:52:00+00:00",
    "title": "Samsung to debut humanoid robot prototype at CES in January",
-   "title_ar": null,
+   "title_ar": "Samsung تكشف عن نموذج أولي لروبوت بشري في معرض CES في يناير",
    "url": "https://sharjah24.ae/en/Articles/2026/11/29/Samsung-to-debut-humanoid-robot-prototype-at-CES-in-January",
    "summary_en": "Samsung Electronics is preparing to unveil its first humanoid robot prototype publicly at the Consumer Electronics Show (CES) in Las Vegas in January. The available text is cut off and gives no further details.",
    "summary_ar": "تستعد Samsung Electronics للكشف علناً عن أول نموذج أولي لروبوت بشري الشكل لديها خلال معرض الإلكترونيات الاستهلاكية (CES) في لاس فيغاس في يناير. والنص المتاح مقتطع ولا يتضمن تفاصيل أخرى.",
-   "excerpt": "Samsung Electronics is preparing to unveil its first humanoid robot prototype publicly at the Consumer Electronics Show (CES) in Las Vegas in January. The…"
+   "excerpt": null
   },
   {
    "id": "3aed7226a433",
