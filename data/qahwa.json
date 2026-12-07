@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T08:04:00+04:00",
+  "generated_at": "2026-12-07T08:04:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13320,6 +13320,141 @@
       "permalink": "https://www.instagram.com/p/Dgl89IqClbk/",
       "published_at": "2026-12-06T08:04:00+04:00",
       "cover": "images/qahwa/week-10-day-65--1-learn-lesson-47.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-66--1-learn-lesson-48",
+      "kind": "lesson",
+      "lesson": 48,
+      "code": "L48",
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "Voice, dubbing and the line we do not cross",
+        "ar": "الصوت والدبلجة والخط الذي لا نتجاوزه"
+      },
+      "summary": {
+        "en": "Narrating a script you wrote, reading a long document aloud while you drive, and putting one video into another language. For all three the text stays yours; only the delivery is generated.",
+        "ar": "سرد نصّ كتبته، وقراءة مستند طويل بصوت عالٍ وأنت تقود، ونقل فيديو إلى لغة أخرى. وفي الثلاثة يبقى النص لك، والمولَّد هو الأداء فقط."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Voice and dubbing — ==and the line we do not cross==",
+            "body": "Copying a voice is easy now. Permission is the whole question."
+          },
+          "ar": {
+            "title": "الصوت والدبلجة — ==والخط الذي لا نتجاوزه==",
+            "body": "نسخ الصوت صار سهلاً. والسؤال كله هو الإذن."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "What it genuinely does well",
+            "body": "Narrating a script you wrote, reading a long document aloud while you drive, and ==putting one video into another language==. For all three the text stays yours; only the delivery is generated."
+          },
+          "ar": {
+            "title": "ما يُحسنه فعلاً",
+            "body": "سرد نصّ كتبته، وقراءة مستند طويل بصوت عالٍ وأنت تقود، و==نقل فيديو إلى لغة أخرى==. وفي الثلاثة يبقى النص لك، والمولَّد هو الأداء فقط."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "The rule on cloning a voice",
+            "body": "Clone your own voice freely. Clone anyone else's only with ==their permission, in writing==. Not a relative's for a joke, not a colleague's, and never a public figure's — that last one is how most voice scams begin."
+          },
+          "ar": {
+            "title": "القاعدة في استنساخ الصوت",
+            "body": "استنسخ صوتك أنت بحرية. واستنسخ صوت غيرك ==بإذنه، مكتوباً==، فقط. لا صوت قريب على سبيل المزاح، ولا صوت زميل، ولا صوت شخصية عامة أبداً — فمن هنا تبدأ أغلب عمليات الاحتيال الصوتي."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Dubbing still needs a human pass",
+            "body": "Automatic dubbing gets the sentences across and ==mangles the details that matter==: names, numbers, prices and anything said in dialect. Read the transcript before you publish it, not after someone tells you."
+          },
+          "ar": {
+            "title": "الدبلجة ما زالت تحتاج مراجعة بشرية",
+            "body": "الدبلجة التلقائية تنقل الجمل و==تشوّه التفاصيل المهمة==: الأسماء والأرقام والأسعار وكل ما قيل بالعامية. اقرأ النص المكتوب قبل النشر، لا بعد أن ينبّهك أحد."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Dialect is where it is weakest",
+            "body": "Most voices were trained on far more English than Arabic, and on far more formal Arabic than Gulf dialect. For narration, ==standard Arabic is the safer choice== — dialect output still slips into the wrong rhythm."
+          },
+          "ar": {
+            "title": "اللهجة أضعف ما فيه",
+            "body": "أغلب الأصوات تدرّبت على إنجليزية أكثر بكثير من العربية، وعلى فصحى أكثر بكثير من اللهجة الخليجية. وفي السرد تبقى ==الفصحى الخيار الأأمن== — فمخرجات اللهجة ما زالت تقع في إيقاع غير صحيح."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Say that it is generated",
+            "body": "A generated voice that is presented as a real recording is a small lie that ==costs more than it saves== the day someone notices. One line in the caption settles it, and nobody has ever unfollowed over it."
+          },
+          "ar": {
+            "title": "قل إنه صوت مولَّد",
+            "body": "صوت مولَّد يُقدَّم على أنه تسجيل حقيقي كذبة صغيرة ==تكلّف أكثر مما توفّر== يوم ينتبه أحدهم. وسطر واحد في الوصف يحسم الأمر، ولم يُلغِ أحد متابعته بسببه قط."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "Serving it in ==someone else's cup==",
+            "body": "The drink can be excellent. If the name on the cup is not yours, the problem was never the taste."
+          },
+          "ar": {
+            "title": "تقديمها في ==فنجان غيرك==",
+            "body": "قد يكون المشروب ممتازاً. وإذا كان الاسم على الفنجان ليس اسمك، فالمشكلة لم تكن في المذاق يوماً."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "If I am not selling anything, copying a voice is harmless.",
+            "fact": "Consent is about the person, not the profit. A voice used without permission is a problem whether or not money changed hands."
+          },
+          "ar": {
+            "myth": "ما دمت لا أبيع شيئاً فنسخ الصوت لا يضرّ.",
+            "fact": "الإذن يتعلق بالشخص لا بالربح. والصوت المستخدَم بلا إذن مشكلة سواء دخل المال أم لم يدخل."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Rewrite this text as a narration script to be read aloud: short sentences, no brackets or symbols, numbers written as words, and a marked pause between sections."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "أعد كتابة هذا النص كسكربت سرد يُقرأ بصوت عالٍ: جمل قصيرة، بلا أقواس أو رموز، والأرقام مكتوبة بالحروف، ووقفة محددة بين الأقسام."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Your voice, freely — ==anyone else's, with permission=="
+          },
+          "ar": {
+            "title": "صوتك أنت بحرية — ==وصوت غيرك بإذنه=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Rewrite this text as a narration script to be read aloud: short sentences, no brackets or symbols, numbers written as words, and a marked pause between sections.",
+        "ar": "أعد كتابة هذا النص كسكربت سرد يُقرأ بصوت عالٍ: جمل قصيرة، بلا أقواس أو رموز، والأرقام مكتوبة بالحروف، ووقفة محددة بين الأقسام.",
+        "code": "L48"
+      },
+      "permalink": "https://www.instagram.com/p/DgohudMCn-R/",
+      "published_at": "2026-12-07T08:04:00+04:00",
+      "cover": "images/qahwa/week-10-day-66--1-learn-lesson-48.webp",
       "related_concepts": []
     }
   ]
