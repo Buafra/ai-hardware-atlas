@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T08:04:00+04:00",
+  "generated_at": "2026-12-07T20:20:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13455,6 +13455,42 @@
       "permalink": "https://www.instagram.com/p/DgohudMCn-R/",
       "published_at": "2026-12-07T08:04:00+04:00",
       "cover": "images/qahwa/week-10-day-66--1-learn-lesson-48.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-65--3-check-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "One sentence into a video tool gives you a finished video.",
+        "ar": "جملة واحدة في أداة فيديو تعطيك فيديو جاهزاً."
+      },
+      "summary": {
+        "en": "Myth or fact?",
+        "ar": "خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "en": {
+            "title": "One sentence into a video tool ==gives you a finished video.==",
+            "hint": "Vote",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "جملة واحدة في أداة فيديو ==تعطيك فيديو جاهزاً.==",
+            "hint": "صوّت",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-07T20:20:00+04:00",
+      "cover": "images/qahwa/week-10-day-65--3-check-story.webp",
       "related_concepts": []
     }
   ]
