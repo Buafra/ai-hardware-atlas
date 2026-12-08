@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T23:59:34+00:00",
+ "updated_at": "2026-12-08T22:10:21+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -16,6 +16,17 @@
   {
    "id": "amazon/ergo-1.0",
    "name": "Amazon Ergo",
+   "hf": "Amazon-FMR/Ergo",
+   "context": 1048576,
+   "created": 1796147413,
+   "open": true,
+   "params_b": 1105.55,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "amazon/ergo-1.0:tee",
+   "name": "Amazon Ergo (TEE)",
    "hf": "Amazon-FMR/Ergo",
    "context": 1048576,
    "created": 1796147413,
@@ -337,6 +348,17 @@
    "name": "Google: Gemma 4 31B",
    "hf": "google/gemma-4-31B-it",
    "context": 262144,
+   "created": 1775148486,
+   "open": true,
+   "params_b": 31.27,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "google/gemma-4-31b-it:tee",
+   "name": "Google: Gemma 4 31B (TEE)",
+   "hf": "google/gemma-4-31B-it",
+   "context": 131072,
    "created": 1775148486,
    "open": true,
    "params_b": 31.27,
@@ -886,7 +908,7 @@
    "id": "nvidia/nemotron-3.5-lightning",
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "hf": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-   "context": 262144,
+   "context": 1048576,
    "created": 1786452751,
    "open": true,
    "params_b": 31.58,
@@ -1158,6 +1180,17 @@
    "moe": false
   },
   {
+   "id": "qwen/qwen3.5-27b:tee",
+   "name": "Qwen: Qwen3.5-27B (TEE)",
+   "hf": "Qwen/Qwen3.5-27B",
+   "context": 262144,
+   "created": 1772053810,
+   "open": true,
+   "params_b": 27.78,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
    "id": "qwen/qwen3.5-35b-a3b",
    "name": "Qwen: Qwen3.5-35B-A3B",
    "hf": "Qwen/Qwen3.5-35B-A3B",
@@ -1182,6 +1215,17 @@
   {
    "id": "qwen/qwen3.6-27b",
    "name": "Qwen: Qwen3.6 27B",
+   "hf": "Qwen/Qwen3.6-27B",
+   "context": 262144,
+   "created": 1777255064,
+   "open": true,
+   "params_b": 27.78,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "qwen/qwen3.6-27b:tee",
+   "name": "Qwen: Qwen3.6 27B (TEE)",
    "hf": "Qwen/Qwen3.6-27B",
    "context": 262144,
    "created": 1777255064,
@@ -1217,6 +1261,17 @@
    "name": "Qwen: Qwen3.8 27B",
    "hf": "Qwen/Qwen3.8-27B",
    "context": 1024000,
+   "created": 1786722910,
+   "open": true,
+   "params_b": 27.78,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "qwen/qwen3.8-27b:tee",
+   "name": "Qwen: Qwen3.8 27B (TEE)",
+   "hf": "Qwen/Qwen3.8-27B",
+   "context": 262144,
    "created": 1786722910,
    "open": true,
    "params_b": 27.78,
@@ -1697,17 +1752,6 @@
    "moe": false
   },
   {
-   "id": "z-ai/glm-5.2:tee",
-   "name": "Z.ai: GLM 5.2 (TEE)",
-   "hf": "zai-org/GLM-5.2",
-   "context": 1048576,
-   "created": 1781631930,
-   "open": true,
-   "params_b": 753.33,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
    "id": "z-ai/glm-5.3",
    "name": "Z.ai: GLM 5.3",
    "hf": "zai-org/GLM-5.3",
@@ -1834,17 +1878,6 @@
    "hf": null,
    "context": 128000,
    "created": 1733437237,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "amazon/nova-premier-v1",
-   "name": "Amazon: Nova Premier 1.0",
-   "hf": null,
-   "context": 1000000,
-   "created": 1761950332,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -2610,6 +2643,17 @@
    "moe": false
   },
   {
+   "id": "google/gemini-nano-banana-3",
+   "name": "Google: Nano Banana 3",
+   "hf": null,
+   "context": 131072,
+   "created": 1796749366,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
    "id": "google/gemini-3-pro-image-preview",
    "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
    "hf": null,
@@ -2648,6 +2692,17 @@
    "hf": null,
    "context": 1048576,
    "created": 1794247648,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "meta/muse-ember-1.1",
+   "name": "Meta: Muse Ember 1.1",
+   "hf": null,
+   "context": 1048576,
+   "created": 1796741635,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -3924,17 +3979,6 @@
    "hf": null,
    "context": 500000,
    "created": 1790007541,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "stealth/tinsel-alpha",
-   "name": "Tinsel Alpha",
-   "hf": null,
-   "context": 1048576,
-   "created": 1796352012,
    "open": false,
    "params_b": null,
    "params_source": null,
