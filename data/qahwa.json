@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T07:45:00+04:00",
+  "generated_at": "2026-12-08T08:03:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13526,6 +13526,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-08T07:45:00+04:00",
       "cover": "images/qahwa/week-10-day-65--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-67--1-learn-lesson-49",
+      "kind": "lesson",
+      "lesson": 49,
+      "code": "L49",
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "Who owns what AI makes",
+        "ar": "لمن تُنسب أعمال الذكاء الاصطناعي؟"
+      },
+      "summary": {
+        "en": "Most paid tools hand you the rights to what you generate; free tiers often keep more for themselves and may use your inputs for training. This is written in the terms, it differs per tool, and it is the only one of the three you can settle…",
+        "ar": "أغلب الأدوات المدفوعة تمنحك حقوق ما تولّده، أما الباقات المجانية فغالباً تحتفظ لنفسها بأكثر وقد تستخدم مدخلاتك في التدريب. وهذا مكتوب في الشروط، ويختلف بين أداة وأخرى، وهو الوحيد من الثلاثة الذي تحسمه في خمس دقائق."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Who owns ==what AI makes?==",
+            "body": "It is three separate questions, and people keep answering only the first."
+          },
+          "ar": {
+            "title": "لمن تُنسب ==أعمال الذكاء الاصطناعي؟==",
+            "body": "إنها ثلاثة أسئلة منفصلة، والناس يجيبون عن الأول فقط."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "One: what the tool's terms give you",
+            "body": "Most paid tools hand you the rights to what you generate; free tiers often ==keep more for themselves== and may use your inputs for training. This is written in the terms, it differs per tool, and it is the only one of the three you can settle in five minutes."
+          },
+          "ar": {
+            "title": "أولاً: ماذا تمنحك شروط الأداة؟",
+            "body": "أغلب الأدوات المدفوعة تمنحك حقوق ما تولّده، أما الباقات المجانية فغالباً ==تحتفظ لنفسها بأكثر== وقد تستخدم مدخلاتك في التدريب. وهذا مكتوب في الشروط، ويختلف بين أداة وأخرى، وهو الوحيد من الثلاثة الذي تحسمه في خمس دقائق."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Two: whether it can be protected at all",
+            "body": "That is a different question from whether you may use it. In a number of countries, something generated ==with no human authorship== cannot be registered as a protected work. The rules differ from place to place and are still moving."
+          },
+          "ar": {
+            "title": "ثانياً: هل يمكن حمايته أصلاً؟",
+            "body": "وهذا سؤال غير سؤال هل يحق لك استخدامه. ففي عدد من الدول، ما يُولَّد ==دون تأليف بشري== لا يمكن تسجيله كعمل محمي. والقواعد تختلف من مكان لآخر وما زالت تتغير."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Three: whether it copies somebody",
+            "body": "An output that closely resembles an existing work, a real brand or a real person is ==your risk, not the tool's==. The terms that give you the rights almost always leave this one with you — read that clause specifically."
+          },
+          "ar": {
+            "title": "ثالثاً: هل ينسخ أحداً؟",
+            "body": "المخرَج الذي يشبه عملاً قائماً أو علامة تجارية حقيقية أو شخصاً حقيقياً شبهاً قريباً هو ==مسؤوليتك أنت لا الأداة==. والشروط التي تمنحك الحقوق تترك هذا البند لك دائماً تقريباً — فاقرأ ذلك البند تحديداً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Your contribution is the part that counts",
+            "body": "Where protection exists, it tends to follow ==the human work around the output==: your brief, your selection, your edits, your arrangement. Keep the prompts and the drafts. They are the record that you made something."
+          },
+          "ar": {
+            "title": "إسهامك أنت هو ما يُحتسب",
+            "body": "حيث توجد حماية، فهي تتبع عادةً ==العمل البشري المحيط بالمخرَج==: وصفك، واختيارك، وتعديلاتك، وترتيبك. فاحتفظ بالأوامر والمسودات. فهي السجل الذي يثبت أنك صنعت شيئاً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Two places to be careful",
+            "body": "A logo or anything you will register as a mark, and work delivered to a client. In both, ==ask before you generate==, not after — many client contracts now have a clause about this, and it is cheaper to read it early."
+          },
+          "ar": {
+            "title": "موضعان يستحقان الحذر",
+            "body": "الشعار وكل ما ستسجّله كعلامة، والعمل المُسلَّم لعميل. وفي الحالتين ==اسأل قبل أن تولّد== لا بعد — فكثير من عقود العملاء صار فيها بند بهذا الشأن، وقراءته مبكراً أرخص."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "The blend, the recipe ==and the name on the bag==",
+            "body": "Three different things, owned three different ways. Nobody argues about that in a roastery — only in a browser."
+          },
+          "ar": {
+            "title": "الخلطة والوصفة ==والاسم على الكيس==",
+            "body": "ثلاثة أشياء مختلفة، تُملك بثلاث طرق مختلفة. لا أحد يجادل في هذا داخل محمصة — بل في المتصفح فقط."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "I made it with AI, so I own it exactly like anything else I make.",
+            "fact": "Being allowed to use it, being able to protect it, and not infringing anyone are three separate questions with three different answers."
+          },
+          "ar": {
+            "myth": "صنعته بالذكاء الاصطناعي، إذن أملكه تماماً كأي شيء أصنعه.",
+            "fact": "أن يحق لك استخدامه، وأن تستطيع حمايته، وألا تتعدى على أحد — ثلاثة أسئلة منفصلة بثلاث إجابات مختلفة."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "I will paste a tool's terms. Quote the exact lines on three things: who owns the output, whether my inputs are used for training, and who carries the risk of resemblance."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "سألصق شروط أداة. اقتبس الأسطر الدقيقة في ثلاثة أمور: ملكية المخرجات، واستخدام مدخلاتي في التدريب، ومن يتحمّل مسؤولية التشابه."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Read the terms — ==and keep your prompts=="
+          },
+          "ar": {
+            "title": "اقرأ الشروط — ==واحتفظ بأوامرك=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "I will paste a tool's terms. Quote the exact lines on three things: who owns the output, whether my inputs are used for training, and who carries the risk of resemblance.",
+        "ar": "سألصق شروط أداة. اقتبس الأسطر الدقيقة في ثلاثة أمور: ملكية المخرجات، واستخدام مدخلاتي في التدريب، ومن يتحمّل مسؤولية التشابه.",
+        "code": "L49"
+      },
+      "permalink": "https://www.instagram.com/p/DgrGfcPFrWZ/",
+      "published_at": "2026-12-08T08:03:00+04:00",
+      "cover": "images/qahwa/week-10-day-67--1-learn-lesson-49.webp",
       "related_concepts": []
     }
   ]
