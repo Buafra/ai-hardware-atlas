@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T03:32:53+00:00",
+ "updated_at": "2026-12-07T23:59:34+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -322,6 +322,17 @@
    "moe": true
   },
   {
+   "id": "google/gemma-4-26b-a4b-it:tee",
+   "name": "Google: Gemma 4 26B A4B  (TEE)",
+   "hf": "google/gemma-4-26B-A4B-it",
+   "context": 262144,
+   "created": 1775227989,
+   "open": true,
+   "params_b": 25.81,
+   "params_source": "huggingface",
+   "moe": true
+  },
+  {
    "id": "google/gemma-4-31b-it",
    "name": "Google: Gemma 4 31B",
    "hf": "google/gemma-4-31B-it",
@@ -384,6 +395,17 @@
    "created": 1795589560,
    "open": true,
    "params_b": 127.92,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "inclusionai/ling-3.2-flash",
+   "name": "inclusionAI: Ling 3.2 Flash",
+   "hf": "inclusionAI/Ling-3.2-flash",
+   "context": 262144,
+   "created": 1794591958,
+   "open": true,
+   "params_b": 572.57,
    "params_source": "huggingface",
    "moe": false
   },
@@ -699,7 +721,7 @@
    "id": "mistralai/mistral-small-3.2-24b-instruct",
    "name": "Mistral: Mistral Small 3.2 24B",
    "hf": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
-   "context": 256000,
+   "context": 131072,
    "created": 1750443016,
    "open": true,
    "params_b": 24.01,
@@ -1224,6 +1246,17 @@
    "moe": true
   },
   {
+   "id": "qwen/qwen4-35b-a3b:tee",
+   "name": "Qwen: Qwen4 35B A3B (TEE)",
+   "hf": "Qwen/Qwen4-35B-A3B",
+   "context": 1048576,
+   "created": 1796350868,
+   "open": true,
+   "params_b": 56.82,
+   "params_source": "huggingface",
+   "moe": true
+  },
+  {
    "id": "radixark/daisyrose-27b",
    "name": "RadixArk: DaisyRose 27B",
    "hf": "RadixArk/DaisyRose-27B",
@@ -1455,6 +1488,17 @@
    "moe": false
   },
   {
+   "id": "thinkingmachines/inkling-2-mini:tee",
+   "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+   "hf": "thinkingmachines/Inkling-2-Mini",
+   "context": 262144,
+   "created": 1795227585,
+   "open": true,
+   "params_b": 26.39,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
    "id": "thinkingmachines/inkling-2-small",
    "name": "Thinking Machines: Inkling 2 Small",
    "hf": "thinkingmachines/Inkling-2-Small",
@@ -1631,8 +1675,30 @@
    "moe": false
   },
   {
+   "id": "z-ai/glm-5.1:tee",
+   "name": "Z.ai: GLM 5.1 (TEE)",
+   "hf": "zai-org/GLM-5.1",
+   "context": 202752,
+   "created": 1775578025,
+   "open": true,
+   "params_b": 753.86,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
    "id": "z-ai/glm-5.2",
    "name": "Z.ai: GLM 5.2",
+   "hf": "zai-org/GLM-5.2",
+   "context": 1048576,
+   "created": 1781631930,
+   "open": true,
+   "params_b": 753.33,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "z-ai/glm-5.2:tee",
+   "name": "Z.ai: GLM 5.2 (TEE)",
    "hf": "zai-org/GLM-5.2",
    "context": 1048576,
    "created": 1781631930,

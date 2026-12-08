@@ -171,6 +171,20 @@
    "excerpt": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now."
   },
   {
+   "id": "cf7209eb2a7d",
+   "source": "aws-ml",
+   "lang": "en",
+   "uae": false,
+   "topic": "cloud",
+   "published": "2026-11-30T18:55:54+00:00",
+   "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+   "title_ar": "التعامل مع متطلبات قانون الذكاء الاصطناعي في الاتحاد الأوروبي عند الضبط الدقيق للنماذج اللغوية الكبيرة على Amazon SageMaker AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+   "summary_en": "An AWS post explains how organizations fine-tuning large language models on Amazon SageMaker AI can check whether they may become providers of the modified model under the EU AI Act. The European Commission's July 2025 guidelines use training compute as an indicative criterion, namely more than one-third of the original model's compute, with a default threshold of 3.3×10²² FLOPs when pretraining compute is unknown. The post presents the open source Fine-Tuning FLOPs Meter toolkit, which measures a job's compute with one configuration flag, compares it with the thresholds and keeps a JSON record. It notes that obligations for general-purpose AI model providers have applied since August 2, 2025, and that the Commission can enforce them from August 2, 2026.",
+   "summary_ar": "تشرح مقالة على مدونة AWS كيف يمكن للمؤسسات التي تضبط نماذج لغوية كبيرة على Amazon SageMaker AI أن تتحقق مما إذا كانت قد تصبح جهة مزوِّدة للنموذج المعدَّل بموجب قانون الذكاء الاصطناعي الأوروبي. وتعتمد إرشادات المفوضية الأوروبية الصادرة في يوليو 2025 على حجم الحوسبة المستخدمة في التدريب معياراً استرشادياً، وهو أكثر من ثلث حوسبة النموذج الأصلي، مع حد افتراضي قدره 3.3×10²² FLOPs عند عدم معرفة حوسبة التدريب المسبق. وتعرض المقالة أداة Fine-Tuning FLOPs Meter مفتوحة المصدر، التي تقيس حوسبة المهمة بإعداد واحد وتقارنها بالحدود وتحفظ سجلاً بصيغة JSON. وتشير إلى أن التزامات مزودي نماذج الذكاء الاصطناعي العامة الأغراض سارية منذ 2 أغسطس 2025، وأن للمفوضية إنفاذها اعتباراً من 2 أغسطس 2026.",
+   "excerpt": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation."
+  },
+  {
    "id": "a3ada43ea590",
    "source": "register-ai",
    "lang": "en",
@@ -183,6 +197,20 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "What 2024 AI headline summary disaster?"
+  },
+  {
+   "id": "dc902ab0ee5a",
+   "source": "mittr-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "health",
+   "published": "2026-11-30T18:19:07+00:00",
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "title_ar": "الذكاء الاصطناعي يساعد في حل المشكلة الأولى في الرياضيات. وماذا بعد؟",
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "summary_en": "MIT Technology Review reports that Levent Alpöge, a mathematician at Anthropic, used Claude to help crack the Riemann hypothesis, widely seen as maths' most famous unsolved problem. Cambridge mathematician Timothy Gowers called it an amazing moment but said it is unclear what comes next. The piece notes speculation about AGI and rumours of new maths results that could break encryption, plus hopes that AI will now tackle biology. It cites Yann LeCun and Novartis CEO Vas Narasimhan, who argue that medicine cannot be checked as quickly as maths. Narasimhan said AI might at best cut drug development from 12 years to eight.",
+   "summary_ar": "تنقل MIT Technology Review أن «ليفينت ألبوج»، عالم الرياضيات في Anthropic، استخدم Claude للمساعدة في حل فرضية ريمان، التي تُعد أشهر مسألة رياضية لم تُحل. ووصف عالم الرياضيات في جامعة كامبريدج «تيموثي غاورز» اللحظة بأنها مذهلة، لكنه قال إن الخطوة التالية غير واضحة. ويشير التقرير إلى تكهنات حول الذكاء الاصطناعي العام وشائعات عن نتائج رياضية جديدة قد تكسر التشفير، إضافة إلى آمال بأن يتجه الذكاء الاصطناعي إلى علم الأحياء. وينقل عن «يان لوكون» ورئيس Novartis التنفيذي «فاس ناراسيمهان» أن الطب لا يمكن التحقق من نتائجه بسرعة الرياضيات. وقال ناراسيمهان إن أقصى ما قد يحققه الذكاء الاصطناعي هو خفض مدة تطوير الدواء من 12 عاماً إلى ثمانية.",
+   "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here."
   },
   {
    "id": "8da2b9e77331",
@@ -351,6 +379,20 @@
    "summary_en": "Google is reversing a policy announced earlier this year that let it train AI models on users' search history unless they turned off search history altogether. The policy covered activity tied to services such as Search, Maps, Shopping, Flights, Hotels, News and Translate. On Monday, Google said it will separate saving search history from permission to use that data for AI training. Users will be able to opt out of having future Search activity used to train generative AI models, and the setting will roll out globally over the coming months. Google gave no reason for the change. Groups including the Electronic Frontier Foundation and the Consumer Federation of America had raised concerns, and the law firm Migliaccio & Rathod LLP announced an investigation on August 26.",
    "summary_ar": "تتراجع Google عن سياسة أعلنتها في وقت سابق من هذا العام كانت تتيح لها تدريب نماذج الذكاء الاصطناعي على سجل بحث المستخدمين ما لم يوقفوا سجل البحث بالكامل. وشملت السياسة النشاط المرتبط بخدمات مثل Search وMaps وShopping وFlights وHotels وNews وTranslate. وقالت الشركة يوم الاثنين إنها ستفصل بين حفظ سجل البحث والسماح باستخدام هذه البيانات في تدريب الذكاء الاصطناعي. وسيتمكن المستخدمون من رفض استخدام نشاطهم المستقبلي في البحث لتدريب نماذج الذكاء الاصطناعي التوليدي، على أن يُطرح الإعداد عالمياً خلال الأشهر المقبلة. ولم تذكر Google سبب هذا التراجع. وكانت منظمات مثل مؤسسة الحدود الإلكترونية واتحاد المستهلكين الأمريكي قد أعربت عن مخاوفها، كما أعلن مكتب المحاماة Migliaccio & Rathod LLP فتح تحقيق في 26 أغسطس.",
    "excerpt": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+  },
+  {
+   "id": "707585796694",
+   "source": "mittr-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-11-30T16:40:30+00:00",
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
+   "title_ar": "ما تحتاج إلى معرفته عن التهديد المحتمل للذكاء الاصطناعي للتشفير",
+   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "summary_en": "MIT Technology Review explains a rumor that a frontier AI lab has made a mathematical breakthrough that makes factoring large numbers much easier, which could affect encryption. The computer scientist Scott Aaronson wrote that he was virtually certain Anthropic and OpenAI had findings relevant to cryptanalysis, and Elon Musk helped spread the story. Factoring large numbers underpins RSA encryption, and Shor's algorithm can already do it efficiently but needs a quantum computer that has not yet been built. The article says there is no evidence beyond rumors, and that even a fast algorithm might not be practical. It adds that much web traffic has already moved to post-quantum key exchange, and that iMessage and WhatsApp do not rely on RSA.",
+   "summary_ar": "تشرح MIT Technology Review شائعة مفادها أن مختبراً رائداً في الذكاء الاصطناعي حقق اختراقاً رياضياً يجعل تحليل الأعداد الكبيرة إلى عواملها الأولية أسهل بكثير، وهو ما قد يؤثر في التشفير. وكتب عالم الحاسوب سكوت آرونسون أنه شبه متأكد من أن شركتي Anthropic وOpenAI لديهما نتائج ذات صلة بتحليل الشيفرات، كما ساهم «إيلون ماسك» في انتشار القصة. ويقوم تشفير RSA على صعوبة تحليل الأعداد الكبيرة، وتستطيع خوارزمية شور (Shor) إنجاز ذلك بكفاءة لكنها تحتاج إلى حاسوب كمومي لم يُبنَ بعد. وتقول المقالة إنه لا يوجد دليل سوى الشائعات، وإن أي خوارزمية سريعة قد لا تكون عملية بالضرورة. وتضيف أن جزءاً كبيراً من حركة الويب تحول بالفعل إلى تبادل مفاتيح مقاوم للحوسبة الكمومية، وأن iMessage وWhatsApp لا تعتمدان على RSA.",
+   "excerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here."
   },
   {
    "id": "610d7c66eb04",
@@ -2675,6 +2717,20 @@
    "summary_en": "The UAE became the first economy to pass 70 percent AI adoption among its working-age population, reaching 73.3 percent in the second quarter of 2026 against a global average of 18.8 percent, the article says. It notes the rate climbed from 59.4 to 64 to 70.1 percent, and links this to policies such as the UAE AI Strategy 2031 and the Dubai Universal Blueprint for AI. In Abu Dhabi, over 40 government entities are moving to a sovereign cloud, and Microsoft 365 Copilot has reached 26,000 civil servants across 27 entities. More than 250,000 people have received AI skills training, toward 1 million learners by 2027. The gap between the Global North (28.8 percent) and the Global South (16.2 percent) widened to 12.6 percentage points.",
    "summary_ar": "تقول المقالة إن الإمارات أصبحت أول اقتصاد في العالم يتجاوز 70% في تبنّي الذكاء الاصطناعي بين السكان في سن العمل، إذ بلغت النسبة 73.3% في الربع الثاني من عام 2026، مقابل متوسط عالمي قدره 18.8%. وتشير إلى أن النسبة ارتفعت من 59.4% إلى 64% ثم 70.1%، وتربط ذلك بسياسات مثل «استراتيجية الإمارات للذكاء الاصطناعي 2031» و«المخطط الشامل لدبي للذكاء الاصطناعي». وفي أبوظبي، تنتقل أكثر من 40 جهة حكومية إلى سحابة سيادية، وقد وصل Microsoft 365 Copilot إلى 26 ألف موظف حكومي في 27 جهة. كما تلقى أكثر من 250 ألف شخص تدريباً على مهارات الذكاء الاصطناعي، تمهيداً لبلوغ مليون متعلّم بحلول 2027. واتسعت الفجوة بين دول الشمال العالمي (28.8%) ودول الجنوب العالمي (16.2%) لتبلغ 12.6 نقطة مئوية.",
    "excerpt": "Discover how the UAE's structural AI adoption is transforming industries, from government to education, setting a global benchmark for innovation."
+  },
+  {
+   "id": "c5b9a4b145fc",
+   "source": "mediaoffice-ar2",
+   "lang": "ar",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-11-27T07:55:00+00:00",
+   "title": "بحضور حمدان بن محمد. . حكومة الإمارات تعلن الدفعة الأولى من شركاء المنظومة التقنية الوطنية للذكاء الاصطناعي المساعد",
+   "title_ar": null,
+   "url": "https://mediaoffice.ae/ar/news/2026/novemebr/27-11/hamdan-bin-mohammed-witnessed-the-uae-governments-announcement",
+   "summary_en": "The UAE Government announced the first cohort of 17 UAE and international partners in the National Agentic AI Technology Ecosystem (FedAI), in the presence of Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum, Crown Prince of Dubai. The list includes G42, Core42, Microsoft, IBM, Oracle, Google, Amazon Web Services and Cohere. FedAI gives federal entities one platform to develop and run Agentic AI applications securely, with access to commercial and open-source models, sovereign hosting and a gateway for browsing approved suppliers. It aims to cut costs and streamline procurement. The National Agentic AI Project targets moving 50% of government services and operations to Agentic AI-supported models within two years.",
+   "summary_ar": "أعلنت حكومة الإمارات الدفعة الأولى من شركاء المنظومة التقنية الوطنية للذكاء الاصطناعي المساعد (FedAI)، وتضم 17 شركة وطنية وعالمية، وذلك بحضور الشيخ حمدان بن محمد بن راشد آل مكتوم، ولي عهد دبي. وتشمل القائمة G42 وCore42 وMicrosoft وIBM وOracle وGoogle وAmazon Web Services وCohere. وتوفر المنظومة منصة موحدة تمكّن الجهات الاتحادية من تطوير تطبيقات الذكاء الاصطناعي المساعد وتشغيلها بأمان، مع الوصول إلى النماذج التجارية ومفتوحة المصدر والاستضافة السيادية وبوابة لاستكشاف الموردين المعتمدين. وتهدف أيضاً إلى خفض التكاليف وتعزيز كفاءة المشتريات. ويستهدف المشروع الوطني تحويل 50% من الخدمات والعمليات الحكومية إلى نماذج مدعومة بالذكاء الاصطناعي المساعد خلال عامين.",
+   "excerpt": "بحضور سموّ الشيخ حمدان بن محمد بن راشد آل مكتوم، ولي عهد دبي، نائب رئيس مجلس الوزراء وزير الدفاع، أعلنت حكومة دولة الإمارات عن الدفعة الأولى من شركاء المنظومة التقنية الوطنية للذكاء الاصطناعي المساعد (FedAI)، والتي تضم 17 شركة وطنية وعالمية رائدة في مجالات الذكاء الاصطناعي…"
   },
   {
    "id": "ed5d703ba634",
@@ -6231,6 +6287,20 @@
    "summary_en": "Japan's Nikkei index rose more than 3% in Tokyo on 24 November, following strong gains on Wall Street. The rise came after Nvidia decided to reappoint Jensen Huang as chief executive, which revived investor enthusiasm for the artificial intelligence sector. The Nikkei gained 3.22% to reach 58254.82 points, recovering from a 5% drop the previous Friday. The broader Topix climbed 2.07% to 3750.45 points after a 4% fall on Friday. Nvidia shares, seen as a key indicator for the AI sector, jumped 31.5% overnight, their biggest daily gain since 9 May 2003.",
    "summary_ar": "ارتفع مؤشر «نيكي» الياباني بأكثر من 3% في طوكيو يوم 24 نوفمبر، تبعاً للمكاسب القوية التي سجلتها «وول ستريت». وجاء هذا الصعود بعد قرار شركة NVIDIA إعادة تعيين «جنسن هوانغ» رئيساً تنفيذياً، وهو ما أعاد حماس المستثمرين تجاه قطاع الذكاء الاصطناعي. وصعد «نيكي» بنسبة 3.22% إلى 58254.82 نقطة، متعافياً من تراجع بلغ 5% يوم الجمعة الماضي. كما ارتفع مؤشر «توبكس» الأوسع نطاقاً بنسبة 2.07% إلى 3750.45 نقطة بعد انخفاض 4% يوم الجمعة. وقفزت أسهم NVIDIA، التي تُعد مؤشراً رئيسياً لقطاع الذكاء الاصطناعي، بنسبة 31.5% خلال الليل، في أكبر مكسب يومي لها منذ التاسع من مايو 2003.",
    "excerpt": "طوكيو في 24 نوفمبر/ وام/ ارتفع المؤشر نيكي الياباني أكثر من 3% اليوم، مقتفيا المكاسب الكبيرة التي شهدتها \"وول ستريت\" بعد أن أدى قرار شركة إنفيديا بإعادة تعيين جنسن هوانج رئيسا تنفيذيا إلى إحياء حماس المستثمرين تجاه قطاع الذكاء الاصطناعي."
+  },
+  {
+   "id": "25e97c2ec05c",
+   "source": "aws-ml",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-11-24T05:01:14+00:00",
+   "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+   "title_ar": "نقدّم Amazon Bedrock Trusted Access API مع Enterprise Frontier Safeguards وEnterprise Data Controls لنماذج Claude",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+   "summary_en": "AWS announced the general availability of the trusted access program API on Amazon Bedrock, a single place to discover, request and enroll in model providers' trusted access programs. It also announced a public preview of the first two offerings, Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), built jointly by AWS and Anthropic. They cover models including Claude Fable, Claude Mythos, and Claude Opus 5.5 and Sonnet 5.5 used through the Cyber Verification Program. Automated safety monitoring creates a Safety Case for customers to review when it finds a risk. With EFS, customers keep their data in their own AWS account, while with EDC retained data sits in Amazon-managed storage. Administrators control who can enroll through IAM policies and service control policies.",
+   "summary_ar": "أعلنت AWS التوافر العام لواجهة برمجة التطبيقات الخاصة ببرامج الوصول الموثوق في Amazon Bedrock، وهي مكان واحد للاطلاع على برامج مزودي النماذج وطلبها والتسجيل فيها. كما أعلنت إتاحة أول عرضين منها بصيغة المعاينة العامة، وهما Anthropic's Enterprise Frontier Safeguards (EFS) وEnterprise Data Controls (EDC)، وقد طُوّرا بالشراكة بين AWS وAnthropic. وتشمل العروض نماذج مثل Claude Fable وClaude Mythos وClaude Opus 5.5 وSonnet 5.5 عند استخدامها عبر Cyber Verification Program. وعندما تكتشف المراقبة الآلية للسلامة خطراً تنشئ حالة سلامة (Safety Case) ليراجعها فريق العميل. ومع EFS يحتفظ العملاء ببياناتهم في حسابهم على AWS، أما مع EDC فتُخزَّن البيانات المحتفظ بها في مساحة تديرها Amazon. ويتحكم المسؤولون فيمن يحق له التسجيل عبر سياسات IAM وسياسات التحكم في الخدمات.",
+   "excerpt": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs."
   },
   {
    "id": "06eee60e5183",
