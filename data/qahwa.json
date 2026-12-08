@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T20:20:00+04:00",
+  "generated_at": "2026-12-08T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13491,6 +13491,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-07T20:20:00+04:00",
       "cover": "images/qahwa/week-10-day-65--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-65--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "One sentence into a video tool gives you a finished video.",
+        "ar": "جملة واحدة في أداة فيديو تعطيك فيديو جاهزاً."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "One sentence into a video tool ==gives you a finished video.==",
+            "body": "Answer: Myth ❌ It gives you a clip of a few seconds. The script, the shot list, the captions and the cut are still your work."
+          },
+          "ar": {
+            "title": "جملة واحدة في أداة فيديو ==تعطيك فيديو جاهزاً.==",
+            "body": "الجواب: خرافة ❌ تعطيك مقطعاً من ثوانٍ قليلة. أما السكربت وقائمة اللقطات والترجمة والمونتاج فتبقى عملك أنت."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-08T07:45:00+04:00",
+      "cover": "images/qahwa/week-10-day-65--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
