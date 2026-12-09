@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T20:20:00+04:00",
+  "generated_at": "2026-12-09T08:04:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13697,6 +13697,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-08T20:20:00+04:00",
       "cover": "images/qahwa/week-10-day-66--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-68--1-learn-lesson-50",
+      "kind": "lesson",
+      "lesson": 50,
+      "code": "L50",
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "Labelling AI content builds trust",
+        "ar": "الإفصاح عن الذكاء الاصطناعي يبني الثقة"
+      },
+      "summary": {
+        "en": "Major platforms detect generated media and attach their own notice, and many tools now write an invisible marker into the file itself that travels with it. The realistic choice is not whether it gets labelled — only whether you said it…",
+        "ar": "المنصات الكبرى تكتشف الوسائط المولَّدة وتضيف إشعارها الخاص، وكثير من الأدوات صارت تكتب علامة غير مرئية داخل الملف نفسه تنتقل معه. فالخيار الواقعي ليس هل سيُوسَم، بل هل قلتها أنت أولاً."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Saying it is AI ==builds trust==",
+            "body": "The label costs you nothing. Being caught costs you the audience."
+          },
+          "ar": {
+            "title": "قول إنه ذكاء اصطناعي ==يبني الثقة==",
+            "body": "الإفصاح لا يكلّفك شيئاً. وأن تُضبَط يكلّفك الجمهور."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "The platforms are already labelling",
+            "body": "Major platforms detect generated media and attach their own notice, and many tools now write ==an invisible marker into the file itself== that travels with it. The realistic choice is not whether it gets labelled — only whether you said it first."
+          },
+          "ar": {
+            "title": "المنصات تضع الملصق أصلاً",
+            "body": "المنصات الكبرى تكتشف الوسائط المولَّدة وتضيف إشعارها الخاص، وكثير من الأدوات صارت تكتب ==علامة غير مرئية داخل الملف نفسه== تنتقل معه. فالخيار الواقعي ليس هل سيُوسَم، بل هل قلتها أنت أولاً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "What actually needs a label",
+            "body": "A synthetic voice or face, a photoreal image of something that ==did not happen==, and anything shaped like a testimonial or a review. These are the ones where a viewer would feel misled."
+          },
+          "ar": {
+            "title": "ما يحتاج إفصاحاً فعلاً",
+            "body": "صوت أو وجه مولَّد، وصورة واقعية لشيء ==لم يحدث==، وكل ما يأخذ شكل شهادة أو تقييم. فهذه هي المواضع التي يشعر فيها المشاهد بأنه ضُلِّل."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "What does not need one",
+            "body": "AI that helped you write, edit, translate, summarise or tidy ==your own ideas== is a tool, like a spellchecker or a camera. Nobody labels the keyboard. Disclose synthetic media, not assistance."
+          },
+          "ar": {
+            "title": "وما لا يحتاج",
+            "body": "ذكاء اصطناعي ساعدك في الكتابة أو التحرير أو الترجمة أو التلخيص أو ترتيب ==أفكارك أنت== هو أداة، كمدقق الإملاء أو الكاميرا. ولا أحد يفصح عن لوحة المفاتيح. أفصِح عن الوسائط المولَّدة لا عن المساعدة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "One line, at the end, in plain words",
+            "body": "\"Image generated with AI\" is enough. A paragraph of legal language reads like ==an apology for your own work== — and people skip it anyway. Short, factual, last line."
+          },
+          "ar": {
+            "title": "سطر واحد، في النهاية، بكلمات بسيطة",
+            "body": "«الصورة مولَّدة بالذكاء الاصطناعي» تكفي. أما فقرة بلغة قانونية فتُقرأ كأنها ==اعتذار عن عملك أنت== — والناس يتجاوزونها على أي حال. قصير، وواقعي، وآخر سطر."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Where it matters most",
+            "body": "Anything about a real person, and anything touching health, money or news. In those four, an unlabelled generated image is not a style choice — it is ==the thing people will remember about you==."
+          },
+          "ar": {
+            "title": "أين يهمّ أكثر؟",
+            "body": "كل ما يخص شخصاً حقيقياً، وكل ما يمسّ الصحة أو المال أو الأخبار. وفي هذه الأربعة لا تكون الصورة المولَّدة بلا إفصاح خياراً جمالياً — بل ==الشيء الذي سيتذكره الناس عنك==."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "The blend is ==written on the menu==",
+            "body": "No good café hides what is in the cup. Saying it is how you get asked for it again."
+          },
+          "ar": {
+            "title": "الخلطة ==مكتوبة في القائمة==",
+            "body": "لا مقهى جيد يخفي ما في الفنجان. وذكرها هو سبب أن يُطلب منك مرة أخرى."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "Saying it is AI will cost me reach and credibility.",
+            "fact": "Concealment that gets found out costs far more — and the platform is likely to label it for you anyway."
+          },
+          "ar": {
+            "myth": "قول إنه ذكاء اصطناعي سيكلّفني الوصول والمصداقية.",
+            "fact": "الإخفاء الذي يُكتشَف يكلّف أكثر بكثير — والمنصة على الأرجح ستضع الملصق عنك على أي حال."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Write me a one-line AI disclosure for this post, in Arabic and in English. Plain words, no legal language, no apology — just what was generated."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "اكتب لي سطر إفصاح واحداً عن الذكاء الاصطناعي لهذا المنشور، بالعربية وبالإنجليزية. كلمات بسيطة، بلا لغة قانونية، وبلا اعتذار — فقط ما الذي وُلِّد."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Say it first — ==before the platform says it for you=="
+          },
+          "ar": {
+            "title": "قلها أولاً — ==قبل أن تقولها المنصة عنك=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Write me a one-line AI disclosure for this post, in Arabic and in English. Plain words, no legal language, no apology — just what was generated.",
+        "ar": "اكتب لي سطر إفصاح واحداً عن الذكاء الاصطناعي لهذا المنشور، بالعربية وبالإنجليزية. كلمات بسيطة، بلا لغة قانونية، وبلا اعتذار — فقط ما الذي وُلِّد.",
+        "code": "L50"
+      },
+      "permalink": "https://www.instagram.com/p/DgtrVjDEffb/",
+      "published_at": "2026-12-09T08:04:00+04:00",
+      "cover": "images/qahwa/week-10-day-68--1-learn-lesson-50.webp",
       "related_concepts": []
     }
   ]
