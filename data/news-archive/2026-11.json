@@ -129,6 +129,20 @@
    "excerpt": "New York Token Exchange champions confidential computing to protect sensitive business data"
   },
   {
+   "id": "ea67f2ffed49",
+   "source": "google-research",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-11-30T19:25:53+00:00",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "title_ar": "تسليط الضوء على مخاطر المناخ مع GenFocal",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "summary_en": "Google Research scientists Leonardo Zepeda-Núñez and Ignacio Lopez-Gomez describe GenFocal, a probabilistic machine learning framework published in Nature Machine Intelligence. It turns coarse global climate simulations, whose grids are roughly 100 kilometres, into 2-hourly regional weather on an approximately 25-kilometre grid. The article says existing downscaling is either too costly, in the case of high-resolution regional models, or distorts the links between temperature, humidity and wind, in the case of statistical methods. Trained on 1980–1999 data and tested on 2010–2019 simulations from the CESM2-LENS2 ensemble, GenFocal generated 80 North Atlantic tropical cyclones, against 78 in ERA5 and 17 in a raw simulation. The team is open-sourcing it on GitHub.",
+   "summary_ar": "يعرض الباحثان في Google Research ليوناردو زيبيدا-نونيز وإغناسيو لوبيز-غوميز إطار GenFocal، وهو نظام للتعلم الآلي الاحتمالي نُشر في مجلة Nature Machine Intelligence. يحوّل الإطار المحاكاة المناخية العالمية الخشنة، التي تبلغ دقة شبكاتها نحو 100 كيلومتر، إلى بيانات طقس إقليمية كل ساعتين على شبكة بدقة نحو 25 كيلومتراً. ويذكر المقال أن الأساليب الحالية إما مكلفة جداً، كما في النماذج الإقليمية عالية الدقة، وإما تشوّه العلاقات بين الحرارة والرطوبة والرياح، كما في الأساليب الإحصائية. وبعد تدريبه على بيانات 1980–1999 واختباره على محاكاة 2010–2019 من المجموعة CESM2-LENS2، أنتج GenFocal ما عدده 80 إعصاراً مدارياً في شمال الأطلسي، مقابل 78 في بيانات ERA5 و17 في المحاكاة الخام. ويطرح الفريق الإطار مفتوح المصدر على GitHub.",
+   "excerpt": null
+  },
+  {
    "id": "374dcb223cd1",
    "source": "verge-ai",
    "lang": "en",
