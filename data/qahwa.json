@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T08:04:00+04:00",
+  "generated_at": "2026-12-09T20:20:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13832,6 +13832,42 @@
       "permalink": "https://www.instagram.com/p/DgtrVjDEffb/",
       "published_at": "2026-12-09T08:04:00+04:00",
       "cover": "images/qahwa/week-10-day-68--1-learn-lesson-50.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-67--3-check-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "If the tool lets you use the output, you can also protect it as your own work.",
+        "ar": "إذا سمحت لك الأداة باستخدام المخرَج فيمكنك أيضاً حمايته كعمل لك."
+      },
+      "summary": {
+        "en": "Myth or fact?",
+        "ar": "خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "en": {
+            "title": "If the tool lets you use the output, ==you can also protect it as your own work.==",
+            "hint": "Vote",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "إذا سمحت لك الأداة باستخدام المخرَج ==فيمكنك أيضاً حمايته كعمل لك.==",
+            "hint": "صوّت",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-09T20:20:00+04:00",
+      "cover": "images/qahwa/week-10-day-67--3-check-story.webp",
       "related_concepts": []
     }
   ]
