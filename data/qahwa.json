@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T20:20:00+04:00",
+  "generated_at": "2026-12-09T20:55:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13868,6 +13868,42 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-09T20:20:00+04:00",
       "cover": "images/qahwa/week-10-day-67--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-68--3-check-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "Every post AI helped with needs an AI label.",
+        "ar": "كل منشور ساعد فيه الذكاء الاصطناعي يحتاج إفصاحاً."
+      },
+      "summary": {
+        "en": "Myth or fact?",
+        "ar": "خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "en": {
+            "title": "Every post AI helped with ==needs an AI label.==",
+            "hint": "Vote",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "كل منشور ساعد فيه الذكاء الاصطناعي ==يحتاج إفصاحاً.==",
+            "hint": "صوّت",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-09T20:55:00+04:00",
+      "cover": "images/qahwa/week-10-day-68--3-check-story.webp",
       "related_concepts": []
     }
   ]
