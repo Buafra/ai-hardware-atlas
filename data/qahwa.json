@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T20:55:00+04:00",
+  "generated_at": "2026-12-10T07:50:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13904,6 +13904,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-09T20:55:00+04:00",
       "cover": "images/qahwa/week-10-day-68--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-67--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "If the tool lets you use the output, you can also protect it as your own work.",
+        "ar": "إذا سمحت لك الأداة باستخدام المخرَج فيمكنك أيضاً حمايته كعمل لك."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "If the tool lets you use the output, ==you can also protect it as your own work.==",
+            "body": "Answer: Myth ❌ Permission to use and ability to protect are different questions. In several countries a work with no human authorship cannot be registered — your own contribution is what counts."
+          },
+          "ar": {
+            "title": "إذا سمحت لك الأداة باستخدام المخرَج ==فيمكنك أيضاً حمايته كعمل لك.==",
+            "body": "الجواب: خرافة ❌ الإذن بالاستخدام والقدرة على الحماية سؤالان مختلفان. ففي عدة دول لا يُسجَّل عمل بلا تأليف بشري — وإسهامك أنت هو ما يُحتسب."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-10T07:50:00+04:00",
+      "cover": "images/qahwa/week-10-day-67--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
