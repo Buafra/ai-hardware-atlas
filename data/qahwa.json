@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T20:20:00+04:00",
+  "generated_at": "2026-12-10T21:01:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -14077,6 +14077,62 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-10T20:20:00+04:00",
       "cover": "images/qahwa/week-10-day-70--3-quiz-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-69--3-challenge-story",
+      "kind": "challenge",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "challenge",
+      "title": {
+        "en": "Design your own banner",
+        "ar": "صمّم بانر حسابك"
+      },
+      "summary": {
+        "en": "Subject · setting · style · framing. Say the aspect ratio, and leave empty space where your name will sit.",
+        "ar": "الموضوع · المكان · الأسلوب · التأطير. اذكر النسبة، واترك مساحة فارغة يجلس فيها اسمك."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Challenge 10: ==Design your own banner==",
+            "body": "Generate the picture, add the words yourself, and post the prompt with it."
+          },
+          "ar": {
+            "title": "التحدّي 10: ==صمّم بانر حسابك==",
+            "body": "ولّد الصورة، وأضف الكلمات بنفسك، وانشر الأمر معها."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "The brief",
+            "body": "Subject · setting · style · framing. Say the aspect ratio, and leave empty space where your name will sit."
+          },
+          "ar": {
+            "title": "الوصف",
+            "body": "الموضوع · المكان · الأسلوب · التأطير. اذكر النسبة، واترك مساحة فارغة يجلس فيها اسمك."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Two rules",
+            "body": "The generator does not write the text — you do. And the caption says it was generated with AI."
+          },
+          "ar": {
+            "title": "قاعدتان",
+            "body": "المولِّد لا يكتب النص — أنت تكتبه. والوصف يقول إنها مولَّدة بالذكاء الاصطناعي."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-10T21:01:00+04:00",
+      "cover": "images/qahwa/week-10-day-69--3-challenge-story.webp",
       "related_concepts": []
     }
   ]
