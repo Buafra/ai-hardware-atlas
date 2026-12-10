@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T07:50:00+04:00",
+  "generated_at": "2026-12-10T07:53:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13939,6 +13939,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-10T07:50:00+04:00",
       "cover": "images/qahwa/week-10-day-67--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-68--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "Every post AI helped with needs an AI label.",
+        "ar": "كل منشور ساعد فيه الذكاء الاصطناعي يحتاج إفصاحاً."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "Every post AI helped with ==needs an AI label.==",
+            "body": "Answer: Myth ❌ Disclose synthetic media — a generated voice, face or photoreal image. Help with writing, editing or translating your own ideas is a tool, like a spellchecker."
+          },
+          "ar": {
+            "title": "كل منشور ساعد فيه الذكاء الاصطناعي ==يحتاج إفصاحاً.==",
+            "body": "الجواب: خرافة ❌ أفصِح عن الوسائط المولَّدة — صوت أو وجه أو صورة واقعية مولَّدة. أما المساعدة في كتابة أفكارك أو تحريرها أو ترجمتها فأداة، كمدقق الإملاء."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-10T07:53:00+04:00",
+      "cover": "images/qahwa/week-10-day-68--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
