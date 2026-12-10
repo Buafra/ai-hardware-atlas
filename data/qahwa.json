@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T07:53:00+04:00",
+  "generated_at": "2026-12-10T08:01:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -13974,6 +13974,72 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-10T07:53:00+04:00",
       "cover": "images/qahwa/week-10-day-68--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-70--1-recap-carousel",
+      "kind": "recap",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "recap",
+      "title": {
+        "en": "Week 10 recap",
+        "ar": "ملخص الأسبوع العاشر"
+      },
+      "summary": {
+        "en": "Making things with AI — and the etiquette that comes with it.",
+        "ar": "أن تصنع بالذكاء الاصطناعي — وآداب ذلك."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Week 10 ==in a few cards==",
+            "body": "Making things with AI — and the etiquette that comes with it."
+          },
+          "ar": {
+            "title": "الأسبوع العاشر ==في بطاقات==",
+            "body": "أن تصنع بالذكاء الاصطناعي — وآداب ذلك."
+          }
+        },
+        {
+          "type": "bullets",
+          "en": {
+            "title": "What we learned",
+            "items": [
+              "Describe subject, setting, style and framing — and never let the generator write the words",
+              "A short video starts as a one-page script with a shot beside every line",
+              "Your own voice freely; anyone else's only with written permission",
+              "Owning it, protecting it and not copying anyone are three separate questions",
+              "Disclose generated media in one plain line, before the platform does it for you"
+            ]
+          },
+          "ar": {
+            "title": "ما تعلّمناه",
+            "items": [
+              "صِف الموضوع والمكان والأسلوب والتأطير — ولا تدع المولِّد يكتب الكلمات أبداً",
+              "الفيديو القصير يبدأ سكربت صفحة واحدة بلقطة بجانب كل سطر",
+              "صوتك أنت بحرية، وصوت غيرك بإذن مكتوب فقط",
+              "الملكية والحماية وعدم نسخ أحد ثلاثة أسئلة منفصلة",
+              "أفصِح عن الوسائط المولَّدة بسطر بسيط، قبل أن تفعلها المنصة عنك"
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Save the week — ==then go make something=="
+          },
+          "ar": {
+            "title": "احفظ الأسبوع — ==ثم اذهب واصنع شيئاً=="
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/p/DgwP1EmEUO0/",
+      "published_at": "2026-12-10T08:01:00+04:00",
+      "cover": "images/qahwa/week-10-day-70--1-recap-carousel.webp",
       "related_concepts": []
     }
   ]
