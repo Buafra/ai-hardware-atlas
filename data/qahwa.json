@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T08:01:00+04:00",
+  "generated_at": "2026-12-10T20:20:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -14040,6 +14040,43 @@
       "permalink": "https://www.instagram.com/p/DgwP1EmEUO0/",
       "published_at": "2026-12-10T08:01:00+04:00",
       "cover": "images/qahwa/week-10-day-70--1-recap-carousel.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-70--3-quiz-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "quiz",
+      "title": {
+        "en": "Which of these needs an AI disclosure?",
+        "ar": "أي هذه يحتاج إفصاحاً عن الذكاء الاصطناعي؟"
+      },
+      "summary": {
+        "en": "Which one needs a label?",
+        "ar": "أيها يحتاج إفصاحاً؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "chip": "quiz",
+          "en": {
+            "title": "Which of these ==needs an AI disclosure?==",
+            "hint": "Pick an answer",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "أي هذه ==يحتاج إفصاحاً عن الذكاء الاصطناعي؟==",
+            "hint": "اختر من الخيارات",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-10T20:20:00+04:00",
+      "cover": "images/qahwa/week-10-day-70--3-quiz-story.webp",
       "related_concepts": []
     }
   ]
