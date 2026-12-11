@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T21:01:00+04:00",
+  "generated_at": "2026-12-11T07:50:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -14133,6 +14133,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-10T21:01:00+04:00",
       "cover": "images/qahwa/week-10-day-69--3-challenge-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-70--3-quiz-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "quiz",
+      "title": {
+        "en": "Which of these needs an AI disclosure?",
+        "ar": "أي هذه يحتاج إفصاحاً عن الذكاء الاصطناعي؟"
+      },
+      "summary": {
+        "en": "Answer: Which one needs a label?",
+        "ar": "الجواب: أيها يحتاج إفصاحاً؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "answer",
+          "en": {
+            "title": "Which of these ==needs an AI disclosure?==",
+            "body": "Answer: The generated photoreal image ✅ Spellchecking and translating your own words are assistance. A realistic picture of something that did not happen is synthetic media — say so in one line."
+          },
+          "ar": {
+            "title": "أي هذه ==يحتاج إفصاحاً عن الذكاء الاصطناعي؟==",
+            "body": "الجواب: الصورة الواقعية المولَّدة ✅ التصحيح الإملائي وترجمة كلماتك أنت مساعدة. أما صورة واقعية لشيء لم يحدث فوسيط مولَّد — قل ذلك في سطر واحد."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-11T07:50:00+04:00",
+      "cover": "images/qahwa/week-10-day-70--3-quiz-story-answer.webp",
       "related_concepts": []
     }
   ]
