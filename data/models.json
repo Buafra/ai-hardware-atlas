@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T03:35:18+00:00",
+ "updated_at": "2026-12-12T03:30:24+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -424,7 +424,7 @@
    "id": "inclusionai/ling-3.2-flash",
    "name": "inclusionAI: Ling 3.2 Flash",
    "hf": "inclusionAI/Ling-3.2-flash",
-   "context": 1048576,
+   "context": 262144,
    "created": 1794591958,
    "open": true,
    "params_b": 572.57,
@@ -1440,17 +1440,6 @@
    "created": 1787148797,
    "open": true,
    "params_b": 8.03,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "tencent/hy3",
-   "name": "Tencent: Hy3",
-   "hf": "tencent/Hy3",
-   "context": 262144,
-   "created": 1783344048,
-   "open": true,
-   "params_b": 298.79,
    "params_source": "huggingface",
    "moe": false
   },
@@ -3050,17 +3039,6 @@
    "moe": false
   },
   {
-   "id": "openai/gpt-5-image",
-   "name": "OpenAI: GPT-5 Image",
-   "hf": null,
-   "context": 400000,
-   "created": 1760447986,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
    "id": "openai/gpt-5-mini",
    "name": "OpenAI: GPT-5 Mini",
    "hf": null,
@@ -3077,17 +3055,6 @@
    "hf": null,
    "context": 400000,
    "created": 1754587402,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "openai/gpt-5-pro",
-   "name": "OpenAI: GPT-5 Pro",
-   "hf": null,
-   "context": 400000,
-   "created": 1759776663,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -3501,22 +3468,11 @@
    "moe": false
   },
   {
-   "id": "openai/o3",
-   "name": "OpenAI: o3",
+   "id": "openai/gpt-6.3-astra",
+   "name": "OpenAI: GPT-6.3 Astra",
    "hf": null,
-   "context": 200000,
-   "created": 1744823457,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "openai/o3-pro",
-   "name": "OpenAI: o3 Pro",
-   "hf": null,
-   "context": 200000,
-   "created": 1749598352,
+   "context": 1050000,
+   "created": 1796996550,
    "open": false,
    "params_b": null,
    "params_source": null,
