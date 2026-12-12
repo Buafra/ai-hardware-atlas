@@ -1,0 +1,37 @@
+{
+  "vendor": "NVIDIA",
+  "model": "NVIDIA Kyber Galaxy (Vera Rubin NVL72 Space Computing Platform)",
+  "level": "Rack scale",
+  "type": "Reference design",
+  "architecture": "Vera Rubin",
+  "memory": "Not stated",
+  "memory_gb": null,
+  "memory_scope": "Rack total",
+  "announcement": "2026-12-01",
+  "release": null,
+  "release_kind": "Not established",
+  "power_w": null,
+  "use": "Orbital data center agentic inference",
+  "notes": "Page does not state memory, power or availability dates. Kyber Galaxy is a space-qualified Vera Rubin NVL72 design codesigned with SpaceX and establishes a reference architecture for partners; availability is on a when-and-if-available basis.",
+  "id": "nvidia-kyber-galaxy-vera-rubin-nvl72-space-computing-platform",
+  "source_reviewed": null,
+  "power_note": "Not documented in this edition",
+  "sources": [
+    {
+      "label": "Announcement",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    }
+  ],
+  "_draft": {
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-12-02T08:09:54+00:00",
+    "source_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+    "evidence": [
+      "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "Kyber Galaxy brings NVIDIA Vera Rubin NVL72 compute into a space-qualified, dense, compact design.",
+      "connects 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs as one accelerated system",
+      "December 1, 2026",
+      "The collaboration will establish a reference architecture for space-qualified NVIDIA systems"
+    ]
+  }
+}
