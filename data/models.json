@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T02:01:55+00:00",
+ "updated_at": "2026-12-15T07:50:21+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -261,6 +261,17 @@
    "hf": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
    "context": 1048576,
    "created": 1792225624,
+   "open": true,
+   "params_b": 763.21,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "hf": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "context": 1048576,
+   "created": 1797250980,
    "open": true,
    "params_b": 763.21,
    "params_source": "huggingface",
