@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T07:50:21+00:00",
+ "updated_at": "2026-12-16T04:56:41+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -395,17 +395,6 @@
    "created": 1784818580,
    "open": true,
    "params_b": 127.49,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "inclusionai/ling-3.0-flash-vl",
-   "name": "inclusionAI: Ling 3.0 Flash VL",
-   "hf": "inclusionAI/Ling-3.0-flash-VL",
-   "context": 131072,
-   "created": 1789056114,
-   "open": true,
-   "params_b": 124.85,
    "params_source": "huggingface",
    "moe": false
   },
@@ -1290,11 +1279,11 @@
    "moe": false
   },
   {
-   "id": "qwen/qwen3.8-flash",
-   "name": "Qwen: Qwen3.8 Flash",
+   "id": "qwen/qwen3.8-flash-next",
+   "name": "Qwen: Qwen3.8 Flash Next",
    "hf": "Qwen/Qwen3.8-Flash-Next",
-   "context": 1000000,
-   "created": 1787773060,
+   "context": 262144,
+   "created": 1797366751,
    "open": true,
    "params_b": 180.0,
    "params_source": "huggingface",
@@ -2577,6 +2566,17 @@
    "moe": false
   },
   {
+   "id": "google/lyria-4",
+   "name": "Google: Lyria 4",
+   "hf": null,
+   "context": 1048576,
+   "created": 1797376078,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
    "id": "google/gemini-2.5-flash-image",
    "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
    "hf": null,
@@ -2670,6 +2670,17 @@
    "hf": null,
    "context": 261795,
    "created": 1793897701,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "juice/juice-1",
+   "name": "MagicPath: Juice 1",
+   "hf": null,
+   "context": 32000,
+   "created": 1797368414,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -3721,6 +3732,17 @@
    "moe": false
   },
   {
+   "id": "qwen/qwen3.8-flash",
+   "name": "Qwen: Qwen3.8 Flash",
+   "hf": null,
+   "context": 1000000,
+   "created": 1787773060,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
    "id": "qwen/qwen3.8-max-0902",
    "name": "Qwen: Qwen3.8 Max (0902)",
    "hf": null,
@@ -3869,6 +3891,17 @@
    "hf": null,
    "context": 1000000,
    "created": 1796133865,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "scaledown/toolcall-fast",
+   "name": "ScaleDown: Toolcall Fast",
+   "hf": null,
+   "context": 100000,
+   "created": 1797356898,
    "open": false,
    "params_b": null,
    "params_source": null,
