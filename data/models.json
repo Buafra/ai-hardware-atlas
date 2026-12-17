@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T02:30:34+00:00",
+ "updated_at": "2026-12-17T16:41:33+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -1275,17 +1275,6 @@
    "created": 1786722910,
    "open": true,
    "params_b": 27.78,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "qwen/qwen3.8-flash-next",
-   "name": "Qwen: Qwen3.8 Flash Next",
-   "hf": "Qwen/Qwen3.8-Flash-Next",
-   "context": 262144,
-   "created": 1797366751,
-   "open": true,
-   "params_b": 180.0,
    "params_source": "huggingface",
    "moe": false
   },
@@ -2791,6 +2780,28 @@
    "hf": null,
    "context": 256000,
    "created": 1754079630,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "name": "Mistral: Mistral 5 Flash",
+   "hf": null,
+   "context": 1048576,
+   "created": 1797522689,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "name": "Mistral: Mistral 5 Nano",
+   "hf": null,
+   "context": 1048576,
+   "created": 1797522689,
    "open": false,
    "params_b": null,
    "params_source": null,
