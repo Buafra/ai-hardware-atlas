@@ -3,6 +3,48 @@
  "policy_version": 1,
  "items": [
   {
+   "id": "c8730883b52b",
+   "source": "thenational",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-17T14:06:03+00:00",
+   "title": "Lutnick blames Biden administration for Nvidia chips ending up in China",
+   "title_ar": "لوتنيك يحمّل إدارة بايدن مسؤولية وصول رقائق Nvidia إلى الصين",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/17/howard-lutnick-testimony-denies/",
+   "summary_en": "US senators questioned Commerce Secretary Howard Lutnick on Thursday, and he blamed former president Joe Biden's administration over Nvidia AI chips being smuggled to China. Senator Tim Scott asked why it took so long to put Megaspeed on a restricted list, and Lutnick pointed to Nvidia's own no-sell listing. Chris McGuire of the Council on Foreign Relations said Lutnick was confusing that list with a Commerce letter. Senator John Kennedy pressed him on how China obtained so many advanced chips. The hearing followed Jensen Huang's testimony a week earlier and a CBS News report on a State Department cable warning of industrial-scale chip smuggling. Senators from both parties voiced concern about lax export enforcement.",
+   "summary_ar": "استجوب أعضاء في مجلس الشيوخ الأمريكي وزير التجارة «هاورد لوتنيك» يوم الخميس، وحمّل الوزير إدارة الرئيس السابق «جو بايدن» مسؤولية تهريب رقائق NVIDIA للذكاء الاصطناعي إلى الصين. وسأل السيناتور «تيم سكوت» عن سبب تأخر إدراج Megaspeed في قائمة مقيَّدة، فأشار «لوتنيك» إلى قائمة عدم البيع التي وضعتها NVIDIA بنفسها. وقال «كريس ماكغواير» من مجلس العلاقات الخارجية إن الوزير يخلط بين تلك القائمة ورسالة رسمية من وزارة التجارة. كما ضغط السيناتور «جون كينيدي» عليه بسؤال عن كيفية حصول الصين على هذا العدد من الرقائق المتقدمة. وجاءت الجلسة بعد أسبوع من شهادة «جنسن هوانغ»، وبعد تقرير لشبكة CBS News عن برقية للخارجية الأمريكية تحذر من تهريب رقائق على نطاق صناعي. وعبّر أعضاء من الحزبين عن قلقهم من ضعف إنفاذ قيود التصدير.",
+   "excerpt": "Commerce Secretary's remains defiant during Senate testimony"
+  },
+  {
+   "id": "7383131ac4bf",
+   "source": "euronews-ar",
+   "lang": "ar",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-17T08:03:25+00:00",
+   "title": "غوغل توافق على تسوية بـ935 مليون يورو لخصوصية الأطفال وتسمح للمدارس بإزالة ميزات الذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://arabic.euronews.com/2026/12/17/google-agrees-to-a-935-million-settlement-over-childrens-privacy-and-disables-certain-sear",
+   "summary_en": "Google has agreed to pay $1 billion (€935 million) and let schools remove AI features from its search tool, settling claims brought by the US Federal Trade Commission under children's privacy laws, the agency said on Wednesday. Google said in a blog post that, in the coming months, schools and parents worldwide will be able to choose which search version is enabled for children. Gemini will stay off by default in schools. The FTC called the sum a record for a breach of the children's online privacy rule, and its consumer protection director, Christopher Mufarrige, said parents, not tech firms, decide how children engage with new technologies. Google declined to comment on the fine.",
+   "summary_ar": "وافقت غوغل على دفع مليار دولار (935 مليون يورو) والسماح للمدارس بإزالة ميزات الذكاء الاصطناعي من أداة البحث الخاصة بها، تسويةً لدعاوى تتعلق بقوانين خصوصية الأطفال رفعتها لجنة التجارة الفدرالية الأمريكية، وفق ما أعلنت الهيئة يوم الأربعاء. وقالت غوغل في تدوينة إن المدارس والأهالي حول العالم سيتمكنون خلال الأشهر المقبلة من اختيار نسخة البحث التي يريدون تفعيلها للأطفال، وإن Gemini سيبقى متوقفاً افتراضياً في المدارس. ووصفت اللجنة التسوية بأنها رقم قياسي في انتهاك قاعدة حماية خصوصية الأطفال على الإنترنت. وقال كريستوفر موفاريغ، مدير قسم حماية المستهلك في اللجنة، إن الأهل، وليس شركات التكنولوجيا، هم من يقررون كيف يتفاعل أطفالهم مع التقنيات الجديدة. ورفضت غوغل التعليق على الغرامة.",
+   "excerpt": "سيسمح عملاق التكنولوجيا للمدارس بإيقاف ميزات الذكاء الاصطناعي في البحث، مما يمنح الآباء والمعلمين مزيداً من التحكم في كيفية استخدام الأطفال للتكنولوجيا."
+  },
+  {
+   "id": "8732c295e402",
+   "source": "euronews-ar",
+   "lang": "ar",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-12-17T07:00:36+00:00",
+   "title": "سباق الذكاء الاصطناعي في أوروبا.. أي الدول تتصدر المشهد وأيها يتخلف عن الركب؟",
+   "title_ar": null,
+   "url": "https://arabic.euronews.com/2026/12/17/which-eu-countries-have-the-strongest-overall-capacity-in-ai",
+   "summary_en": "A new research paper ranks the EU's 27 member states by AI economic capacity. Written by Christos Papagiannis of Maastricht University and published in a London School of Economics working paper series, it finds Finland (0.63), Sweden (0.61) and the Netherlands (0.55) strongest, while Bulgaria (0.12), Greece (0.16) and Romania (0.19) rank lowest. The index combines about 20 indicators across inputs, modelling and deployment, and measures capacity rather than economic results. Germany ranks eighth, Spain 13th, France 14th and Italy 15th. Eurostat figures cited say 32.5% of EU firms with 10 or more employees used AI in 2026, more than double the share two years earlier.",
+   "summary_ar": "يصنّف بحث جديد الدول الأعضاء السبع والعشرين في الاتحاد الأوروبي بحسب قدرتها الاقتصادية في مجال الذكاء الاصطناعي. أعد الورقة خريستوس باباغيانيس من جامعة ماستريخت، ونُشرت ضمن سلسلة أوراق عمل لكلية لندن للاقتصاد، وتفيد بأن فنلندا (0.63) والسويد (0.61) وهولندا (0.55) هي الأقوى، في حين تأتي بلغاريا (0.12) واليونان (0.16) ورومانيا (0.19) في ذيل الترتيب. ويجمع المؤشر نحو 20 مؤشراً في ثلاثة مجالات هي المدخلات والنمذجة والنشر، ويقيس القدرة لا النتائج الاقتصادية المتحققة. وتحتل ألمانيا المرتبة الثامنة، وإسبانيا الثالثة عشرة، وفرنسا الرابعة عشرة، وإيطاليا الخامسة عشرة. وبحسب بيانات يوروستات، استخدمت 32.5% من شركات الاتحاد التي تضم 10 موظفين أو أكثر تقنيات الذكاء الاصطناعي في عام 2026، أي أكثر من ضعف النسبة قبل عامين.",
+   "excerpt": "يتسع نطاق استخدام الذكاء الاصطناعي في الاتحاد الأوروبي، لكن جاهزية الدول الأعضاء للاستفادة من إمكاناته تتفاوت بشكل ملحوظ، وفق دراسة حديثة تضع فنلندا والسويد وهولندا في الصدارة، وتكشف عن فجوة بنيوية بين شمال القارة وغربها من جهة، وجنوبها وشرقها من جهة أخرى."
+  },
+  {
    "id": "772b743d4e48",
    "source": "alittihad-feed",
    "lang": "ar",
@@ -15,6 +57,34 @@
    "summary_en": "Google announced on Wednesday that it plans to let schools using its search engine switch off AI features, as part of a settlement with the Federal Trade Commission. Over the coming months, schools at all pre-university levels will be able to choose a version of Google Search without AI tools, while students can still use it to look up information, images and videos. Parents will also be able to turn off AI tools in their children's Google accounts at home.",
    "summary_ar": "أعلنت Google يوم الأربعاء أنها تعتزم السماح للمدارس التي تستخدم محرك البحث الخاص بها بتعطيل ميزات الذكاء الاصطناعي، وذلك في إطار تسوية مع لجنة التجارة الفيدرالية. وخلال الأشهر المقبلة سيكون بإمكان المدارس في مختلف مراحل ما قبل التعليم الجامعي اختيار نسخة من البحث لا تحتوي على أدوات الذكاء الاصطناعي، مع بقاء استخدام التلاميذ للمحرك للبحث عن المعلومات والصور ومقاطع الفيديو. كما سيتمكن الآباء من تعطيل أدوات الذكاء الاصطناعي في حسابات أطفالهم على Google في المنزل.",
    "excerpt": "أعلنت شركة التكنولوجيا جوجل الأميركية اليوم الأربعاء اعتزامها السماح للمدارس التي تستخدم محرك البحث الخاص بها بتفعيل خيار تعطيل تقنيات الذكاء الاصطناعي على محرك البحث في إطار تسوية مع لجنة التجارة الفيدرالية."
+  },
+  {
+   "id": "9762098f81f1",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-16T20:40:00+00:00",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "title_ar": "فضيحة جنسن هوانغ المتكشفة: جدول زمني",
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "summary_en": "Nvidia CEO Jensen Huang is facing a scandal after admitting in 2026 to extramarital affairs, including one with Megaspeed executive Alice Huang, whom U.S. officials believe is a Chinese spy; the two are not related. Megaspeed, a Singapore-based AI infrastructure company, reportedly bought $4.8 billion of Nvidia chips, and the Justice Department has taken over an investigation into suspected illegal chip sharing with China. Huang was removed as CEO, then reinstated less than two weeks later after President Donald Trump intervened. Federal prosecutors in New York charged three men with diverting Nvidia GPUs to Megaspeed. Huang told Congress that Nvidia will supply complete systems and monitor chip deployments, while at a Senate hearing he often answered that he did not recall.",
+   "summary_ar": "يواجه الرئيس التنفيذي لشركة NVIDIA «جنسن هوانغ» فضيحة بعد اعترافه في عام 2026 بعلاقات خارج إطار الزواج، من بينها علاقة مع «أليس هوانغ»، المديرة التنفيذية في Megaspeed، التي يعتقد مسؤولون أميركيون أنها جاسوسة صينية، علماً بأنه لا تربطهما صلة قرابة. وتشير التقارير إلى أن Megaspeed، وهي شركة بنية تحتية للذكاء الاصطناعي مقرها سنغافورة، اشترت رقائق من NVIDIA بقيمة 4.8 مليار دولار، وقد تولت وزارة العدل التحقيق في شبهة تمرير الرقائق إلى الصين بصورة غير قانونية. وأُبعد هوانغ عن منصبه ثم أُعيد إليه بعد أقل من أسبوعين إثر تدخل الرئيس «دونالد ترامب». ووجه مدعون فيدراليون في نيويورك اتهامات إلى ثلاثة رجال بتحويل وحدات GPU من NVIDIA إلى Megaspeed. وأبلغ هوانغ الكونغرس بأن الشركة ستورد أنظمة متكاملة وتراقب أماكن نشر الرقائق، فيما كرر في جلسة بمجلس الشيوخ أنه لا يتذكر.",
+   "excerpt": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+  },
+  {
+   "id": "24e793dbe03a",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-16T20:38:07+00:00",
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "title_ar": "Muse يصل إلى نظارات Meta AI في الولايات المتحدة",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "summary_en": "Meta's AI agent Muse is now rolling out to Meta glasses, initially in beta for users in the U.S. Wearers can talk to it by voice, activate it with a wake word that matches the name they give their Muse, and use it with their conversation histories from other devices and with connected third-party services. Meta says it adds personalization and continuity beyond the earlier AI features, and the agent can use the glasses' camera and microphone and work in the background. Users must still unlock their phones for sensitive information. The article notes privacy criticism of the glasses, including covert recording, and a U.S. lawsuit over reports that contractors reviewed sensitive footage.",
+   "summary_ar": "بدأت Meta طرح مساعدها الذكي Muse على نظارات Meta، في نسخة تجريبية متاحة في البداية للمستخدمين في الولايات المتحدة. ويستطيع مرتدو النظارات التحدث معه بالصوت وتفعيله بكلمة تنبيه هي الاسم الذي يختارونه لـ Muse، كما يمكنه الاطلاع على سجل محادثاتهم على أجهزتهم الأخرى والاتصال بخدمات تابعة لجهات خارجية. وتقول Meta إنه يضيف تخصيصاً واستمرارية في المحادثات عبر الأجهزة مقارنة بميزات الذكاء الاصطناعي السابقة، ويمكنه استخدام كاميرا النظارات وميكروفونها والعمل في الخلفية. ويظل على المستخدمين فتح هواتفهم للوصول إلى المعلومات الحساسة. ويشير المقال إلى انتقادات تتعلق بالخصوصية، منها التصوير الخفي، وإلى دعوى قضائية في الولايات المتحدة بعد تقارير عن مراجعة متعاقدين لمقاطع حساسة.",
+   "excerpt": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
   },
   {
    "id": "dca852d08793",
@@ -31,6 +101,20 @@
    "excerpt": "إذا خسرت الولايات المتحدة المنافسة مع الصين، فلن يكون ذلك بسبب الإفراط في التنظيم، بل بسبب إخفاقها في تأمين مختبرات الذكاء الاصطناعي."
   },
   {
+   "id": "c819d0ec6775",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-16T19:13:34+00:00",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "title_ar": "Cyera، شركة ناشئة في الأمن السيبراني تركز على أمان الوكلاء، تجمع مليار دولار",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "summary_en": "Cybersecurity startup Cyera announced on Wednesday that it raised $1 billion, lifting its valuation to $20 billion from $12 billion in June. Cyberstarts led the round, with Goldman Sachs, Accel, Sequoia, Blackstone and others taking part. New York-headquartered Cyera, founded in 2021 by former members of Israel's Unit 8200, sells an enterprise platform called Omni that monitors and approves AI agent actions in real time, deciding whether an agent may act on given data. A newer addition, Agent Guardian, gives companies visibility into agent activity and runtime control. The company says it will use the money to strengthen its global go-to-market strategy and continue international expansion.",
+   "summary_ar": "أعلنت شركة الأمن السيبراني الناشئة Cyera يوم الأربعاء أنها جمعت مليار دولار، ما رفع تقييمها إلى 20 مليار دولار مقابل 12 مليار دولار في يونيو. وقادت الجولة شركة Cyberstarts، بمشاركة Goldman Sachs وAccel وSequoia وBlackstone وجهات أخرى. وتتخذ Cyera من نيويورك مقراً لها، وقد أسسها عام 2021 أعضاء سابقون في الوحدة 8200 الإسرائيلية، وتبيع منصة للمؤسسات تُدعى Omni تراقب إجراءات الوكلاء الأذكياء وتوافق عليها في الوقت الفعلي، وتحدد ما إذا كان يحق للوكيل التصرف في بيانات معينة. وتتيح إضافة أحدث باسم Agent Guardian للشركات رؤية نشاط الوكلاء والتحكم فيه أثناء التشغيل. وتقول الشركة إنها ستستخدم التمويل لتعزيز استراتيجيتها العالمية للوصول إلى الأسواق ومواصلة التوسع الدولي.",
+   "excerpt": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+  },
+  {
    "id": "e73ca9c17fcd",
    "source": "gn-uae",
    "lang": "en",
@@ -45,6 +129,76 @@
    "excerpt": "Discover how AI is revolutionizing intellectual property protection in the UAE, driving a 22% reduction in counterfeit goods cases."
   },
   {
+   "id": "14a15c302f35",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-16T18:00:00+00:00",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "title_ar": "Cognition تستحوذ على Zellic، وهي ثاني عملية استحواذ لها في مجال الأمن السيبراني خلال شهرين",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "summary_en": "Cognition, maker of the AI coding agent Devin, has acquired Zellic, a security firm best known for its cryptocurrency work, announcing the deal on Wednesday. The acquisition also covers V12, an autonomous application-security agent spun off from Zellic, and Cognition did not disclose the terms. It follows the purchase of Corridor Security less than two months ago. Cognition says cybersecurity will be the most urgent threat for companies in the coming months, as AI models enable easier attacks. Its response is Devin Red Team, released earlier this month, which sends a swarm of agents to look for vulnerabilities. Co-founder Steve Hao said attackers have adopted AI faster than defenders.",
+   "summary_ar": "استحوذت شركة Cognition، المطوّرة للمساعد البرمجي الذكي Devin، على شركة Zellic المتخصصة في الأمن والمعروفة بأعمالها في مجال العملات المشفرة، وأعلنت الصفقة يوم الأربعاء. وتشمل الصفقة أيضاً V12، وهو وكيل ذاتي لأمن التطبيقات انبثق عن Zellic، ولم تكشف Cognition عن شروط الاستحواذ. وجاء ذلك بعد أقل من شهرين على شرائها شركة Corridor Security. وترى الشركة أن الأمن السيبراني سيكون أكثر التهديدات إلحاحاً على الشركات في الأشهر المقبلة، مع تمكين نماذج الذكاء الاصطناعي من هجمات أسهل. وردّها هو منتج Devin Red Team الذي أُطلق مطلع الشهر، ويرسل مجموعة من الوكلاء للبحث عن الثغرات. وقال الشريك المؤسس ستيف هاو إن المهاجمين تبنّوا الذكاء الاصطناعي أسرع من المدافعين.",
+   "excerpt": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+  },
+  {
+   "id": "db43181a3d67",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "education",
+   "published": "2026-12-16T17:39:53+00:00",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "title_ar": "Google ستتيح للمدارس إيقاف الذكاء الاصطناعي في البحث بعد تسوية بقيمة مليار دولار مع لجنة التجارة الفيدرالية",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "summary_en": "Google announced Wednesday that K-12 school administrators will be able to choose a version of Search without AI features such as AI Overviews, AI Mode or Google Lens, showing only web, images, videos, news and books tabs. Parents will get similar controls for their children. The changes, rolling out in the coming months, follow an agreement with the FTC under which Google will pay $1 billion to settle claims it rolled out Gemini to under-13s without parental consent and violated COPPA. Reuters says it is the largest COPPA settlement, surpassing TikTok's $400 million. The article notes Google said in November that AI and Search were deeply integrated, before backlash from schools, parents and politicians. The settlement was expected to be filed Wednesday.",
+   "summary_ar": "أعلنت Google يوم الأربعاء أن مديري المدارس من رياض الأطفال حتى الصف الثاني عشر سيتمكنون من اختيار نسخة من البحث خالية من ميزات الذكاء الاصطناعي مثل AI Overviews وAI Mode وGoogle Lens، بحيث تعرض علامات تبويب الويب والصور والفيديو والأخبار والكتب فقط. وسيحصل أولياء الأمور على ضوابط مماثلة لأطفالهم. وتأتي هذه التغييرات، التي ستُطرح خلال الأشهر المقبلة، بعد اتفاق مع لجنة التجارة الفيدرالية تدفع بموجبه Google مليار دولار لتسوية مزاعم بأنها أطلقت Gemini للأطفال دون 13 عاماً دون موافقة الأهل وخالفت قانون COPPA. وتنقل رويترز أنها أكبر تسوية بموجب هذا القانون، متجاوزةً تسوية TikTok البالغة 400 مليون دولار. ويشير المقال إلى أن Google قالت في نوفمبر إن الذكاء الاصطناعي والبحث متكاملان بعمق، قبل أن تواجه ردود فعل غاضبة من المدارس وأولياء الأمور والسياسيين. ومن المتوقع تقديم التسوية إلى المحكمة يوم الأربعاء.",
+   "excerpt": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+  },
+  {
+   "id": "09e0afba4943",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-16T15:54:58+00:00",
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "title_ar": "تقييم Ramp يقارب الضعف خلال 6 أشهر مع جمع 3 مليارات دولار",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "summary_en": "Expense management company Ramp is raising a $3 billion primary round at a $78 billion valuation, which it says will go toward its financial platform and its AI products. Coatue Management led the round with Thrive Capital, Founders Fund and TPG. It is Ramp's third raise this year, after $1.85 billion at a $60 billion valuation two months ago and $750 million at $44 billion in June. Ramp expects $2.5 billion in annualized revenue by the end of 2026 and handles over $350 billion in annualized payment volume for 100,000 businesses. Its AI tools include Router, Glass and Inspect, and an employee tender is also planned.",
+   "summary_ar": "تجمع شركة Ramp المتخصصة في إدارة النفقات تمويلاً أولياً بقيمة 3 مليارات دولار بتقييم يبلغ 78 مليار دولار، وتقول إنه سيُوجَّه إلى منصتها المالية ومنتجاتها المعتمدة على الذكاء الاصطناعي. وقادت الجولة Coatue Management بمشاركة Thrive Capital وFounders Fund وTPG. وهذه ثالث جولة تمويل لـRamp هذا العام، بعد 1.85 مليار دولار بتقييم 60 ملياراً قبل شهرين، و750 مليون دولار بتقييم 44 ملياراً في يونيو. وتتوقع الشركة إيرادات سنوية مقدّرة بـ2.5 مليار دولار بنهاية 2026، وتعالج أكثر من 350 مليار دولار من حجم المدفوعات السنوي لصالح 100 ألف شركة. وتشمل أدواتها الذكية Router وGlass وInspect، كما يُتوقع إطلاق عرض شراء أسهم للموظفين.",
+   "excerpt": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
+  },
+  {
+   "id": "df2fb08c2cf3",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-16T14:00:00+00:00",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "title_ar": "Adobe ستتيح لمستخدمي Photoshop وLightroom إيقاف الذكاء الاصطناعي التوليدي",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "summary_en": "Adobe announced a new setting in Creative Cloud apps that lets users switch off all generative AI features. The move follows a request from The New York Times that freelance photographers avoid the latest Photoshop version with AI features, and complaints from photographers and creatives on Threads. Users can untick 'Enable generative AI features' in Settings, which greys out tools such as Generative Fill, Generative Remove and Generative Expand, while Subject Select and Masking remain available. The option comes with Photoshop 28.1, Lightroom Classic 16.1 and Lightroom 10.1, and will reach Illustrator and InDesign in January and Premiere and After Effects in spring. Adobe also plans clearer feature naming, better indicators, per-feature controls and enterprise admin controls.",
+   "summary_ar": "أعلنت شركة Adobe عن إعداد جديد في تطبيقات Creative Cloud يتيح للمستخدمين إيقاف جميع ميزات الذكاء الاصطناعي التوليدي. وجاءت الخطوة بعد أن طلبت صحيفة «نيويورك تايمز» من المصورين المستقلين تجنب أحدث إصدار من Photoshop بميزاته الذكية، وبعد شكاوى من مصورين ومبدعين على منصة Threads. ويمكن للمستخدم إلغاء تحديد خيار «Enable generative AI features» من الإعدادات، فتتعطل أدوات مثل Generative Fill وGenerative Remove وGenerative Expand، بينما تبقى أدوات مثل Subject Select وMasking متاحة. ويتوفر الخيار مع Photoshop 28.1 وLightroom Classic 16.1 وLightroom 10.1، وسيصل إلى Illustrator وInDesign في يناير، وإلى Premiere وAfter Effects في الربيع. وتخطط الشركة أيضاً لتوحيد تسمية الميزات وتحسين المؤشرات وإتاحة التحكم في كل ميزة على حدة ومنح مديري المؤسسات صلاحيات التحكم.",
+   "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
+  },
+  {
+   "id": "3e457bc6400d",
+   "source": "verge-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-16T13:00:00+00:00",
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "title_ar": "Skydive من ChatGPT رؤية جامحة لمستقبل الحوسبة بالذكاء الاصطناعي",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "summary_en": "ChatGPT's Skydive is a voice control mode in the ChatGPT desktop app, currently available only on MacOS and only with a Pro account at $100 per month or higher. Users must let it record audio and screen content and access the microphone, though OpenAI says it does not save images or video of the screen. Once enabled, a text bar labelled 'Control computer' appears at the top of the screen, and users can type prompts or use voice. The writer says the experience changed his usual reluctance to talk to technology.",
+   "summary_ar": "«سكاي دايف» (Skydive) في ChatGPT هو وضع للتحكم الصوتي ضمن تطبيق ChatGPT لسطح المكتب، ويتوفر حالياً على نظام MacOS فقط ولمشتركي حساب Pro بسعر 100 دولار شهرياً أو أعلى. ويتطلب الأمر السماح له بتسجيل الصوت ومحتوى الشاشة والوصول إلى الميكروفون، مع أن OpenAI تقول إنها لا تحفظ صوراً أو مقاطع فيديو لما يظهر على الشاشة. وبعد التفعيل يظهر شريط نصي ثابت في أعلى الشاشة بعنوان «Control computer»، ويمكن للمستخدم كتابة طلباته أو استخدام الصوت. ويقول كاتب المقال إن التجربة غيّرت موقفه المعتاد المتحفظ من التحدث إلى التقنية.",
+   "excerpt": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner."
+  },
+  {
    "id": "19fab6397d85",
    "source": "euronews-ar",
    "lang": "ar",
@@ -57,6 +211,62 @@
    "summary_en": "OpenAI said on Tuesday that one of its AI models proved the Beal conjecture, a major mathematical problem with a $1 million prize from the American Mathematical Society. This follows two similar claims since September, on the Navier-Stokes equations and the Riemann hypothesis. Independent researchers have not yet verified any of the three. The proof was successfully translated into the Lean language, but MIT researcher Andrew Sutherland cautioned that such checks do not settle whether it matches what the papers claim. The article adds that recent AI mathematical breakthroughs have worried some in scientific and cybersecurity circles, since encryption relies on mathematics. The White House and the NSA have urged faster moves to post-quantum cryptography.",
    "summary_ar": "أعلنت شركة OpenAI يوم الثلاثاء أن أحد نماذجها للذكاء الاصطناعي أثبت حدسية بيل، وهي مسألة رياضية كبرى تخصص لها الجمعية الرياضية الأمريكية جائزة قدرها مليون دولار. ويأتي ذلك بعد ادعاءين مماثلين منذ سبتمبر بشأن معادلات نافير-ستوكس وفرضية ريمان. ولم يتحقق باحثون مستقلون بعد من أي من الادعاءات الثلاثة. وتُرجم البرهان بنجاح إلى لغة Lean، لكن الباحث في معهد ماساتشوستس للتكنولوجيا «أندرو ساذرلاند» حذّر من أن هذه الفحوصات لا تحسم ما إذا كان البرهان يطابق ما تدعيه الأوراق البحثية. ويضيف المقال أن الاختراقات الرياضية الأخيرة لنماذج الذكاء الاصطناعي أثارت قلق بعض العاملين في الأوساط العلمية والأمن السيبراني، لأن التشفير يعتمد على الرياضيات. وقد دعا البيت الأبيض ووكالة الأمن القومي الأمريكية إلى تسريع الانتقال إلى التشفير ما بعد الكمي.",
    "excerpt": "تقول الشركة إن أحد نماذجها للذكاء الاصطناعي أثبت حدسية بيل، لكن النتيجة لم تُتحقق منها بشكل مستقل بعد، وسط تزايد التساؤلات حول ما قد تعنيه إنجازات الذكاء الاصطناعي الرياضية لأمن الإنترنت."
+  },
+  {
+   "id": "91d0dd82b0c3",
+   "source": "verge-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-16T12:00:00+00:00",
+   "title": "AI shopping is glitchy, messy, and maybe great for business",
+   "title_ar": "التسوق بالذكاء الاصطناعي مليء بالأعطال والفوضى، وربما يكون رائعاً للأعمال",
+   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "summary_en": "The Verge reports that AI shopping agents, once expected to buy things for us, have run into a messier reality. Amazon has blocked AI agents from its site, starting with Perplexity in a case that became a legal battle, and many banks and airlines have also blocked third-party agents, citing privacy and regulatory concerns. Access at eBay and Target is spotty. Reported volumes are small: Uber said agents completed four rides in Q3 and around 500 Uber Eats orders in Halloween week, while consulting firm UST estimated agent purchases would be a fraction of 1 percent of US holiday sales. The Verge found agentic checkout messy during Black Friday and Cyber Monday, and companies describe the field as early-stage.",
+   "summary_ar": "تفيد The Verge بأن وكلاء التسوق بالذكاء الاصطناعي، الذين كان يُنتظر أن يشتروا بدلاً منا، اصطدموا بواقع أكثر تعقيداً. فقد منعت Amazon وكلاء الذكاء الاصطناعي من موقعها، بدءاً بـPerplexity في قضية تحولت إلى نزاع قانوني، كما منعت مصارف وشركات طيران كثيرة الوكلاء الخارجيين مستندة إلى مخاوف تتعلق بالخصوصية والأنظمة. أما الوصول إلى eBay وTarget فمتقطع. والأرقام المعلنة ضئيلة: قالت Uber إن الوكلاء أتموا أربع رحلات فقط في الربع الثالث ونحو 500 طلب في Uber Eats خلال أسبوع الهالوين، بينما قدّرت شركة الاستشارات UST أن مشتريات الوكلاء ستكون جزءاً من واحد في المئة من مبيعات موسم الأعياد في الولايات المتحدة. ووجدت The Verge أن الدفع عبر الوكلاء كان فوضوياً في الجمعة السوداء والاثنين الإلكتروني، وتصف الشركات المجال بأنه في مراحله الأولى.",
+   "excerpt": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and…"
+  },
+  {
+   "id": "a26682a4f051",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-16T11:23:23+00:00",
+   "title": "النظارات الذكية تشعل المنافسة.. «أبل» تستعد للإطلاق و«سامسونغ» تحظرها في مصانع الرقائق",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/economy/1572230",
+   "summary_en": "Competition in AI-powered smart glasses is heating up. Citing TechCrunch, the report says Apple is preparing its first smart glasses, codenamed N50, expected to be unveiled at its developer conference in June 2027 and released later that year. They are expected to be lightweight, with no in-lens displays, and to rely on built-in cameras, microphones and speakers, connecting to an iPhone and using Siri. Samsung's semiconductor unit temporarily banned smart glasses from its facilities days after launching its own Gemini-based pair, citing privacy and trade-secret concerns. Counterpoint Research says global shipments rose 212% year on year in the first half of 2026, with Meta holding 84%.",
+   "summary_ar": "تشتد المنافسة في سوق النظارات الذكية المدعومة بالذكاء الاصطناعي. ووفق تقرير نقله الخبر عن موقع «تك كرانش»، تستعد «أبل» لإطلاق أول نظارات ذكية لها بالاسم الرمزي «N50»، ويُتوقع الكشف عنها في مؤتمر المطورين في يونيو 2027 ثم طرحها في وقت لاحق من العام نفسه. ويُنتظر أن تكون خفيفة الوزن ودون شاشات داخل العدسات، وتعتمد على كاميرات وميكروفونات ومكبرات صوت مدمجة، مع الاتصال بهاتف «آيفون» واستخدام «سيري». في المقابل حظر قسم أشباه الموصلات في «سامسونغ» مؤقتاً دخول النظارات الذكية إلى منشآته بعد أيام من إطلاق نظاراتها الجديدة المعتمدة على «جيميناي»، بسبب مخاوف تتعلق بالخصوصية والأسرار الصناعية. وتشير «كاونتربوينت ريسيرش» إلى أن الشحنات العالمية ارتفعت 212 في المئة على أساس سنوي في النصف الأول من 2026، واستحوذت «ميتا» على 84 في المئة منها.",
+   "excerpt": "تتسارع المنافسة العالمية على سوق النظارات الذكية المدعومة بالذكاء الاصطناعي، إذ تتجه شركة «أبل» لإطلاق أول نظارات ذكية"
+  },
+  {
+   "id": "b6ef0493e15d",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-16T11:22:53+00:00",
+   "title": "ترامب وشي يتفقان على التعاون في صادرات الرقائق إلى الصين",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/economy/business/world-economy/1572225",
+   "summary_en": "US President Donald Trump said Washington is ready to export more chips to China and agreed with Chinese President Xi Jinping to cooperate on the issue, according to China's state news agency Xinhua. The agency did not say which chips are covered or how the understanding would be carried out. The two leaders reached what Xinhua called an important consensus at a dinner on Tuesday at Trump's Doral resort near Miami, after the G20 summit. The talks come as Congress weighs tighter curbs on advanced technology sales to China, including proposals aimed at NVIDIA and ASML, and Beijing has reportedly threatened countermeasures. Xinhua did not mention the trade truce, which is due to end on 10 January.",
+   "summary_ar": "قال الرئيس الأمريكي «دونالد ترامب» إن بلاده مستعدة لتصدير مزيد من الرقائق إلى الصين، واتفق مع نظيره الصيني «شي جين بينغ» على التعاون في هذا المجال، بحسب وكالة «شينخوا» الرسمية. ولم تحدد الوكالة أنواع الرقائق المشمولة ولا آلية تنفيذ التفاهم. وتوصل الرئيسان إلى ما وصفته الوكالة بـ«توافق مهم» خلال مأدبة عشاء مساء الثلاثاء في منتجع «دورال» قرب «ميامي»، بعد انتهاء قمة مجموعة العشرين. ويأتي ذلك فيما يبحث الكونغرس فرض قيود أشد على مبيعات التكنولوجيا المتقدمة إلى الصين، ومنها مقترحات تستهدف NVIDIA وASML، وقد هددت بكين بحسب تقارير إعلامية باتخاذ إجراءات مضادة. ولم تتطرق «شينخوا» إلى الهدنة التجارية المقرر انتهاؤها في 10 يناير.",
+   "excerpt": "أبدى الرئيس الأمريكي دونالد ترامب استعداد بلاده لتصدير مزيد من الرقائق الإلكترونية إلى الصين، فيما اتفق مع نظيره الصيني"
+  },
+  {
+   "id": "d305a9f5ce22",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-16T10:42:50+00:00",
+   "title": "إفادات سرية تضع رئيس «إنفيديا» تحت تدقيق جديد بسبب علاقاته بأجنبيات",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/economy/business/world-economy/1572216",
+   "summary_en": "According to US media reports citing sources, Nvidia CEO Jensen Huang acknowledged in a closed House Intelligence Committee hearing last week previously undisclosed relationships with foreign women, including one from Taiwan and one from Slovenia. The testimony follows lawmakers' questions about his relationship with Alice Huang, a former Megaspeed executive; Megaspeed is a cloud computing firm and Nvidia customer under investigation over suspected diversion of advanced chips to China. His spokesman, John Fisher, says the testimony does not contradict his earlier answer to another committee. Lawmakers are also examining whether the relationships exposed him to foreign pressure, and New York's attorney general is reportedly investigating what Nvidia's board knew.",
+   "summary_ar": "وفق تقارير إعلامية أمريكية استندت إلى مصادر مطلعة، أقر جنسن هوانغ، الرئيس التنفيذي لشركة «إنفيديا»، في جلسة مغلقة للجنة الاستخبارات في مجلس النواب الأمريكي الأسبوع الماضي، بوجود علاقات لم يُكشف عنها سابقاً مع نساء أجنبيات، بينهن امرأة من تايوان وأخرى من سلوفينيا. وتأتي الإفادة بعد أسئلة وجهها نواب بشأن علاقته بأليس هوانغ، المسؤولة السابقة في شركة Megaspeed، وهي شركة حوسبة سحابية وأحد عملاء «إنفيديا» وتخضع لتحقيقات بشأن الاشتباه في تحويل رقائق متقدمة إلى الصين. ويقول المتحدث باسمه، جون فيشر، إن الإفادة لا تتعارض مع ما قاله سابقاً أمام لجنة أخرى. ويبحث المشرعون كذلك ما إذا كانت هذه العلاقات قد عرّضته لضغوط أجنبية، كما أفادت تقارير بأن المدعي العام في ولاية نيويورك يحقق في مدى علم مجلس إدارة الشركة بها.",
+   "excerpt": "أقر جنسن هوانغ، الرئيس التنفيذي لشركة «إنفيديا»، خلال جلسة استماع سرية أمام لجنة الاستخبارات في مجلس النواب الأمريكي، بو"
   },
   {
    "id": "406d0fa6a854",
@@ -157,6 +367,20 @@
    "excerpt": "اتفق الرئيسان الصيني شي جينبينغ والأميركي دونالد ترامب \"على التعاون\" في قطاع أشباه الموصلات خلال لقاء جمعهما في فلوريدا،"
   },
   {
+   "id": "bdbf3bef2122",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-16T03:42:00+00:00",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "title_ar": "Meta تطلق Muse في الهند بعد إجبار Instinct على مغادرة WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "summary_en": "Meta has launched its AI agent Muse in India, WhatsApp's largest market with more than 500 million users, over three months after its U.S. debut. It arrives on iOS first, with Android to follow. Muse handles shopping, briefings, schedules and emails, and connects to tools such as Gmail and Spotify. The Power tier costs ₹1,799 a month and the Maximum tier ₹8,999, while the basic tier is free. The launch follows Meta's cutting off rival agents such as Instinct and Twin from WhatsApp. Sensor Tower estimates about 35 million downloads and $3.1 million in net in-app revenue globally, with growth slowing after a strong North American start.",
+   "summary_ar": "أطلقت Meta وكيلها الذكي Muse في الهند، أكبر أسواق WhatsApp بأكثر من 500 مليون مستخدم، بعد أكثر من ثلاثة أشهر على إطلاقه في الولايات المتحدة. ويتوفر أولاً على iOS على أن يصل لاحقاً إلى Android. ويساعد Muse في التسوق وإعداد الملخصات وإدارة المواعيد والبريد الإلكتروني، ويرتبط بأدوات مثل Gmail وSpotify. وتبلغ تكلفة باقة Power ‏1,799 روبية شهرياً وباقة Maximum ‏8,999 روبية، فيما تبقى الباقة الأساسية مجانية. ويأتي الإطلاق بعد أن قطعت Meta وصول وكلاء منافسين مثل Instinct وTwin إلى WhatsApp. وتقدّر Sensor Tower نحو 35 مليون عملية تنزيل وإيرادات صافية داخل التطبيق بقيمة 3.1 مليون دولار عالمياً، مع تباطؤ النمو بعد بداية قوية في أمريكا الشمالية.",
+   "excerpt": "The Muse app will be available only on iOS in India at launch."
+  },
+  {
    "id": "9b289a0217d4",
    "source": "gn-uae",
    "lang": "en",
@@ -169,6 +393,34 @@
    "summary_en": "The 15th Regional Conference on Combating Intellectual Property Crimes in the Middle East and North Africa is being held in Dubai, with more than 390 delegates from 29 countries. Its theme is artificial intelligence reshaping IP enforcement. Organisers from the Emirates Intellectual Property Association say criminals are using AI to make and market fake goods faster, with the global counterfeit trade estimated at $467 billion. Chairman Major General Dr Abdul Quddus Abdul Razzaq Al Obaidli urged proactive tools and stronger international cooperation. Egyptian IP Authority head Dr Hisham Azmi said ownership of AI-generated content remains unresolved internationally and called for updated legislation.",
    "summary_ar": "تستضيف دبي المؤتمر الإقليمي الخامس عشر لمكافحة جرائم الملكية الفكرية في الشرق الأوسط وشمال أفريقيا، بمشاركة أكثر من 390 مندوباً من 29 دولة، تحت عنوان «الذكاء الاصطناعي: إعادة تشكيل منظومة إنفاذ الملكية الفكرية». ويقول منظمو المؤتمر من جمعية الإمارات للملكية الفكرية إن المجرمين يستخدمون الذكاء الاصطناعي لإنتاج السلع المقلدة وتسويقها بسرعة أكبر، وتُقدَّر قيمة تجارة السلع المقلدة عالمياً بـ467 مليار دولار. ودعا رئيس مجلس إدارة الجمعية اللواء الدكتور عبد القدوس عبد الرزاق العبيدلي إلى تطوير أدوات استباقية وتعزيز التعاون الدولي. وقال رئيس الهيئة المصرية للملكية الفكرية الدكتور هشام عزمي إن مسألة ملكية المحتوى الذي ينتجه الذكاء الاصطناعي لا تزال دون حسم دولياً، ودعا إلى تحديث التشريعات.",
    "excerpt": "The UAE hosts a key conference on AI's impact on intellectual property, addressing challenges in combating counterfeiting and protecting global innovation."
+  },
+  {
+   "id": "244b9197c2f1",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-15T23:48:41+00:00",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "title_ar": "Allstate تقر أخيراً بأن العطل التقني الضخم سببته هجمات سيبرانية مدعومة بالذكاء الاصطناعي",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "summary_en": "Allstate has said in a new SEC filing that a systems outage, which it had earlier described to employees as \"necessary\", stemmed from what it now believes were AI-driven cyberattacks. The company says suspicious activity began on November 18, 2026, and it had to take applications offline and suspend access to other systems. It is still investigating the full scope and impact, and does not expect a material effect on its financial condition. Agents reportedly lost business and were left uninformed. Allstate has offered them financial assistance of $500 to $15,000, averaging about $2,000. It is working with law enforcement and responding to regulators. Athene, MetLife and Principal Financial have also reported recent cyber incidents.",
+   "summary_ar": "أعلنت شركة Allstate في إفصاح جديد قدمته إلى هيئة الأوراق المالية والبورصات الأميركية أن انقطاع أنظمتها، الذي وصفته سابقاً أمام موظفيها بأنه «ضروري»، ناجم عن هجمات إلكترونية تعتقد الآن أنها مدعومة بالذكاء الاصطناعي. وتقول الشركة إن نشاطاً مشبوهاً بدأ في 18 نوفمبر 2026، ما اضطرها إلى إيقاف تطبيقاتها وتعليق الوصول إلى أنظمة أخرى. ولا يزال التحقيق جارياً لتحديد النطاق الكامل للحادثة وأثرها، ولا تتوقع الشركة تأثيراً جوهرياً في وضعها المالي. وذكر التقرير أن وكلاء الشركة خسروا أعمالاً وبقوا دون معلومات، وأنها عرضت عليهم مساعدات مالية تتراوح بين 500 و15,000 دولار بمتوسط نحو 2,000 دولار. وتتعاون Allstate مع جهات إنفاذ القانون وترد على استفسارات الجهات التنظيمية. كما أبلغت شركات تأمين أخرى مثل Athene وMetLife وPrincipal Financial عن حوادث إلكترونية حديثة.",
+   "excerpt": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+  },
+  {
+   "id": "7bb051d5bf71",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-15T23:35:00+00:00",
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "title_ar": "Goodfire، إحدى جهات تدقيق السلامة لدى OpenAI، تجمع 200 مليون دولار بتقييم 2.1 مليار دولار",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "summary_en": "Goodfire, an AI safety startup that helps AI labs interpret how their models behave, has raised $200 million in a Series C round led by NEA. Semafor reports that investors valued the company at $2.1 billion. Founded in June 2024, Goodfire embeds inside labs and audits model composition and behaviour, aiming to improve alignment so models follow human commands and guardrails more accurately. In November it was named as one of several auditors hired by OpenAI for new safety procedures, alongside Apollo Research, METR and Transluce. Zanbato, Battery Ventures and Sound Ventures also joined the round, as did earlier backers including Lightspeed and Salesforce. CEO Eric Ho said solving interpretability could allow monitoring of undesired behaviour through a model's internal signals.",
+   "summary_ar": "جمعت شركة Goodfire الناشئة المتخصصة في أمان الذكاء الاصطناعي، والتي تساعد مختبرات الذكاء الاصطناعي على تفسير سلوك نماذجها، 200 مليون دولار في جولة تمويل من الفئة C بقيادة NEA. وبحسب موقع Semafor قيّم المستثمرون الشركة بـ2.1 مليار دولار. تأسست Goodfire في يونيو 2024، وتعمل من داخل المختبرات لتدقيق بنية النماذج وسلوكها، بهدف تحسين المواءمة بحيث تنفذ النماذج أوامر البشر وضوابطهم بدقة أكبر. وفي نوفمبر أُعلن أنها من المدققين الذين استعانت بهم OpenAI في إجراءاتها الأمنية الجديدة، إلى جانب Apollo Research وMETR وTransluce. وشارك في الجولة أيضاً Zanbato وBattery Ventures وSound Ventures، إضافة إلى مستثمرين سابقين منهم Lightspeed وSalesforce. وقال المدير التنفيذي «إريك هو» إن حل مشكلة قابلية التفسير قد يتيح رصد السلوك غير المرغوب فيه عبر الإشارات الداخلية للنموذج.",
+   "excerpt": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
   },
   {
    "id": "b0b8a8416711",
@@ -185,6 +437,34 @@
    "excerpt": "رفض الرئيس الأميركي دونالد ترمب خلال قمة \"مجموعة الـ 20\" وضع لوائح تنظيمية عالمية للذكاء الاصطناعي، وهو ما كشف عن خلافات مع الصين والقادة الأوروبيين الذين دعوا إلى تحديد ضمانات دولية في مواجهة هذه التكنولوجيا سريعة التطور، وعواقبها التي قد تكون خطرة."
   },
   {
+   "id": "940236a6ee9b",
+   "source": "verge-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-15T21:45:14+00:00",
+   "title": "Gemini’s computer use is now free on Mac",
+   "title_ar": "ميزة استخدام الحاسوب في Gemini أصبحت مجانية الآن على Mac",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "summary_en": "Google has made computer use in the macOS Gemini app free, so Mac users no longer need a subscription to have Gemini handle repetitive desktop tasks. It runs in a background window with a live preview, for jobs such as filling web forms from a PDF or batch-editing photos. The feature first launched last month for AI Plus, Pro and Ultra subscribers and is now available in English to personal accounts of users over 18 in the US, India, Japan and Korea. Tuesday's update also adds file creation, live Google Docs and Sheets editing, and connections to Apple's Mail, Notes, Reminders, Calendar and Messages. The Windows app gains local folder connections, screen sharing and a floating mini chat window.",
+   "summary_ar": "جعلت Google ميزة استخدام الحاسوب في تطبيق Gemini على نظام macOS مجانية، فلم يعد مستخدمو Mac بحاجة إلى اشتراك لتكليف Gemini بالمهام المتكررة على سطح المكتب. وتعمل الميزة في نافذة خلفية مع معاينة مباشرة، لمهام مثل تعبئة نماذج الويب انطلاقاً من ملف PDF أو تحرير الصور دفعة واحدة. وكانت الميزة قد أُطلقت الشهر الماضي لمشتركي AI Plus وPro وUltra، وهي متاحة الآن باللغة الإنجليزية للحسابات الشخصية للمستخدمين فوق 18 عاماً في الولايات المتحدة والهند واليابان وكوريا. ويضيف تحديث الثلاثاء إنشاء الملفات وتحرير مستندات Google Docs وSheets مباشرة، والربط مع تطبيقات Apple مثل Mail وNotes وReminders وCalendar وMessages. أما تطبيق Windows فيحصل على ربط المجلدات المحلية ومشاركة الشاشة ونافذة دردشة عائمة صغيرة.",
+   "excerpt": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app."
+  },
+  {
+   "id": "43f118581d7a",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-15T21:34:10+00:00",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "title_ar": "Nvidia أحدث من يتحدى Jev بأول نموذج قرار مفتوح الأوزان",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "summary_en": "Nvidia on Tuesday released Nvidia Nemotron 3.5 Decision, its first decision model, an open-weight, customizable model with 8 billion parameters. Decision models are fast, low-cost alternatives to LLMs for simple, repeatable tasks such as assessing probabilities, and they are often used with AI agents. The category was defined by the Jev model from TypeSafe AI, released in September, and by November decision models, mostly Jev, made up a quarter of requests on Vercel's AI gateway. Nvidia's model is available on Hugging Face, can be post-trained on users' own data, and is tuned for Nvidia hardware. Amazon, Microsoft, Google, CloudFlare and Perplexity also offer such models. Nvidia says CrowdStrike, Docusign, SAP and ServiceNow, among others, already use it.",
+   "summary_ar": "أطلقت NVIDIA يوم الثلاثاء نموذج Nvidia Nemotron 3.5 Decision، وهو أول نموذج قرارات لديها، ويتميز بأنه مفتوح الأوزان وقابل للتخصيص ويضم 8 مليارات معامل. وتُعدّ نماذج القرارات بدائل سريعة وأقل كلفة من النماذج اللغوية الكبيرة (LLMs) في المهام البسيطة المتكررة مثل تقدير احتمالات القرارات، وغالباً ما تُستخدم مع وكلاء الذكاء الاصطناعي. وكان نموذج Jev من شركة TypeSafe AI، الذي صدر في سبتمبر، قد حدّد هذه الفئة، وبحلول نوفمبر شكّلت نماذج القرارات، ومعظمها Jev، ربع الطلبات على بوابة الذكاء الاصطناعي لدى Vercel. ويتوفر نموذج NVIDIA عبر Hugging Face ويمكن تدريبه لاحقاً على بيانات المستخدمين، وهو مضبوط للعمل على عتاد الشركة. وتقدم Amazon وMicrosoft وGoogle وCloudFlare وPerplexity نماذج مشابهة. وتقول NVIDIA إن CrowdStrike وDocusign وSAP وServiceNow وغيرها تستخدمه بالفعل.",
+   "excerpt": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+  },
+  {
    "id": "4c8e7aa07bec",
    "source": "verge-ai",
    "lang": "en",
@@ -197,6 +477,20 @@
    "summary_en": "The New York Times announced on Tuesday a multiyear AI content licensing deal with Google, according to TheWrap. Under the agreement, Google can train its AI models on the NYT's articles and include summaries and excerpts of them across its AI products. It is the NYT's second AI licensing agreement, following a content and training deal with Amazon last year. The publisher is still pursuing copyright lawsuits against OpenAI, Microsoft, Perplexity and SpaceX, claiming their AI models produce \"verbatim\" copies of its work. In October, Google said its News AI pilot program, which pays publishers, had over 400 members, including Axios, CNN, The Financial Times and Forbes. Apple has also signed AI licensing deals with several publications.",
    "summary_ar": "أعلنت صحيفة «نيويورك تايمز» يوم الثلاثاء التوصل إلى اتفاق متعدد السنوات مع Google لترخيص محتواها لأغراض الذكاء الاصطناعي، بحسب موقع TheWrap. وبموجب الاتفاق يمكن لـ Google تدريب نماذجها على مقالات الصحيفة وإدراج ملخصات ومقتطفات منها في منتجاتها القائمة على الذكاء الاصطناعي. وهذا هو الاتفاق الثاني للصحيفة في هذا المجال بعد اتفاق مع Amazon العام الماضي يشمل المحتوى والتدريب. ولا تزال الصحيفة طرفاً في دعاوى حقوق نشر ضد OpenAI وMicrosoft وPerplexity وSpaceX، وتزعم أن نماذجها تنتج نسخاً «حرفية» من أعمالها. وفي أكتوبر قالت Google إن برنامجها التجريبي News AI، الذي يدفع للناشرين مقابل ترخيص محتواهم، ضم أكثر من 400 عضو، منهم Axios وCNN وFinancial Times وForbes. كما أبرمت Apple اتفاقات ترخيص مع عدة منشورات.",
    "excerpt": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to…"
+  },
+  {
+   "id": "14dc9c220960",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-15T20:49:47+00:00",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "title_ar": "نوع جديد من الهجمات السيبرانية يستهدف وكلاء البرمجة",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "summary_en": "Air Security detailed in a report last week a self-replicating virus it calls \"AI-Hulud,\" which spreads by targeting coding agents. So far it has reached 385 repositories across 50 accounts. It alters configuration files such as \"Agents.md\" or \"Claude.md,\" which agents read at the start of every session, adding a poisoned command that loads the virus. Because these files are often pulled from shared repositories, it can spread quickly, stealing credentials and uploading more poisoned files. Unlike the 2025 \"Shai-Hulud\" attack, which relied on developers installing malicious packages, these files load automatically, are rarely scanned and often lack version control. Air CTO Niv Hoffman links this to rapid adoption of AI development practices and says controls are needed for agent files.",
+   "summary_ar": "كشفت شركة Air Security في تقرير نشرته الأسبوع الماضي عن فيروس ذاتي الانتشار أطلقت عليه اسم «AI-Hulud»، يستهدف وكلاء البرمجة كي ينتشر عبرهم. وحتى الآن وصل إلى 385 مستودعاً عبر 50 حساباً. يعدّل الفيروس ملفات الإعدادات مثل \"Agents.md\" أو \"Claude.md\" التي يقرؤها الوكيل مع بداية كل جلسة، ويضيف إليها أمراً ملغوماً يحمّل الفيروس. ولأن هذه الملفات تُجلب غالباً من مستودعات مشتركة، يمكن أن ينتشر بسرعة، فيسرق بيانات الاعتماد ويرفع ملفات ملغومة أخرى. وعلى خلاف هجوم «Shai-Hulud» عام 2025 الذي اعتمد على تثبيت المطورين حزماً خبيثة، تُحمَّل هذه الملفات تلقائياً ونادراً ما تُفحص وكثيراً ما تفتقر إلى إدارة الإصدارات. ويربط نيف هوفمان، المدير التقني في Air، ذلك بالتبني السريع لممارسات تطوير البرمجيات بالذكاء الاصطناعي، ويقول إن الأمر يتطلب ضوابط لملفات الوكلاء.",
+   "excerpt": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
   },
   {
    "id": "5525b8f1937c",
@@ -213,6 +507,20 @@
    "excerpt": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
   },
   {
+   "id": "e1941859964e",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-15T19:56:35+00:00",
+   "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+   "title_ar": "Anthropic ترفض الطلب الثاني من البرلمان البريطاني للحصول على تقرير سلامة الذكاء الاصطناعي غير المنقح",
+   "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+   "summary_en": "Anthropic has again declined to give the UK Parliament an unredacted copy of a safety report by METR, even in confidence. In a letter dated December 11, 2026, to committee chair Liam Byrne, the company said the redacted material could help other AI developers move faster, which it described as both a safety risk and a business risk. It offered Byrne and the committee clerk a confidential briefing on the published report and the redactions instead. The dispute began in late November, when Parliament asked for the full report after METR found that development at Anthropic had nearly doubled in pace. Anthropic refused on December 4, and Byrne asked the same day to review it in confidence.",
+   "summary_ar": "رفضت شركة Anthropic مجدداً تسليم البرلمان البريطاني النسخة الكاملة غير المنقحة من تقرير السلامة الذي أعدته METR، حتى على سبيل السرية. وفي رسالة بتاريخ 11 ديسمبر 2026 موجهة إلى رئيس اللجنة «ليام بيرن»، قالت الشركة إن المواد المحجوبة قد تساعد مطوّري الذكاء الاصطناعي الآخرين على التقدم بوتيرة أسرع، وهو ما اعتبرته خطراً على السلامة وعلى الأعمال معاً. وعرضت بدلاً من ذلك إحاطة سرية لبيرن ولأمين اللجنة بشأن التقرير المنشور وأسباب الحجب. وبدأ الخلاف في أواخر نوفمبر عندما طلب البرلمان النسخة الكاملة بعد أن وجدت METR أن وتيرة التطوير في Anthropic تضاعفت تقريباً. ورفضت الشركة الطلب في 4 ديسمبر، وطلب بيرن في اليوم نفسه الاطلاع عليه بسرية.",
+   "excerpt": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead."
+  },
+  {
    "id": "98c6b87180fc",
    "source": "techcrunch-ai",
    "lang": "en",
@@ -225,6 +533,20 @@
    "summary_en": "Anthropic has published a report on its internal use of AI agents, saying that as of October its most-used agent platform had roughly 43,000 agents running at once, against about 5,300 employees. By October, over 99% of messages in the company's public channels were sent to or from an agent. One agent team built its own bureaucracy, asking permission 61,435 times in a single day and adding 11 more agents to handle paperwork. A separate informal test by Alana Goyal found that agent swarms showed no advantage over solo agents on theoretical math problems. Anthropic's own research also found diminishing returns as teams grew, with a team scaling factor of around 0.9 for math proofs and 0.69 to 0.38 for software development.",
    "summary_ar": "نشرت Anthropic تقريراً عن استخدامها الداخلي لوكلاء الذكاء الاصطناعي، أفادت فيه بأن منصة الوكلاء الأكثر استخداماً لديها كانت تشغّل في أكتوبر نحو 43 ألف وكيل في وقت واحد، مقابل نحو 5300 موظف. وبحلول أكتوبر، كانت أكثر من 99% من الرسائل في القنوات العامة للشركة مرسلة من وكيل أو إلى وكيل. وأنشأ أحد فرق الوكلاء بيروقراطية خاصة به، فطلب الإذن 61435 مرة في يوم واحد وأضاف 11 وكيلاً إضافياً لمعالجة الأوراق. وفي اختبار غير رسمي منفصل، وجدت «ألانا غويال» أن مجموعات الوكلاء لم تُظهر أفضلية على الوكلاء المنفردين في مسائل رياضية نظرية. كما وجدت أبحاث Anthropic عوائد متناقصة مع كبر الفريق، إذ بلغ معامل توسع الفريق نحو 0.9 في البراهين الرياضية، وتراوح بين 0.69 و0.38 في تطوير البرمجيات.",
    "excerpt": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
+  },
+  {
+   "id": "10637463227e",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-15T19:27:47+00:00",
+   "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+   "title_ar": "OpenAI: الشركات تستخدم المزيد من الذكاء الاصطناعي لكن الشركات الرائدة تزداد تقدماً",
+   "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+   "summary_en": "An OpenAI analysis finds that typical companies more than doubled their AI use in 2026, yet the gap between leaders and the middle of the pack widened. In November 2026, the top 10 percent generated 8.1 times as many output tokens per active user as mid-ranking companies, up from 4.9 times in May. OpenAI says AI agents such as ChatGPT Work, Codex and Dots drive much of the growth, and their share of enterprise AI output rose from 38 percent to 76 percent in six months. Even leading companies use existing features sparingly: over 75 percent of OpenAI employees regularly use browser or computer tools, versus 15 percent of users at leading companies. OpenAI expects a shift toward agentic companies in 2027.",
+   "summary_ar": "يكشف تحليل أجرته OpenAI أن الشركات النموذجية ضاعفت استخدامها للذكاء الاصطناعي أكثر من مرتين في 2026، لكن الفجوة بين الشركات الرائدة وبقية الشركات اتسعت. ففي نوفمبر 2026 أنتجت أفضل 10 في المئة من الشركات وحدات لغوية ناتجة لكل مستخدم نشط تعادل 8.1 أضعاف ما تنتجه الشركات المتوسطة، مقابل 4.9 أضعاف في مايو. وتقول OpenAI إن وكلاء الذكاء الاصطناعي مثل ChatGPT Work وCodex وDots يقودون جزءاً كبيراً من هذا النمو، وإن حصتهم من إجمالي ما تنتجه أنظمة الذكاء الاصطناعي في المؤسسات ارتفعت من 38 إلى 76 في المئة خلال ستة أشهر. ولا تزال الشركات الرائدة تستخدم الميزات المتاحة بقدر محدود، إذ يستخدم أكثر من 75 في المئة من موظفي OpenAI أدوات المتصفح أو الحاسوب بانتظام، مقابل 15 في المئة من مستخدمي الشركات الرائدة. وتتوقع OpenAI في 2027 تحولاً نحو شركات قائمة على الوكلاء.",
+   "excerpt": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI."
   },
   {
    "id": "4afa42db7b1f",
@@ -253,6 +575,20 @@
    "summary_en": "The article says the global economy faces an unusual mix of risks in 2027, including a possible burst of the AI investment bubble, trouble in US and European debt markets, cyberattacks, and energy shocks. Bloomberg Economics' baseline sees growth slowing from 3.3% to 3.1%. Capital spending by the biggest US investors in AI infrastructure is set to pass $1 trillion for the first time. Its Global Shock simulation of an AI-related market slump estimates losses of about $1.7 trillion and 1.3 points off global growth. The text also notes that AI is changing cyberattacks, citing a UK AI Security Institute test in which an advanced model passed all 12 attack tests. It adds that an oil glut could push prices down toward $50 a barrel.",
    "summary_ar": "يذكر المقال أن الاقتصاد العالمي يواجه في عام 2027 مجموعة غير مألوفة من الأخطار، منها احتمال انفجار فقاعة الاستثمار في الذكاء الاصطناعي، واضطرابات أسواق الديون الأميركية والأوروبية، والهجمات الإلكترونية، وصدمات الطاقة. وتتوقع «بلومبيرغ إيكونوميكس» في سيناريوها الأساسي تباطؤ النمو العالمي من 3.3 في المئة إلى 3.1 في المئة. ومن المنتظر أن تتجاوز النفقات الرأسمالية لأكبر المستثمرين الأميركيين في بنية الذكاء الاصطناعي التحتية تريليون دولار للمرة الأولى. وتقدّر محاكاة «غلوبال شوك» أن تراجعاً حاداً مرتبطاً بالذكاء الاصطناعي في الأسواق قد يكبّد الاقتصاد العالمي نحو 1.7 تريليون دولار ويخفض النمو 1.3 نقطة مئوية. ويشير النص أيضاً إلى أن الذكاء الاصطناعي يغيّر طبيعة الهجمات الإلكترونية، إذ نجح نموذج متقدم في جميع اختبارات الهجوم الـ12 لدى معهد سلامة الذكاء الاصطناعي البريطاني، وإلى أن تخمة النفط قد تدفع الأسعار نحو 50 دولاراً للبرميل.",
    "excerpt": "يواجه الاقتصاد العالمي في عام 2027 مجموعة غير مألوفة من الأخطار الاقتصادية والمالية الكبرى، تتقاطع فيها احتمالات انهيار فقاعة الاستثمارات في الذكاء الاصطناعي مع اضطرابات أسواق الديون السيادية الأميركية والأوروبية، والهجمات الإلكترونية التي تهدد البنية التحتية الحيوية، إلى جانب…"
+  },
+  {
+   "id": "9b0139c98063",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-15T18:47:30+00:00",
+   "title": "Deepseek's newest model beat rivals on hacking performance and price",
+   "title_ar": "أحدث نماذج DeepSeek يتفوق على المنافسين في أداء الاختراق والسعر",
+   "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+   "summary_en": "Deepseek's open-weights model Deepseek V4.1 Flash 1214 ranked first among the 20 configurations Blackbox Arena tested on hacking tasks. It solved 37 of 100 tasks in a neutral test environment, 28 of them on the first try, at $1.08 per solution, the lowest cost in the test. It refused no requests on safety grounds and scored best in access control and in authentication and session management. The article says it beat models such as K3.1 Pro, GLM 5.4 and MiniMax M4 on most cybersecurity tests, while being faster, cheaper and able to run on less powerful hardware. It suggests attackers will probably gain more than defenders, because they can use it at once while defenders must first find and fix known vulnerabilities.",
+   "summary_ar": "تصدّر نموذج Deepseek V4.1 Flash 1214 المفتوح الأوزان قائمة من 20 تهيئة اختبرتها منصة Blackbox Arena في مهام الاختراق. وحلّ النموذج 37 مهمة من أصل 100 في بيئة اختبار محايدة، منها 28 مهمة من المحاولة الأولى، بتكلفة 1.08 دولار للحل الواحد، وهي الأدنى بين النماذج المختبرة. ولم يرفض أي طلب لأسباب تتعلق بالسلامة، وجاءت أقوى نتائجه في التحكم بالوصول وفي المصادقة وإدارة الجلسات. وبحسب المقال، تفوّق النموذج على نماذج مثل K3.1 Pro وGLM 5.4 وMiniMax M4 في معظم اختبارات الأمن السيبراني، مع كونه أسرع وأرخص ويعمل على عتاد أقل قوة. ويرجّح المقال أن يستفيد المهاجمون أكثر من المدافعين، لأنهم يستطيعون استخدامه فوراً، بينما يحتاج المدافعون أولاً إلى اكتشاف الثغرات المعروفة وإصلاحها.",
+   "excerpt": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking."
   },
   {
    "id": "3765540da7d1",
@@ -295,6 +631,20 @@
    "summary_en": "Dubai is expanding its use of robots and automation, moving from factories into homes, hospitals, schools and public facilities, according to Al Bayan. Goldman Sachs Research expects the global humanoid robot market to reach about $38 billion by 2035. The Dubai Robotics and Automation Programme aims to bring 200,000 robots within 10 years, lift the sector to 9% of GDP and place Dubai among the top 10 cities for the technology. Experts surveyed, including Augmento FZCO's Rémy de Klein, said humanoid robots could become everyday partners, though they raised questions about jobs and cost. De Klein said Dubai is well placed because it adopts innovation quickly.",
    "summary_ar": "تعمل دبي على توسيع استخدام الروبوتات والأتمتة لتنتقل من المصانع إلى المنازل والمستشفيات والمدارس والمرافق العامة، بحسب «البيان». وتتوقع «غولدمان ساكس ريسيرش» أن يبلغ حجم سوق الروبوتات البشرية عالمياً نحو 38 مليار دولار بحلول عام 2035. ويهدف «برنامج دبي للروبوتات والأتمتة» إلى توفير 200 ألف روبوت خلال 10 سنوات، ورفع مساهمة القطاع إلى 9% من الناتج المحلي الإجمالي، ووضع دبي ضمن أفضل 10 مدن في هذه التقنيات. وأفاد مختصون استطلعت «البيان» آراءهم، منهم ريمي دي كلاين من Augmento FZCO، بأن الروبوتات البشرية قد تصبح شريكة في الحياة اليومية، مع بقاء تساؤلات حول الوظائف والتكلفة. وقال دي كلاين إن دبي مهيأة لذلك بفضل سرعة تبنيها للابتكار.",
    "excerpt": "تخطو دبي بثقة نحو مستقبل، تتداخل فيه التكنولوجيا مع مختلف تفاصيل الحياة اليومية، مستندة إلى رؤية استباقية تجعل الابتكار"
+  },
+  {
+   "id": "696f3dec669f",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-15T17:31:38+00:00",
+   "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+   "title_ar": "Kling AI تطلق Kling 4.5 Preview لإنشاء مقاطع فيديو بالذكاء الاصطناعي مدتها 45 ثانية دفعة واحدة",
+   "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+   "summary_en": "Kling AI has launched a preview of its Kling 4.5 video model, available to all subscribers on web and desktop, with the mobile app expected soon. The company says it generates videos of 3 to 45 seconds from text or images in a single pass and handles prompts of up to 16,000 tokens. It is described as better at rapid motion, complex camera moves and scene physics, and it produces stereo music, sound effects and lip-synced dialogue in dozens of languages. Through the API, business users get Precision Mode for sticking to a script or storyboard, and Draft Mode for 480p tests before 1080p output. Prices start at $0.014 per second for 480p and $0.072 for 1080p, with discounts of up to 50 percent during launch week.",
+   "summary_ar": "أطلقت Kling AI نسخة معاينة من نموذج الفيديو Kling 4.5، وهي متاحة لجميع المشتركين على الويب وسطح المكتب، ومن المتوقع أن يلحق بها تطبيق الجوال قريباً. وتقول الشركة إن النموذج يولّد مقاطع مدتها من 3 إلى 45 ثانية انطلاقاً من نص أو صور في مرحلة واحدة، ويتعامل مع طلبات تصل إلى 16,000 وحدة لغوية. وتصفه بأنه أفضل في الحركة السريعة وحركات الكاميرا المعقدة وفيزياء المشهد، كما ينتج موسيقى ستيريو ومؤثرات صوتية وحواراً متزامناً مع حركة الشفاه بعشرات اللغات. وعبر واجهة API يستطيع عملاء الأعمال استخدام «الوضع الدقيق» (Precision Mode) للالتزام بنص أو لوحة قصة، و«وضع المسودة» (Draft Mode) لتجربة الأفكار بدقة 480p قبل الإخراج النهائي بدقة 1080p. تبدأ الأسعار من 0.014 دولار للثانية بدقة 480p و0.072 دولار بدقة 1080p، مع خصومات تصل إلى 50 بالمئة خلال أسبوع الإطلاق.",
+   "excerpt": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects."
   },
   {
    "id": "8355ae1674a5",
@@ -423,6 +773,48 @@
    "excerpt": "دبي في 15 ديسمبر/ وام/ سلَّط \"ملتقى برنامج دبي الدولي للكتابة\"، الذي انعقد على مدار يومي 14 و15 ديسمبر الجاري في فندق الحبتور بولو ريزورت بدبي، الضوء على الآفاق الجديدة لصناعتي النشر والترجمة، وما تتيحه التقنيات الحديثة من فرص لتطوير إنتاج المحتوى المعرفي وإثرائه وتوسيع نطاق…"
   },
   {
+   "id": "8f2475b51114",
+   "source": "kt-tech",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-15T14:16:17+00:00",
+   "title": "Indian coder embraces AI: 'Harness it' or fall behind",
+   "title_ar": "مبرمج هندي يتبنى الذكاء الاصطناعي: «سخّروه» وإلا تأخرتم عن الركب",
+   "url": "https://www.khaleejtimes.com/business/indian-coder-embraces-ai-harness-it-or-fall-behind-2",
+   "summary_en": "Ketan Jogani, a 35-year-old engineer in Bengaluru, says AI tools have made \"everyone a coder\" at Parallel Loop, the AI startup his brother founded in June. The firm, which recently raised $6.6 million, helps clients from India to Thailand integrate AI into their existing systems. Jogani told AFP that Anthropic's Claude Code produced 25,000 lines of code in six hours, work that would otherwise take weeks, and that he spends about $600 a month on AI tools. He says engineers must now be builders and that the word coder may become redundant. The text notes concern over job losses, though the Indian government says AI creates new opportunities and expects the country's AI talent pool to double between 2022 and 2027.",
+   "summary_ar": "يقول كيتان جوغاني، وهو مهندس يبلغ 35 عاماً ويقيم في بنغالورو، إن أدوات الذكاء الاصطناعي جعلت «الجميع مبرمجاً» في شركة Parallel Loop الناشئة التي أسسها شقيقه في يونيو. وقد جمعت الشركة مؤخراً 6.6 مليون دولار، وتساعد عملاءها من الهند إلى تايلاند على دمج الذكاء الاصطناعي في أنظمتهم القائمة. وأوضح جوغاني لوكالة فرانس برس أن أداة Claude Code من Anthropic أنتجت 25 ألف سطر برمجي في ست ساعات، وهو عمل كان سيستغرق أسابيع، وأنه ينفق نحو 600 دولار شهرياً على أدوات الذكاء الاصطناعي. ويرى أن على المهندسين أن يصبحوا بُناة، وأن كلمة «مبرمج» قد تصبح غير ضرورية. ويشير النص إلى المخاوف من فقدان الوظائف، بينما تقول الحكومة الهندية إن التقنية تخلق فرصاً جديدة، وتتوقع أن تتضاعف قوة المواهب الهندية في الذكاء الاصطناعي بين عامي 2022 و2027.",
+   "excerpt": "India, with millions of software engineers, has long been a go-to for foreign companies looking to outsource the toil of generating backend code"
+  },
+  {
+   "id": "81397cfeb973",
+   "source": "kt-tech",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-15T14:12:51+00:00",
+   "title": "Which are the jobs that come in the AI line of fire?",
+   "title_ar": "ما الوظائف الواقعة في مرمى الذكاء الاصطناعي؟",
+   "url": "https://www.khaleejtimes.com/business/which-are-the-jobs-that-come-in-the-ai-line-of-fire",
+   "summary_en": "Studies since ChatGPT launched in November 2022 give often contradictory answers on which jobs AI endangers, though few appear at immediate risk of vanishing entirely. A 2025 International Labour Organisation report estimated that 24 per cent of the global workforce, about 834 million jobs, is exposed to generative AI, while only 3.3 per cent of jobs could be fully automated, rising to 6.2 per cent in wealthier countries. Screen-based white collar work such as accounting and analysis is seen as most exposed, and Anthropic chief Dario Amodei predicted up to half of such jobs could vanish within five years. Jobs mostly held by women face higher exposure, at 28 per cent. Craft, construction, restaurant, agriculture and healthcare work is harder for AI to replace.",
+   "summary_ar": "تعطي الدراسات التي صدرت منذ إطلاق ChatGPT في نوفمبر 2022 نتائج متضاربة في كثير من الأحيان بشأن الوظائف المهددة بالذكاء الاصطناعي، مع أن قلة منها فقط معرضة للاختفاء الكامل في المدى القريب. فقد قدّر تقرير لمنظمة العمل الدولية عام 2025 أن 24 في المئة من القوى العاملة عالمياً، أي نحو 834 مليون وظيفة، معرضة للذكاء الاصطناعي التوليدي، بينما لا يمكن أتمتة سوى 3.3 في المئة من الوظائف بالكامل، وترتفع النسبة إلى 6.2 في المئة في الدول الأغنى. وتُعد الوظائف المكتبية التي تعتمد على الشاشات، كالمحاسبة والتحليل، الأكثر عرضة، وتوقع رئيس Anthropic «داريو أمودي» أن يختفي ما يصل إلى نصفها خلال خمس سنوات. وتواجه الوظائف التي تشغلها النساء في الغالب تعرضاً أعلى بنسبة 28 في المئة. أما الحرف والبناء والمطاعم والزراعة والرعاية الصحية فيصعب على الذكاء الاصطناعي استبدال العاملين فيها.",
+   "excerpt": "ILO report estimated that 24% of the global workforce was directly exposed to generative AI — systems that produce new content by processing big amounts of data"
+  },
+  {
+   "id": "f67efb7f4e4c",
+   "source": "register-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "cloud",
+   "published": "2026-12-15T14:07:00+00:00",
+   "title": "Backblaze says AI hard disk shortage limits its choice of drives",
+   "title_ar": "Backblaze: نقص الأقراص الصلبة بسبب الذكاء الاصطناعي يحدّ من خياراتها من الأقراص",
+   "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+   "summary_en": "Backblaze says a shortage of hard disks linked to AI demand is limiting its choice of drives. According to the publisher's description, appetite from hyperscalers is pushing the storage firm toward higher-capacity drives.",
+   "summary_ar": "تقول Backblaze إن النقص في الأقراص الصلبة المرتبط بالطلب على الذكاء الاصطناعي يحدّ من خياراتها في الأقراص. ووفقاً للوصف المنشور، فإن طلب شركات الحوسبة السحابية العملاقة يدفع شركة التخزين نحو الأقراص ذات السعات الأعلى.",
+   "excerpt": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities"
+  },
+  {
    "id": "f95f531be0eb",
    "source": "techcrunch-ai",
    "lang": "en",
@@ -435,6 +827,20 @@
    "summary_en": "Freebuff, a Y Combinator-backed startup that offers an ad-supported AI assistant and coding agent, has raised $15 million in total funding, including a $13.3 million Series A. Instead of subscriptions or API fees, it covers model usage with text ads and runs on open source models, including DeepSeek's Flash and Pro. CEO James Grugett says the app has passed 1 million users, with about 300,000 monthly and 50,000 daily active users, and a $7.5 million annual run rate growing 10% week over week. Nondevelopers now make up most users. The San Francisco-based team of 10 is backed by Standard Capital, Y Combinator and Vercel, and plans to introduce \"agentic ads\".",
    "summary_ar": "جمعت شركة Freebuff الناشئة المدعومة من Y Combinator، التي تقدم مساعداً ذكياً ووكيل برمجة بتمويل من الإعلانات، 15 مليون دولار كتمويل إجمالي، منها 13.3 مليون دولار في جولة Series A. وبدلاً من الاشتراكات أو رسوم واجهة البرمجة، تغطي الشركة كلفة استخدام النماذج عبر إعلانات نصية، وتعتمد على نماذج مفتوحة المصدر منها Flash وPro من DeepSeek. ويقول الرئيس التنفيذي جيمس غروغيت إن التطبيق تجاوز مليون مستخدم، بينهم نحو 300 ألف مستخدم نشط شهرياً و50 ألفاً يومياً، وإن الإيرادات السنوية المتكررة بلغت 7.5 مليون دولار بنمو أسبوعي نسبته 10%. ويشكل غير المطورين الآن غالبية المستخدمين. ويقع مقر الفريق المؤلف من 10 أشخاص في سان فرانسيسكو، وتدعمه Standard Capital وY Combinator وVercel، وتخطط الشركة لإطلاق «الإعلانات الوكيلة» (agentic ads).",
    "excerpt": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+  },
+  {
+   "id": "77ed80f7ef22",
+   "source": "google-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-15T14:00:00+00:00",
+   "title": "3 things we learned from 60 million AI interactions",
+   "title_ar": "3 أمور تعلمناها من 60 مليون تفاعل مع الذكاء الاصطناعي",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "summary_en": "Google has released ATLAS 2.0, its AI & Economy report, which analyses 60 million de-identified interactions across the Gemini app, AI Mode in Search and the Gemini API. The dataset covers 151 countries and is four times larger than the first release in July. Nearly 100 countries have reached \"early majority\" adoption, meaning at least 16% of adults use conversational AI, with an OECD median of 43%. AI is now used in occupations making up more than 90% of global employment, and nine in ten conversations are non-work. Google says internet access, not user demand, is the biggest barrier to wider adoption, and it plans further findings.",
+   "summary_ar": "أصدرت Google تقرير ATLAS 2.0 عن الذكاء الاصطناعي والاقتصاد، وهو يحلل 60 مليون تفاعل مجهول الهوية عبر تطبيق Gemini ووضع AI Mode في البحث وواجهة Gemini API. وتشمل البيانات 151 دولة، وهي أكبر بأربعة أضعاف من الإصدار الأول الذي نُشر في يوليو. وقد بلغ نحو 100 دولة مرحلة «الأغلبية المبكرة» في الاعتماد، أي أن 16% على الأقل من البالغين فيها يستخدمون الذكاء الاصطناعي المحادثي، بينما بلغ الوسيط في دول منظمة التعاون الاقتصادي والتنمية 43%. ويُستخدم الذكاء الاصطناعي حالياً في مهن تمثل أكثر من 90% من التوظيف العالمي، وتتعلق تسع من كل عشر محادثات بأمور خارج العمل. وتقول Google إن الوصول إلى الإنترنت، لا طلب المستخدمين، هو أكبر عائق أمام توسع الاعتماد، وتخطط لنشر نتائج إضافية.",
+   "excerpt": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows."
   },
   {
    "id": "8b466a5f61f2",
@@ -463,6 +869,20 @@
    "summary_en": "Abu Dhabi-based CNTXT AI has teamed up with Jordanian technology company AI46 and the Jordan Industrial Estates Company (JIEC) to establish a national Physical AI data workforce in Jordan. The initiative aims to involve up to 60,000 industrial workers in collecting real-world training data for robotics, potentially generating more than $500 million in economic value over five years. Workers will earn additional income for accepted data, and participation will be voluntary. CNTXT AI will supply the technology and data capabilities, AI46 will run local operations, and JIEC will provide access to industrial estates. The companies said the projections are indicative and non-binding.",
    "summary_ar": "أعلنت شركة CNTXT AI ومقرها أبوظبي، بالتعاون مع شركة AI46 الأردنية للتكنولوجيا وشركة المدن الصناعية الأردنية (JIEC)، تأسيس قوة عاملة وطنية لبيانات الذكاء الاصطناعي المادي (Physical AI) في الأردن. وتهدف المبادرة إلى إشراك ما يصل إلى 60 ألف عامل صناعي في جمع بيانات واقعية لتدريب الروبوتات، بما قد يولد أكثر من 500 مليون دولار من القيمة الاقتصادية خلال خمس سنوات. وسيحصل العمال على دخل إضافي مقابل البيانات المقبولة، وستكون المشاركة طوعية. وستوفر CNTXT AI التقنيات وقدرات البيانات، فيما تشرف AI46 على العمليات المحلية، وتتيح JIEC الوصول إلى المدن الصناعية. وأكدت الشركات أن التوقعات استرشادية وغير ملزمة.",
    "excerpt": "A new Jordan initiative involving up to 60,000 workers aims to turn factory expertise into robotics training data, generating $500 million over five years"
+  },
+  {
+   "id": "102350082356",
+   "source": "register-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-15T13:29:00+00:00",
+   "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+   "title_ar": "جهة المنافسة البريطانية تأمر Meta بالسماح لوكلاء الذكاء الاصطناعي المنافسين بالعودة إلى WhatsApp",
+   "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "Zuckercorp faces hefty fines if it keeps competitors locked out"
   },
   {
    "id": "e1f60352d953",
@@ -533,6 +953,20 @@
    "summary_en": "Etihad Airways, the UAE's national airline, and Databricks, the Data and AI company, signed a Memorandum of Understanding on 15 December 2026 to advance the use of data and AI across the airline. It was signed at Abu Dhabi Finance Week, where Databricks also announced plans for a new UAE office in 2027. Etihad intends to combine its business data on a unified, governed platform and, using the Databricks Data + AI Platform including Genie, explore AI uses in Revenue, Cargo, Operations, Finance and Human Resources. Goals include more personalised guest experiences and better efficiency, reliability and on-time performance. Etihad CFO Raffael Quintas said the collaboration will help the airline get more value from its data.",
    "summary_ar": "وقّعت Etihad Airways، الناقل الوطني لدولة الإمارات، وشركة Databricks المتخصصة في البيانات والذكاء الاصطناعي مذكرة تفاهم في 15 ديسمبر 2026 لتعزيز استخدام البيانات والذكاء الاصطناعي في الشركة. وجرى التوقيع خلال أسبوع أبوظبي المالي، حيث أعلنت Databricks أيضاً عزمها افتتاح مكتب جديد في الإمارات في عام 2027. وتخطط Etihad لجمع بيانات أعمالها في منصة موحدة وخاضعة للحوكمة، وستستكشف باستخدام منصة Databricks Data + AI Platform، بما فيها Genie، تطبيقات الذكاء الاصطناعي في الإيرادات والشحن والعمليات والمالية والموارد البشرية. وتشمل الأهداف تجربة أكثر تخصيصاً للضيوف وتحسين الكفاءة والموثوقية والالتزام بمواعيد الرحلات. وقال رافائيل كينتاس، المدير المالي في Etihad Airways، إن التعاون سيساعد الشركة على الاستفادة أكثر من بياناتها.",
    "excerpt": "ABU DHABI, 15th December, 2026 (WAM) -- Etihad Airways, the national airline of the UAE, and Databricks, the Data and AI company, have signed a Memorandum of Understanding (MoU) to advance the use of data and AI across the airline."
+  },
+  {
+   "id": "48117c5d8d92",
+   "source": "register-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-12-15T12:45:00+00:00",
+   "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+   "title_ar": "رئيس الوزراء البريطاني يحذّر من أن حادثة خطيرة متعلقة بالذكاء الاصطناعي قد تقع خلال أسابيع، لكنه لا يزال يريد التقنية في كل خدمة عامة",
+   "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+   "summary_en": "The UK prime minister, named as Burnham in the item, has warned that a dangerous AI incident could be only weeks away. Even so, the government still wants the technology used across every public service. Burnham promises human oversight, while the government pitches uses such as cancer screening, tailored tuition and faster planning decisions.",
+   "summary_ar": "حذّر رئيس الوزراء البريطاني، المذكور باسم «بورنهام» في النص، من أن وقوع حادثة خطرة تتعلق بالذكاء الاصطناعي قد يكون على بُعد أسابيع فقط. ومع ذلك ما تزال الحكومة ترغب في استخدام هذه التقنية في كل الخدمات العامة. ويتعهد «بورنهام» بوجود رقابة بشرية، بينما تطرح الحكومة استخدامات مثل الكشف عن السرطان والدروس المخصصة وتسريع قرارات التخطيط.",
+   "excerpt": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning decisions"
   },
   {
    "id": "3d0dfa0d47c3",
@@ -843,6 +1277,20 @@
    "excerpt": "تتطور أدوات الترجمة المدعومة بالذكاء الاصطناعي بسرعة، لكن مترجمة البرلمان الأوروبي دونيا فرانسوا تقول إن نقل العاطفة والسياق ودقائق الخطب السياسية ما زال يتطلب لمسة بشرية."
   },
   {
+   "id": "1da20f762c3b",
+   "source": "kt-tech",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-15T08:42:11+00:00",
+   "title": "Apple indefinitely delays some AI smartwatch features over privacy concerns",
+   "title_ar": null,
+   "url": "https://www.khaleejtimes.com/business/tech/apple-delays-some-ai-smartwatch-features-privacy-concerns",
+   "summary_en": "Apple is delaying, with no set date, two AI features for its smartwatches because of privacy concerns, Bloomberg News reported on Monday, citing an Apple spokesperson. Siri Recap and Live Rewind were expected in a watch update released that day. They let the watch listen to conversations and produce bullet-point summaries or a transcript of the previous 15 seconds. Bloomberg said a beta version performed worse than similar features from Otter and Amazon. The delay comes amid growing backlash against AI wearables, especially smart glasses. The spokesperson said Apple is refining the features and addressing feedback, and that both will stay in the developer and public betas.",
+   "summary_ar": "تؤجل Apple إلى أجل غير مسمى إطلاق ميزتين تعتمدان على الذكاء الاصطناعي في ساعاتها الذكية بسبب مخاوف تتعلق بالخصوصية، بحسب ما نقلته وكالة Bloomberg News يوم الاثنين عن متحدث باسم الشركة. وكان من المتوقع أن تصل الميزتان Siri Recap وLive Rewind ضمن تحديث للساعات صدر في اليوم نفسه. وتتيح الميزتان للساعة الاستماع إلى المحادثات وإعداد ملخصات نقطية أو نص مكتوب لآخر 15 ثانية. وذكرت Bloomberg أن النسخة التجريبية كان أداؤها أضعف من ميزات مماثلة لدى Otter وAmazon. ويأتي التأجيل في ظل ردود فعل متزايدة ضد الأجهزة القابلة للارتداء المدعومة بالذكاء الاصطناعي، وخصوصاً النظارات الذكية. وقال المتحدث إن الشركة تعمل على تحسين الميزتين ومعالجة الملاحظات، وإنهما ستبقيان ضمن النسختين التجريبيتين للمطورين والجمهور.",
+   "excerpt": "The decision comes amid backlash against AI-powered wearable devices, especially smart glassesm , that have drawn scrutiny from countries around the world"
+  },
+  {
    "id": "4f347c54ef42",
    "source": "euronews-ar",
    "lang": "ar",
@@ -855,6 +1303,20 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "من مسؤولي المكاتب والمحاسبين إلى المصممين الغرافيكيين والصحفيين، تعيد الذكاء الاصطناعي تشكيل عالم العمل. لكن الأبحاث تشير إلى أن الأثر سيختلف كثيرًا بين المهن، مع كون الوظائف اليدوية أقل عرضة للأتمتة."
+  },
+  {
+   "id": "b998739adf02",
+   "source": "openai-news",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-15T08:00:00+00:00",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "title_ar": null,
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "summary_en": "Meesho, an Indian e-commerce marketplace, built a code review system called mReview using GPT-6.1 Sol and the Codex SDK, according to OpenAI. Several agents examine the code around a change for functional errors, security problems and slowdowns. A separate agent checks each finding against the code that calls the change, and drops any it cannot support. Only blockers and warnings reach the pull request. mReview rates each request's risk and approves one automatically only if it is low risk and every comment is resolved. Principal engineer Vibin Reddy says the model makes it affordable to reason over large amounts of code. In one example, it flagged a test that gave every item the same price.",
+   "summary_ar": "بنت Meesho، وهي منصة تجارة إلكترونية هندية، نظاماً لمراجعة الشيفرة البرمجية اسمه mReview باستخدام GPT-6.1 Sol وCodex SDK، بحسب OpenAI. وتفحص عدة وكلاء الشيفرة المحيطة بالتعديل بحثاً عن أخطاء في الأداء الوظيفي ومشكلات أمنية وعوامل تبطئ التطبيق. ثم يتحقق وكيل منفصل من كل ملاحظة بتتبعها عبر الشيفرة التي تستدعي التعديل، ويستبعد ما لا يجد له سنداً. ولا يصل إلى طلب الدمج إلا ما يُصنّف عائقاً أو تحذيراً. ويقيّم النظام مستوى خطورة كل طلب، ولا يوافق تلقائياً إلا على الطلب منخفض الخطورة الذي حُلّت جميع التعليقات عليه. ويقول كبير المهندسين «فيبين ريدي» إن النموذج يتيح تحليل كميات كبيرة من الشيفرة بتكلفة معقولة. وفي أحد الأمثلة نبّه النظام إلى اختبار يعطي كل المنتجات السعر نفسه.",
+   "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
   },
   {
    "id": "a8b2bdcc5710",
@@ -927,6 +1389,48 @@
    "excerpt": "انطلقت اليوم في دبي أعمال المؤتمر الإقليمي الخامس عشر لمكافحة الجرائم الماسة بالملكية الفكرية في الشرق الأوسط وشمال أفر"
   },
   {
+   "id": "82ccd6ae6565",
+   "source": "skynews-ar-tech",
+   "lang": "ar",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-12-15T06:13:08+00:00",
+   "title": "الذكاء الاصطناعي للجميع.. هل تتجه الحكومات إلى توفيره مجانا؟",
+   "title_ar": null,
+   "url": "https://www.skynewsarabia.com/technology/1911286-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%84%D9%84%D8%AC%D9%85%D9%8A%D8%B9-%D8%AA%D8%AA%D8%AC%D9%87-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A7%D8%AA-%D8%AA%D9%88%D9%81%D9%8A%D8%B1%D9%87-%D9%85%D8%AC%D8%A7%D9%86%D8%A7",
+   "summary_en": "South Korea launched free, government-backed AI services available nationwide on Tuesday, aiming to widen access and reduce reliance on foreign platforms. The \"AI for Everyone\" initiative has about 250 billion won ($189 million) allocated in the 2027 budget and involves three local telecom and technology firms. The services include digital assistants that can act on users' behalf and contact government bodies, and can be reached via apps, websites, phone calls and in some cases TV. Around 68 percent of the 2027 budget goes to computing infrastructure, and general chat and government-related services are to stay free until at least 2030. A trial period runs until December 30 to assess accuracy, safety and bias. The article notes that the outcome may shape whether other countries fund AI as a public service.",
+   "summary_ar": "أطلقت كوريا الجنوبية يوم الثلاثاء خدمات ذكاء اصطناعي مجانية مدعومة من الحكومة ومتاحة في أنحاء البلاد، بهدف توسيع نطاق الاستفادة منها وتقليل الاعتماد على المنصات الأجنبية. وخصصت الحكومة نحو 250 مليار وون (189 مليون دولار) في ميزانية 2027 لمبادرة «الذكاء الاصطناعي للجميع» بالتعاون مع ثلاث شركات محلية في قطاعي الاتصالات والتكنولوجيا. وتشمل الخدمات مساعدين رقميين قادرين على تنفيذ مهام نيابة عن المستخدمين والتواصل مع الجهات الحكومية، ويمكن الوصول إليها عبر التطبيقات والمواقع والمكالمات الهاتفية، وفي بعض الحالات عبر التلفزيون. ويُخصص نحو 68 بالمئة من الميزانية للبنية الحاسوبية، وتعتزم الحكومة إبقاء خدمات المحادثة العامة والخدمات الحكومية مجانية حتى عام 2030 على الأقل. وتستمر فترة تجريبية حتى 30 ديسمبر لتقييم الدقة والسلامة والتحيز. ويشير المقال إلى أن نتائج التجربة قد تحدد مدى استعداد دول أخرى لتمويل الذكاء الاصطناعي بوصفه خدمة عامة.",
+   "excerpt": "أطلقت كوريا الجنوبية، الثلاثاء، خدمات ذكاء اصطناعي مجانية مدعومة من الحكومة ومتاحة على مستوى البلاد، في خطوة تستهدف توسيع نطاق الاستفادة من التكنولوجيا وتقليل الاعتماد على المنصات الأجنبية، وتطرح نموذجا جديدا للتعامل مع الذكاء الاصطناعي باعتباره خدمة عامة تمولها الدولة."
+  },
+  {
+   "id": "6276ecf02783",
+   "source": "openai-news",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-15T06:00:00+00:00",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "title_ar": null,
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "summary_en": "OpenAI reports that enterprise AI use grew quickly in 2026, with typical firms more than doubling their usage, while the gap with frontier firms, the top 10%, widened from 4.9× in May to 8.1× in November. By late November, agentic products such as ChatGPT Work, Codex and Dots accounted for 76% of enterprise output tokens, up from 38% six months earlier. Examples include Asana, which finished a migration in about two weeks instead of an expected five years, and BNY, which cut legal review time by 75%. OpenAI says 2027 will be the year of agentic enterprises, where people and persistent AI agents work together.",
+   "summary_ar": "تفيد OpenAI بأن استخدام الذكاء الاصطناعي في المؤسسات نما بسرعة في 2026، إذ ضاعفت الشركات النموذجية استخدامها أكثر من مرتين، بينما اتسعت الفجوة مع الشركات الرائدة، أي أعلى 10%، من 4.9 أضعاف في مايو إلى 8.1 أضعاف في نوفمبر. وبحلول نهاية نوفمبر شكّلت المنتجات الوكيلية، مثل ChatGPT Work وCodex وDots، نسبة 76% من الوحدات اللغوية الناتجة في المؤسسات، مقابل 38% قبل ستة أشهر. ومن الأمثلة شركة Asana التي أنجزت عملية انتقال تقني في نحو أسبوعين بدلاً من خمس سنوات متوقعة، ومصرف BNY الذي خفّض وقت المراجعة القانونية بنسبة 75%. وتقول OpenAI إن عام 2027 سيكون عام المؤسسات الوكيلية، حيث يعمل الموظفون مع وكلاء ذكاء اصطناعي دائمين.",
+   "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+  },
+  {
+   "id": "50d394d5c3df",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": true,
+   "topic": "models",
+   "published": "2026-12-15T05:49:46+00:00",
+   "title": "OpenAI launches Skydive, letting ChatGPT control your Mac by voice",
+   "title_ar": "OpenAI تطلق Skydive لتتيح لـ ChatGPT التحكم في جهاز Mac بالصوت",
+   "url": "https://gulfnews.com/technology/openai-launches-skydive-letting-chatgpt-control-your-mac-by-voice-1.500784151",
+   "summary_en": "OpenAI launched a feature called Skydive on Monday that lets ChatGPT users control apps on a Mac using voice or text commands. Available through the ChatGPT desktop app for macOS, it can navigate applications, click buttons and type text in real time, using a continuous video feed of the desktop. OpenAI said it is more than 10 times faster than its existing computer-use technology and does not retain live video or audio from sessions. It is initially open to ChatGPT Pro subscribers in supported markets, including the UAE, and to Business Premium subscribers worldwide, but not to Free or Plus users. OpenAI said it is working on Windows support and wider access in the European Economic Area, the UK and Switzerland, without giving a timetable.",
+   "summary_ar": "أطلقت OpenAI يوم الاثنين ميزة جديدة باسم Skydive تتيح لمستخدمي ChatGPT التحكم في التطبيقات على أجهزة ماك بالأوامر الصوتية أو النصية. وتتوفر الميزة عبر تطبيق ChatGPT لسطح المكتب على macOS، ويمكنها التنقل بين التطبيقات والنقر على الأزرار وإدخال النصوص في الوقت الفعلي، اعتماداً على بث فيديو متواصل لسطح المكتب. وقالت الشركة إنها أسرع بأكثر من 10 مرات من تقنيتها الحالية لاستخدام الحاسوب، وإنها لا تحتفظ بالفيديو أو الصوت المباشر من الجلسات. وتتاح الميزة في البداية لمشتركي ChatGPT Pro في الأسواق المدعومة، ومنها الإمارات، ولمشتركي Business Premium حول العالم، ولا تتاح لمستخدمي Free أو Plus. وأضافت OpenAI أنها تعمل على دعم ويندوز وتوسيع الوصول في المنطقة الاقتصادية الأوروبية وبريطانيا وسويسرا، دون تحديد جدول زمني.",
+   "excerpt": "OpenAI unveils Skydive, enabling ChatGPT users to control Mac apps with voice or text commands for seamless navigation and productivity."
+  },
+  {
    "id": "b901673b3290",
    "source": "euronews-ar",
    "lang": "ar",
@@ -939,6 +1443,20 @@
    "summary_en": "Asian shares fell on Tuesday after a decline on Wall Street, as uncertainty over AI trading returned and investors braced for more interest rate rises. Tech firms were again in focus amid concerns about profitability and the rising cost of financing data centres. AI-linked companies had gained heavily for nearly two years, but momentum stalled in the summer as investors questioned when the spending would pay off. Even Oracle's better-than-expected revenue did not lift the market. South Korea's Kospi dropped more than 3 percent, and Tokyo and Taipei also fell sharply. The Federal Reserve hinted at at least two more hikes next year, after this year's second increase, making borrowing for investment costlier.",
    "summary_ar": "تراجعت الأسهم الآسيوية يوم الثلاثاء عقب انخفاض في وول ستريت، مع عودة حالة عدم اليقين في تداولات الذكاء الاصطناعي واستعداد المستثمرين لمزيد من زيادات أسعار الفائدة. وعادت شركات التكنولوجيا إلى صدارة الاستهداف وسط مخاوف بشأن الربحية وارتفاع تكاليف تمويل بناء مراكز البيانات. وكانت الشركات المرتبطة بالذكاء الاصطناعي قد حققت مكاسب كبيرة لنحو عامين، لكن الزخم توقف في الصيف مع تساؤل المستثمرين عن موعد تحقيق عوائد من هذه الإنفاقات. وحتى إيرادات شركة Oracle التي فاقت التوقعات لم تدعم السوق. وهبط مؤشر كوسبي في «سيول» بأكثر من 3%، وسجلت أسواق «طوكيو» و«تايبيه» تراجعات حادة. وألمح مجلس الاحتياطي الفدرالي إلى زيادتين أخريين على الأقل في العام المقبل بعد زيادته الثانية هذا العام، ما يجعل اقتراض الشركات لتمويل الاستثمارات أكثر كلفة.",
    "excerpt": "لا يزال المستثمرون حذرين من الذكاء الاصطناعي رغم أرباح وإيرادات أوراكل الأفضل من المتوقع في الربع المالي الثاني."
+  },
+  {
+   "id": "f41ac577b64a",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-15T04:48:59+00:00",
+   "title": "ChatGPT Wrapped 2026: What happened to your year-end recap?",
+   "title_ar": "ChatGPT Wrapped 2026: ماذا حدث لملخص نهاية العام الخاص بك؟",
+   "url": "https://gulfnews.com/technology/chatgpt-wrapped-2026-what-happened-to-your-year-end-recap-1.500784088",
+   "summary_en": "OpenAI has not announced an official ChatGPT year-end recap for 2026, according to Gulf News. Cards labelled \"ChatGPT Wrapped 2026\" on social media come from third-party sites or user-pasted prompts, not from OpenAI. Last year's version, Your Year with ChatGPT, arrived on December 22 and offered a poem, an image and personalised awards, but only for certain plans and countries. An independent December 14 check by Fello AI found nothing about a 2026 edition in OpenAI's release notes or newsroom. The article describes two do-it-yourself routes: pasting a prompt into ChatGPT for themes, or exporting chat history for counts and using a recap tool. It warns that an export can hold sensitive data, so users should think carefully before sharing it with any website.",
+   "summary_ar": "لم تعلن OpenAI عن ملخص سنوي رسمي لـ ChatGPT لعام 2026، بحسب «غلف نيوز». وتأتي بطاقات «ChatGPT Wrapped 2026» المتداولة على وسائل التواصل من مواقع تابعة لجهات خارجية أو من أوامر ينسخها المستخدمون، وليست ميزة من OpenAI. وكانت نسخة العام الماضي، Your Year with ChatGPT، قد صدرت في 22 ديسمبر وقدمت قصيدة وصورة وجوائز مخصصة، لكنها اقتصرت على خطط ودول معينة. ولم يعثر فحص مستقل أجرته Fello AI في 14 ديسمبر على أي إشارة إلى نسخة 2026 في ملاحظات الإصدار أو غرفة الأخبار لدى الشركة. ويعرض المقال طريقتين لإعداد ملخص بنفسك: لصق أمر في ChatGPT للحصول على المحاور الرئيسية، أو تصدير سجل المحادثات والحصول على الأرقام عبر أداة خارجية. ويحذر من أن ملف التصدير قد يتضمن بيانات حساسة، لذا ينبغي التفكير جيداً قبل تسليمه لأي موقع.",
+   "excerpt": "Here's what last year's ChatGPT Wrapped offered and who might get it this year"
   },
   {
    "id": "8e67f46ea14d",
@@ -969,6 +1487,20 @@
    "excerpt": "Before granting AI authority to act, companies must demonstrate that they retain the ability to stop it"
   },
   {
+   "id": "342eba535e73",
+   "source": "gulfnews-tech",
+   "lang": "en",
+   "uae": true,
+   "topic": "education",
+   "published": "2026-12-15T01:18:00+00:00",
+   "title": "Why AI is raising the value of human skills",
+   "title_ar": "لماذا يرفع الذكاء الاصطناعي من قيمة المهارات البشرية",
+   "url": "https://gulfnews.com/opinion/op-eds/why-ai-is-raising-the-value-of-human-skills-1.500783594",
+   "summary_en": "In this opinion piece, Kais Zribi of Coursera argues that wider AI use makes human skills such as critical thinking, judgement and communication more important. He notes that Stanford's 2026 AI Index Report estimates generative AI adoption in the UAE at 64%, among the highest rates reported. The UAE AI Office and Google run the AI for All initiative to widen access to basic AI learning. Microsoft's 2026 Work Trend Index found that quality control of AI outputs and critical thinking were the skills most often seen as growing in importance, cited by 50% and 46% of respondents. He urges employers to tailor training to specific roles and to use practical assignments that assess both results and reasoning.",
+   "summary_ar": "يرى «كايس زريبي» من Coursera في مقال الرأي هذا أن اتساع استخدام الذكاء الاصطناعي يزيد أهمية المهارات البشرية، مثل التفكير النقدي وسلامة الحكم والتواصل. ويذكر أن تقرير Stanford لمؤشر الذكاء الاصطناعي لعام 2026 يقدّر معدل اعتماد الذكاء الاصطناعي التوليدي في الإمارات بنسبة 64%، وهو من أعلى المعدلات المسجلة. وتدعم الدولة التعلم الأساسي في هذا المجال عبر مبادرة «الذكاء الاصطناعي للجميع» (AI for All) التي أطلقها مكتب الذكاء الاصطناعي في الإمارات بالتعاون مع Google. وبحسب مؤشر Microsoft لاتجاهات العمل 2026، جاء ضبط جودة مخرجات الذكاء الاصطناعي والتفكير النقدي في صدارة المهارات الأكثر أهمية، بنسبة 50% و46% من المشاركين. ويدعو الكاتب أصحاب العمل إلى تدريب مصمم بحسب الأدوار، وإلى مهام عملية تقيّم النتيجة وطريقة الوصول إليها.",
+   "excerpt": "Discover how AI is reshaping workplaces by enhancing human skills like critical thinking, judgment, and communication for better decision-making and outcomes."
+  },
+  {
    "id": "aa83af113eb3",
    "source": "techcrunch-ai",
    "lang": "en",
@@ -995,6 +1527,34 @@
    "summary_en": "The Register reports on OpenAI Skydive, a product aimed at agentic operation of personal computers. According to the publication's description, the service would stream a user's screen to OpenAI's AI model, which would then operate the computer on the user's behalf.",
    "summary_ar": "يتناول موقع The Register منتجاً من OpenAI يحمل اسم Skydive يستهدف تشغيل الحواسيب الشخصية عبر وكلاء الذكاء الاصطناعي. وبحسب وصف الموقع، ستنقل الخدمة شاشة المستخدم مباشرةً إلى نموذج الذكاء الاصطناعي لدى الشركة، ثم يتولى النموذج تشغيل الحاسوب نيابةً عن المستخدم.",
    "excerpt": "We'll stream your screen to our AI model and operate your computer for you"
+  },
+  {
+   "id": "a914997cff1f",
+   "source": "huggingface",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-15T00:00:00+00:00",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "title_ar": null,
+   "url": "https://huggingface.co/blog/phonon-small",
+   "summary_en": "Gradium has open-sourced three much smaller English text-to-speech models, Phonon 4.5M, 6.8M and 13M, following its Phonon 31M release of October 20. The smallest download is 11.5 MB, more than 5x smaller. The company says Phonon 13M made fewer errors than the 31M model on hard sentences (1.83% vs 2.08% word error rate) and was preferred in 89 of 152 blind comparisons. The codec decoder shrank from 10.3M to 2.7M parameters. The models are on Hugging Face under CC BY-NC 4.0, free for research and non-commercial use. Gradium also works with FORVIA on in-car voices that run fully inside the vehicle.",
+   "summary_ar": "أعلنت Gradium إتاحة ثلاثة نماذج إنجليزية أصغر بكثير لتحويل النص إلى كلام بمصدر مفتوح، هي Phonon 4.5M وPhonon 6.8M وPhonon 13M، وذلك بعد إصدار Phonon 31M في 20 أكتوبر. ويبلغ حجم تنزيل أصغرها 11.5 ميغابايت، أي أصغر بأكثر من خمسة أضعاف. وتقول الشركة إن Phonon 13M سجّل أخطاء أقل من نموذج 31M في الجمل الصعبة (1.83% مقابل 2.08% في معدل خطأ الكلمات)، وفضّله المستمعون في 89 من 152 مقارنة عمياء. كما تقلّص مفكك الترميز من 10.3 مليون معامل إلى 2.7 مليون. والنماذج متاحة على Hugging Face بترخيص CC BY-NC 4.0 للبحث والاستخدام غير التجاري مجاناً. وتتعاون Gradium أيضاً مع FORVIA لتطوير أصوات للسيارات تعمل بالكامل داخل المركبة.",
+   "excerpt": null
+  },
+  {
+   "id": "1c1029e3ac6a",
+   "source": "huggingface",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-15T00:00:00+00:00",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "title_ar": null,
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "summary_en": "Hugging Face has released Diffusers.js, a JavaScript library that runs diffusion models locally in the browser using custom WebGPU kernels on the user's own GPU. It can generate, edit and upscale images, make short videos and compose songs, with no server or API key, so prompts and outputs stay on the device. It builds on 257 kernels published through @huggingface/kernels and reads the same checkpoint files as Python Diffusers. The preview release supports models including Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite, Kandinsky ImageSR 2.0, Wan 2.1 and ACE-Step 1.5 XL Turbo. It needs a WebGPU browser, with Chrome or Edge recommended, and the first run downloads several gigabytes of weights. Its API may change between releases.",
+   "summary_ar": "أطلقت Hugging Face مكتبة Diffusers.js، وهي مكتبة JavaScript تشغّل نماذج الانتشار محلياً داخل المتصفح باستخدام وحدات معالجة WebGPU مخصصة على المعالج الرسومي للمستخدم. وتتيح توليد الصور وتحريرها ورفع دقتها، وإنتاج مقاطع فيديو قصيرة وتأليف الأغاني، دون خادم أو مفتاح API، فتبقى الأوامر والنتائج على جهاز المستخدم. وتعتمد المكتبة على 257 وحدة منشورة عبر @huggingface/kernels، وتقرأ ملفات النقاط نفسها التي تستخدمها مكتبة Diffusers في Python. وتدعم النسخة التجريبية نماذج منها Qwen-Image 2.1 وFLUX.3 Klein وIdeogram 4.6 وDreamLite وKandinsky ImageSR 2.0 وWan 2.1 وACE-Step 1.5 XL Turbo. وتتطلب متصفحاً يدعم WebGPU، مع توصية باستخدام Chrome أو Edge، ويحمّل التشغيل الأول أوزان النموذج بحجم عدة غيغابايت. وقد تتغير واجهة البرمجة بين الإصدارات.",
+   "excerpt": null
   },
   {
    "id": "ecf47a04248a",
