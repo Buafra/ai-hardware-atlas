@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T16:26:28+00:00",
+ "updated_at": "2026-12-19T01:23:49+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -380,7 +380,7 @@
    "id": "google/gemma-4-31b-it:tee",
    "name": "Google: Gemma 4 31B (TEE)",
    "hf": "google/gemma-4-31B-it",
-   "context": 131072,
+   "context": 262144,
    "created": 1775148486,
    "open": true,
    "params_b": 31.27,
@@ -685,6 +685,28 @@
    "moe": false
   },
   {
+   "id": "mistralai/mistral-5-flash",
+   "name": "Mistral: Mistral 5 Flash",
+   "hf": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "context": 1048576,
+   "created": 1797522689,
+   "open": true,
+   "params_b": null,
+   "params_source": null,
+   "moe": true
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "name": "Mistral: Mistral 5 Nano",
+   "hf": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "context": 1048576,
+   "created": 1797522689,
+   "open": true,
+   "params_b": null,
+   "params_source": null,
+   "moe": true
+  },
+  {
    "id": "mistralai/mistral-large-2512",
    "name": "Mistral: Mistral Large 3 2512",
    "hf": "mistralai/Mistral-Large-3-675B-Instruct-2512",
@@ -828,6 +850,17 @@
    "moe": false
   },
   {
+   "id": "moonshotai/kimi-k3:tee",
+   "name": "MoonshotAI: Kimi K3 (TEE)",
+   "hf": "moonshotai/Kimi-K3",
+   "context": 1048576,
+   "created": 1784215858,
+   "open": true,
+   "params_b": 2779.93,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
    "id": "moonshotai/kimi-k3.1-pro",
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "hf": "moonshotai/Kimi-K3.1-Pro",
@@ -858,6 +891,17 @@
    "open": true,
    "params_b": 13.0,
    "params_source": "name",
+   "moe": false
+  },
+  {
+   "id": "nex-agi/nex-ic",
+   "name": "Nex AGI: Nex-IC",
+   "hf": "nex-agi/Nex-IC",
+   "context": 262144,
+   "created": 1797504610,
+   "open": true,
+   "params_b": 748.98,
+   "params_source": "huggingface",
    "moe": false
   },
   {
@@ -919,7 +963,7 @@
    "id": "nvidia/nemotron-3.5-lightning",
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "hf": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-   "context": 1048576,
+   "context": 262144,
    "created": 1786452751,
    "open": true,
    "params_b": 31.58,
@@ -1609,17 +1653,6 @@
    "moe": false
   },
   {
-   "id": "z-ai/glm-4.5",
-   "name": "Z.ai: GLM 4.5",
-   "hf": "zai-org/GLM-4.5",
-   "context": 131072,
-   "created": 1753471347,
-   "open": true,
-   "params_b": 358.34,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
    "id": "z-ai/glm-4.5-air",
    "name": "Z.ai: GLM 4.5 Air",
    "hf": "zai-org/GLM-4.5-Air",
@@ -1627,17 +1660,6 @@
    "created": 1753471258,
    "open": true,
    "params_b": 110.47,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "z-ai/glm-4.5v",
-   "name": "Z.ai: GLM 4.5V",
-   "hf": "zai-org/GLM-4.5V",
-   "context": 65536,
-   "created": 1754922288,
-   "open": true,
-   "params_b": 107.71,
    "params_source": "huggingface",
    "moe": false
   },
@@ -2489,11 +2511,22 @@
    "moe": false
   },
   {
-   "id": "~google/gemini-hydrogen-latest",
-   "name": "Google: Gemini Hydrogen Latest",
+   "id": "google/gemini-helium",
+   "name": "Google: Gemini Helium",
    "hf": null,
    "context": 1048576,
-   "created": 1796076157,
+   "created": 1797612338,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "~google/gemini-helium-latest",
+   "name": "Google: Gemini Helium Latest",
+   "hf": null,
+   "context": 1048576,
+   "created": 1797612338,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -2775,28 +2808,6 @@
    "moe": false
   },
   {
-   "id": "mistralai/mistral-5-flash",
-   "name": "Mistral: Mistral 5 Flash",
-   "hf": null,
-   "context": 1048576,
-   "created": 1797522689,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "mistralai/mistral-5-nano",
-   "name": "Mistral: Mistral 5 Nano",
-   "hf": null,
-   "context": 1048576,
-   "created": 1797522689,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
    "id": "mistralai/pixtral-large-2502",
    "name": "Mistral: Pixtral Large 2502",
    "hf": null,
@@ -2810,6 +2821,17 @@
   {
    "id": "~moonshotai/kimi-latest",
    "name": "MoonshotAI: Kimi Latest",
+   "hf": null,
+   "context": 1048576,
+   "created": 1777318428,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "~moonshotai/kimi-latest:tee",
+   "name": "MoonshotAI: Kimi Latest (TEE)",
    "hf": null,
    "context": 1048576,
    "created": 1777318428,
@@ -4045,17 +4067,6 @@
    "hf": null,
    "context": 1048576,
    "created": 1790021267,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "z-ai/glm-5-turbo",
-   "name": "Z.ai: GLM 5 Turbo",
-   "hf": null,
-   "context": 202752,
-   "created": 1773583573,
    "open": false,
    "params_b": null,
    "params_source": null,
