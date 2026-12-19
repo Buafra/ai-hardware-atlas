@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T01:23:49+00:00",
+ "updated_at": "2026-12-19T15:40:43+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -575,6 +575,17 @@
    "moe": false
   },
   {
+   "id": "meta/muse-glimmer-1.5",
+   "name": "Meta: Muse Glimmer 1.5",
+   "hf": "meta-models/Muse-Glimmer-1.5-30B",
+   "context": 1048576,
+   "created": 1797630757,
+   "open": true,
+   "params_b": 29.78,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
    "id": "meta/muse-glimmer-30b",
    "name": "Meta: Muse Glimmer 30B",
    "hf": "meta-models/Muse-Glimmer-30B",
@@ -1011,6 +1022,17 @@
    "created": 1761752836,
    "open": true,
    "params_b": 21.51,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "prime-intellect/intellect-4",
+   "name": "Prime Intellect: INTELLECT-4",
+   "hf": "PrimeIntellect/INTELLECT-4",
+   "context": 1048576,
+   "created": 1797646072,
+   "open": true,
+   "params_b": 284.33,
    "params_source": "huggingface",
    "moe": false
   },
