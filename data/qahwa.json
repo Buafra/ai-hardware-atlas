@@ -13323,6 +13323,42 @@
       "related_concepts": []
     },
     {
+      "id": "week-10-day-64--3-check-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "The longer the prompt, the better the image.",
+        "ar": "كلما طال الأمر كانت الصورة أفضل."
+      },
+      "summary": {
+        "en": "Myth or fact?",
+        "ar": "خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "en": {
+            "title": "The longer the prompt, ==the better the image.==",
+            "hint": "Vote",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "كلما طال الأمر ==كانت الصورة أفضل.==",
+            "hint": "صوّت",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-06T19:45:00+04:00",
+      "cover": "images/qahwa/week-10-day-64--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
       "id": "week-10-day-66--1-learn-lesson-48",
       "kind": "lesson",
       "lesson": 48,
@@ -13697,6 +13733,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-08T20:20:00+04:00",
       "cover": "images/qahwa/week-10-day-66--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-10-day-66--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 10,
+      "topic": "tools",
+      "title": {
+        "en": "Copying someone's voice is fine as long as you don't sell it.",
+        "ar": "نسخ صوت أحدهم لا بأس به ما دمت لا تبيعه."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "Copying someone's voice is fine ==as long as you don't sell it.==",
+            "body": "Answer: Myth ❌ Consent is about the person, not the profit. Your own voice freely; anyone else's only with written permission."
+          },
+          "ar": {
+            "title": "نسخ صوت أحدهم لا بأس به ==ما دمت لا تبيعه.==",
+            "body": "الجواب: خرافة ❌ الإذن يتعلق بالشخص لا بالربح. صوتك أنت بحرية، وصوت غيرك بإذن مكتوب فقط."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-09T07:45:00+04:00",
+      "cover": "images/qahwa/week-10-day-66--3-check-story-answer.webp",
       "related_concepts": []
     },
     {
