@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T01:24:45+00:00",
+ "updated_at": "2026-12-21T20:00:58+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -883,6 +883,17 @@
    "moe": false
   },
   {
+   "id": "moonshotai/kimi-k3.1-pro:tee",
+   "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+   "hf": "moonshotai/Kimi-K3.1-Pro",
+   "context": 1048576,
+   "created": 1792778188,
+   "open": true,
+   "params_b": 2780.11,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
    "id": "motif-technologies/motif-3",
    "name": "Motif Technologies: Motif 3",
    "hf": "Motif-Technologies/Motif-3",
@@ -1609,6 +1620,17 @@
    "moe": false
   },
   {
+   "id": "thinkingmachines/inkling-2-small:tee",
+   "name": "Thinking Machines: Inkling 2 Small (TEE)",
+   "hf": "thinkingmachines/Inkling-2-Small",
+   "context": 524288,
+   "created": 1794261847,
+   "open": true,
+   "params_b": 383.07,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
    "id": "thinkingmachines/inkling-small",
    "name": "Thinking Machines: Inkling Small",
    "hf": "thinkingmachines/Inkling-Small",
@@ -1776,6 +1798,17 @@
   {
    "id": "z-ai/glm-5.3",
    "name": "Z.ai: GLM 5.3",
+   "hf": "zai-org/GLM-5.3",
+   "context": 1048576,
+   "created": 1787086655,
+   "open": true,
+   "params_b": 753.33,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "z-ai/glm-5.3:tee",
+   "name": "Z.ai: GLM 5.3 (TEE)",
    "hf": "zai-org/GLM-5.3",
    "context": 1048576,
    "created": 1787086655,
@@ -2104,6 +2137,17 @@
    "moe": false
   },
   {
+   "id": "anthropic/claude-opus-5.6",
+   "name": "Anthropic: Claude Opus 5.6",
+   "hf": null,
+   "context": 1000000,
+   "created": 1797877359,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
    "id": "~anthropic/claude-opus-latest",
    "name": "Anthropic: Claude Opus Latest",
    "hf": null,
@@ -2153,6 +2197,17 @@
    "hf": null,
    "context": 1000000,
    "created": 1790618686,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "hf": null,
+   "context": 1000000,
+   "created": 1797877358,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -2865,6 +2920,17 @@
   {
    "id": "~moonshotai/kimi-pro-latest",
    "name": "MoonshotAI: Kimi Pro Latest",
+   "hf": null,
+   "context": 1048576,
+   "created": 1796047803,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "~moonshotai/kimi-pro-latest:tee",
+   "name": "MoonshotAI: Kimi Pro Latest (TEE)",
    "hf": null,
    "context": 1048576,
    "created": 1796047803,
@@ -4018,6 +4084,17 @@
    "moe": false
   },
   {
+   "id": "subquadratic/subq-savant-1.5",
+   "name": "Subquadratic: SubQ Savant 1.5",
+   "hf": null,
+   "context": 4194304,
+   "created": 1797869677,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
    "id": "typesafe/jev-router",
    "name": "TypeSafe: Jev Router",
    "hf": null,
@@ -4163,6 +4240,17 @@
   {
    "id": "~z-ai/glm-latest",
    "name": "Z.ai: GLM Latest",
+   "hf": null,
+   "context": 1048576,
+   "created": 1787151053,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "~z-ai/glm-latest:tee",
+   "name": "Z.ai: GLM Latest (TEE)",
    "hf": null,
    "context": 1048576,
    "created": 1787151053,
