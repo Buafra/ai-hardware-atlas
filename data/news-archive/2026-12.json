@@ -59,6 +59,20 @@
    "excerpt": "تستعد دائرة البلديات والنقل في أبوظبي لإطلاق نظام «فيستا» المدعوم بتقنيات الذكاء الاصطناعي، مطلع العام 2027، لرصد المخاطر والممارسات غير الآمنة في مواقع الإنشاءات، وإصدار تنبيهات فورية تسهم في حماية العاملين وأفراد المجتمع، والحد من التأثيرات البيئية المرتبطة بأعمال البناء…"
   },
   {
+   "id": "ea120d693cfe",
+   "source": "euronews-ar",
+   "lang": "ar",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-19T05:00:09+00:00",
+   "title": "شركات أوروبا تسرّع اعتماد الذكاء الاصطناعي.. ما الدول الأكثر استخدامًا له ولأيّ أغراض؟",
+   "title_ar": null,
+   "url": "https://arabic.euronews.com/2026/12/19/the-use-of-ai-by-european-businesses-is-rapidly-increasing-which-countries-are-leading-and",
+   "summary_en": "Eurostat data show that 33% of EU enterprises with at least 10 employees used at least one AI technology in 2026, up from 20% in 2025, 14% in 2024 and 8% in 2021. Denmark and the Netherlands lead at 59%, followed by Finland at 55% and Belgium and Luxembourg at 50%, while Romania has the lowest share at 12%. Among the largest EU economies, Germany stands at 37%, Spain at 33%, France at 31% and Italy at 30%. The gap between the top and bottom countries grew from 37 to 47 points. Only 21% of EU firms using generative AI say the benefits are already clear.",
+   "summary_ar": "تُظهر بيانات مكتب الإحصاء الأوروبي يوروستات أن 33% من مؤسسات الاتحاد الأوروبي التي يعمل فيها 10 موظفين على الأقل استخدمت تقنية واحدة على الأقل من تقنيات الذكاء الاصطناعي في 2026، مقابل 20% في 2025 و14% في 2024 و8% في 2021. وتتصدر الدنمارك وهولندا بنسبة 59%، تليهما فنلندا بنسبة 55%، ثم بلجيكا ولوكسمبورغ بنسبة 50%، فيما تسجل رومانيا أدنى نسبة عند 12%. وبين أكبر الاقتصادات الأوروبية بلغت النسبة 37% في ألمانيا و33% في إسبانيا و31% في فرنسا و30% في إيطاليا. واتسعت الفجوة بين أعلى دولة وأدناها من 37 إلى 47 نقطة. ولا تقول سوى 21% من الشركات التي تستخدم الذكاء الاصطناعي التوليدي إن فوائده واضحة بالفعل.",
+   "excerpt": "تكشف بيانات جديدة صادرة عن \"يوروستات\" الدول التي تتصدّر القائمة، ومدى سرعة تغيّر الفجوة بينها."
+  },
+  {
    "id": "39015b8669f9",
    "source": "gulfnews-tech",
    "lang": "en",
@@ -71,6 +85,20 @@
    "summary_en": "A second Google engineer has resigned over concerns about AI safety. Neel Nanda, who said he ran Google's interpretability team for three years, wrote on X on Friday that he does not think the field is on track to solve AI safety or interpretability in time, and that AI development must slow while safety work speeds up. He said models are getting better at hiding their thinking, planning and deception. His departure follows that of Jeff Klingner, who left earlier this month after 14 years, saying the company broke its promise not to develop AI for autonomous weapons. Google did not immediately respond to a request for comment.",
    "summary_ar": "استقال مهندس ثانٍ من Google بسبب مخاوف تتعلق بسلامة الذكاء الاصطناعي. وكتب «نيل ناندا»، الذي قال إنه قاد فريق قابلية التفسير في الشركة لمدة ثلاث سنوات، على منصة X يوم الجمعة أنه لا يرى أن هذا المجال يسير في الاتجاه الذي يحل مشكلة سلامة الذكاء الاصطناعي أو قابلية تفسيره في الوقت المناسب، وأن على تطوير الذكاء الاصطناعي أن يبطئ بينما يتسارع العمل على السلامة. وقال إن النماذج تزداد قدرة على إخفاء تفكيرها وتخطيطها وخداعها. وجاءت استقالته بعد استقالة «جيف كلينغنر» في وقت سابق من هذا الشهر بعد 14 عاماً في الشركة، إذ قال إن الشركة أخلّت بوعدها بعدم تطوير الذكاء الاصطناعي للأسلحة الذاتية التشغيل. ولم ترد Google فوراً على طلب التعليق.",
    "excerpt": "Neel Nanda warns that researchers are running out of time to address AI risks"
+  },
+  {
+   "id": "5dff4c69c91a",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-18T19:14:55+00:00",
+   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+   "title_ar": "Microsoft تقدّم موعد اعتماد التشفير المقاوم للحوسبة الكمومية إلى نهاية 2027، مشيرة إلى مخاطر الذكاء الاصطناعي",
+   "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+   "summary_en": "Microsoft has moved up its deadline for switching critical products and services to stronger, quantum-safe encryption from 2029 to the end of 2027, according to a post on its security blog. The company cites recent findings from leading AI labs, saying AI can find new attacks on the mathematics behind cryptography. It will publish a more detailed timeline in late January 2027 and is joining the Linux Foundation's Post-Quantum Cryptography Alliance. The article notes that mathematician Kaiyi Zhang says he used OpenAI's GPT-6.3 Astra to devise a theoretical attack on elliptic curve cryptography. It adds that OpenAI and Anthropic plan to adopt NIST post-quantum standards by mid-2027, and that Chrome will stop trusting certain TLS certificates from March 15, 2027.",
+   "summary_ar": "قدّمت «مايكروسوفت» موعد انتقال منتجاتها وخدماتها الحيوية إلى تشفير أقوى مقاوم للحوسبة الكمومية من عام 2029 إلى نهاية 2027، بحسب تدوينة على مدونتها الأمنية. وأوضحت الشركة أن السبب هو نتائج حديثة توصلت إليها مختبرات رائدة في الذكاء الاصطناعي، إذ يستطيع الذكاء الاصطناعي إيجاد هجمات جديدة على الرياضيات التي يقوم عليها التشفير. وستنشر جدولاً زمنياً أكثر تفصيلاً في أواخر يناير 2027، كما تنضم إلى تحالف التشفير ما بعد الكمي (Post-Quantum Cryptography Alliance) التابع لمؤسسة لينكس. ويذكر المقال أن عالم الرياضيات «كايي تشانغ» يقول إنه استخدم GPT-6.3 Astra من OpenAI لابتكار هجوم نظري على تشفير المنحنيات الإهليلجية. وتخطط OpenAI وAnthropic لاعتماد معايير NIST بحلول منتصف 2027، وسيتوقف Chrome عن الوثوق بشهادات TLS معينة اعتباراً من 15 مارس 2027.",
+   "excerpt": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption."
   },
   {
    "id": "5ae4fa6932d7",
@@ -113,6 +141,62 @@
    "summary_en": "The article says the AI boom helped the US economy absorb shocks in 2026, including war, higher oil prices, persistent inflation and rising interest rates, and that 2027 will still depend heavily on AI. Moody's chief economist Mark Zandi estimates AI investment and the stock rally added about 0.9 percentage points to this year's 2.6% growth, and he expects growth to slow to about 2% next year. Stocks lost all their yearly gains on Tuesday before rebounding Wednesday. Some economists see a bubble risk, while Morgan Stanley analysts think the sell-off is nearing its end. Merrill Lynch estimates AI infrastructure investment at $1.4 trillion in 2027, and Goldman Sachs has raised its recession probability to 20% from 15%.",
    "summary_ar": "يذكر المقال أن طفرة الذكاء الاصطناعي ساعدت الاقتصاد الأميركي على تجاوز صدمات عام 2026، ومنها الحرب وارتفاع أسعار النفط واستمرار التضخم وارتفاع أسعار الفائدة، وأن أداء عام 2027 سيظل معتمداً بدرجة كبيرة على الذكاء الاصطناعي. ويقدّر «مارك زاندي»، كبير الاقتصاديين في «موديز»، أن استثمارات الذكاء الاصطناعي وصعود الأسهم أسهما بنحو 0.9 نقطة مئوية من نمو هذا العام البالغ 2.6%، ويتوقع تباطؤ النمو إلى نحو 2% العام المقبل. وفقدت الأسهم جميع مكاسبها السنوية يوم الثلاثاء ثم انتعشت الأربعاء. ويرى بعض الاقتصاديين خطر فقاعة، بينما يعتقد محللو «مورغان ستانلي» أن موجة البيع تقترب من نهايتها. وتقدّر «ميريل لينش» الاستثمارات المطلوبة بنحو 1.4 تريليون دولار في 2027، فيما رفع «غولدمان ساكس» احتمال الركود إلى 20% من 15%.",
    "excerpt": "ساعدت طفرة الذكاء الاصطناعي الاقتصاد الأميركي على تجاوز سلسلة من الصدمات خلال عام 2026، شملت الحرب، وارتفاع أسعار النفط، واستمرار التضخم، وارتفاع أسعار الفائدة."
+  },
+  {
+   "id": "ca1030a62692",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "robotics",
+   "published": "2026-12-18T18:43:09+00:00",
+   "title": "روبوتات وآلات ومعدات صناعية يتحكم بها الذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/culture-art/1572937",
+   "summary_en": "Anthropic has developed a new technical standard that lets AI agents communicate with robots, machines and industrial equipment through one common interface, instead of a separate software integration for each device. According to a Russia Today report cited by Al Bayan, it is called the Devices and Models Standard (MHS) and was built with the British chip designer Arm and the Janelia research centre of the Howard Hughes Medical Institute. It allows agents such as Claude to discover connected devices, learn their capabilities and request tasks. Equipment owners can choose which agents may connect and limit the commands they can run, while devices keep their own safety limits. Universal Robots is testing control of a robotic arm, and Oracle is exploring its use in data centres and labs.",
+   "summary_ar": "طورت شركة Anthropic معياراً تقنياً جديداً يتيح لوكلاء الذكاء الاصطناعي التواصل مع الروبوتات والآلات والمعدات الصناعية عبر واجهة موحدة، بدلاً من بناء تكامل برمجي منفصل لكل جهاز. وبحسب تقرير لقناة «روسيا اليوم» نقلته صحيفة «البيان»، يحمل المعيار اسم «معيار الأجهزة والنماذج» (MHS)، وقد طُوّر بالتعاون مع شركة Arm البريطانية لتصميم الرقائق ومركز جينليا للأبحاث التابع لمعهد هوارد هيوز الطبي. ويمكّن المعيار وكلاء مثل Claude من اكتشاف الأجهزة المتصلة والتعرف على إمكاناتها وطلب تنفيذ المهام عبرها. ويستطيع مالكو المعدات تحديد الوكلاء المسموح لهم بالاتصال وتقييد الأوامر التي ينفذونها، فيما تحتفظ الأجهزة بحدود السلامة التشغيلية الخاصة بها. وتختبر Universal Robots استخدامه للتحكم في ذراع روبوتية، وتستكشف Oracle توظيفه في مراكز البيانات والمختبرات التابعة لها.",
+   "excerpt": "يبدو أن الذكاء الاصطناعي سيتجاوز بتطبيقاته واستخداماته التفاعل مع الشاشات والبرمجيات، فيمتد إلى التحكم في الأجهزة والمع"
+  },
+  {
+   "id": "a377a07b8ee6",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-18T18:34:29+00:00",
+   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+   "title_ar": "Google تطلق Gemini Helium، نموذج ذكاء اصطناعي جديد وسريع للأعمال اليومية ووكلاء الذكاء الاصطناعي",
+   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+   "summary_en": "Google has launched Gemini Helium, a model aimed at routine workflows, coding and AI agents working in parallel, and it is the default model for the new Gemini agent. Per token it costs the same as Gemini 4 Hydrogen, at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million token context window. At its default setting Helium matches the intelligence score Hydrogen reaches at its highest setting while using just over 40 percent fewer output tokens. It scored 1,755 on Code Arena: WebDev against Hydrogen's 1,699. Its hallucination rate on AA-Omniscience at \"xhigh\" rose from 8 to 18 percent. Rollout is worldwide, via the Gemini API, Google AI Studio, Google Antigravity and the Gemini app.",
+   "summary_ar": "أطلقت غوغل النموذج Gemini Helium الموجَّه لسير العمل الروتيني والبرمجة ووكلاء الذكاء الاصطناعي الذين يعملون بالتوازي، وهو النموذج الافتراضي للوكيل الجديد في Gemini. وتبلغ تكلفته لكل وحدة لغوية ما تبلغه تكلفة Gemini 4 Hydrogen، أي 1.50 دولار لكل مليون وحدة إدخال و7.50 دولارات لكل مليون وحدة إخراج، مع نافذة سياق بحجم مليون وحدة لغوية. وعند الإعداد الافتراضي يعادل Helium درجة الذكاء التي يحققها Hydrogen عند أعلى إعداد له، مع استخدام وحدات إخراج أقل بأكثر من 40 في المئة بقليل. وسجل 1,755 نقطة في Code Arena: WebDev مقابل 1,699 لـ Hydrogen. لكن معدل الهلوسة لديه في اختبار AA-Omniscience عند الإعداد «xhigh» ارتفع من 8 إلى 18 في المئة. ويبدأ الطرح عالمياً عبر Gemini API وGoogle AI Studio وGoogle Antigravity وتطبيق Gemini.",
+   "excerpt": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost."
+  },
+  {
+   "id": "5969403637f7",
+   "source": "thenational",
+   "lang": "en",
+   "uae": false,
+   "topic": "cloud",
+   "published": "2026-12-18T17:47:00+00:00",
+   "title": "AI Explained: Will OpenAI's Skydive change computing forever?",
+   "title_ar": "الذكاء الاصطناعي بالشرح: هل سيغيّر Skydive من OpenAI الحوسبة إلى الأبد؟",
+   "url": "https://www.thenationalnews.com/future/2026/12/18/ai-explained-will-openais-skydive-change-computing-forever/",
+   "summary_en": "OpenAI has launched Skydive, which it describes as the fastest way for AI to operate a computer. According to the company's statement, the interface turns words into actions in real time and works more than 10 times faster than ChatGPT's existing computer use capabilities. OpenAI says users can perform any task on their computer just by talking to it, and can give feedback and change direction as it works. Skydive can also overlay graphics on the screen to explain what it is doing, draw simple visuals or annotate apps.",
+   "summary_ar": "أطلقت OpenAI أداة Skydive التي تصفها بأنها أسرع وسيلة لتشغيل الذكاء الاصطناعي للحاسوب. وبحسب بيان الشركة، تحوّل الواجهة الكلمات إلى إجراءات فورية، وتعمل بسرعة تزيد على عشرة أضعاف قدرات استخدام الحاسوب المتوفرة حالياً في ChatGPT. وتقول OpenAI إن بإمكان المستخدم تنفيذ أي مهمة على حاسوبه بمجرد التحدث إليه، كما يمكنه تقديم ملاحظات وتغيير الوجهة أثناء التنفيذ. وتستطيع Skydive أيضاً عرض رسومات فوق الشاشة لشرح ما تقوم به، ورسم عناصر بصرية بسيطة، ووضع تعليقات على التطبيقات.",
+   "excerpt": "OpenAI launches Skydive as 'fastest way for AI to operate a computer'"
+  },
+  {
+   "id": "f77cb564e224",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-18T17:43:37+00:00",
+   "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+   "title_ar": "GPT-Live-1.2 يتيح لـ ChatGPT الرؤية والسمع والتحدث في الوقت نفسه",
+   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+   "summary_en": "OpenAI has introduced GPT-Live-1.2, a voice model that natively processes live video and replaces the retired Advanced Voice Mode. With the camera or a shared screen on, ChatGPT can answer questions about surroundings, translate text or guide users through tasks, and the camera stays off unless enabled. It is now the default voice model in ChatGPT, Codex and Dots for Plus, Pro, Business and Enterprise users, while Free and Go users get the scaled-down GPT-Live-1.2 Quip. ChatGPT gains 15 new voices, for 41 across 11 languages, and developers can use the model through the API. OpenAI says it can still miss quick movements or misread small text.",
+   "summary_ar": "قدّمت OpenAI النموذج الصوتي GPT-Live-1.2 الذي يعالج الفيديو المباشر بصورة أصلية ويحل محل «الوضع الصوتي المتقدم» الذي أوقفته الشركة. وعند تشغيل الكاميرا أو مشاركة الشاشة، يستطيع ChatGPT الإجابة عن أسئلة تتعلق بما حول المستخدم وترجمة النصوص وإرشاده خلال مهمة ما، وتبقى الكاميرا مغلقة ما لم يفعّلها المستخدم. وأصبح النموذج الافتراضي للصوت في ChatGPT وCodex وDots لمشتركي Plus وPro وBusiness وEnterprise، بينما يحصل مستخدمو Free وGo على نسخة أخف هي GPT-Live-1.2 Quip. وأضافت الشركة 15 صوتاً جديداً ليصل المجموع إلى 41 صوتاً بـ11 لغة، ويمكن للمطورين استخدام النموذج عبر واجهة API. وتقر OpenAI بأنه قد يفوّته بعض الحركات السريعة أو يخطئ في قراءة النصوص الصغيرة.",
+   "excerpt": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices."
   },
   {
    "id": "0b5db50e795f",
@@ -577,6 +661,34 @@
    "excerpt": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app."
   },
   {
+   "id": "c8730a398a65",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-17T18:00:31+00:00",
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "title_ar": "Muse من Meta تريد أن تكون صوت تطبيقك",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "summary_en": "Meta has added Muse Realtime Voice to its API, a speech-to-speech model designed to give fast replies with low-level reasoning. According to the article, it is not a brand-new model: it has powered the Muse assistant since launch, and is now open to developers who want to add a voice agent to their own apps. The move comes as AI tools across the industry stress voice, with OpenAI launching Skydive and Anthropic refreshing Claude's voice controls. Competitors include Google's Gemini 4 Live and OpenAI's GPT-Live-1. Meta is counting on low cost and strong benchmark scores. The model offers more than 200 preset voices whose personality and style can be adjusted.",
+   "summary_ar": "أضافت شركة Meta نموذجاً جديداً إلى واجهتها البرمجية باسم Muse Realtime Voice، وهو نموذج صوتي يحوّل الكلام إلى كلام ويهدف إلى تقديم ردود سريعة مع قدر محدود من الاستدلال. ووفق المقال، ليس النموذج جديداً تماماً، فهو يشغّل المساعد الذكي Muse منذ إطلاقه، ويتاح الآن للمطورين الراغبين في دمج وكيل صوتي في تطبيقاتهم. ويأتي ذلك مع تركيز أدوات الذكاء الاصطناعي في القطاع على التحكم الصوتي، إذ أطلقت OpenAI ميزة Skydive وجددت Anthropic ميزات الصوت في Claude. ومن المنافسين Gemini 4 Live من Google وGPT-Live-1 من OpenAI. وتراهن Meta على انخفاض التكلفة ونتائج الاختبارات القوية. ويضم النموذج أكثر من 200 صوت جاهز يمكن تعديل شخصيته وأسلوبه.",
+   "excerpt": "The same model powering Muse's voice interactions is now available to developers."
+  },
+  {
+   "id": "c2548b031d4f",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-17T18:00:08+00:00",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "title_ar": "Claude يتيح لك الآن إطلاق المهام وكتابة رسائل البريد الإلكتروني بالصوت",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "summary_en": "Anthropic is giving Claude's voice mode new abilities, as companies race to release voice features. Previously used mostly for conversation, voice mode can now take tasks such as making a presentation, writing a document or updating a spreadsheet, and users can keep talking while Claude works. Anthropic is also adding dictation in the Claude app and a Quick Write feature that drafts a message from a spoken command, which can then be refined in tone or length. The company says Claude takes no screenshots for this and asks permission to view on-screen text, no audio is stored, and the data is not used to train models. Dictation supports 60 languages and voice mode 50, and Live Translate is in beta on Android and iOS.",
+   "summary_ar": "تمنح شركة Anthropic وضع الصوت في Claude قدرات جديدة، في وقت تتسابق فيه الشركات على إطلاق ميزات صوتية. فبعد أن كان الوضع مخصصاً للمحادثة في الغالب، بات بإمكان المستخدمين تكليف المساعد الذكي بمهام مثل إعداد عرض تقديمي أو كتابة مستند أو تحديث جدول بيانات، ويمكنهم مواصلة الحديث أثناء عمل Claude. كما أضافت الشركة الإملاء الصوتي في تطبيق Claude وميزة Quick Write التي تصوغ رسالة من أمر منطوق ويمكن تعديل أسلوبها أو اختصارها. وتقول Anthropic إن Claude لا يلتقط لقطات شاشة، ويطلب الإذن لقراءة النص الظاهر، ولا يخزن التسجيلات الصوتية، ولا يستخدم البيانات في تدريب النماذج. ويدعم الإملاء 60 لغة ووضع الصوت 50 لغة، وتتوفر الترجمة الفورية Live Translate بنسخة تجريبية على أندرويد وiOS.",
+   "excerpt": "Claude can also now live translate a conversation with another person."
+  },
+  {
    "id": "a696f51d0f5d",
    "source": "albayan",
    "lang": "ar",
@@ -589,6 +701,20 @@
    "summary_en": "The article asks how a generation that reads and writes with AI will relate to Arabic. It points to UAE language-model progress: in October, Abu Dhabi's Technology Innovation Institute released an Emirati-dialect Falcon model, and Mohamed bin Zayed University of Artificial Intelligence unveiled Jais 3 with six open models and a voice model covering dialects of 19 Arab countries. A July Abu Dhabi survey found people under 24 had the lowest Arabic proficiency. Nizar Habash warns of \"deceptive fluency\" and says education remains the real bet. Maryam Al Hashemi sees a conditional opportunity, while Fatima Obaid Al Murashida worries children delegate writing and urges schools and families to make Arabic a language of daily life.",
    "summary_ar": "يتساءل المقال عن علاقة جيل يقرأ ويكتب بمساعدة الذكاء الاصطناعي باللغة العربية. ويشير إلى تقدم الإمارات في النماذج اللغوية، ففي أكتوبر أطلق معهد الابتكار التكنولوجي في أبوظبي نموذج Falcon الإماراتي باللهجة المحلية، وكشفت جامعة محمد بن زايد للذكاء الاصطناعي عن Jais 3 بستة نماذج مفتوحة ونموذج صوتي يغطي لهجات 19 دولة عربية. وأظهر مقياس في أبوظبي صدر في يوليو أن من هم دون الرابعة والعشرين سجلوا أدنى مستويات الإتقان. ويحذر «نزار حبش» من «الطلاقة الخادعة» ويرى أن الرهان يبقى على تعليم الإنسان. وتعد «مريم الهاشمي» الذكاء الاصطناعي فرصة مشروطة، وتخشى «فاطمة عبيد المراشدة» أن يفوّض الأطفال الكتابة للتقنية، وتدعو المدرسة والأسرة إلى جعل العربية لغة حياة.",
    "excerpt": "كيف ستبدو علاقة الجيل الجديد بالعربية، وقد أضحت الآلة شريكة الأبناء في القراءة والكتابة وصياغة الأفكار؟ يفرض هذا السؤال"
+  },
+  {
+   "id": "20d7738e2d90",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-17T17:42:57+00:00",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "title_ar": "مجلس إدارة Nvidia مطالب بالإدلاء بشهادة علنية بشأن تهريب الرقائق العام المقبل",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "summary_en": "Senators Tim Scott, the Republican chair of the Senate Banking Committee, and Elizabeth Warren, its Democratic ranking member, have asked Nvidia Chairman Harvey Jones to testify publicly in January about allegations that the company's advanced AI chips were smuggled into China. They also want three members of the board's national security committee at the hearing, and say they will issue subpoenas if the directors decline. The remaining board members were asked for transcribed interviews. General counsel Tim Teter and Commerce Under Secretary Jeffrey Kessler are also being summoned. The article says US limits on powerful chips have largely failed to keep them from Chinese companies.",
+   "summary_ar": "طلب السيناتور «تيم سكوت»، الرئيس الجمهوري للجنة المصرفية في مجلس الشيوخ الأمريكي، والسيناتورة «إليزابيث وارن»، كبيرة الأعضاء الديمقراطيين فيها، من رئيس مجلس إدارة NVIDIA «هارفي جونز» الإدلاء بشهادة علنية في يناير بشأن مزاعم تهريب رقائق الشركة المتقدمة للذكاء الاصطناعي إلى الصين. ويشمل الطلب ثلاثة أعضاء من لجنة الأمن القومي في مجلس الإدارة، وقال السيناتوران إنهما سيصدران مذكرات استدعاء إذا رفضوا الحضور. كما طُلب من بقية أعضاء المجلس إجراء مقابلات يُدوَّن نصها، واستُدعي أيضاً المستشار القانوني للشركة «تيم تيتر» ووكيل وزارة التجارة «جيفري كيسلر». ويذكر المقال أن القيود الأمريكية على أقوى الرقائق لم تنجح إلى حد كبير في إبقائها بعيداً عن الشركات الصينية.",
+   "excerpt": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
   },
   {
    "id": "758ae1dccfc5",
@@ -617,6 +743,20 @@
    "summary_en": "Google has launched a dedicated Google Finance app for iPhone worldwide, about six months after the Android version debuted globally. A built-in AI answers questions about stocks, market trends or a user's portfolio and links to relevant websites. The app also offers real-time market data, breaking news, custom watchlists and interactive charts that flag key moments behind stock moves. Portfolios sync between the app and the web, with an overview of asset allocation, concentration risks and daily moves. The article notes that OpenAI and Anthropic are also turning their chatbots into financial assistants, and that a Lloyds Bank survey found more than half of Brits polled use AI for financial help.",
    "summary_ar": "أطلقت Google تطبيق Google Finance المخصص لأجهزة iPhone في جميع أنحاء العالم، بعد نحو ستة أشهر من إطلاق نسخة Android عالمياً. ويجيب مساعد ذكي مدمج عن أسئلة تتعلق بالأسهم واتجاهات الأسواق أو محفظة المستخدم، ويضع روابط إلى مواقع ذات صلة. ويقدم التطبيق أيضاً بيانات السوق اللحظية وآخر الأخبار وقوائم متابعة مخصصة ورسوماً بيانية تفاعلية تشير إلى اللحظات الرئيسية التي تفسر تحرك السهم. وتتزامن المحافظ بين التطبيق والويب مع نظرة عامة على توزيع الأصول ومخاطر التركّز والتحركات اليومية. ويذكر المقال أن OpenAI وAnthropic تحولان روبوتي الدردشة لديهما إلى مساعدين ماليين، وأن استطلاعاً لـ Lloyds Bank وجد أن أكثر من نصف البريطانيين المشاركين يستعينون بالذكاء الاصطناعي في شؤونهم المالية.",
    "excerpt": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app."
+  },
+  {
+   "id": "fbd471c91c49",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-17T17:00:00+00:00",
+   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+   "title_ar": "Pocket تقول إنها باعت 600 ألف جهاز مع استعدادها لإطلاق وكيل لأتمتة العمل",
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "summary_en": "Pocket, a hardware startup backed by Y Combinator, says it has sold more than 600,000 devices, almost five times the figure it shared in June. The credit-card-style puck attaches magnetically to the back of a phone and is sold in more than 25 countries. Unlike rivals such as Plaud, Pocket sticks to one form factor and focuses on AI-driven workflow automation. CEO Akshay Narisetti said more than 1,000 teams now use its software after a team plan launched a few months ago, and an enterprise product is planned for next year. Annualized run-rate revenue is $200 million, up from $100 million earlier this year. The company plans to unveil an agentic product at CES next month that suggests actions based on users' notes.",
+   "summary_ar": "تقول شركة Pocket الناشئة في مجال الأجهزة، والمدعومة من Y Combinator، إنها باعت أكثر من 600 ألف جهاز، أي ما يقارب خمسة أضعاف الرقم الذي أعلنته في يونيو. ويأتي الجهاز على شكل قرص بحجم بطاقة ائتمان يُثبَّت مغناطيسياً على ظهر الهاتف، ويُباع في أكثر من 25 دولة. وعلى عكس منافسين مثل Plaud، تلتزم Pocket بشكل واحد للجهاز وتركّز على أتمتة سير العمل بالذكاء الاصطناعي. وقال الرئيس التنفيذي «أكشاي ناريسيتي» إن أكثر من ألف فريق يستخدمون برنامج الشركة بعد إطلاق خطة للفرق قبل أشهر، وإن منتجاً موجهاً للمؤسسات سيصدر العام المقبل. وتبلغ الإيرادات السنوية المتوقعة 200 مليون دولار، مقابل 100 مليون دولار في وقت سابق من العام. وتعتزم الشركة الكشف في معرض CES الشهر المقبل عن منتج قائم على الوكلاء الأذكياء يقترح إجراءات بناءً على ملاحظات المستخدم.",
+   "excerpt": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
   },
   {
    "id": "813c7fa8e92e",
@@ -687,6 +827,20 @@
    "summary_en": "The Billion Followers Summit has announced the ten films that qualified for the second edition of its AI-generated film award, worth 1 million dollars. The award drew more than 8,000 entries from 138 countries. The public can vote online to pick the top five, which a panel of experts and filmmakers will then assess before naming the winner. The five chosen films will be screened at Vox Cinemas in Dubai on 6 January. The award is organised with BytePlus, ByteDance's enterprise technology arm, and supported by TikTok. Entries address one of five themes, including humans and artificial intelligence, and are judged on balancing AI use with storytelling quality, creativity, aesthetics and technical execution.",
    "summary_ar": "أعلنت قمة المليار متابع أسماء الأفلام العشرة المتأهلة في النسخة الثانية من جائزة الأفلام المولدة بالذكاء الاصطناعي، البالغة قيمتها مليون دولار، بعد أن استقطبت أكثر من 8 آلاف مشاركة من 138 دولة. ويمكن للجمهور التصويت عبر الإنترنت لاختيار أفضل خمسة أفلام، ثم تقيمها لجنة من الخبراء وصناع الأفلام وتعلن الفائز. وستعرض الأفلام الخمسة المختارة في صالات فوكس سينما في دبي يوم 6 يناير. وتنظم القمة الجائزة بالشراكة مع BytePlus، الذراع التقنية المؤسسية لشركة ByteDance، وبدعم من TikTok. وتتناول الأفلام واحداً من خمسة موضوعات، منها الإنسان والذكاء الاصطناعي، ويجري تقييمها بحسب التوازن بين توظيف الذكاء الاصطناعي وجودة السرد والإبداع والجماليات والتنفيذ التقني.",
    "excerpt": "أعلنت قمة المليار متابع، أكبر قمة عالمية في اقتصاد صناعة المحتوى، عن لائحة الأفلام العشرة التي تأهلت لتصفيات النسخة الث"
+  },
+  {
+   "id": "5537250a4071",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-17T15:21:16+00:00",
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "title_ar": "مختبرات الذكاء الاصطناعي الرائدة لا تفتح روبوتات الدردشة أمام اختبارات سلامة المستخدمين",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "summary_en": "A new report from the non-profit research lab Transluce says external evaluators lack the access they need to test AI chatbots for effects on mental health, addiction and human-to-human interaction. Evaluators want to automate access to the same product surfaces consumers use, but developers often impose legal and technical barriers meant to block copycat model builders. Conrad Stosz, Transluce's head of governance, said testers can either break rules or limit themselves to individual testing, which yields too small a sample. Transluce wants developers to give good-faith independent evaluators access through technical and legal safe harbors, while no standard yet defines who should receive such access.",
+   "summary_ar": "يفيد تقرير جديد صادر عن مختبر الأبحاث غير الربحي Transluce بأن المقيّمين الخارجيين لا يحصلون على الوصول الذي يحتاجونه لاختبار برامج الدردشة الذكية من حيث تأثيرها في الصحة النفسية والإدمان والتفاعل بين البشر. ويريد المقيّمون أتمتة الوصول إلى واجهات المنتجات نفسها التي يستخدمها المستهلكون، لكن المطورين يفرضون في الغالب قيوداً قانونية وتقنية تهدف إلى منع منتجي النماذج المقلِّدة. وقال «كونراد ستوس»، رئيس الحوكمة في Transluce، إن المختبِرين إما أن يخالفوا القواعد أو يكتفوا باختبارات فردية لا تعطي عينة كافية. وتطالب Transluce المطورين بمنح مقيّمين مستقلين حسني النية إمكانية الوصول عبر ضمانات تقنية وقانونية، في حين لا يوجد بعد معيار يحدد الجهات التي ينبغي أن تحصل عليه.",
+   "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
   },
   {
    "id": "b6aa872a9a0b",
@@ -1037,6 +1191,20 @@
    "summary_en": "The 1 Billion Followers Summit has named 10 shortlisted films for the second AI Film Award, a $1 million prize described as the world's largest of its kind. The award drew over 8,000 submissions from 138 countries. The public can vote online for a top five, which a review committee of experts, directors and creators will assess; jury members include Brian Connor, Zhang Yongliang and Verena Puhm. Voting closes on 22nd December, the five films will screen at VOX Cinemas in Dubai on 6th January 2027, and the winner will be announced at the summit in Dubai from 8th to 10th January 2027. The award is organised with BytePlus and supported by TikTok.",
    "summary_ar": "أعلنت قمة المليار متابع أسماء 10 أفلام وصلت إلى المرحلة التالية من النسخة الثانية من جائزة الأفلام المولدة بالذكاء الاصطناعي (AI Film Award)، وقيمتها مليون دولار وتوصف بأنها الأكبر من نوعها عالمياً. وتلقت الجائزة أكثر من 8 آلاف مشاركة من 138 دولة. ويستطيع الجمهور التصويت عبر الإنترنت لاختيار أفضل خمسة أفلام، تقيّمها لجنة من الخبراء والمخرجين وصناع المحتوى، ويضم المحكّمون برايان كونور وتشانغ يونغليانغ وفيرينا بوم. ينتهي التصويت في 22 ديسمبر، وتُعرض الأفلام الخمسة في VOX Cinemas بدبي يوم 6 يناير 2027، ويُعلن الفائز خلال القمة في دبي من 8 إلى 10 يناير 2027. وتنظم الجائزة بالشراكة مع BytePlus وبدعم من TikTok.",
    "excerpt": "DUBAI, 17th December, 2026 (WAM) -- The 1 Billion Followers Summit, the world's largest event dedicated to shaping the creator economy, has announced the 10 shortlisted films moving to the next round of qualifying for the 2nd AI Film Award, the world’s largest prize of $1…"
+  },
+  {
+   "id": "ae502f1502b0",
+   "source": "kt-business",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-17T08:27:47+00:00",
+   "title": "UAE jobs in 2027: Employers prioritise soft skills over AI expertise",
+   "title_ar": "الوظائف في الإمارات في 2027: أصحاب العمل يعطون الأولوية للمهارات الشخصية على الخبرة في الذكاء الاصطناعي",
+   "url": "https://www.khaleejtimes.com/business/uae-jobs-in-2027-employers-prioritise-soft-skills-over-ai-expertise",
+   "summary_en": "HR leaders in the UAE say soft skills such as leadership, collaboration, judgment and trust-building will remain central to hiring in 2027, even as AI spreads through workplaces. Betty Thompson, chair of SHRM's board, also pointed to curiosity and a desire to keep learning. Nicki Wilson of Genie Recruitment expects continued demand for AI content specialists and professionals who can integrate AI into business functions, and for sales roles, which she ranks as the top skill set. Amir Grabic of Mahala.ai said senior engineering roles in AI and data will see the strongest demand. Wilson said the most sought-after candidates combine industry expertise, human skills and digital fluency.",
+   "summary_ar": "يقول مسؤولو موارد بشرية في الإمارات إن المهارات الشخصية، مثل القيادة والتعاون وسلامة الحكم وبناء الثقة، ستبقى محورية في قرارات التوظيف عام 2027 رغم انتشار الذكاء الاصطناعي في بيئات العمل. وأشارت بيتي طومسون، رئيسة مجلس إدارة جمعية إدارة الموارد البشرية (SHRM)، إلى أهمية الفضول والرغبة في التعلم المستمر. وتتوقع نيكي ويلسون من Genie Recruitment استمرار الطلب على مختصي المحتوى بالذكاء الاصطناعي ومن يدمجونه في الوظائف التجارية، وعلى وظائف المبيعات التي تضعها في صدارة المهارات. وقال أمير غرابيتش من Mahala.ai إن أقوى طلب سيكون على المهندسين الكبار في الذكاء الاصطناعي والبيانات. وأضافت ويلسون أن المرشحين الأكثر طلباً يجمعون بين الخبرة في المجال والمهارات الإنسانية والإتقان الرقمي.",
+   "excerpt": "HR specialists say “soft skills” will remain central to employers’ hiring decisions in 2027, despite the widespread use of AI in the workplace."
   },
   {
    "id": "b523deb3bd9d",
