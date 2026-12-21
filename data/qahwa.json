@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T07:50:00+04:00",
+  "generated_at": "2026-12-21T08:03:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -14239,6 +14239,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-11T07:50:00+04:00",
       "cover": "images/qahwa/week-10-day-70--3-quiz-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-71--1-learn-lesson-51",
+      "kind": "lesson",
+      "lesson": 51,
+      "code": "L51",
+      "week": 11,
+      "topic": "tools",
+      "title": {
+        "en": "What an AI agent really is",
+        "ar": "ما هو وكيل الذكاء الاصطناعي فعلاً؟"
+      },
+      "summary": {
+        "en": "A goal, a set of tools it may use, and permission to take steps without asking each time. Take away any one of the three and you are back to a chat window.",
+        "ar": "هدف، وأدوات مسموح له باستخدامها، وإذن باتخاذ خطوات دون سؤالك في كل مرة. احذف واحداً من الثلاثة وتعود إلى نافذة محادثة عادية."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "An agent is an assistant ==that acts==",
+            "body": "Same language engine. What is new is the permission to take steps."
+          },
+          "ar": {
+            "title": "الوكيل مساعد ==ينفّذ==",
+            "body": "المحرّك اللغوي نفسه. الجديد هو الإذن باتخاذ خطوات."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Three things make an agent",
+            "body": "A goal, a set of tools it may use, and ==permission to take steps without asking each time==. Take away any one of the three and you are back to a chat window."
+          },
+          "ar": {
+            "title": "ثلاثة أشياء تصنع الوكيل",
+            "body": "هدف، وأدوات مسموح له باستخدامها، و==إذن باتخاذ خطوات دون سؤالك في كل مرة==. احذف واحداً من الثلاثة وتعود إلى نافذة محادثة عادية."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "A chat answers; an agent decides what is next",
+            "body": "You ask a chat a question and read the reply. You give an agent an outcome, and ==it chooses the next step itself== — search, open the file, write the draft, check its own work."
+          },
+          "ar": {
+            "title": "المحادثة تجيب، والوكيل يقرّر الخطوة التالية",
+            "body": "تسأل المحادثة سؤالاً فتقرأ الرد. أما الوكيل فتعطيه نتيجة مطلوبة، ==فيختار الخطوة التالية بنفسه== — يبحث، ويفتح الملف، ويكتب المسودة، ويراجع عمله."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "It runs in a loop",
+            "body": "Plan, act, look at what came back, decide again. The loop is the whole trick — and it only ends when ==the finish line is clear==. A vague goal makes it wander until you stop it."
+          },
+          "ar": {
+            "title": "يعمل في حلقة متكرّرة",
+            "body": "يخطّط، ثم ينفّذ، ثم ينظر إلى النتيجة، ثم يقرّر من جديد. الحلقة هي الحيلة كلها — ولا تنتهي إلا إذا كان ==خط النهاية واضحاً==. والهدف الغامض يجعله يدور حتى توقفه."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "A wrong answer becomes a wrong action",
+            "body": "The engine can still be confidently wrong — you learned that in Lesson 22. The difference here is that ==the mistake no longer sits on the screen waiting for you to read it==. It gets done."
+          },
+          "ar": {
+            "title": "الإجابة الخاطئة تصبح فعلاً خاطئاً",
+            "body": "ما زال المحرّك قد يخطئ بثقة — تعلّمت ذلك في الدرس 22. الفرق هنا أن ==الخطأ لم يعد ينتظر على الشاشة حتى تقرأه==، بل يُنفَّذ."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "It is exactly as safe as the access you give it",
+            "body": "An agent with one folder can mess up one folder. Start narrow, watch it work, widen later. ==Give the least access that finishes the job== — and keep sending, paying and deleting in your own hands."
+          },
+          "ar": {
+            "title": "أمانه بقدر الصلاحية التي تمنحه إياها",
+            "body": "وكيل يصل إلى مجلد واحد لا يفسد غير مجلد واحد. ابدأ ضيقاً، وراقبه، ثم وسّع لاحقاً. ==امنحه أقل صلاحية تنجز المهمة==، وأبقِ الإرسال والدفع والحذف في يدك أنت."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "A barista who ==refills without asking==",
+            "body": "The one who waits for your words takes orders. The one who sees the empty cup and starts the next pour has been given a goal."
+          },
+          "ar": {
+            "title": "باريستا ==يعيد الملء دون أن يسأل==",
+            "body": "من ينتظر كلامك يأخذ الطلبات. ومن يرى الفنجان فارغاً فيبدأ الصبّ التالي قد أُعطي هدفاً."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "An agent is just a smarter chat window.",
+            "fact": "The language engine is often the same one. What is added is tools, permission to act, and a loop that keeps going until the goal is met."
+          },
+          "ar": {
+            "myth": "الوكيل مجرد نافذة محادثة أذكى.",
+            "fact": "المحرّك اللغوي غالباً هو نفسه. المضاف هو الأدوات، والإذن بالتنفيذ، وحلقة تستمر حتى يتحقّق الهدف."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Act as a planner, not a doer. Break this goal into numbered steps, and mark each step as either something a tool could do or something only I should do: [write your goal]."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "تصرّف كمخطّط لا كمنفّذ. قسّم هذا الهدف إلى خطوات مرقّمة، وضع أمام كل خطوة إن كانت أداة تستطيع تنفيذها أم أنها من مسؤوليتي وحدي: [اكتب هدفك]."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Give it a goal — ==and a narrow door=="
+          },
+          "ar": {
+            "title": "أعطه هدفاً — ==وباباً ضيقاً=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Act as a planner, not a doer. Break this goal into numbered steps, and mark each step as either something a tool could do or something only I should do: [write your goal].",
+        "ar": "تصرّف كمخطّط لا كمنفّذ. قسّم هذا الهدف إلى خطوات مرقّمة، وضع أمام كل خطوة إن كانت أداة تستطيع تنفيذها أم أنها من مسؤوليتي وحدي: [اكتب هدفك].",
+        "code": "L51"
+      },
+      "permalink": "https://www.instagram.com/p/DhMkw72lRQF/",
+      "published_at": "2026-12-21T08:03:00+04:00",
+      "cover": "images/qahwa/week-11-day-71--1-learn-lesson-51.webp",
       "related_concepts": []
     }
   ]
