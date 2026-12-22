@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T08:03:00+04:00",
+  "generated_at": "2026-12-22T08:03:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -14374,6 +14374,141 @@
       "permalink": "https://www.instagram.com/p/DhMkw72lRQF/",
       "published_at": "2026-12-21T08:03:00+04:00",
       "cover": "images/qahwa/week-11-day-71--1-learn-lesson-51.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-72--1-learn-lesson-52",
+      "kind": "lesson",
+      "lesson": 52,
+      "code": "L52",
+      "week": 11,
+      "topic": "tools",
+      "title": {
+        "en": "Tools and connectors — how it reaches your files",
+        "ar": "الأدوات والروابط — كيف يصل إلى ملفاتك"
+      },
+      "summary": {
+        "en": "Web search, a calculator, your calendar, a folder, an inbox. Each one is a separate door the assistant may knock on — and it can only knock on the doors someone opened for it.",
+        "ar": "بحث الويب، آلة حاسبة، تقويمك، مجلد، بريد وارد. كل واحدة باب منفصل يستطيع المساعد أن يطرقه — ولا يطرق إلا الأبواب التي فُتحت له."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "On its own, it can only ==write==",
+            "body": "A tool is the door. A connector is the key you hand over."
+          },
+          "ar": {
+            "title": "وحده، لا يستطيع غير ==الكتابة==",
+            "body": "الأداة هي الباب، والرابط هو المفتاح الذي تسلّمه بيدك."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "A tool is a door out of the chat",
+            "body": "Web search, a calculator, your calendar, a folder, an inbox. Each one is ==a separate door the assistant may knock on== — and it can only knock on the doors someone opened for it."
+          },
+          "ar": {
+            "title": "الأداة باب يخرج من المحادثة",
+            "body": "بحث الويب، آلة حاسبة، تقويمك، مجلد، بريد وارد. كل واحدة ==باب منفصل يستطيع المساعد أن يطرقه== — ولا يطرق إلا الأبواب التي فُتحت له."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "A connector is a key with your name on it",
+            "body": "When you connect your drive or your mail, you are signing in on its behalf. It acts ==as you==, with your permissions — which is why the sign-in screen lists exactly what it is asking for. Read that list."
+          },
+          "ar": {
+            "title": "الرابط مفتاح يحمل اسمك",
+            "body": "حين تربط مساحتك السحابية أو بريدك، فأنت تسجّل الدخول نيابةً عنه. وهو يتصرّف ==باسمك== وبصلاحياتك — ولهذا تعرض شاشة الأذونات ما يطلبه بالضبط. اقرأ تلك القائمة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Narrow beats convenient",
+            "body": "One folder, not the whole drive. Read-only, not read-and-write. ==Every extra permission is a mistake that is allowed to happen==, and you will not miss the ones you never granted."
+          },
+          "ar": {
+            "title": "الضيق أفضل من المريح",
+            "body": "مجلد واحد لا المساحة كلها. قراءة فقط لا قراءة وكتابة. ==كل صلاحية زائدة خطأ مسموح له بالوقوع==، ولن تفتقد الصلاحيات التي لم تمنحها أصلاً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "What it reads, it sends",
+            "body": "A connected file is opened and its contents travel to the provider to be processed. Whether a copy is kept, and for how long, ==is written in that provider's terms== — not something you can tell from the app. Assume the whole folder is readable."
+          },
+          "ar": {
+            "title": "ما يقرأه، يُرسِله",
+            "body": "الملف المرتبط يُفتح وينتقل محتواه إلى مزوّد الخدمة لمعالجته. أما هل تُحفظ نسخة ولكم من الوقت، ==فذلك مكتوب في شروط ذلك المزوّد== لا في التطبيق. واعتبر أن المجلد كله مقروء."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Review the list once a month",
+            "body": "Connections pile up quietly: a tool you tried once still holds a key. Open the connections page, ==remove what you no longer use==, and sign out anything you cannot name."
+          },
+          "ar": {
+            "title": "راجع القائمة مرة كل شهر",
+            "body": "الروابط تتراكم بصمت: أداة جرّبتها مرة واحدة ما زالت تحمل مفتاحاً. افتح صفحة الروابط، و==احذف ما لم تعد تستخدمه==، وأخرِج كل رابط لا تعرف اسمه."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "A barista can only use ==what is behind the counter==",
+            "body": "Hand over the keys to the storeroom and the menu gets longer. So does the list of things that can go missing."
+          },
+          "ar": {
+            "title": "الباريستا لا يستخدم غير ==ما خلف الطاولة==",
+            "body": "سلّمه مفاتيح المخزن فتطول قائمة المشروبات. وتطول معها قائمة ما يمكن أن يُفقد."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "Connecting a folder means it has memorized my files.",
+            "fact": "A connector lets it open those files when you ask. Whether anything is stored or reused afterwards depends on the provider's terms — so read them before you connect work files."
+          },
+          "ar": {
+            "myth": "ربط مجلد يعني أنه حفظ ملفاتي.",
+            "fact": "الرابط يتيح له فتح تلك الملفات حين تطلب. أما حفظ أي شيء أو إعادة استخدامه فيتوقّف على شروط المزوّد — فاقرأها قبل ربط ملفات العمل."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "List everything you can reach in this conversation — tools, connectors, files, the web — then list what you cannot reach. Say which ones you have actually used."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "اذكر كل ما تستطيع الوصول إليه في هذه المحادثة — أدوات وروابط وملفات وويب — ثم اذكر ما لا تستطيع الوصول إليه. وقل أيّها استخدمت فعلاً."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "One folder, ==read-only, this week=="
+          },
+          "ar": {
+            "title": "مجلد واحد، ==قراءة فقط، هذا الأسبوع=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "List everything you can reach in this conversation — tools, connectors, files, the web — then list what you cannot reach. Say which ones you have actually used.",
+        "ar": "اذكر كل ما تستطيع الوصول إليه في هذه المحادثة — أدوات وروابط وملفات وويب — ثم اذكر ما لا تستطيع الوصول إليه. وقل أيّها استخدمت فعلاً.",
+        "code": "L52"
+      },
+      "permalink": "https://www.instagram.com/p/DhPJpXolobU/",
+      "published_at": "2026-12-22T08:03:00+04:00",
+      "cover": "images/qahwa/week-11-day-72--1-learn-lesson-52.webp",
       "related_concepts": []
     }
   ]
