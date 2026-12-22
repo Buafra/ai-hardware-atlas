@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T03:30:43+00:00",
+ "updated_at": "2026-12-22T17:46:39+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -925,28 +925,6 @@
    "params_b": 748.98,
    "params_source": "huggingface",
    "moe": false
-  },
-  {
-   "id": "nousresearch/hermes-4-405b",
-   "name": "Nous: Hermes 4 405B",
-   "hf": "NousResearch/Hermes-4-405B",
-   "context": 131072,
-   "created": 1756235463,
-   "open": true,
-   "params_b": 405.85,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "nvidia/nemotron-3-nano-30b-a3b",
-   "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-   "hf": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-   "context": 262144,
-   "created": 1765731275,
-   "open": true,
-   "params_b": 31.58,
-   "params_source": "huggingface",
-   "moe": true
   },
   {
    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
