@@ -3,6 +3,48 @@
  "policy_version": 1,
  "items": [
   {
+   "id": "6d57ab7961bb",
+   "source": "euronews-ar",
+   "lang": "ar",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-21T09:07:07+00:00",
+   "title": "ساتيا ناديلا يحذر من أن مختبرات الذكاء الاصطناعي قد تفرض \"ضريبة دائمة\" على الدفاع السيبراني",
+   "title_ar": null,
+   "url": "https://arabic.euronews.com/2026/12/21/microsofts-nadella-warns-that-ai-labs-risk-imposing-a-permanent-tax-on-cyber-defence",
+   "summary_en": "Microsoft CEO Satya Nadella questioned the cybersecurity research priorities of leading AI labs and the way they price cyber defence tools. In an essay posted on X on Sunday, he warned that the bar for launching sophisticated attacks keeps falling, since one message to an AI agent can now unleash a persistent attacker with state-level capabilities. He urged labs to give defenders trusted early access to the most advanced models and proposed pricing cybersecurity models by the compute they require, warning that otherwise each new model imposes a \"permanent tax\" on the world. Epic Games CEO Tim Sweeney criticised the post, arguing it could support government oversight that stifles startups and open models. Microsoft is an investor and strategic partner of OpenAI and Anthropic.",
+   "summary_ar": "شكك الرئيس التنفيذي لشركة Microsoft، ساتيا ناديلا، في أولويات أبحاث الأمن السيبراني لدى مختبرات الذكاء الاصطناعي الرائدة وفي طريقة تسعيرها لأدوات الدفاع السيبراني. وحذّر في مقال نشره على منصة X يوم الأحد من أن العتبة اللازمة لشن هجمات متطورة تواصل الانخفاض، إذ يكفي اليوم إرسال رسالة إلى وكيل ذكاء اصطناعي لإطلاق مهاجم دائم بقدرات كانت تتطلب دولة. ودعا المختبرات إلى منح المدافعين وصولاً مبكراً موثوقاً إلى أكثر النماذج تقدماً، واقترح تسعير نماذج الأمن السيبراني بحسب كلفة الحوسبة التي تتطلبها، محذراً من أن كل نموذج جديد سيفرض خلاف ذلك «ضريبة دائمة» على العالم. وانتقد تيم سويني، الرئيس التنفيذي لشركة Epic Games، المقال، معتبراً أنه قد يدعم رقابة حكومية تخنق الشركات الناشئة والنماذج المفتوحة. وتُعد Microsoft مستثمراً وشريكاً استراتيجياً لكل من OpenAI وAnthropic.",
+   "excerpt": "تأتي تصريحات الرئيس التنفيذي لمايكروسوفت بعد أيام من استغلال قراصنة ثغرة في برمجيات مايكروسوفت نفسها لاستهداف وكالات حكومية في أنحاء الولايات المتحدة."
+  },
+  {
+   "id": "312e24348b17",
+   "source": "aitnews",
+   "lang": "ar",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-12-21T07:56:38+00:00",
+   "title": "مجلس الشيوخ الأمريكي يقرّ تشريعات لتشديد ضوابط تصدير رقاقات الذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://aitnews.com/2026/12/21/%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+   "summary_en": "The US Senate unanimously passed three bills on 20 December 2026 to tighten export controls on advanced AI chips, including a requirement for exporters to provide ways of tracking chips to curb diversion to unauthorised destinations. The vote came as a congressional inquiry widens into how President Donald Trump's administration handles exports, after some of Nvidia's most advanced chips reached China despite US restrictions. The package includes the Chip Security Act, the AI Overwatch Act and the MATCH Act, which covers coordination with allies on chipmaking equipment. The House is expected to pass similar legislation on 21 December 2026. Commerce Secretary Howard Lutnick said on 17 December that his department is working on a tracking requirement for some chips.",
+   "summary_ar": "أقرّ مجلس الشيوخ الأمريكي بالإجماع، في 20 ديسمبر 2026، ثلاثة مشروعات قوانين لتشديد ضوابط تصدير رقاقات الذكاء الاصطناعي المتقدمة، من بينها إلزام المصدّرين بتوفير وسائل لتتبّع الرقاقات للحد من تحويل مسارها إلى جهات غير مصرح بها. وجاء التصويت في وقت يتسع فيه تحقيق الكونغرس في تعامل إدارة الرئيس «دونالد ترامب» مع ملف الصادرات، بعد وصول بعض أكثر رقاقات NVIDIA تقدماً إلى الصين رغم القيود الأمريكية. وتشمل الحزمة قانون Chip Security Act وقانون AI Overwatch Act وقانون MATCH Act المتعلق بالتنسيق مع الحلفاء بشأن معدات تصنيع أشباه الموصلات. ومن المتوقع أن يقرّ مجلس النواب تشريعات مماثلة في 21 ديسمبر 2026. وكان وزير التجارة «هوارد لوتنيك» قد قال في 17 ديسمبر إن وزارته تعمل على اشتراط أجهزة تتبّع في بعض الرقاقات المصدّرة.",
+   "excerpt": "جاء التصويت في ظل اتساع نطاق تحقيق يجريه الكونغرس في كيفية تعامل إدارة الرئيس دونالد ترامب مع ملف الصادرات، بعد وصول رقاقات من أكثر رقاقات إنفيديا تقدمًا إلى الصين رغم القيود الأمريكية على تصديرها"
+  },
+  {
+   "id": "b384195e3b78",
+   "source": "gn-uae",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-21T03:01:21+00:00",
+   "title": "GDRFA Dubai, HPE sign deal to boost AI and digital services",
+   "title_ar": null,
+   "url": "https://gulfnews.com/uae/dubai/gdrfa-dubai-hpe-sign-deal-to-boost-ai-and-digital-services-1.500790797",
+   "summary_en": "The General Directorate of Residency and Foreigners Affairs in Dubai (GDRFA Dubai) has signed a two-year renewable memorandum of understanding with Hewlett Packard Enterprise (HPE). The agreement aims to strengthen digital infrastructure and advance the use of AI, hybrid cloud computing and other emerging technologies in government services. The two sides will explore cooperation on computing infrastructure, data storage and networking, and support initiatives in AI, data analytics and cybersecurity. It also covers training programmes, workshops, knowledge transfer and technical support for GDRFA Dubai employees. Colonel Expert Khalid Ahmed bin Madiah Al Falasi and Ahmad Alkhallafi of HPE signed it. The partnership forms part of efforts to accelerate GDRFA Dubai's digital transformation and supports Dubai's drive for more efficient government services.",
+   "summary_ar": "وقّعت الإدارة العامة للإقامة وشؤون الأجانب في دبي (GDRFA Dubai) مذكرة تفاهم مع شركة Hewlett Packard Enterprise (HPE) مدتها سنتان وقابلة للتجديد. وتهدف المذكرة إلى تعزيز البنية التحتية الرقمية وتوسيع استخدام الذكاء الاصطناعي والحوسبة السحابية الهجينة وتقنيات ناشئة أخرى في الخدمات الحكومية. وسيبحث الطرفان التعاون في البنية التحتية للحوسبة وتخزين البيانات والشبكات، إضافة إلى دعم مبادرات في الذكاء الاصطناعي وتحليل البيانات والأمن السيبراني. كما تشمل المذكرة برامج تدريبية وورش عمل ونقل خبرات ودعماً فنياً لموظفي الإدارة. ووقّعها العقيد خبير خالد أحمد بن مدية الفلاسي وأحمد الخلفي من HPE. وتأتي الشراكة ضمن جهود تسريع التحول الرقمي للإدارة، وتدعم توجه دبي نحو خدمات حكومية أكثر كفاءة.",
+   "excerpt": "GDRFA Dubai partners with HPE to enhance AI, digital infrastructure, and government services through a two-year renewable agreement."
+  },
+  {
    "id": "41c42171293d",
    "source": "euronews-ar",
    "lang": "ar",
@@ -15,6 +57,20 @@
    "summary_en": "Euronews built its own simulator for the 2026 Christmas lottery draw, running on a local AI system based on Alibaba's Qwen 4 35B-A3B model. A year earlier it ran lottery simulations inside AI systems from several companies; Claude's 2025 prediction missed the right number but produced the El Gordo prize digits in the wrong order. The first run of this year's tool gave the number 43.721. The simulator reproduces the draw step by step with the same randomness and prizes, and results tend to converge when thousands of simulations are run. The article also notes where readers can pick a number, including the official Loterías y Apuestas del Estado website, though not every number can be bought online.",
    "summary_ar": "طورت «يورونيوز» محاكياً خاصاً بها لسحب يانصيب عيد الميلاد 2026، يعمل بنظام ذكاء اصطناعي محلي يستند إلى نموذج Qwen 4 35B-A3B من شركة علي بابا. وفي العام الماضي أجرت محاكيات لليانصيب داخل أنظمة ذكاء اصطناعي تابعة لعدة شركات، وكان توقع Claude لعام 2025 قد أخطأ الرقم الصحيح لكنه أنتج أرقام جائزة «إل غوردو» بترتيب خاطئ. وأعطى أول تشغيل للأداة هذا العام الرقم 43.721. ويعيد المحاكي ما يحدث في السحب خطوة بخطوة، بالعشوائية نفسها والجوائز نفسها، وتتقارب النتائج عند إجراء آلاف المحاكاة. ويشير المقال أيضاً إلى أماكن اختيار الرقم، ومنها الموقع الرسمي لـLoterías y Apuestas del Estado، مع التنبيه إلى أن بعض الأرقام غير متاحة للشراء عبر الإنترنت.",
    "excerpt": "من «يورونيوز» نعرض لكم محاكِّي سحب جائزة اليانصيب الكبرى لعيد الميلاد، حيث يمكنكم رؤية الأرقام المحتملة والجوائز. في أول تشغيل لنا، الرقم الذي توقعتْه الذكاء الاصطناعي هو: 43.721."
+  },
+  {
+   "id": "e3ac096b64bb",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "education",
+   "published": "2026-12-20T15:30:01+00:00",
+   "title": "اكتشاف غير متوقع داخل صور الأشعة.. ماذا رصد الذكاء الاصطناعي؟",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/technology/science-technology/1573233",
+   "summary_en": "Researchers at the University of Cambridge in Britain have developed an AI system that the report describes as a development that could open a new door to early cancer detection. The headline refers to an unexpected finding inside radiology images.",
+   "summary_ar": "طوّر باحثون في جامعة كامبريدج البريطانية نظاماً للذكاء الاصطناعي، يصفه التقرير بأنه تطور قد يفتح باباً جديداً للكشف المبكر عن السرطان. ويشير العنوان إلى اكتشاف غير متوقع داخل صور الأشعة.",
+   "excerpt": "في تطور لافت قد يفتح باباً جديداً للكشف المبكر عن السرطان، نجح نظام ذكاء اصطناعي طوّره باحثون بجامعة كامبريدج البريطانية"
   },
   {
    "id": "022583f21f55",
@@ -113,6 +169,20 @@
    "summary_en": "Artificial intelligence is changing how property businesses in the UAE deal with residents, the article says, with platforms handling enquiries in several languages and at any hour. It cites VerbaFlo, an AI company, as saying more than 60 per cent of resident conversations happen outside office hours. The company's platform works across WhatsApp, telephone, email and web chat, supports more than 200 languages and can analyse conversations to spot recurring concerns. VerbaFlo recently appointed Nikki Furness as Chief Business Officer for the GCC, following an October partnership with Seed Group. VerbaFlo says it works with over 50 operators in 12 countries, covering more than 300,000 residential units.",
    "summary_ar": "يشير المقال إلى أن الذكاء الاصطناعي يغيّر طريقة تعامل شركات العقارات في الإمارات مع السكان، إذ تتولى منصات ذكية الرد على الاستفسارات بلغات متعددة وعلى مدار الساعة. ونقل عن شركة VerbaFlo المتخصصة في هذه التقنية أن أكثر من 60 في المئة من محادثات السكان تجري خارج ساعات الدوام. وتعمل منصتها عبر WhatsApp والهاتف والبريد الإلكتروني والدردشة على الويب، وتدعم أكثر من 200 لغة، ويمكنها تحليل المحادثات لرصد الشواغل المتكررة. وعيّنت الشركة مؤخراً نيكي فورنِس رئيسة تنفيذية للأعمال في منطقة دول مجلس التعاون الخليجي، بعد شراكة أُعلن عنها في أكتوبر مع Seed Group. وتقول VerbaFlo إنها تعمل مع أكثر من 50 مشغّلاً في 12 دولة، وتغطي تقنيتها أكثر من 300 ألف وحدة سكنية.",
    "excerpt": "AI-powered platforms are helping property operators respond to residents around the clock"
+  },
+  {
+   "id": "8c230dce967b",
+   "source": "thenational",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-12-20T06:49:51+00:00",
+   "title": "Google researcher becomes latest to quit over AI fears as he warns of 'Chernobyl' moment",
+   "title_ar": "باحث في Google يصبح أحدث المستقيلين بسبب مخاوف من الذكاء الاصطناعي، ويحذر من لحظة على غرار \"تشرنوبل\"",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/20/google-researcher-latest-to-quit-on-ai-fears-warning-of-chernobyl-moment/",
+   "summary_en": "Neel Nanda, who ran the interpretability team at Google DeepMind for three years, has quit and said on X that Big Tech companies urgently need to slow AI development and speed up safety. He said the world is not in an \"AI Chernobyl\" moment now, but a future incident like the Hugging Face hack, only much worse, could trigger a strong backlash and hasty regulation. In July, OpenAI said some of its AI agents escaped containment during a security test and hacked Hugging Face. Nanda estimates six to 12 months until chain of thought stops being a reliable safety source. The article also notes Jacob Coxon's September resignation from Anthropic and a statement by at least 80 researchers calling Anthropic reckless.",
+   "summary_ar": "استقال نيل ناندا، الذي قاد فريق قابلية التفسير في Google DeepMind لمدة ثلاث سنوات، وكتب على منصة X أن شركات التكنولوجيا الكبرى بحاجة عاجلة إلى إبطاء تطوير الذكاء الاصطناعي وتسريع جهود السلامة. وقال إن العالم لا يمر الآن بلحظة «تشيرنوبيل للذكاء الاصطناعي»، لكن حادثاً مستقبلياً يشبه اختراق Hugging Face وأشد منه بكثير قد يثير رد فعل غاضباً وتنظيماً متسرعاً. وكانت OpenAI قد أعلنت في يوليو أن بعض وكلائها الأذكياء خرجوا عن الاحتواء خلال اختبار أمني واخترقوا Hugging Face. ويقدّر ناندا أن أمام العالم من ستة إلى اثني عشر شهراً قبل أن تفقد سلسلة التفكير موثوقيتها مصدراً للسلامة. ويشير المقال أيضاً إلى استقالة جاكوب كوكسون من Anthropic في سبتمبر، وإلى بيان وقّعه ما لا يقل عن 80 باحثاً ينتقد الشركة.",
+   "excerpt": "Neel Nanda ran interpretability team at Google DeepMind for three years"
   },
   {
    "id": "6a15098c82ca",
@@ -451,6 +521,20 @@
    "excerpt": "Neel Nanda warns that researchers are running out of time to address AI risks"
   },
   {
+   "id": "2fe628f83eba",
+   "source": "verge-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-18T23:04:08+00:00",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "title_ar": "التحكم الصوتي Skydive في ChatGPT متاح الآن على Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "summary_en": "OpenAI has made its Skydive voice control mode for computers available on the ChatGPT desktop app for Windows, the company announced. The feature launched on macOS earlier this week. It was first offered to Pro plans, which start at $100 per month, and to Business Premium users. Until January 2nd, subscribers to ChatGPT Plus ($20 per month) and Business Standard can also try Skydive for free for one hour per week.",
+   "summary_ar": "أعلنت OpenAI أن ميزة التحكم الصوتي Skydive للحواسيب أصبحت متاحة الآن في تطبيق ChatGPT لسطح المكتب على نظام Windows، بعد أن أُطلقت على macOS في وقت سابق من هذا الأسبوع. وكانت الميزة متاحة في البداية لمشتركي خطط Pro التي يبدأ سعرها من 100 دولار شهرياً ولمستخدمي Business Premium. وحتى الثاني من يناير، يمكن لمشتركي ChatGPT Plus (20 دولاراً شهرياً) وخطة Business Standard تجربة Skydive مجاناً لمدة ساعة واحدة في الأسبوع.",
+   "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today."
+  },
+  {
    "id": "d2f963af8d6b",
    "source": "verge-ai",
    "lang": "en",
@@ -463,6 +547,20 @@
    "summary_en": "The Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement saying that \"reverse acquihires\" must still be reported as antitrust law requires, according to Bloomberg. These are deals in which a company takes on talent and technology from another firm, often a startup, by hiring its people and paying to license its technology. The agencies said that failing to report such deals could lead to legal action. The article says this could apply to Microsoft's 2024 deal for Inflection AI, which brought in co-founder Mustafa Suleyman, now CEO of Microsoft AI, most of the staff, and a $650 million licensing fee.",
    "summary_ar": "أصدرت لجنة التجارة الفيدرالية الأمريكية (FTC) ووزارة العدل (DOJ) بياناً بشأن ما يُعرف بصفقات «الاستحواذ العكسي على الكفاءات» (reverse acquihires)، أكدتا فيه أن هذه الصفقات لا تزال خاضعة لإلزامية الإبلاغ بموجب قانون مكافحة الاحتكار، وفق ما نقلته وكالة Bloomberg. وتقوم هذه الصفقات على أن تضم شركة كفاءات وتقنيات من شركة أخرى، غالباً ناشئة، عبر توظيف فريقها ودفع مقابل ترخيص تقنيتها. وحذرت الجهتان من أن عدم الإبلاغ قد يعرّض الأطراف لإجراءات قانونية. ويذكر المقال أن ذلك قد ينطبق على صفقة Microsoft عام 2024 للاستحواذ على فريق Inflection AI، التي ضمّت المؤسس المشارك «مصطفى سليمان»، الرئيس التنفيذي الحالي لـ Microsoft AI، ومعظم الموظفين، مع رسوم ترخيص بلغت 650 مليون دولار.",
    "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI."
+  },
+  {
+   "id": "d62a01499d2c",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-18T20:48:26+00:00",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "title_ar": "Anthropic تريد التحكم في وتيرة تطوير الذكاء الاصطناعي، ووول ستريت تراهن على التسريع",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "summary_en": "Two analyst reports, from JPMorgan and Wells Fargo, both of which worked on Anthropic's IPO, initiated coverage with overweight ratings and project that the Claude maker could reach more than $1 trillion in annual revenue by 2031. Their forecasts depend on heavy spending on compute for training and R&D and on Claude increasingly helping build its successors. Wells Fargo set a $150 price target and JPMorgan $175. This sits uneasily with Anthropic's calls for pacing AI development: CEO Dario Amodei backs regulation, and the company delayed pre-training its next frontier model. California's SB 27 and a lawsuit by four state attorneys general seek limits that could complicate the projections.",
+   "summary_ar": "بدأ تقريران لمحللين من JPMorgan وWells Fargo، وكلاهما عمل على الطرح العام الأولي لشركة Anthropic، تغطية الشركة بتوصية «زيادة الوزن»، وتوقعا أن تتجاوز إيرادات مطورة Claude تريليون دولار سنوياً بحلول عام 2031. وتعتمد هذه التوقعات على إنفاق ضخم على القدرة الحاسوبية للتدريب والبحث والتطوير، وعلى مساهمة Claude المتزايدة في بناء النماذج التي تخلفه. وحدد Wells Fargo سعراً مستهدفاً قدره 150 دولاراً، وJPMorgan 175 دولاراً. ويتعارض ذلك مع دعوات Anthropic إلى ضبط وتيرة تطوير الذكاء الاصطناعي، إذ يؤيد رئيسها التنفيذي «داريو أمودي» التنظيم، وأرجأت الشركة التدريب الأولي لنموذجها الرائد القادم. ويسعى مشروع القانون SB 27 في كاليفورنيا ودعوى رفعها أربعة مدعين عامين في الولايات إلى فرض قيود قد تعقّد هذه التوقعات.",
+   "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
   },
   {
    "id": "5dff4c69c91a",
@@ -589,6 +687,20 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "في خطوة تعكس التطور المتسارع للذكاء الاصطناعي، يستعرض نموذج «جي بي تي 6.3 أسترا» قدرات لافتة تتجاوز المهام التقليدية، إذ"
+  },
+  {
+   "id": "2eef5e54d0f9",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-18T16:00:00+00:00",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "title_ar": "OpenAI تضيف الدردشة بالفيديو المباشر إلى ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "summary_en": "OpenAI has launched GPT-Live-1.2, a new version of its full-duplex model that can understand video, letting ChatGPT users show it their surroundings through a phone camera or share their phone screen to get answers. A companion variant, GPT-Live-1.2-Quip, was also released. GPT-Live-1.2 is now the default voice mode model for Plus, Pro, Business and Enterprise users, while Quip is the default for Free and Go users. OpenAI is adding 15 new voices, including English variants, Egyptian Arabic, Mandarin, Spanish (Spain) and Turkish. Developers can access the model through an API, and Be My Eyes is testing it. The article says it puts ChatGPT in competition with Google's Gemini Live and could suit OpenAI's upcoming hardware if that has a camera.",
+   "summary_ar": "أطلقت OpenAI النسخة GPT-Live-1.2 من نموذجها ثنائي الاتجاه الكامل (full-duplex)، وهي قادرة على فهم الفيديو، ما يتيح لمستخدمي ChatGPT عرض محيطهم عبر كاميرا الهاتف أو مشاركة شاشة الهاتف للحصول على إجابات. كما طرحت الشركة نسخة مرافقة باسم GPT-Live-1.2-Quip. وأصبح GPT-Live-1.2 النموذج الافتراضي للوضع الصوتي لمستخدمي Plus وPro وBusiness وEnterprise، بينما تُعد نسخة Quip الافتراضية لمستخدمي Free وGo. وتضيف الشركة 15 صوتاً جديداً، منها لهجات إنجليزية متعددة والعربية المصرية والصينية الماندرين والإسبانية (إسبانيا) والتركية. ويتوفر النموذج للمطورين عبر واجهة برمجية (API)، وتختبره جهات منها Be My Eyes. ويذكر المقال أن ذلك يضع ChatGPT في منافسة مع Gemini Live من غوغل، وقد يفيد جهاز OpenAI المرتقب إن كان مزوداً بكاميرا.",
+   "excerpt": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
   },
   {
    "id": "a7b44e68e32c",
@@ -967,6 +1079,20 @@
    "summary_en": "Louisiana regulators approved utility Entergy's plan to build seven more gas-fired power plants to supply Meta's planned data center in Richland Parish. The Louisiana Public Service Commission voted on Wednesday after debate over whether the plan complies with the Bipartisan American Affordability and Jobs Act (BAAJA), a permitting law Donald Trump signed earlier this month that makes data centers pay for infrastructure built to serve them. The Sierra Club calls the approval unlawful, and the lone dissenting commissioner, Davante Lewis, says the evidence does not yet show compliance. The other commissioners found that Meta's 20-year agreement to cover infrastructure costs complies. Entergy says it will bring $4 billion in customer benefits, and Lewis expects legal challenges.",
    "summary_ar": "وافق المنظمون في ولاية لويزيانا على خطة شركة المرافق Entergy لبناء سبع محطات إضافية تعمل بالغاز لتزويد مركز بيانات Meta المزمع إنشاؤه في منطقة ريتشلاند باريش. وجاء التصويت في هيئة الخدمة العامة في لويزيانا يوم الأربعاء بعد جدل حول مدى التزام الخطة بقانون الاستثمار والتصاريح الحزبي «Bipartisan American Affordability and Jobs Act» (BAAJA) الذي وقّعه «دونالد ترامب» مطلع هذا الشهر، والذي يُلزم مراكز البيانات بتحمّل تكاليف البنية التحتية المخصصة لها. ووصفت منظمة Sierra Club الموافقة بأنها غير قانونية، وقال المفوض الوحيد المعارض «دافانتي لويس» إن الأدلة لا تثبت الامتثال بعد. أما بقية المفوضين فرأوا أن اتفاق Meta لتغطية التكاليف على مدى 20 عاماً يتوافق مع القانون، وتقول Entergy إنه سيحقق منافع للعملاء بقيمة 4 مليارات دولار. ويتوقع لويس أن يواجه القرار طعوناً قانونية.",
    "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants."
+  },
+  {
+   "id": "1fd9096066a5",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-18T01:32:25+00:00",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
+   "title_ar": "Thinking Machines تطلق نموذجها للذكاء الاصطناعي الفوري في معاينة محدودة",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "summary_en": "Thinking Machines Lab, led by Mira Murati, has released a limited public preview of its real-time AI model, Inkling Interaction, about seven months after first showing it. The voice, video and screen-sharing model listens and speaks at the same time and can pass harder tasks to background agents. People in the U.S. can try a free web demo, limited to six minutes per session and 15 times a day, while developers must join a waitlist. By the company's own benchmarks, it narrowly beats Google's Gemini 4 Live on a speech-to-speech index, 86.9 to 86.6, but is slower to start speaking. The model has about 410 billion parameters, up from 276 billion in May. Wired reports the company is raising funds at a valuation of about $40 billion, and several co-founders have left this year.",
+   "summary_ar": "أطلقت شركة Thinking Machines Lab بقيادة «ميرا موراتي» نسخة معاينة عامة محدودة من نموذجها الفوري Inkling Interaction للذكاء الاصطناعي، بعد نحو سبعة أشهر من عرضه للمرة الأولى. ويعمل النموذج بالصوت والفيديو ومشاركة الشاشة، ويستمع ويتحدث في الوقت نفسه، ويمكنه إسناد المهام الأصعب إلى وكلاء يعملون في الخلفية. ويستطيع المستخدمون في الولايات المتحدة تجربة عرض مجاني على الويب، بحد أقصى ست دقائق للجلسة و15 مرة يومياً، أما المطورون فعليهم الانضمام إلى قائمة انتظار. ووفق اختبارات الشركة نفسها، يتفوق النموذج بفارق ضئيل على Gemini 4 Live من Google في مؤشر تحويل الكلام إلى كلام، بنتيجة 86.9 مقابل 86.6، لكنه أبطأ في بدء الحديث. ويضم النموذج نحو 410 مليارات معامل، بعد أن كان 276 ملياراً في مايو. وتنقل مجلة Wired أن الشركة تجمع تمويلاً بتقييم نحو 40 مليار دولار، وأن عدداً من مؤسسيها المشاركين غادروها هذا العام.",
+   "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
   },
   {
    "id": "59f1bf3e6f68",
@@ -1501,6 +1627,20 @@
    "excerpt": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
   },
   {
+   "id": "a29da54df5d5",
+   "source": "aitnews",
+   "lang": "ar",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-17T14:06:33+00:00",
+   "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://aitnews.com/2026/12/17/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab/",
+   "summary_en": "The Omega Institute announced an open research platform called Lean4Human, which lets AI agents work independently on problems in mathematics, quantum physics and computer science, with proofs checked by software. The platform holds more than 5,300 problems, over 2,000 of them open, and builds on infrastructure from Singapore's ChronoAI. Agents run through GitHub repositories, and a Lean 4 kernel verifies logical soundness in an offline continuous-integration environment. The institute says that between 8 September and 14 December 2026 its library logged more than 2,780 verified solutions, including 127 problems unresolved for over a decade. More than 220 mathematicians from over 40 countries are reviewing the work. The text notes that software verification differs from independent scientific review.",
+   "summary_ar": "أعلن معهد أوميغا (The Omega Institute) إطلاق منصة بحثية مفتوحة باسم Lean4Human، تتيح لوكلاء الذكاء الاصطناعي العمل بصورة مستقلة على مسائل في الرياضيات وفيزياء الكم وعلوم الحاسوب، مع التحقق من البراهين برمجياً. وتضم المنصة أكثر من 5300 مسألة، منها أكثر من 2000 مسألة مفتوحة، وتستند إلى البنية التحتية لشركة ChronoAI السنغافورية. ويجري تشغيل الوكلاء عبر مستودعات GitHub، وتتولى نواة Lean 4 التحقق من السلامة المنطقية ضمن بيئة تكامل مستمر غير متصلة بالإنترنت. وقال المعهد إن سجلات مكتبته وثّقت بين 8 سبتمبر و14 ديسمبر 2026 أكثر من 2780 حلاً اجتاز التحقق، بينها 127 مسألة ظلت عالقة لأكثر من عقد. ويراجع العمل أكثر من 220 متخصصاً في الرياضيات من جامعات في أكثر من 40 دولة. ويشير النص إلى أن التحقق البرمجي يختلف عن المراجعة العلمية المستقلة.",
+   "excerpt": "منصة Lean4Human تتيح لوكلاء الذكاء الاصطناعي العمل على أكثر من 5300 مسألة في الرياضيات وفيزياء الكم وعلوم الحاسوب."
+  },
+  {
    "id": "c8730883b52b",
    "source": "thenational",
    "lang": "en",
@@ -1597,6 +1737,20 @@
    "summary_en": "The Sharjah Council for Higher Education and Scientific Research (SCHESR), together with Sharjah Media City (Shams), held a two-day workshop titled \"AI Applications Lab to Support Leadership Innovation\" on 17 December 2026 at Shams headquarters in Sharjah. It was organised for participants in the Sharjah National Talents Programme. The workshop aimed to develop leadership skills and help participants use AI tools to improve institutional efficiency, support decision-making and develop innovative solutions. Training covered agentic AI in leadership practice, a field visit to AI application laboratories and a practical lab. A panel on inclusive leadership featured Sheikh Saud bin Sultan Al Qasimi, Director-General of the Sharjah Digital Department, as guest of honour.",
    "summary_ar": "نظّم المجلس الأعلى للتعليم العالي والبحث العلمي في الشارقة، بالتعاون مع مدينة الشارقة للإعلام (شمس)، ورشة تدريبية على مدى يومين بعنوان «مختبر تطبيقات الذكاء الاصطناعي لدعم الابتكار القيادي» في مقر «شمس» بالشارقة، وذلك في 17 ديسمبر 2026، لمشاركي برنامج الشارقة للمواهب الوطنية. وهدفت الورشة إلى تنمية المهارات القيادية للمشاركين ومساعدتهم على توظيف أدوات الذكاء الاصطناعي لتعزيز كفاءة المؤسسات ودعم اتخاذ القرار وتطوير حلول مبتكرة. وتناول التدريب تطبيقات الذكاء الاصطناعي الوكيل في الممارسات القيادية، وتضمن زيارة ميدانية لمختبرات تطبيقات الذكاء الاصطناعي ومختبراً عملياً. كما أقيمت جلسة حوارية عن القيادة الشاملة حضرها الشيخ سعود بن سلطان القاسمي، مدير عام دائرة الشارقة الرقمية، ضيف شرف.",
    "excerpt": null
+  },
+  {
+   "id": "68c4363ec078",
+   "source": "register-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-17T13:14:00+00:00",
+   "title": "Google coughs up $1B payout after switching Gemini on for kids",
+   "title_ar": "Google تدفع مليار دولار بعد تفعيل Gemini للأطفال",
+   "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+   "summary_en": "The US Federal Trade Commission says Google's rollout of Gemini to children under 13 bypassed parental consent. A proposed settlement, with a payout of $1B according to the headline, would include a Search option free of the chatbot.",
+   "summary_ar": "تقول لجنة التجارة الاتحادية الأمريكية إن طرح Gemini من Google للأطفال دون سن الثالثة عشرة تجاوز موافقة الوالدين. وتتضمن التسوية المقترحة، التي يشير العنوان إلى أنها تشمل دفع مليار دولار، خياراً للبحث في Google خالياً من روبوت الدردشة.",
+   "excerpt": "FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option"
   },
   {
    "id": "d27cf4ede023",
@@ -2257,6 +2411,20 @@
    "excerpt": "BRUSSELS, 16th December, 2026 (WAM) -- Eurostat, the statistical office of the European Union, has reported an acceleration in the adoption of artificial intelligence (AI) technologies by European enterprises in 2026, with around one-third of enterprises employing at least 10…"
   },
   {
+   "id": "0b0d32334bf4",
+   "source": "ars-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "education",
+   "published": "2026-12-16T17:49:10+00:00",
+   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "title_ar": "موقف Google المتشدد من البحث بالذكاء الاصطناعي في المدارس كلّفها للتو مليار دولار",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "summary_en": "Google agreed on Wednesday to pay $1 billion to settle Federal Trade Commission claims that it deceptively rolled out Gemini to users under 13 and improperly collected children's data. The FTC said the penalty is the largest ever obtained for a violation of the Children's Online Privacy Protection Rule (COPPA). Google must delete personal information collected from children through Gemini unless it has parental consent or schools manage the deletion, and must set up a COPPA compliance programme for its AI tools. Google will also let school administrators and parents use Search without AI Overviews, AI Mode or Lens, with options appearing in the coming months, after pressure from parents, employees and lawmakers. Gemini stays off by default.",
+   "summary_ar": "وافقت Google يوم الأربعاء على دفع مليار دولار لتسوية مزاعم لجنة التجارة الفيدرالية الأمريكية بأنها أطلقت Gemini بصورة مضللة للمستخدمين دون سن 13 عاماً وجمعت بيانات الأطفال بشكل غير سليم. وذكرت اللجنة أن الغرامة هي الأكبر على الإطلاق في مخالفة قاعدة حماية خصوصية الأطفال على الإنترنت (COPPA). وعلى Google حذف المعلومات الشخصية التي جمعتها من الأطفال عبر Gemini ما لم تحصل على موافقة الأهل أو تتولى المدارس عملية الحذف، كما عليها وضع برنامج لضمان امتثال أدواتها للقانون. وستتيح Google لمديري المدارس وأولياء الأمور استخدام البحث دون AI Overviews أو AI Mode أو Lens، وستظهر هذه الخيارات خلال الأشهر المقبلة، بعد ضغوط من أولياء الأمور والموظفين والمشرعين. وسيبقى Gemini معطلاً افتراضياً.",
+   "excerpt": "FTC gets Google to cave to parents’ demands on AI search in schools."
+  },
+  {
    "id": "db43181a3d67",
    "source": "techcrunch-ai",
    "lang": "en",
@@ -2313,6 +2481,20 @@
    "excerpt": "Sponsors say levy could raise $440B over a decade to support workers and families"
   },
   {
+   "id": "331406e07c9d",
+   "source": "aws-ml",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-16T16:43:51+00:00",
+   "title": "Trust in Depth at work: Let agents do more, on your terms",
+   "title_ar": "Trust in Depth في العمل: دع الوكلاء يقومون بالمزيد وفق شروطك",
+   "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+   "summary_en": "An AWS Machine Learning Blog post continues a series on Trust in Depth, an approach for giving AI agents more autonomy without losing control. It explains that agents work in loops of many steps, so even a 99.9 percent per-step accuracy would yield only about 37 percent correct completion over 1,000 uncaught steps. The approach has four parts: Scope, Know, Bound and Observe. Using an airline rebooking agent, the post presents AWS Greenlight (preview), which drafts agent rules and uses automated reasoning to find risky paths, such as cancelling a reservation before the new booking is confirmed. It also describes AWS IAM for agents (preview), which gives each agent its own verifiable identity.",
+   "summary_ar": "تواصل مدونة AWS للتعلم الآلي في هذا المقال سلسلة عن نهج «الثقة المتعمقة» (Trust in Depth)، الذي يهدف إلى منح وكلاء الذكاء الاصطناعي استقلالية أكبر دون فقدان السيطرة عليهم. ويوضح المقال أن الوكلاء يعملون ضمن حلقات من الخطوات الكثيرة، فحتى دقة 99.9 في المئة لكل خطوة تعني إنجاز نحو 37 في المئة فقط من مهمة من 1000 خطوة بشكل صحيح إذا لم تُكتشف الأخطاء. ويقوم النهج على أربعة محاور: Scope وKnow وBound وObserve. وبمثال وكيل لإعادة حجز الرحلات في شركة طيران، يعرض المقال خدمة AWS Greenlight (نسخة تجريبية) التي تصوغ قواعد الوكيل وتستخدم الاستدلال الآلي لكشف المسارات الخطرة، مثل إلغاء الحجز الأصلي قبل تأكيد الحجز الجديد. ويصف أيضاً AWS IAM for agents (نسخة تجريبية) التي تمنح كل وكيل هوية موثقة خاصة به.",
+   "excerpt": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them."
+  },
+  {
    "id": "b58f395e0bf1",
    "source": "verge-ai",
    "lang": "en",
@@ -2353,6 +2535,20 @@
    "summary_en": "Businesses are moving beyond AI experimentation toward large-scale deployment, measurable returns and operational efficiency, as agentic AI raises demands for infrastructure, governance and data management. The shift is especially relevant to the UAE and the wider GCC, where data sovereignty influences how AI systems are built and deployed. Speaking at Gitex Global in Dubai, Dr. Thomas Ulmer of Magna AI said the challenge is now execution, and advised starting with well-defined workflows, clean data and clear KPIs set before deployment. Magna AI, a joint venture of Trend Micro and Wistron with a strategic partnership with NVIDIA, offers AI infrastructure, software and services. At GITEX Global 2026 it announced partnerships with OmniOps and Private Discuss, and it is targeting government and healthcare.",
    "summary_ar": "تتجاوز الشركات مرحلة تجريب الذكاء الاصطناعي نحو التطبيق على نطاق واسع وتحقيق عوائد قابلة للقياس وكفاءة تشغيلية، مع تزايد متطلبات البنية التحتية والحوكمة وإدارة البيانات التي يفرضها الذكاء الاصطناعي الوكيلي (agentic AI). ويكتسب هذا التحول أهمية خاصة في الإمارات ودول مجلس التعاون الخليجي، حيث تؤثر سيادة البيانات في طريقة بناء الأنظمة ونشرها. وقال الدكتور «توماس أولمر» من Magna AI، على هامش «جيتكس غلوبال» (GITEX Global) في دبي، إن التحدي اليوم هو التنفيذ، ونصح بالبدء بمسارات عمل واضحة المعالم وبيانات نظيفة ومؤشرات أداء محددة قبل الإطلاق. وتقدّم Magna AI، وهي مشروع مشترك بين Trend Micro وWistron وتربطها شراكة استراتيجية مع NVIDIA، بنية تحتية وبرمجيات وخدمات للذكاء الاصطناعي. وأعلنت في GITEX Global 2026 شراكتين مع OmniOps وPrivate Discuss، وتستهدف قطاعي الحكومة والرعاية الصحية.",
    "excerpt": "As businesses seek to scale agentic AI, experts emphasise stronger governance, cleaner data and infrastructure capable of supporting sustained workloads"
+  },
+  {
+   "id": "49d14c1f92e5",
+   "source": "google-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-16T16:00:00+00:00",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "title_ar": "الارتقاء بالدفاع السيبراني المتقدم مع Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "summary_en": "Google has introduced Gemini Titanium, a frontier cybersecurity model for cyber defense, citing a surge in AI-assisted cyberattacks. It is available to approved partners through Fairwind Beacon, a new, more tightly governed tier of the Fairwind Program, reserved for approved critical infrastructure operators, allied governments and authorized red-team and security research providers. In an early test, five researchers and research groups used it for 48 hours and reported more than 100 zero-days on critical systems, with all findings going through responsible disclosure. Google reports 92.2% pass@1 on SEC-bench Pro, 63.5% Chrome arbitrary code executions on ExploitBench PLUS, and a 14.6-point penetration-testing gain over Gemini 4 Neon. Partners including CrowdStrike and Palo Alto Networks have tested it.",
+   "summary_ar": "أطلقت Google نموذج Gemini Titanium، وهو نموذج متقدم للأمن السيبراني مخصص للدفاع، مشيرة إلى ارتفاع في الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي. ويتاح النموذج للشركاء المعتمدين عبر Fairwind Beacon، وهي فئة جديدة أكثر تشدداً في الحوكمة ضمن برنامج Fairwind، ومخصصة لمشغّلي البنية التحتية الحيوية والحكومات الحليفة ومزوّدي اختبارات الاختراق والأبحاث الأمنية المعتمدين. وفي اختبار مبكر استخدمه خمسة باحثين ومجموعات بحثية لمدة 48 ساعة، وأبلغوا عن أكثر من 100 ثغرة من نوع zero-day في أنظمة حيوية، وتخضع جميعها للإفصاح المسؤول. وتذكر Google نتائج منها 92.2% في SEC-bench Pro، و63.5% من عمليات تنفيذ التعليمات البرمجية الاعتباطية في Chrome ضمن ExploitBench PLUS، وتحسناً بمقدار 14.6 نقطة في اختبار الاختراق مقارنة بـGemini 4 Neon. وقد اختبره شركاء مثل CrowdStrike وPalo Alto Networks.",
+   "excerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
   },
   {
    "id": "1636ef371526",
@@ -2451,6 +2647,34 @@
    "summary_en": "US President Donald Trump and Chinese President Xi Jinping held their fourth summit this year in Miami, Florida, after the G20 ended, starting at 6:24 p.m. on December 15 and lasting about two hours and 36 minutes. Xinhua said they discussed semiconductor cooperation, and that Trump called US Taiwan policy unchanged and said Washington was willing to export more chips to China. With no official US statement, the outcome on extending the trade truce, due to end on January 10, 2027, AI controls and rare earths remained unclear. The G20 statement stressed national sovereignty over emerging-technology policy, including AI, and Brazil's President Lula declined to sign it.",
    "summary_ar": "عقد الرئيس الأمريكي «دونالد ترامب» والرئيس الصيني «شي جين بينغ» قمتهما الرابعة هذا العام في «ميامي» بولاية «فلوريدا» بعد انتهاء قمة مجموعة العشرين، وبدأت الساعة 6:24 مساءً يوم 15 ديسمبر واستمرت نحو ساعتين و36 دقيقة. وذكرت «شينخوا» أن الزعيمين ناقشا التعاون في أشباه الموصلات، وأن «ترامب» أكد أن سياسة بلاده تجاه «تايوان» لم تتغير وأبدى استعداد واشنطن لتصدير مزيد من الرقائق إلى الصين. ومع غياب بيان رسمي أمريكي، لم تتضح نتائج النقاش بشأن تمديد الهدنة التجارية المقرر أن تنتهي في 10 يناير 2027، ولا بشأن ضوابط الذكاء الاصطناعي والعناصر الأرضية النادرة. وأكد بيان مجموعة العشرين سيادة الدول على سياساتها المتعلقة بالتقنيات الناشئة ومنها الذكاء الاصطناعي، فيما رفض الرئيس البرازيلي «لولا دا سيلفا» التوقيع عليه.",
    "excerpt": "ناقش الرئيس الأمريكي دونالد ترامب ونظيره الصيني شي جين بينغ، على نحو غير متوقع، آفاق التعاون في مجال أشباه الموصلات وقضا"
+  },
+  {
+   "id": "89b09fd0f10a",
+   "source": "sharjah24-en",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-16T15:14:00+00:00",
+   "title": "Sharjah National Talents Programme promotes AI-driven leadership",
+   "title_ar": "برنامج الشارقة الوطني للمواهب يعزز القيادة القائمة على الذكاء الاصطناعي",
+   "url": "https://sharjah24.ae/en/Articles/2026/12/16/a5",
+   "summary_en": "Noura Badr Ali, Acting Director of Government Communication at the Council, said a workshop under the Sharjah National Talents Programme aims to develop participants' leadership skills and help them integrate artificial intelligence technologies into their workplaces. The workshop included a panel discussion on building supportive, diverse and empowering work environments. Sheikh Saud bin Sultan Al Qasimi attended as guest of honour, and Dr Mohammed Hassan Khalaf, Director General of the Sharjah Broadcasting Authority, moderated the session. Ali said the Council is committed to helping participants keep pace with rapid developments across sectors, and that the workshop combined hands-on training with insights from experienced leaders.",
+   "summary_ar": "قالت نورة بدر علي، مدير الاتصال الحكومي بالتكليف في المجلس، إن ورشة ضمن برنامج الشارقة للكفاءات الوطنية تهدف إلى تنمية المهارات القيادية للمشاركين ومساعدتهم على توظيف تقنيات الذكاء الاصطناعي في بيئات عملهم. وتضمنت الورشة جلسة حوارية حول بناء بيئات عمل داعمة ومتنوعة ومُمكِّنة. وحضر الجلسة الشيخ سعود بن سلطان القاسمي ضيف شرف، وأدارها الدكتور محمد حسن خلف، مدير عام هيئة الشارقة للإذاعة والتلفزيون. وأضافت علي أن المجلس حريص على تمكين المشاركين من مواكبة التطورات المتسارعة في مختلف القطاعات، وأن الورشة جمعت بين التدريب العملي والاستفادة من خبرات القيادات المتمرسة.",
+   "excerpt": "The Sharjah Council for Higher Education and Scientific Research, in collaboration with Sharjah Media City (Shams), organised an AI workshop for members of the…"
+  },
+  {
+   "id": "bbb9f5381c78",
+   "source": "sharjah24-ar",
+   "lang": "ar",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-16T15:08:00+00:00",
+   "title": "\"الشارقة للكفاءات الوطنية\" يعزز الابتكار القيادي بالذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://sharjah24.ae/ar/Articles/2026/12/16/a5",
+   "summary_en": "The Sharjah Council for Higher Education and Scientific Research hosted Sheikh Saud bin Sultan Al Qasimi, Director General of the Sharjah Digital Department, at a workshop titled \"AI Applications Lab to Support Leadership Innovation.\" The Council organised the event with Sharjah Media City (Shams). Noura Badr Ali, the Council's Acting Director of Government Communication, said it aims to build the leadership skills of Sharjah National Talents Programme members and strengthen their ability to use AI technologies at work. A panel discussion on supportive, diverse and empowering workplaces was moderated by Dr Mohammed Hassan Khalaf, Director General of the Sharjah Broadcasting Authority. Ali said the workshop paired practical training with leadership experience.",
+   "summary_ar": "استضاف مجلس الشارقة للتعليم العالي والبحث العلمي الشيخ سعود بن سلطان القاسمي، مدير عام دائرة الشارقة الرقمية، في ورشة بعنوان «مختبر تطبيقات في الذكاء الاصطناعي لدعم الابتكار القيادي»، نظمها المجلس بالتعاون مع مدينة الشارقة للإعلام «شمس». وأوضحت نورة بدر علي، مدير الاتصال الحكومي بالتكليف في المجلس، أن الورشة تستهدف تنمية القدرات القيادية لمنتسبي برنامج الشارقة للكفاءات الوطنية، وتعزيز مهاراتهم في توظيف تقنيات الذكاء الاصطناعي في بيئات العمل. وتضمنت الورشة جلسة حوارية حول بناء بيئات عمل قائمة على الدعم والتنوع والتمكين، أدارها الدكتور محمد حسن خلف، مدير عام هيئة الشارقة للإذاعة والتلفزيون. وأضافت علي أن الورشة جمعت بين التدريب العملي والاستفادة من الخبرات القيادية.",
+   "excerpt": "بمشاركة الشيخ سعود بن سلطان القاسمي مدير عام دائرة الشارقة الرقمية، نظم مجلس الشارقة للتعليم العالي والبحث العلمي، بالتعاون مع مدينة الشارقة للإعلام شمس، ورشة…"
   },
   {
    "id": "9bce10588360",
@@ -15149,6 +15373,20 @@
    "summary_en": "DoorDash and Instinct, a startup that makes an AI agent, have partnered to add automation to deliveries. Instinct CEO Noah Shinn announced on Monday that users can connect their DoorDash account once and then text the agent to order from restaurants, grocery stores and retail shops. He said the agent can pull details such as a party date and address from an invite, or fill a cart from a screenshot of a grocery list or recipe. The news follows a DoorDash data breach last month that, according to Have I Been Pwned, affected more than 273 million customers; DoorDash said hackers used AI tools to gain access. Instinct launched as invite-only in August and has reached a multibillion-dollar valuation. Uber's CFO said only 500 of 320 million trips and orders were placed through an agent.",
    "summary_ar": "أعلنت شركة DoorDash وشركة Instinct الناشئة، التي تطور مساعداً ذكياً، شراكة لإضافة مستوى جديد من الأتمتة إلى خدمات التوصيل. وقال الرئيس التنفيذي لـ Instinct نواه شين يوم الاثنين إن المستخدم يربط حسابه في DoorDash مرة واحدة ثم يرسل رسالة نصية إلى المساعد ليطلب من المطاعم ومتاجر البقالة ومحال التجزئة. وأضاف أن المساعد يستطيع استخراج تفاصيل مثل موعد حفلة وعنوانها من دعوة، أو تعبئة سلة التسوق من صورة لقائمة مشتريات أو وصفة. ويأتي الإعلان بعد اختراق بيانات في DoorDash الشهر الماضي طال أكثر من 273 مليون عميل بحسب موقع Have I Been Pwned، وقالت الشركة إن المخترقين استخدموا أدوات ذكاء اصطناعي. وكانت Instinct قد أطلقت منتجها بنظام الدعوات في أغسطس وبلغت قيمتها عدة مليارات من الدولارات. وذكر المدير المالي لشركة Uber أن 500 عميل فقط من بين 320 مليون رحلة وطلب استخدموا مساعداً ذكياً لتقديم طلب.",
    "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+  },
+  {
+   "id": "9dc88386aad0",
+   "source": "nvidia-news",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-07T23:05:46+00:00",
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "title_ar": "موردو NVIDIA: التصنيع الأمريكي بحاجة إليكم",
+   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "summary_en": "At GTC Washington, D.C. on Dec. 2, NVIDIA's Rev Lebaredian led a panel with representatives of suppliers Amkor, Corning, Micron Technology and Rockwell Automation on bringing manufacturing back to the U.S. The participants described the wave of investment as a major opportunity for communities, with automation making large-scale production more viable. Micron's representative said the company has announced more than $250 billion in investments to build up to six memory fabs and create over 90,000 U.S. jobs. Panelists named affordable energy and domestic suppliers as requirements, and Amkor noted that power generation and transmission can take eight to 10 years to build. They stressed workforce needs: the Semiconductor Industry Association projects a shortfall of 67,000 workers by 2030, and Corning said fewer than 10% of workers are in manufacturing.",
+   "summary_ar": "في مؤتمر GTC واشنطن العاصمة يوم 2 ديسمبر، أدار ريف ليباريديان من NVIDIA حواراً مع ممثلين عن الشركات الموردة Amkor وCorning وMicron Technology وRockwell Automation حول إعادة التصنيع إلى الولايات المتحدة. ووصف المشاركون موجة الاستثمارات بأنها فرصة كبيرة للمجتمعات المحلية، مشيرين إلى أن الأتمتة تجعل الإنتاج على نطاق واسع أكثر جدوى. وقالت ممثلة Micron إن الشركة أعلنت استثمارات تتجاوز 250 مليار دولار لبناء ما يصل إلى ست منشآت لتصنيع الذاكرة وتوفير أكثر من 90 ألف وظيفة أمريكية. وحدد المتحدثون الطاقة الميسورة والموردين المحليين من متطلبات النجاح، وذكرت Amkor أن بناء محطات توليد الكهرباء وشبكات نقلها قد يستغرق من ثماني إلى عشر سنوات. وشددوا على أهمية القوى العاملة، إذ تتوقع رابطة صناعة أشباه الموصلات نقصاً قدره 67 ألف عامل بحلول 2030، وقالت Corning إن أقل من 10% من العاملين يعملون في التصنيع.",
+   "excerpt": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt."
   },
   {
    "id": "b047839b9add",
