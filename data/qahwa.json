@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T08:04:00+04:00",
+  "generated_at": "2026-12-23T21:53:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -14715,6 +14715,42 @@
       "permalink": "https://www.instagram.com/p/DhRuc-2DZxE/",
       "published_at": "2026-12-23T08:04:00+04:00",
       "cover": "images/qahwa/week-11-day-73--1-learn-lesson-53.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-72--3-check-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 11,
+      "topic": "tools",
+      "title": {
+        "en": "A connected assistant works inside my computer, offline.",
+        "ar": "المساعد المرتبط يعمل داخل جهازي وبلا إنترنت."
+      },
+      "summary": {
+        "en": "Myth or fact?",
+        "ar": "خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "en": {
+            "title": "A connected assistant works ==inside my computer, offline.==",
+            "hint": "Vote",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "المساعد المرتبط يعمل ==داخل جهازي وبلا إنترنت.==",
+            "hint": "صوّت",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-23T21:53:00+04:00",
+      "cover": "images/qahwa/week-11-day-72--3-check-story.webp",
       "related_concepts": []
     }
   ]
