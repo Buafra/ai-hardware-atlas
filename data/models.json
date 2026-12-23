@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T17:46:39+00:00",
+ "updated_at": "2026-12-23T02:23:17+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -395,17 +395,6 @@
    "created": 1788206780,
    "open": true,
    "params_b": 8.79,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "inclusionai/ling-3.0-flash",
-   "name": "inclusionAI: Ling 3.0 Flash",
-   "hf": "inclusionAI/Ling-3.0-flash",
-   "context": 262144,
-   "created": 1784818580,
-   "open": true,
-   "params_b": 127.49,
    "params_source": "huggingface",
    "moe": false
   },
@@ -3990,17 +3979,6 @@
    "hf": null,
    "context": 1000000,
    "created": 1796133865,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "scaledown/toolcall-fast",
-   "name": "ScaleDown: Toolcall Fast",
-   "hf": null,
-   "context": 100000,
-   "created": 1797356898,
    "open": false,
    "params_b": null,
    "params_source": null,

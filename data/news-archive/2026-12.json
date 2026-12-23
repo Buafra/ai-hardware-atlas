@@ -3,6 +3,20 @@
  "policy_version": 1,
  "items": [
   {
+   "id": "446caa89fa46",
+   "source": "alittihad-feed",
+   "lang": "ar",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-22T11:16:00+00:00",
+   "title": "الذكاء الاصطناعي بين التفاؤل والحذر",
+   "title_ar": null,
+   "url": "https://www.aletihad.ae/opinion/4713367/الذكاء-الاصطناعي-بين-التفاؤل-والحذر",
+   "summary_en": "This opinion piece compares the way AI is promoted today with the way globalisation was promoted. It notes that Tony Blair, Bill Clinton, Kofi Annan and Thomas Friedman called globalisation inevitable, and that Sundar Pichai, Sam Altman and Dario Amodei use similar language about AI. The author says globalisation lifted over a billion people out of poverty but also helped make China a superpower and destroyed millions of Western factory jobs. The piece argues that the inevitability claim hides the question of who holds power, and notes that elites are now divided, with warnings coming from Pope Leo XIV, King Charles III and Microsoft's Brad Smith. It concludes that mismanaging AI risks repeating the mistakes made with globalisation.",
+   "summary_ar": "يقارن هذا المقال الرأي بين طريقة الترويج للذكاء الاصطناعي اليوم وطريقة الترويج للعولمة سابقاً. ويذكر أن توني بلير وبيل كلينتون وكوفي عنان وتوماس فريدمان وصفوا العولمة بأنها حتمية، وأن سوندار بيتشاي و«سام ألتمان» وداريو أمودي يستخدمون لغة مشابهة عن الذكاء الاصطناعي. ويقول الكاتب إن العولمة انتشلت أكثر من مليار شخص من الفقر، لكنها ساعدت أيضاً على تحويل الصين إلى قوة عظمى ودمّرت ملايين الوظائف الصناعية في الغرب. ويرى أن حجة الحتمية تحجب سؤال من يملك القوة، ويشير إلى أن النخبة منقسمة اليوم، مع تحذيرات من البابا ليو الرابع عشر والملك تشارلز الثالث وبراد سميث من Microsoft. ويخلص إلى أن سوء إدارة الذكاء الاصطناعي قد يكرر أخطاء العولمة.",
+   "excerpt": "في سبتمبر 2005، ألقى توني بلير خطاباً أمام مؤتمر حزب «العمال» البريطاني، أشاد فيه بالعولمة بدلاً من حقوق العمال، قائلاً ساخراً: «أسمع أناساً يقولون إن علينا التوقف ومناقشة العولمة، وهذا أشبه بمناقشة ما إذا كان ينبغي للخريف أن يأتي بعد الصيف»."
+  },
+  {
    "id": "ef2733925ded",
    "source": "aitnews",
    "lang": "ar",
@@ -29,6 +43,34 @@
    "summary_en": "In this opinion piece, a Cairo University political science professor argues that AI governance has become one of the most important issues at home and abroad. He says AI eases academic research but also enables plagiarism and makes assessing students harder. He adds that AI now gives a decisive advantage in state power, with the US and China sharing leadership in the field. According to the text, AI featured at a US-China summit in Washington last September, where Trump reportedly opposed research restrictions, and at a Shenzhen summit in November 2026 that discussed military uses. At the G20 in Miami on 14 and 15 December, divisions over regulation led the final statement to leave each country to set its own rules.",
    "summary_ar": "يرى أستاذ العلوم السياسية في جامعة القاهرة، في هذا المقال، أن حوكمة الذكاء الاصطناعي باتت من أهم القضايا على الصعيدين الداخلي والخارجي. ويقول إن الذكاء الاصطناعي يسهّل البحث العلمي، لكنه يتيح أيضاً السرقات العلمية ويصعّب تقييم قدرات الدارسين. ويضيف أنه صار يمنح ميزة حاسمة في قوة الدول، وأن الولايات المتحدة والصين تتقاسمان التفوق فيه. وبحسب النص، حضر الذكاء الاصطناعي في القمة الأميركية الصينية بواشنطن في سبتمبر الماضي، حيث أفادت تقارير بأن «دونالد ترامب» عارض فرض قيود على البحث، وفي قمة «شينزين» في نوفمبر 2026 التي ناقشت مخاطر دمجه في الأنظمة العسكرية. وفي قمة مجموعة العشرين في «ميامي» يومي 14 و15 ديسمبر ظهر انقسام حول التنظيم، فترك البيان الختامي لكل دولة وضع تشريعاتها.",
    "excerpt": "مع الطفرة التي شهدها التقدم في مجال الذكاء الاصطناعي أصبحت قضية حوكمة هذا الذكاء واحدة من أهم القضايا على الصعيدين الداخلي والخارجي، وعلى سبيل المثال وباعتباري من العاملين في مهنة التعليم الجامعي، فإن الذكاء الاصطناعي بات يمثّل هاجساً يؤرق كافة العاملين بهذه المهنة، فهو من ناحية…"
+  },
+  {
+   "id": "9cc49605288c",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "robotics",
+   "published": "2026-12-21T13:37:51+00:00",
+   "title": "بطل الريشة الطائرة ينجو من فخ روبوت الذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/culture-art/miscellaneous/1573421",
+   "summary_en": "Shi Yuqi, China's 2025 badminton world champion, narrowly beat an AI-powered robot in a match held in Nanjing, in eastern China, earlier this week. The 30-year-old lost the first game 21-4 before winning the next two, 21-13 and 23-21. The robot, called Yulong No. 1, nonetheless scored more points over the three games, 55 to 48. It stands 1.85 metres tall, moves on wheels, holds the racket with a mechanical arm, and uses cameras and sensors to track the shuttlecock and position itself. Shi said its abilities clearly exceeded his expectations and suggested it could become a good training partner in future.",
+   "summary_ar": "تغلّب لاعب الريشة الطائرة الصيني «شي يو تشي»، بطل العالم لعام 2025، بصعوبة على روبوت يعمل بالذكاء الاصطناعي في مباراة أقيمت في مدينة «نانجينغ» شرقي الصين مطلع الأسبوع الجاري. خسر اللاعب البالغ 30 عاماً الشوط الأول بنتيجة 4-21، ثم فاز بالشوطين التاليين بنتيجة 21-13 و23-21. ومع ذلك سجّل الروبوت، واسمه Yulong No. 1، نقاطاً أكثر خلال الأشواط الثلاثة، بواقع 55 نقطة مقابل 48. يبلغ طول الروبوت 1.85 متر، ويتحرك على عجلات، ويمسك المضرب بذراع ميكانيكية، ويعتمد على كاميرات وأجهزة استشعار لتتبع مسار الريشة وتحديد موقعه. وقال «شي» إن قدرات الروبوت تجاوزت توقعاته، ورأى أنه قد يكون شريكاً جيداً في التدريب مستقبلاً.",
+   "excerpt": "تغلب لاعب الريشة الطائرة الصيني شي يو تشي، بطل العالم لعام 2025، بصعوبة على روبوت يعمل بالذكاء الاصطناعي، خلال مباراة أق"
+  },
+  {
+   "id": "1933d203be8f",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": true,
+   "topic": "business",
+   "published": "2026-12-21T13:37:23+00:00",
+   "title": "84 % من مؤسسات الخليج تستخدم الذكاء الاصطناعي و11% فقط تحقق عوائد ملموسة",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/economy/business/uae-economy/1573420",
+   "summary_en": "A McKinsey survey of 139 senior executives and board members in Gulf Cooperation Council countries, conducted in the second half of 2025, found that 84% of organisations use AI in at least one business function, but only 11% have scaled it enough to add at least 5% to profit. Al Bayan reports that companies are shifting from experiments to measuring financial returns, with growing interest in AI agents that perform business tasks under regulatory controls and human oversight. Hiteth Patel of WebEngage said many firms can show pilots but struggle to link them to revenue. WebEngage unveiled an agent called Black in Dubai on 10 December. Gartner expects global spending on AI agents and digital assistants to rise from $30 billion this year to $67 billion by 2027.",
+   "summary_ar": "أظهر استطلاع أجرته McKinsey خلال النصف الثاني من 2025 وشمل 139 من كبار المسؤولين التنفيذيين وأعضاء مجالس الإدارة في دول مجلس التعاون الخليجي أن 84% من المؤسسات تستخدم الذكاء الاصطناعي في وظيفة تجارية واحدة على الأقل، لكن 11% فقط وسّعت استخدامه بما يكفي لإضافة 5% على الأقل إلى أرباحها. وتفيد «البيان» بأن الشركات تنتقل من التجارب إلى قياس العوائد المالية، مع اهتمام متزايد بوكلاء الذكاء الاصطناعي القادرين على تنفيذ مهام تجارية ضمن ضوابط تنظيمية ورقابة بشرية. وقال هيتارث باتيل من WebEngage إن كثيراً من الشركات تعرض نماذج تجريبية لكنها تجد صعوبة في ربطها بالإيرادات. وكشفت WebEngage في دبي يوم 10 ديسمبر عن وكيل جديد باسم Black. وتتوقع Gartner أن يرتفع الإنفاق العالمي على وكلاء الذكاء الاصطناعي والمساعدين الرقميين من 30 مليار دولار هذا العام إلى 67 مليار دولار بحلول 2027.",
+   "excerpt": "71 % من شركات مركز دبي المالي العالمي تتبنى الذكاء الاصطناعي يدخل الاستثمار في تقنيات الذكاء الاصطناعي في منطقة الخليج"
   },
   {
    "id": "4f083070c05c",
@@ -185,6 +227,20 @@
    "excerpt": "إ تعيش الأسواق المالية العالمية في ختام عام 2026 واحدة من أعنف موجات التصحيح وأكثرها دلالة منذ طفرة التكنولوجيا الحدي"
   },
   {
+   "id": "a0b59f8d6d20",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-20T17:26:34+00:00",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "title_ar": "تيموثي شالامي يختتم حلقة SNL بدعوة إلى وضع ضوابط حماية للذكاء الاصطناعي",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "summary_en": "Actor Timothée Chalamet used the end of his fourth turn hosting Saturday Night Live to urge the AI industry to adopt guardrails. The appeal came outside any sketch, apparently unscripted, as he said goodnight to the cast and audience. He said he is no expert, but that people who are experts are calling for guardrails, and he asked those with power over the technology to impose them. The audience reacted with only scattered cheers. Senate Democratic leader Chuck Schumer said his majority would make strong AI guardrails a top priority, and Senator Elizabeth Warren said she agreed and has a plan. Chalamet was on the show to promote Dune Part 3.",
+   "summary_ar": "استغل الممثل تيموثي شالاميه ختام حلقته الرابعة مقدماً لبرنامج «ساترداي نايت لايف» (Saturday Night Live) ليدعو قطاع الذكاء الاصطناعي إلى وضع ضوابط وقائية. جاءت الدعوة خارج أي فقرة تمثيلية وبدت غير مكتوبة مسبقاً، وذلك أثناء توديعه طاقم البرنامج والجمهور. وقال إنه ليس خبيراً، لكن الخبراء في هذا المجال يطالبون بالضوابط، وطلب ممن يملكون زمام التقنية فرضها. ولم يقابل الجمهور كلامه سوى بتصفيق متفرق. وقال زعيم الديمقراطيين في مجلس الشيوخ تشاك شومر إن أغلبيته ستجعل إقرار ضوابط قوية للذكاء الاصطناعي أولوية قصوى، وأيدته السيناتورة إليزابيث وارن وقالت إن لديها خطة لذلك. وكان شالاميه ضيفاً على البرنامج للترويج لفيلم Dune Part 3.",
+   "excerpt": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+  },
+  {
    "id": "69a43d630431",
    "source": "the-decoder",
    "lang": "en",
@@ -211,6 +267,20 @@
    "summary_en": "The article asks whether AI could be the subject of the next financial crisis, after stocks, the internet and real estate. It notes that institutions use AI to anticipate crises, while some fear AI itself may be the source. It cites an announcement on 16 July 2026 by the Forecasting Research Institute that AI systems now match top human forecasters on ForecastBench. It lists risks: model collapse, described in Nature in July 2024; falling costs, with a GPT-3.5-level benchmark score dropping from $20 to seven cents per million tokens; heavy spending on chips and power; and IMF warnings from October 2024 that similar AI decisions could worsen sell-offs. A trial of 5,172 support staff found productivity up 15 percent.",
    "summary_ar": "يتساءل المقال عما إذا كان الذكاء الاصطناعي سيكون محور الأزمة المالية المقبلة بعد الأسهم والإنترنت والعقارات، مشيراً إلى أن المؤسسات المالية تستعين به لاستشراف الأزمات بينما يخشى البعض أن يكون هو نفسه مصدرها. ويذكر أن معهد أبحاث التنبؤ الأمريكي أعلن في 16 يوليو 2026 أن أنظمة الذكاء الاصطناعي باتت تضاهي نخبة الخبراء البشر في التوقع وفق منصة «فوركاست بنش». ويعرض المقال مخاطر عدة، منها «انهيار النماذج» الذي وصفته مجلة «نيتشر» في يوليو 2024، وانخفاض كلفة أداء يعادل GPT-3.5 من 20 دولاراً إلى سبعة سنتات لكل مليون من الوحدات اللغوية، والإنفاق الضخم على الرقائق والكهرباء، وتحذير صندوق النقد الدولي في أكتوبر 2024 من أن تشابه قرارات هذه الأنظمة قد يفاقم موجات البيع. وأظهرت تجربة على 5172 موظف دعم ارتفاع الإنتاجية 15 %.",
    "excerpt": "على مدار ما يقارب قرناً من الأزمات المالية، راهن الإنسان على ارتفاع أسعار الأسهم، ثم على مستقبل الإنترنت، وبعدها على است"
+  },
+  {
+   "id": "727ee636288c",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-20T16:10:00+00:00",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "title_ar": "مارتن كاسادو من a16z حقق نجاحاً كبيراً في مجال الذكاء الاصطناعي حتى إنه يبني عالمه الخاص على غرار Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "summary_en": "Andreessen Horowitz investor Martin Casado has had a big 2026: Cursor sold to SpaceX for $60 billion, OpenRouter to Stripe for about $7.5 billion, and World Labs to AMD for $8.2 billion, together worth nearly $10 billion to a16z. He believes in AI but says agents are weak outside coding. He is documenting two personal projects on X. One is a persistent pixel-art virtual world where AI characters keep living without a player, and it still needs heavy human work. The other is a smart home run by SpaceX's Grokbot, given a $20,000 budget to buy equipment; it works in some rooms but often breaks. He says such projects ease AI doom fears.",
+   "summary_ar": "شهد عام 2026 نجاحاً كبيراً للمستثمر في Andreessen Horowitz مارتن كازادو، إذ بيعت Cursor إلى SpaceX بـ60 مليار دولار، وبيعت OpenRouter إلى Stripe بنحو 7.5 مليار دولار، وWorld Labs إلى AMD بـ8.2 مليار دولار، وبلغت قيمة هذه الصفقات الثلاث نحو 10 مليارات دولار لشركته. ورغم إيمانه بالذكاء الاصطناعي، يرى أن الوكلاء الأذكياء ضعيفون خارج مهام البرمجة. ويوثق على منصة X مشروعين شخصيين: عالم افتراضي دائم بنمط الألعاب البكسلية تواصل فيه الشخصيات الذكية حياتها دون لاعب، وما زال يحتاج إلى جهد بشري كبير، ومنزل ذكي يديره Grokbot التابع لـSpaceX بميزانية 20 ألف دولار لشراء المعدات، ويعمل في بعض الغرف لكنه يتعطل كثيراً. ويقول إن مثل هذه المشاريع تخفف مخاوف التشاؤم من الذكاء الاصطناعي.",
+   "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
   },
   {
    "id": "98a33bfa8943",
@@ -423,6 +493,20 @@
    "excerpt": "رأس الخيمة في 20 ديسمبر/ وام/ أعلنت \"الاتحاد للماء والكهرباء\"، عن الإطلاق التجريبي لعشر خدمات مدعومة بالذكاء الاصطناعي المساعد."
   },
   {
+   "id": "c42d35410246",
+   "source": "verge-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-12-20T11:59:15+00:00",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "title_ar": "OpenAI تزعم أنها حلّت مسألة أخرى مرموقة من مسائل جائزة الألفية في الرياضيات",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "summary_en": "OpenAI says it has solved the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize problems, which has stood for roughly 60 years and concerns solutions to equations describing elliptic curves. OpenAI scientist Dan Roberts announced it in an X post about a \"millennial update\" to the company's online repository of mathematics results. The claim comes weeks after Anthropic claimed to crack the Riemann hypothesis. It includes a 900 page manuscript crediting an unnamed internal OpenAI model, along with a computational proof written in Lean. The solution has not yet been independently verified. If it is confirmed, the article says, it would add to a growing series of AI achievements that has left mathematicians struggling to keep up.",
+   "summary_ar": "تقول OpenAI إنها حلّت تخمين بيرش وسوينرتون-داير، وهو إحدى مسائل جائزة الألفية السبع، وقد ظل قائماً نحو 60 عاماً ويتعلق بحلول المعادلات التي تصف المنحنيات الإهليلجية. وأعلن ذلك عالم OpenAI «دان روبرتس» في منشور على منصة X تحدث فيه عن «تحديث الألفية» لمستودع الشركة الإلكتروني لنتائج الرياضيات. ويأتي الادعاء بعد أسابيع من إعلان Anthropic أنها توصلت إلى حل فرضية ريمان. ويتضمن الحل مخطوطة من 900 صفحة تنسبه إلى نموذج داخلي غير مسمى لدى OpenAI، إضافة إلى إثبات حاسوبي مكتوب بلغة Lean. ولم يتم التحقق من الحل بصورة مستقلة حتى الآن. وإذا تأكد، فسيضاف بحسب المقال إلى سلسلة متنامية من الإنجازات في مجال الذكاء الاصطناعي التي تركت علماء الرياضيات يواجهون صعوبة في مواكبتها.",
+   "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades."
+  },
+  {
    "id": "f65b349a0494",
    "source": "the-decoder",
    "lang": "en",
@@ -631,6 +715,20 @@
    "summary_en": "Officials at the US Federal Aviation Administration are seeking to assign some tasks now handled by air traffic controllers to AI, according to a New York Times report published on Friday. Citing officials, the paper said administrator Bryan Bedford is leading the effort, which is at an early stage with no clear timeline. It quoted Chris Wilbanks, deputy head of the agency's air traffic division, as saying the agency plans to start by letting AI direct high-altitude aircraft, with supervisors handling emergencies and unexpected conditions. The FAA did not immediately respond to AFP's request for comment. It already uses AI systems such as SMART, rolled out nationwide on 10 November, and FMDS. Democratic lawmakers raised reliability and safety concerns about SMART in October.",
    "summary_ar": "يسعى مسؤولون في إدارة الطيران الفيدرالية الأميركية إلى إسناد بعض المهام التي يتولاها المراقبون الجويون حالياً إلى الذكاء الاصطناعي، وفق ما أفادت صحيفة «نيويورك تايمز» يوم الجمعة. ونقلت الصحيفة عن مسؤولين أن مدير الإدارة براين بيدفورد يقود هذه المساعي، وهي لا تزال في مراحلها الأولى دون جدول زمني واضح. وذكرت أن نائب رئيس قسم الحركة الجوية كريس ويلبانكس قال إن الإدارة تعتزم البدء بالسماح للذكاء الاصطناعي بتوجيه الطائرات على ارتفاعات عالية، على أن يتولى المشرفون التعامل مع حالات الطوارئ والظروف غير المتوقعة. ولم ترد الإدارة فوراً على طلب وكالة فرانس برس للتعليق. وتستخدم الإدارة أصلاً أنظمة ذكاء اصطناعي، منها SMART الذي بدأ العمل به في أنحاء الولايات المتحدة في 10 نوفمبر، وFMDS. وكان مشرعون ديمقراطيون قد أثاروا في أكتوبر مخاوف تتعلق بموثوقية SMART وسلامة الطيران.",
    "excerpt": "يسعى مسؤولون في إداراة الطيران الفيدرالية الأميركية إلى إسناد بعض المهام التي يتولاها حالياً المراقبون الجويون إلى الذكاء الاصطناعي، وفق ما أفادت صحيفة \"نيويورك تايمز\" أمس الجمعة."
+  },
+  {
+   "id": "62ac0a4ffafc",
+   "source": "verge-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-19T15:00:00+00:00",
+   "title": "The year AI got better, and the backlash got worse",
+   "title_ar": "العام الذي أصبح فيه الذكاء الاصطناعي أفضل، وازدادت فيه ردود الفعل الرافضة له سوءاً",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "summary_en": "The Verge's Decoder podcast ran its end-of-year AI review with senior AI reporter Hayden Field, answering audience questions about how the outlet covers the industry. The episode describes the year as one in which AI moved from chatbots to agents, models became far more capable, and public anger grew over data centers, money and tech CEOs at the White House. It notes that Anthropic became a public company, that Nvidia's Jensen Huang appeared at a congressional hearing, and that a new Democratic Congress is pledging accountability. Field, who has covered AI for seven years, discusses how outright doubt about whether the tools are useful has faded, a day after OpenAI released Skydive. The episode also announces a live Decoder at CES in Las Vegas on January 7.",
+   "summary_ar": "قدّمت حلقة «Decoder» من موقع The Verge مراجعتها السنوية للذكاء الاصطناعي مع هايدن فيلد، كبيرة مراسلي الموقع في هذا المجال، وأجابت عن أسئلة الجمهور حول طريقة تغطية القطاع. وتصف الحلقة العام بأنه شهد انتقال الذكاء الاصطناعي من برامج الدردشة إلى الوكلاء، وازدياد قدرات النماذج بشكل كبير، وتصاعد غضب الجمهور من مراكز البيانات والأموال وحضور رؤساء شركات التقنية إلى البيت الأبيض. وتشير إلى أن Anthropic أصبحت شركة مدرجة، وأن جينسن هوانغ من NVIDIA مثل أمام جلسة استماع في الكونغرس، وأن كونغرساً ديمقراطياً جديداً يتعهد بمحاسبة قطاع التقنية. وتناقش فيلد، التي تغطي هذا المجال منذ سبع سنوات، تراجع الشك الصريح في جدوى هذه الأدوات، وذلك بعد يوم من إطلاق OpenAI أداة Skydive. وتعلن الحلقة كذلك عن حلقة مباشرة من Decoder في معرض CES بلاس فيغاس في 7 يناير.",
+   "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover."
   },
   {
    "id": "b7ec5f09b0d6",
@@ -1093,6 +1191,20 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "في خطوة تعكس التطور المتسارع للذكاء الاصطناعي، يستعرض نموذج «جي بي تي 6.3 أسترا» قدرات لافتة تتجاوز المهام التقليدية، إذ"
+  },
+  {
+   "id": "f1023e593836",
+   "source": "wired-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-18T16:00:00+00:00",
+   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "title_ar": "مفتاح إيقاف لرقائق الذكاء الاصطناعي يمثل كابوساً أمنياً",
+   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "summary_en": "WIRED reports that US Commerce Secretary Howard Lutnick told Senate lawmakers his department is working on a rule requiring US chipmakers to deploy tracking software on advanced AI chips, with a kill switch that would disable chips taken to China; he expected it within a month. The article contrasts this with Nvidia's Fleet Intelligence tracking proposal and a 2025 blog post by Nvidia security chief David Reber Jr. rejecting kill switches and backdoors. It argues that such features create vulnerabilities, citing security researcher Christopher Soghoian and Georgetown analyst Jacob Feldgoise, who said a kill switch could let bad actors disable many chips. It also recalls the 1990s Clipper Chip and Washington's earlier objections to Huawei backdoors.",
+   "summary_ar": "تنقل مجلة WIRED أن وزير التجارة الأمريكي «هوارد لوتنيك» أبلغ أعضاء في مجلس الشيوخ بأن وزارته تعمل على قاعدة تُلزم الشركات الأمريكية المصنّعة للرقائق بتثبيت برمجيات لتتبع رقائق الذكاء الاصطناعي المتقدمة، مع مفتاح إيقاف يعطّل الرقائق إذا نُقلت إلى الصين، وتوقع صدورها خلال شهر. ويقارن المقال ذلك باقتراح NVIDIA القائم على برنامج Fleet Intelligence للتتبع، وبمقال نشره مسؤول الأمن في الشركة «ديفيد ريبر الابن» عام 2025 يرفض فيه مفاتيح الإيقاف والأبواب الخلفية. ويرى المقال أن هذه الميزات تخلق ثغرات، مستشهداً بالباحث الأمني «كريستوفر سوغويان» والمحلل «جاكوب فيلدغويز» من جامعة جورج تاون، الذي قال إن مفتاح الإيقاف قد يتيح لجهة خبيثة تعطيل أعداد كبيرة من الرقائق. ويذكّر المقال أيضاً بشريحة Clipper في التسعينيات واعتراض واشنطن السابق على الأبواب الخلفية في معدات Huawei.",
+   "excerpt": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea."
   },
   {
    "id": "2eef5e54d0f9",
@@ -1921,6 +2033,20 @@
    "excerpt": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
   },
   {
+   "id": "839530fbda48",
+   "source": "google-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-17T17:00:00+00:00",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "title_ar": "جرّب تطبيق Google Finance الجديد على iOS للحصول على بيانات السوق في الوقت الفعلي ورؤى فورية.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "summary_en": "Google has released its new Google Finance app on iOS. According to the announcement, the app lets users track their portfolios with real-time market data and get instant AI insights. Google is encouraging users to download the app now.",
+   "summary_ar": "أطلقت «غوغل» تطبيق Google Finance الجديد على نظام iOS. وبحسب الإعلان، يتيح التطبيق للمستخدمين متابعة محافظهم الاستثمارية عبر بيانات فورية من السوق، والحصول على رؤى فورية مدعومة بالذكاء الاصطناعي. وتدعو الشركة المستخدمين إلى تنزيل التطبيق الآن.",
+   "excerpt": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+  },
+  {
    "id": "813c7fa8e92e",
    "source": "wired-ai",
    "lang": "en",
@@ -1933,6 +2059,20 @@
    "summary_en": "Anthropic released an open catalog of hundreds of potential biology discoveries generated by Claude and its in-house biologists, called \"Claude conjectures\", and is offering up to $100 million for scientists to research them. The company says its molecular biology team had Claude agents analyze public genomics data, producing tens of thousands of candidate discoveries over two months, which human scientists reviewed and refined. The entries span organisms from bacteria to animals and need confirmation through lab experiments. Each accepted project gets $120,000 in cash plus $100,000 in Claude credits. Anthropic's own scientists have preliminary evidence for four conjectures. Some scientists are uncomfortable with frontier AI labs shaping research priorities.",
    "summary_ar": "أصدرت شركة Anthropic كتالوجاً مفتوحاً يضم مئات الاكتشافات البيولوجية المحتملة التي أنتجها Claude وعلماء الأحياء العاملون لديها، وسمّتها «فرضيات Claude»، وتعرض تمويلاً يصل إلى 100 مليون دولار للعلماء الذين يتولون دراستها. وتقول الشركة إن فريقها في البيولوجيا الجزيئية كلّف وكلاء Claude بتحليل بيانات جينومية عامة، فنتج عن ذلك عشرات الآلاف من الاكتشافات المرشحة خلال شهرين، راجعها علماء بشريون وصقلوها. وتشمل الإدخالات كائنات تمتد من البكتيريا إلى الحيوانات، وتحتاج إلى تأكيد عبر تجارب مخبرية. ويحصل كل مشروع مقبول على 120 ألف دولار نقداً إضافة إلى رصيد استخدام من Claude بقيمة 100 ألف دولار. وتملك فرق Anthropic العلمية أدلة أولية تدعم أربع فرضيات. ويبدي بعض العلماء عدم ارتياحهم لأن تؤثر مختبرات الذكاء الاصطناعي الرائدة في أولويات البحث.",
    "excerpt": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities."
+  },
+  {
+   "id": "7379159793ef",
+   "source": "openai-news",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-17T17:00:00+00:00",
+   "title": "Global post-election report",
+   "title_ar": "تقرير عالمي لما بعد الانتخابات",
+   "url": "https://openai.com/index/global-post-election-report",
+   "summary_en": "OpenAI has published a report on its work around the 2026 elections in democracies worldwide, built on three aims: supporting voters, combating misuse and equipping defenders. It says ChatGPT added roughly a billion weekly active users since the elections two years earlier. According to the company, more than 20 million voter registration and process questions were answered with vetted information from Democracy Works, and nearly 15 million questions around election day drew on live vote counts from The Associated Press. It also reports that over 59 million US political conversations in the week before Election Day were covered by guardrails meant to keep answers unbiased, with more than 646 million worldwide.",
+   "summary_ar": "نشرت OpenAI تقريراً عن عملها المرتبط بانتخابات عام 2026 في دول ديمقراطية حول العالم، يقوم على ثلاثة أهداف هي دعم الناخبين ومكافحة إساءة الاستخدام وتمكين الجهات المدافعة عن نزاهة الانتخابات. وتقول الشركة إن ChatGPT أضاف نحو مليار مستخدم نشط أسبوعياً منذ الانتخابات قبل عامين. وبحسب الشركة، أُجيب عن أكثر من 20 مليون سؤال عن تسجيل الناخبين وإجراءات التصويت بمعلومات موثقة من Democracy Works، واعتمد نحو 15 مليون سؤال حول يوم الانتخابات على أعداد الأصوات المباشرة من The Associated Press. كما تفيد بأن أكثر من 59 مليون محادثة سياسية في الولايات المتحدة خلال الأسبوع السابق ليوم الانتخابات شملتها ضوابط تهدف إلى إبقاء الإجابات غير منحازة، مقابل أكثر من 646 مليوناً حول العالم.",
+   "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
   },
   {
    "id": "f8177dcc2278",
@@ -1975,6 +2115,48 @@
    "summary_en": "The Emirates Experts Programme announced that 26 mentors from government, technology, business and academia will help build the skills of 32 experts enrolled in its AI track. Over eight months, ministers, government leaders, academics and industry figures will share their leadership experience with the participants. The programme aims to prepare Emirati experts to lead future transformations in artificial intelligence and to develop solutions for sectors of national priority. Programme director Ahmed Talib Al Shamsi said investing in national AI expertise is a key pillar of the UAE's path forward. Mentors include Sultan Ahmed Al Jaber, Sarah bint Yousif Al Amiri and Omar Sultan Al Olama, along with leaders from Edge, Khalifa University, Space42, Core42 and Microsoft.",
    "summary_ar": "أعلن برنامج خبراء الإمارات مشاركة 26 موجّهاً من قطاعات الحكومة والتكنولوجيا والأعمال والأوساط الأكاديمية في بناء قدرات 32 خبيراً منتسباً إلى «مسار الذكاء الاصطناعي». وعلى مدى ثمانية أشهر سيشارك وزراء وقيادات حكومية وأكاديميون ورواد في القطاعين التقني وقطاع الأعمال في نقل خبراتهم القيادية إلى المشاركين. ويهدف البرنامج إلى إعداد خبراء إماراتيين قادرين على قيادة التحولات المستقبلية في مجال الذكاء الاصطناعي، وتطوير حلول للقطاعات ذات الأولوية الوطنية. وقال مدير البرنامج أحمد طالب الشامسي إن الاستثمار في الخبرات الوطنية المتخصصة في هذا المجال ركيزة أساسية في مسيرة الدولة نحو المستقبل. ويضم الموجّهون سلطان أحمد الجابر وسارة بنت يوسف الأميري وعمر سلطان العلماء، إضافة إلى قيادات من Edge وجامعة خليفة وSpace42 وCore42 وMicrosoft.",
    "excerpt": "أعلن برنامج خبراء الإمارات عن مشاركة 26 موجّهاً من نخبة القيادات والكفاءات المتخصصة في قطاعات الحكومة والتكنولوجيا والأع"
+  },
+  {
+   "id": "7f43eb2e292b",
+   "source": "aws-ml",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-17T16:07:20+00:00",
+   "title": "Where to split large models across GPU nodes, Part 1: Training",
+   "title_ar": "أين يتم تقسيم النماذج الكبيرة عبر عُقد GPU، الجزء 1: التدريب",
+   "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+   "summary_en": "AWS has published the first of two posts on where to split large models across GPU nodes, focused on multi-node training. In internal tests on two p5en.48xlarge nodes, one layout choice cost a model 47 percent of its throughput, and a silent fallback from Elastic Fabric Adapter (EFA) to TCP sockets cost 64 percent. The post says layout decided almost everything on these nodes, while placement decided almost nothing. It sets out a five-step workflow for Amazon EKS and Amazon SageMaker HyperPod, with Slurm as an alternative. Verifying the transport and choosing the layout carry most of the gain. The steps were validated on an eight-node EKS cluster and a Slurm cluster using the NVIDIA NeMo Framework container.",
+   "summary_ar": "نشرت AWS الجزء الأول من مقالين حول أفضل مكان لتقسيم النماذج الكبيرة على عقد وحدات معالجة الرسومات، ويركز على التدريب عبر عدة عقد. وبحسب اختبارات داخلية على عقدتين من نوع p5en.48xlarge، تسبب خيار واحد في توزيع النموذج بخسارة 47 بالمئة من الإنتاجية، كما تسبب تراجع صامت من Elastic Fabric Adapter (EFA) إلى اتصالات TCP بخسارة 64 بالمئة. ويذكر المقال أن طريقة التوزيع حسمت معظم النتائج على هذه العقد، في حين كان لموضع العقد أثر ضئيل. ويعرض سير عمل من خمس خطوات على Amazon EKS وAmazon SageMaker HyperPod، مع Slurm بديلاً. وتحقق التحقق من وسيلة النقل واختيار طريقة التوزيع معظم المكاسب. وجرى اختبار الخطوات على مجموعة EKS من ثماني عقد ومجموعة Slurm باستخدام حاوية NVIDIA NeMo Framework.",
+   "excerpt": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network."
+  },
+  {
+   "id": "d8d1c684787a",
+   "source": "aws-ml",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-17T16:07:06+00:00",
+   "title": "Where to split large models across GPU nodes, Part 2: Inference",
+   "title_ar": "أين يتم تقسيم النماذج الكبيرة عبر عُقد GPU، الجزء 2: الاستدلال",
+   "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+   "summary_en": "The second AWS post applies the placement-aware workflow to serving large language models across GPU nodes connected by EFA, using vLLM on p5en.48xlarge nodes with Amazon EKS or SageMaker HyperPod. Tests used DeepSeek-V3 and Kimi K2. For DeepSeek-V3, one node delivered 98 percent of the best two-node layout's output on half the GPUs, and splitting the same TP 8 group across two nodes made every token slower. The post advises replicating a model that fits rather than splitting one copy. For Kimi K2, pipeline parallelism across two nodes took 39 percent less time per token than TP 16 at 1 request in flight. The post says inference differs from training because layout shows up in time per token.",
+   "summary_ar": "يطبق المقال الثاني من AWS سير العمل المراعي لمواضع العقد على تشغيل النماذج اللغوية الكبيرة عبر عقد وحدات معالجة الرسومات المرتبطة بـ EFA، باستخدام vLLM على عقد p5en.48xlarge مع Amazon EKS أو SageMaker HyperPod. واستخدمت الاختبارات DeepSeek-V3 وKimi K2. ففي DeepSeek-V3 قدمت عقدة واحدة 98 بالمئة من إنتاج أفضل توزيع على عقدتين وبنصف عدد وحدات المعالجة، وأدى تقسيم مجموعة TP 8 نفسها على عقدتين إلى إبطاء كل رمز. وينصح المقال بتكرار النموذج الذي يتسع لعقدة واحدة بدلاً من تقسيم نسخة واحدة. أما في Kimi K2 فقد قلل التوازي الأنبوبي عبر عقدتين زمن كل رمز بنسبة 39 بالمئة مقارنة بـ TP 16 عند طلب واحد قيد المعالجة. ويوضح المقال أن الاستدلال يختلف عن التدريب لأن طريقة التوزيع تظهر في زمن كل رمز.",
+   "excerpt": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts…"
+  },
+  {
+   "id": "66789c94fa77",
+   "source": "aws-ml",
+   "lang": "en",
+   "uae": false,
+   "topic": "cloud",
+   "published": "2026-12-17T16:02:12+00:00",
+   "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+   "title_ar": "من النموذج الأساسي إلى أفضل نموذج: تخصيص النماذج واستضافتها باستخدام SageMaker AI optimizer",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+   "summary_en": "AWS says Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience for machine learning engineers and data scientists. Users describe a task and a quality bar, and an AI agent proposes a plan, tests off-the-shelf models from Amazon Bedrock and Amazon SageMaker JumpStart, and tries experiments from prompt optimization to fine-tuning. Users approve each step that creates resources or costs money. It is available in SageMaker Studio, the SageMaker Python SDK and SageMaker Agent Skills in tools such as Claude or Codex. The post demonstrates it on a banking customer-intent classification task using the Banking77 dataset with 77 intents. It is available in US East (N. Virginia) and US West (Oregon).",
+   "summary_ar": "تقول AWS إن Amazon SageMaker AI يقدم الآن SageMaker AI optimizer، وهي تجربة يوجهها وكيل ذكي لمهندسي تعلم الآلة وعلماء البيانات. يصف المستخدم المهمة ومستوى الجودة المطلوب، فيقترح الوكيل خطة ويختبر نماذج جاهزة من Amazon Bedrock وAmazon SageMaker JumpStart ويجرب أساليب تتراوح بين تحسين الموجهات والضبط الدقيق. ويوافق المستخدم على كل خطوة تنشئ موارد أو تترتب عليها تكلفة. وتتوفر الأداة في SageMaker Studio وحزمة SageMaker Python SDK وSageMaker Agent Skills في أدوات مثل Claude أو Codex. ويعرض المقال تطبيقها على تصنيف نوايا عملاء مصرفيين باستخدام مجموعة بيانات Banking77 التي تضم 77 نية. وتتوفر الخدمة في منطقتي شرق الولايات المتحدة (فرجينيا الشمالية) وغرب الولايات المتحدة (أوريغون).",
+   "excerpt": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning."
   },
   {
    "id": "096bb53daf35",
@@ -2159,6 +2341,20 @@
    "excerpt": "Senate banking committee will ask company's board of directors to testify"
   },
   {
+   "id": "9536f9f14d79",
+   "source": "google-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-17T14:00:00+00:00",
+   "title": "What artists taught us about creative tools in 2026",
+   "title_ar": "ما علّمنا إياه الفنانون عن الأدوات الإبداعية في 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "summary_en": "Google says it spent the past year working with filmmakers, musicians, designers and cultural institutions to build generative tools around human craft. The collaborations are shaping updates to Google Flow, Lyria 4 and Google Arts & Culture, and the company is developing shared digital studios where teams can work on one timeline. Examples include a documentary short, \"Love, Rendered,\" which rebuilt a moment from 70 years ago, and Veo animations made with artists and museums. Director Connie He's team fine-tuned custom models on her hand-painted art for \"Dear Upstairs Neighbors.\" Designers also used a Flow styling tool to test fabrics virtually before cutting samples. Google says creators stay in control of their work, credit and vision.",
+   "summary_ar": "تقول Google إنها عملت خلال العام الماضي مع مخرجين وموسيقيين ومصممين ومؤسسات ثقافية لبناء أدوات توليدية تضع الحرفة الإنسانية في المقام الأول. وتسهم هذه الشراكات في تحديثات تشمل Google Flow وLyria 4 وGoogle Arts & Culture، كما تطوّر الشركة استوديوهات رقمية مشتركة يعمل فيها الفريق على خط زمني واحد. ومن الأمثلة فيلم وثائقي قصير بعنوان \"Love, Rendered\" أعاد بناء لحظة جرت قبل 70 عاماً، وأعمال حركية أنجزت بأداة Veo مع فنانين ومتاحف. وضبط فريق المخرجة «كوني هي» نماذج مخصصة على رسومها المرسومة يدوياً في فيلم \"Dear Upstairs Neighbors\". واستخدم مصممون أداة تنسيق في Flow لتجربة الأقمشة افتراضياً قبل قص العينات. وتؤكد Google أن المبدعين يحتفظون بالسيطرة على أعمالهم ونسبتها ورؤيتهم.",
+   "excerpt": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
+  },
+  {
    "id": "53c5b15f3f43",
    "source": "wam-en",
    "lang": "en",
@@ -2285,6 +2481,34 @@
    "excerpt": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps."
   },
   {
+   "id": "c440402098dc",
+   "source": "skynews-ar-tech",
+   "lang": "ar",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-17T12:12:31+00:00",
+   "title": "بعد حادث الوراق.. تحرك مصري بأدوات الذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://www.skynewsarabia.com/technology/1911952-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D9%82-%D8%AA%D8%AD%D8%B1%D9%83-%D9%85%D8%B5%D8%B1%D9%8A-%D8%A8%D8%A3%D8%AF%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+   "summary_en": "Egypt's Ministry of Transport has begun producing AI-generated videos that promote safe driving, while parliamentary committees and ministry panels discuss improving roads after the fire on the Ring Road in Al-Warraq. The videos belong to the \"Your safety matters to us\" campaign, part of a series titled \"The road is everyone's responsibility\". The latest clip urges drivers to leave a safe distance, keep to their lanes and avoid sudden lane changes. Experts told Sky News Arabia that awareness is important but road development matters equally; one cited a report showing road-accident injuries rose 10.7 percent to 84,553 in 2025. An AI expert said the technology can also help with traffic management, camera monitoring of violations and signal timing.",
+   "summary_ar": "بدأت وزارة النقل المصرية إنتاج مقاطع فيديو بالذكاء الاصطناعي للتوعية بسلوكيات القيادة الآمنة، في وقت تناقش فيه لجان برلمانية ولجان بالوزارة سبل تطوير قطاع الطرق بعد حادث الحريق على الطريق الدائري في الوراق. وتندرج المقاطع ضمن حملة «سلامتك تهمنا» وسلسلة بعنوان «الطريق مسؤولية الجميع». ودعا أحدث مقطع السائقين إلى ترك مسافة أمان كافية والالتزام بالحارات المرورية وتجنب التنقل المفاجئ بينها. وقال خبراء لموقع «سكاي نيوز عربية» إن التوعية مهمة، لكن تطوير الطرق لا يقل أهمية، وأشار أحدهم إلى تقرير يفيد بارتفاع عدد المصابين في حوادث الطرق بنسبة 10.7 بالمئة إلى 84 ألفاً و553 مصاباً في 2025. وأوضح خبير في الذكاء الاصطناعي أن التقنية يمكن توظيفها أيضاً في إدارة حركة المرور ومراقبة المخالفات بالكاميرات وضبط الإشارات الضوئية.",
+   "excerpt": "في الوقت الذي تناقش فيه لجان برلمانية وأخرى بوزارة النقل سبل تطوير قطاع النقل والطرق عقب حادث الحريق على الطريق الدائري في الوراق، بدأت الوزارة إنتاج مقاطع فيديو باستخدام الذكاء الاصطناعي للتوعية بسلوكيات القيادة الآمنة."
+  },
+  {
+   "id": "82b4cc9627bf",
+   "source": "ars-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-17T12:00:05+00:00",
+   "title": "Open models had a moment this year: Here's what you need to know about them.",
+   "title_ar": "شهدت النماذج المفتوحة لحظة بارزة هذا العام: إليك ما تحتاج إلى معرفته عنها",
+   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "summary_en": "Ars Technica says open-source AI had a moment in 2026. After breakthroughs in late 2025, many companies ran agentic workflows at scale, mostly on pricey proprietary models from Anthropic and OpenAI, but by mid-year many found that costs, including tokens, did not add up. Open-weights models, especially from Chinese labs, posted benchmarks only slightly behind the proprietary leaders at a fraction of the inference cost, and companies began piloting them. Red Hat's Stephen Watt described moving from mostly Anthropic to the open-weights GLM-5.3, hosted on llm-d with the company's own Nvidia H100 GPUs, with a $300 monthly inference quota per engineer. The article also notes Salesforce projects spending $300 million on Anthropic in 2026.",
+   "summary_ar": "تقول مجلة «آرس تكنيكا» إن الذكاء الاصطناعي مفتوح المصدر كانت له لحظة بارزة في 2026. فبعد اختراقات في أواخر 2025، اعتمدت شركات كثيرة سير عمل قائماً على الوكلاء الأذكياء على نطاق واسع، غالباً عبر نماذج مغلقة مرتفعة التكلفة من Anthropic وOpenAI، لكنها أدركت بحلول منتصف العام أن التكاليف، ومنها كلفة الوحدات اللغوية، لا تستقيم. وفي المقابل سجلت النماذج مفتوحة الأوزان، وخصوصاً من مختبرات صينية، نتائج اختبارات قريبة من النماذج الرائدة المغلقة بجزء يسير من تكلفة الاستدلال، فبدأت الشركات تجربتها. وروى ستيفن وات من Red Hat انتقال شركته من الاعتماد الغالب على Anthropic إلى نموذج GLM-5.3 مفتوح الأوزان المستضاف على llm-d بوحدات Nvidia H100 الخاصة بها، بحصة استدلال شهرية قدرها 300 دولار لكل مهندس. ويذكر المقال أيضاً أن Salesforce تتوقع إنفاق 300 مليون دولار على Anthropic في 2026.",
+   "excerpt": "Experts explain why open models don’t work quite like open source software."
+  },
+  {
    "id": "d5b3f1d1dad7",
    "source": "kt-business",
    "lang": "en",
@@ -2339,6 +2563,20 @@
    "summary_en": "WIRED reports on Nigerian creators who post fake celebrity gossip with AI-generated images on X to provoke engagement. Jimmy, a 23-year-old nursing student, says he turned to this because he was short of money, using the X AI assistant Grok to make false stories and photos about stars like Kendall Jenner. His aim is not belief but shock and angry replies that help X's algorithm promote the posts. WIRED found similar accounts on TikTok, Threads and Bluesky, though with less reach. Researcher Sam Gregory says such content is about monetization, and some accounts coordinate with each other. Shawn, another Nigerian student who studies generative AI, runs a similar account. X did not respond to WIRED's request for comment.",
    "summary_ar": "تروي مجلة «وايرد» قصة صنّاع محتوى في نيجيريا ينشرون على منصة X أخباراً مفبركة عن المشاهير مرفقة بصور مولدة بالذكاء الاصطناعي بهدف رفع التفاعل. يقول جيمي، وهو طالب تمريض عمره 23 عاماً، إنه لجأ إلى ذلك بسبب ضائقته المالية، مستخدماً المساعد الذكي Grok لإنتاج قصص وصور كاذبة عن نجوم مثل «كيندال جينر». ويؤكد أن هدفه ليس إقناع الناس بل إثارة الصدمة والردود الغاضبة التي تساعد خوارزمية المنصة على الترويج للمنشورات. ووجدت «وايرد» حسابات مشابهة على TikTok وThreads وBluesky، لكن بوصول أقل. ويقول الباحث «سام غريغوري» إن هذا المحتوى يتعلق بتحقيق الأرباح، وإن بعض الحسابات تنسق في ما بينها. ويدير «شون»، وهو طالب نيجيري آخر يدرس الذكاء الاصطناعي التوليدي، حساباً مماثلاً. ولم ترد منصة X على طلب التعليق.",
    "excerpt": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it."
+  },
+  {
+   "id": "34603585f209",
+   "source": "sharjah24-en",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-17T11:29:00+00:00",
+   "title": "SCHESR develops leadership skills through AI innovation",
+   "title_ar": "SCHESR تنمّي مهارات القيادة من خلال الابتكار في الذكاء الاصطناعي",
+   "url": "https://sharjah24.ae/en/Articles/2026/12/17/Ma17",
+   "summary_en": "The Sharjah Council for Higher Education and Scientific Research held a workshop at Shams headquarters for members of the Higher Committee of the Sharjah National Competencies Programme. It focused on building leadership skills through artificial intelligence tools. A panel on inclusive leadership featured Sheikh Saud bin Sultan Al Qasimi, Director-General of the Sharjah Digital Department, as guest of honour, and was moderated by Dr Mohammed Hassan Khalaf. Training covered using AI tools to improve efficiency and support decision-making, as well as exercises in generating ideas and designing solutions. Participants also looked at agentic AI in leadership, visited AI application laboratories and took part in a practical lab. The council says the workshop is part of its efforts to invest in national talent and strengthen readiness for future needs.",
+   "summary_ar": "نظّم مجلس الشارقة للتعليم العالي والبحث العلمي ورشة عمل في مقر «شمس» لأعضاء اللجنة العليا لبرنامج الشارقة للكفاءات الوطنية، ركّزت على تنمية القدرات القيادية باستخدام أدوات الذكاء الاصطناعي. وتضمن البرنامج جلسة حوارية عن القيادة الشاملة حضرها الشيخ سعود بن سلطان القاسمي، مدير عام دائرة الشارقة الرقمية، ضيف شرف، وأدارها الدكتور محمد حسن خلف. وشملت الجلسات التدريبية استخدام أدوات الذكاء الاصطناعي لرفع الكفاءة ودعم اتخاذ القرار، إضافة إلى تمارين على توليد الأفكار وتصميم الحلول. كما استعرض المشاركون تطبيقات الذكاء الاصطناعي الوكيل في الممارسات القيادية، وزاروا مختبرات لتطبيقاته، وشاركوا في مختبر عملي. ويأتي ذلك ضمن جهود المجلس للاستثمار في الكفاءات الوطنية وتعزيز الجاهزية لاحتياجات المستقبل.",
+   "excerpt": "The Sharjah Council for Higher Education and Scientific Research, in collaboration with Sharjah Media City (Shams), organised a two-day workshop, “AI…"
   },
   {
    "id": "6bae30800bbe",
@@ -2423,6 +2661,20 @@
    "summary_en": "Meta has launched two new AI models, Muse Video 2 and Muse Image 2. According to Meta, Muse Video 2 turns text, images, video or audio into 720p clips with sound lasting four to 30 seconds, and users can rework footage or continue from a clip's last frame. Through the API it accepts up to 20 reference images, five video clips and five audio clips. Muse Image 2 is described as offering more realistic images, more legible text and better editing. Both are available in Muse and via the API, priced at $0.08 per second of video and $0.01 per image. Artificial Analysis ranks Muse Video 2 first in five of its six video rankings, though Meta says characters, voices and music can still vary between clips.",
    "summary_ar": "أطلقت شركة Meta نموذجين جديدين للذكاء الاصطناعي هما Muse Video 2 وMuse Image 2. وبحسب الشركة، يحوّل Muse Video 2 النصوص أو الصور أو الفيديو أو الصوت إلى مقاطع بدقة 720p مع صوت تتراوح مدتها بين أربع ثوانٍ و30 ثانية، ويمكن للمستخدمين تعديل لقطات قائمة أو إكمال المشهد من آخر إطار في المقطع. ويقبل النموذج عبر واجهة البرمجة ما يصل إلى 20 صورة مرجعية وخمسة مقاطع فيديو وخمسة مقاطع صوتية. أما Muse Image 2 فتقول Meta إنه يقدّم صوراً أكثر واقعية ونصوصاً أوضح وتحريراً أفضل للصور. والنموذجان متاحان في Muse وعبر واجهة البرمجة بسعر 0.08 دولار للثانية من الفيديو و0.01 دولار للصورة. وتضع Artificial Analysis النموذج Muse Video 2 في المرتبة الأولى في خمسة من تصنيفاتها الستة للفيديو، بينما تقول Meta إن الشخصيات والأصوات والموسيقى قد تختلف من مقطع إلى آخر.",
    "excerpt": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images."
+  },
+  {
+   "id": "10fafa21473a",
+   "source": "kt-tech",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-17T09:25:13+00:00",
+   "title": "Khazna secures up to Dh4.9 billion for UAE AI data centres",
+   "title_ar": "Khazna تؤمّن تمويلاً يصل إلى 4.9 مليار درهم لمراكز بيانات الذكاء الاصطناعي في الإمارات",
+   "url": "https://www.khaleejtimes.com/business/khazna-secures-up-to-dh49-billion-for-uae-ai-data-centres",
+   "summary_en": "Khazna Data Centers has closed two financing facilities totalling up to Dh4.9 billion ($1.33 billion) to deliver hyperscale and AI infrastructure in the UAE. Up to Dh4.25 billion is for its 100-megawatt AI-optimised data centre in Ajman, known as QAJ1, and up to Dh650 million is for an Abu Dhabi site that will start at 30MW and grow to as much as 50MW. The Abu Dhabi financing is structured at project level, which Khazna described as one of the first such deals for a UAE data centre and a possible template for future projects. Prasoon Jain, director of treasury, said the structure matches capital closely to delivery. The Ajman site has advanced liquid cooling and a Tier III design certification from the Uptime Institute. Khazna, a G42 company, is also developing the first 200MW at the UAE-US AI Campus, part of Stargate UAE.",
+   "summary_ar": "أنجزت شركة Khazna Data Centers إغلاق تسهيلين تمويليين بإجمالي يصل إلى 4.9 مليار درهم (1.33 مليار دولار) لتنفيذ بنية تحتية فائقة النطاق وبنية للذكاء الاصطناعي في الإمارات. ويخصص ما يصل إلى 4.25 مليار درهم لمركز البيانات المحسّن للذكاء الاصطناعي في عجمان بقدرة 100 ميغاواط، المعروف باسم QAJ1، وما يصل إلى 650 مليون درهم لموقع في أبوظبي تبدأ قدرته عند 30 ميغاواط وتصل إلى 50 ميغاواط. ويُهيكل تمويل موقع أبوظبي على مستوى المشروع، وقالت الشركة إنه من أولى الصفقات من هذا النوع لمراكز البيانات في الإمارات وقد يكون نموذجاً لمشاريع مقبلة. وقال براسون جاين، مدير الخزينة، إن هذا الهيكل يطابق رأس المال مع مراحل التنفيذ. ويضم موقع عجمان تبريداً سائلاً متقدماً وشهادة Tier III لوثائق التصميم من Uptime Institute. وتعمل Khazna، وهي شركة تابعة لمجموعة G42، أيضاً على تطوير أول 200 ميغاواط في حرم الذكاء الاصطناعي الإماراتي الأمريكي ضمن Stargate UAE.",
+   "excerpt": "Two facilities will support sites in the emirates of Abu Dhabi and Ajman as the G42 company expands capacity for artificial intelligence workloads"
   },
   {
    "id": "3431d7eee5e0",
@@ -2535,6 +2787,20 @@
    "summary_en": "A new research paper ranks the EU's 27 member states by AI economic capacity. Written by Christos Papagiannis of Maastricht University and published in a London School of Economics working paper series, it finds Finland (0.63), Sweden (0.61) and the Netherlands (0.55) strongest, while Bulgaria (0.12), Greece (0.16) and Romania (0.19) rank lowest. The index combines about 20 indicators across inputs, modelling and deployment, and measures capacity rather than economic results. Germany ranks eighth, Spain 13th, France 14th and Italy 15th. Eurostat figures cited say 32.5% of EU firms with 10 or more employees used AI in 2026, more than double the share two years earlier.",
    "summary_ar": "يصنّف بحث جديد الدول الأعضاء السبع والعشرين في الاتحاد الأوروبي بحسب قدرتها الاقتصادية في مجال الذكاء الاصطناعي. أعد الورقة خريستوس باباغيانيس من جامعة ماستريخت، ونُشرت ضمن سلسلة أوراق عمل لكلية لندن للاقتصاد، وتفيد بأن فنلندا (0.63) والسويد (0.61) وهولندا (0.55) هي الأقوى، في حين تأتي بلغاريا (0.12) واليونان (0.16) ورومانيا (0.19) في ذيل الترتيب. ويجمع المؤشر نحو 20 مؤشراً في ثلاثة مجالات هي المدخلات والنمذجة والنشر، ويقيس القدرة لا النتائج الاقتصادية المتحققة. وتحتل ألمانيا المرتبة الثامنة، وإسبانيا الثالثة عشرة، وفرنسا الرابعة عشرة، وإيطاليا الخامسة عشرة. وبحسب بيانات يوروستات، استخدمت 32.5% من شركات الاتحاد التي تضم 10 موظفين أو أكثر تقنيات الذكاء الاصطناعي في عام 2026، أي أكثر من ضعف النسبة قبل عامين.",
    "excerpt": "يتسع نطاق استخدام الذكاء الاصطناعي في الاتحاد الأوروبي، لكن جاهزية الدول الأعضاء للاستفادة من إمكاناته تتفاوت بشكل ملحوظ، وفق دراسة حديثة تضع فنلندا والسويد وهولندا في الصدارة، وتكشف عن فجوة بنيوية بين شمال القارة وغربها من جهة، وجنوبها وشرقها من جهة أخرى."
+  },
+  {
+   "id": "96021f476fb2",
+   "source": "kt-tech",
+   "lang": "en",
+   "uae": false,
+   "topic": "education",
+   "published": "2026-12-17T05:21:22+00:00",
+   "title": "Google to pay $1 billion penalty, let schools turn off AI search features",
+   "title_ar": "Google ستدفع غرامة بقيمة مليار دولار وتتيح للمدارس إيقاف ميزات البحث بالذكاء الاصطناعي",
+   "url": "https://www.khaleejtimes.com/business/tech/google-to-pay-1-billion-penalty-let-schools-turn-off-ai-search-features",
+   "summary_en": "Google has agreed to pay $1 billion and let schools remove artificial intelligence features from its search tool, settling claims brought by the US Federal Trade Commission over children's privacy laws, the agency announced on Wednesday. The FTC called the sum a record for a violation of the Children's Online Privacy Protection Rule, while Google declined to comment on the penalty. Google said schools and parents worldwide will be able to choose which version of search to turn on for children in the coming months, and that Gemini will be off by default for schools. With AI on, children get AI Overviews, AI Mode and Lens; with it off, they keep basic web search. More than 150 million students use Google Classroom, according to a letter from two US senators.",
+   "summary_ar": "وافقت Google على دفع مليار دولار والسماح للمدارس بإزالة ميزات الذكاء الاصطناعي من أداة البحث، لتسوية دعاوى رفعتها لجنة التجارة الفيدرالية الأمريكية (FTC) تتعلق بقوانين خصوصية الأطفال، بحسب ما أعلنت اللجنة يوم الأربعاء. ووصفت اللجنة المبلغ بأنه رقم قياسي لانتهاك قاعدة حماية خصوصية الأطفال على الإنترنت، بينما امتنعت Google عن التعليق على الغرامة. وقالت الشركة إن بإمكان المدارس وأولياء الأمور حول العالم اختيار نسخة البحث التي تُفعَّل للأطفال خلال الأشهر المقبلة، وإن Gemini سيكون معطلاً افتراضياً في المدارس. وعند تفعيل أدوات الذكاء الاصطناعي يحصل الأطفال على AI Overviews وAI Mode وLens، وعند تعطيلها يبقى البحث الأساسي على الويب متاحاً. ويستخدم أكثر من 150 مليون طالب Google Classroom، وفق رسالة من عضوين في مجلس الشيوخ الأمريكي.",
+   "excerpt": "Google agreed last month to switch off default AI tools for schoolchildren after it was criticised for pushing the products onto young users."
   },
   {
    "id": "1602d01abd2f",
@@ -2859,6 +3125,20 @@
    "excerpt": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
   },
   {
+   "id": "4284b103a53b",
+   "source": "sharjah24-en",
+   "lang": "en",
+   "uae": false,
+   "topic": "uae",
+   "published": "2026-12-16T19:04:00+00:00",
+   "title": "OpenAI claims AI model solved $1 million Beal Conjecture",
+   "title_ar": "OpenAI تزعم أن نموذجاً للذكاء الاصطناعي حلّ حدسية Beal البالغة قيمتها مليون دولار",
+   "url": "https://sharjah24.ae/en/Articles/2026/12/16/a11",
+   "summary_en": "OpenAI says an AI model has solved the Beal Conjecture, a problem carrying a $1 million prize. The company noted that its proof was translated into Lean, a language used to formally verify mathematical reasoning, but researchers have not yet independently vetted the claim. MIT researcher Andrew Sutherland cautioned on Tuesday that whether the proof establishes what the papers claim is a separate question those checks do not settle. The report calls it the third major unverified AI math claim since September, after OpenAI's Navier–Stokes proposal and an Anthropic researcher's purported Riemann hypothesis proof. It also notes concern over encryption and calls for a shift to post-quantum cryptography.",
+   "summary_ar": "تقول OpenAI إن نموذجاً للذكاء الاصطناعي حلّ مسألة «حدسية بيل» (Beal Conjecture) التي تبلغ جائزتها مليون دولار. وأشارت الشركة إلى أن البرهان تُرجم إلى لغة Lean المستخدمة للتحقق الرسمي من الاستدلال الرياضي، لكن الباحثين لم يتحققوا من الادعاء بشكل مستقل بعد. وحذّر الباحث في معهد ماساتشوستس للتكنولوجيا «أندرو ساذرلاند» يوم الثلاثاء من أن مسألة ما إذا كان البرهان يثبت فعلاً ما تدّعيه الأوراق تبقى سؤالاً منفصلاً لا تحسمه تلك الفحوص. ويصف التقرير الأمر بأنه ثالث ادعاء رياضي كبير غير مؤكد منذ سبتمبر، بعد طرح OpenAI حلاً لمعادلة نافييه–ستوكس وبرهان مزعوم لفرضية ريمان نشره باحث في Anthropic هو «ليفنت ألبوج». ويذكر أيضاً مخاوف تتعلق بالتشفير ودعوات إلى التحول نحو التشفير ما بعد الكمي.",
+   "excerpt": "OpenAI says one of its AI models has proved the Beal conjecture, a mathematical problem carrying a $1 million prize. The proposed proof was translated into…"
+  },
+  {
    "id": "e73ca9c17fcd",
    "source": "gn-uae",
    "lang": "en",
@@ -3039,6 +3319,20 @@
    "summary_en": "Google announced Wednesday that K-12 school administrators will be able to choose a version of Search without AI features such as AI Overviews, AI Mode or Google Lens, showing only web, images, videos, news and books tabs. Parents will get similar controls for their children. The changes, rolling out in the coming months, follow an agreement with the FTC under which Google will pay $1 billion to settle claims it rolled out Gemini to under-13s without parental consent and violated COPPA. Reuters says it is the largest COPPA settlement, surpassing TikTok's $400 million. The article notes Google said in November that AI and Search were deeply integrated, before backlash from schools, parents and politicians. The settlement was expected to be filed Wednesday.",
    "summary_ar": "أعلنت Google يوم الأربعاء أن مديري المدارس من رياض الأطفال حتى الصف الثاني عشر سيتمكنون من اختيار نسخة من البحث خالية من ميزات الذكاء الاصطناعي مثل AI Overviews وAI Mode وGoogle Lens، بحيث تعرض علامات تبويب الويب والصور والفيديو والأخبار والكتب فقط. وسيحصل أولياء الأمور على ضوابط مماثلة لأطفالهم. وتأتي هذه التغييرات، التي ستُطرح خلال الأشهر المقبلة، بعد اتفاق مع لجنة التجارة الفيدرالية تدفع بموجبه Google مليار دولار لتسوية مزاعم بأنها أطلقت Gemini للأطفال دون 13 عاماً دون موافقة الأهل وخالفت قانون COPPA. وتنقل رويترز أنها أكبر تسوية بموجب هذا القانون، متجاوزةً تسوية TikTok البالغة 400 مليون دولار. ويشير المقال إلى أن Google قالت في نوفمبر إن الذكاء الاصطناعي والبحث متكاملان بعمق، قبل أن تواجه ردود فعل غاضبة من المدارس وأولياء الأمور والسياسيين. ومن المتوقع تقديم التسوية إلى المحكمة يوم الأربعاء.",
    "excerpt": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+  },
+  {
+   "id": "bf53cb654238",
+   "source": "sharjah24-ar",
+   "lang": "ar",
+   "uae": false,
+   "topic": "uae",
+   "published": "2026-12-16T17:38:00+00:00",
+   "title": "\"أوبن إيه آي\" تعلن حلها مسألة رياضية جديدة بقيمة مليون دولار",
+   "title_ar": null,
+   "url": "https://sharjah24.ae/ar/Articles/2026/12/16/a11",
+   "summary_en": "OpenAI announced that, with the help of AI, it has proved the Beal conjecture, a major mathematical problem carrying a $1 million prize from the American Mathematical Society. It follows two similar claims since September: the Navier-Stokes equations, presented by OpenAI, and the Riemann hypothesis, posted by Anthropic researcher Levent Alpoge in late November. No researcher has yet confirmed that the document published Tuesday proves what the company says. MIT's Andrew Sutherland cautioned that whether it matches the claims remains unanswered, although the proof passed verification in the Lean language. The text says the developments have worried scientists and cybersecurity circles because encryption relies on mathematics, and the White House, the NSA and major tech firms have urged a faster move to post-quantum cryptography.",
+   "summary_ar": "أعلنت شركة OpenAI أنها تمكنت، بمساعدة الذكاء الاصطناعي، من إثبات «حدسية بيل»، وهي مسألة رياضية كبرى خصصت لها الجمعية الأميركية للرياضيات جائزة قدرها مليون دولار. ويأتي ذلك بعد إعلانين مشابهين منذ سبتمبر، الأول حل «معادلات نافييه-ستوكس» الذي عرضته OpenAI، والثاني إثبات «فرضية ريمان» الذي نشره في أواخر نوفمبر الباحث ليفنت ألبوجي من شركة Anthropic. ولم يؤكد أي باحث حتى الآن أن الوثيقة المنشورة الثلاثاء تثبت فعلاً ما تقوله الشركة. وحذّر أندرو ساذرلاند من معهد ماساتشوستس للتكنولوجيا من أن مطابقة الإثبات لما يُدّعى تبقى مسألة بلا إجابة، مع أنه اجتاز التحقق عبر لغة «لين» (Lean). ويذكر النص أن هذه التطورات أثارت قلق العلماء وأوساط الأمن السيبراني لأن التشفير يعتمد على الرياضيات، وقد دعا البيت الأبيض ووكالة الأمن القومي الأميركية وكبرى شركات التكنولوجيا إلى تسريع الانتقال إلى التشفير ما بعد الكم.",
+   "excerpt": "كشفت شركة أوبن إيه آي، عن تمكنها من إثبات حدسية بيل، وهي مسألة رياضية كبرى خُصصت جائزة قيمتها مليون دولار لمن يحلها، وذلك على غرار مسألتين أخريين أُعلن عن…"
   },
   {
    "id": "7c1bc5100f5a",
@@ -5783,6 +6077,20 @@
    "summary_en": "A newsletter from MIT Technology Review looks at startups that build AI \"clones\" of real people and charge companies to question them. One example is Brox, which has signed more than a thousand doctors, such as New Jersey nephrologist Brian Michel. It pays them up to $3,000 for interviews used to model how they think and prescribe. Pharmaceutical firms then pay to interview the clones for market research. Brox says the clones match real answers 87% of the time, based on an internal study. The author notes that some studies found clones only slightly more accurate than a model given basic details such as gender, occupation and location. Founders' longer-term aim is clones that act on people's behalf.",
    "summary_ar": "تتناول نشرة إخبارية من MIT Technology Review شركات ناشئة تبني «نسخاً» ذكية من أشخاص حقيقيين وتتقاضى مبالغ من الشركات مقابل توجيه الأسئلة إليها. ومن الأمثلة شركة Brox التي ضمّت أكثر من ألف طبيب، منهم أخصائي الكلى براين ميتشل من ولاية نيو جيرسي. تدفع الشركة للأطباء حتى 3000 دولار مقابل مقابلات تُستخدم لنمذجة طريقة تفكيرهم ووصفهم للأدوية، ثم تدفع شركات الأدوية لإجراء مقابلات مع هذه النسخ لأغراض أبحاث السوق. وتقول Brox إن إجابات النسخ تطابق إجابات أصحابها بنسبة 87% وفق دراسة داخلية. وتشير الكاتبة إلى أن بعض الدراسات وجدت أن دقة النسخ تزيد قليلاً فقط على دقة نموذج لا يعرف سوى الجنس والمهنة ومكان الإقامة. أما الهدف الأبعد للقائمين على هذه التقنية فهو نسخ تتصرف نيابة عن أصحابها.",
    "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here."
+  },
+  {
+   "id": "7f52488a4b75",
+   "source": "mit-news-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-12-14T18:00:00+00:00",
+   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+   "title_ar": "دان هاتنلوشر يتنحى عن منصب عميد كلية MIT Schwarzman College of Computing",
+   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+   "summary_en": "Dan Huttenlocher, the inaugural dean of the MIT Schwarzman College of Computing, will step down at the end of June. He joined MIT in August 2019 and has led the college since its creation, funded by a $350 million gift from Blackstone's Stephen A. Schwarzman. Under him, the college hired into 50 new faculty positions, 25 in computing and AI and 25 shared with other departments, and helped shape Building 45, which opened in late 2023. It also developed the Common Ground for Computing Education platform, with over 1,700 students enrolled in 2025-26, and the Social and Ethical Responsibilities in Computing initiative. MIT President Sally Kornbluth and Schwarzman credited his leadership.",
+   "summary_ar": "سيتنحى دان هوتنلوكر، العميد المؤسس لكلية شوارزمان للحوسبة في معهد ماساتشوستس للتقنية (MIT)، عن منصبه في نهاية يونيو. وكان قد انضم إلى المعهد في أغسطس 2019 وقاد الكلية منذ تأسيسها بفضل هبة قدرها 350 مليون دولار من ستيفن شوارزمان، الرئيس التنفيذي والمؤسس المشارك لشركة Blackstone. وفي عهده وُظّف أعضاء هيئة تدريس في 50 منصباً جديداً، منها 25 في الحوسبة والذكاء الاصطناعي و25 مشتركة مع أقسام أخرى، وأسهم في تصميم المبنى 45 الذي افتُتح في أواخر 2023. كما أُنشئت في عهده منصة «الأرضية المشتركة لتعليم الحوسبة» (Common Ground for Computing Education) التي التحق بها أكثر من 1700 طالب في العام الدراسي 2025-26، ومبادرة «المسؤوليات الاجتماعية والأخلاقية في الحوسبة» (SERC). وأشادت رئيسة المعهد سالي كورنبلوث وشوارزمان بقيادته.",
+   "excerpt": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute."
   },
   {
    "id": "6b47347d51fb",
