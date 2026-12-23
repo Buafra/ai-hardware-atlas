@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T02:23:17+00:00",
+ "updated_at": "2026-12-23T17:25:40+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -1813,8 +1813,8 @@
    "context": 1048576,
    "created": 1796186836,
    "open": true,
-   "params_b": null,
-   "params_source": null,
+   "params_b": 753.99,
+   "params_source": "huggingface",
    "moe": false
   },
   {
@@ -3979,6 +3979,17 @@
    "hf": null,
    "context": 1000000,
    "created": 1796133865,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "scaledown/toolcall-fast",
+   "name": "ScaleDown: Toolcall Fast",
+   "hf": null,
+   "context": 100000,
+   "created": 1797356898,
    "open": false,
    "params_b": null,
    "params_source": null,
