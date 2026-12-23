@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T07:45:00+04:00",
+  "generated_at": "2026-12-23T08:04:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -14580,6 +14580,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-23T07:45:00+04:00",
       "cover": "images/qahwa/week-11-day-71--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-73--1-learn-lesson-53",
+      "kind": "lesson",
+      "lesson": 53,
+      "code": "L53",
+      "week": 11,
+      "topic": "tools",
+      "title": {
+        "en": "Hand over one weekly routine",
+        "ar": "سلّمه مهمة أسبوعية واحدة"
+      },
+      "summary": {
+        "en": "The right first task is boring, repeated and cheap to get slightly wrong: the weekly summary, the folder that needs sorting, the same three links you collect every Thursday.",
+        "ar": "المهمة الأولى الصحيحة مملة ومتكرّرة ورخيصة إن اختلّت قليلاً: الملخص الأسبوعي، أو المجلد الذي يحتاج ترتيباً، أو الروابط الثلاثة نفسها التي تجمعها كل خميس."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Hand over ==one thing==, not everything",
+            "body": "The task you repeat every week is the one worth writing down once."
+          },
+          "ar": {
+            "title": "سلّمه ==شيئاً واحداً== لا كل شيء",
+            "body": "المهمة التي تكرّرها كل أسبوع هي التي تستحق أن تُكتب مرة واحدة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Pick by repetition, not by difficulty",
+            "body": "The right first task is ==boring, repeated and cheap to get slightly wrong==: the weekly summary, the folder that needs sorting, the same three links you collect every Thursday."
+          },
+          "ar": {
+            "title": "اختر بالتكرار لا بالصعوبة",
+            "body": "المهمة الأولى الصحيحة ==مملة ومتكرّرة ورخيصة إن اختلّت قليلاً==: الملخص الأسبوعي، أو المجلد الذي يحتاج ترتيباً، أو الروابط الثلاثة نفسها التي تجمعها كل خميس."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Write it as a recipe, once",
+            "body": "Three parts: what goes in, the steps in order, and ==what finished looks like==. If you cannot describe finished in one sentence, the task is not ready to hand over — it is still a decision, not a routine."
+          },
+          "ar": {
+            "title": "اكتبها وصفةً، مرة واحدة",
+            "body": "ثلاثة أجزاء: ما يدخل، والخطوات بالترتيب، و==كيف يبدو الإنجاز==. وإن عجزت عن وصف الإنجاز في جملة واحدة فالمهمة ليست جاهزة للتسليم — فهي ما زالت قراراً لا روتيناً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Watch it three times",
+            "body": "Run it with you reading every step, three weeks running. ==The third run is where the exceptions show up== — the odd file, the empty week, the name spelled two ways. Fix the recipe, not the output."
+          },
+          "ar": {
+            "title": "راقبها ثلاث مرات",
+            "body": "شغّلها وأنت تقرأ كل خطوة، ثلاثة أسابيع متتالية. ==في التشغيل الثالث تظهر الاستثناءات== — الملف الشاذ، والأسبوع الفارغ، والاسم المكتوب بصيغتين. أصلِح الوصفة لا المخرجات."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Keep the last step yours",
+            "body": "Let it gather, sort, draft and summarize. ==You press send==. Nothing reaches a customer, a boss or a public feed without a human pair of eyes on it first."
+          },
+          "ar": {
+            "title": "أبقِ الخطوة الأخيرة لك",
+            "body": "دعه يجمع ويرتّب ويكتب المسودة ويلخّص. ==وأنت تضغط إرسال==. فلا يصل شيء إلى عميل أو مدير أو حساب عام قبل أن تراه عين إنسان."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Measure it after three weeks",
+            "body": "Write down how long the task used to take. If the handover has not ==saved you real time within three weeks==, it was the wrong task — take it back and pick another. Not every routine is worth automating."
+          },
+          "ar": {
+            "title": "قِسها بعد ثلاثة أسابيع",
+            "body": "اكتب كم كانت المهمة تستغرق قبل التسليم. فإن لم يكن التسليم قد ==وفّر وقتاً حقيقياً خلال ثلاثة أسابيع== فقد اخترت المهمة الخطأ — استردّها واختر غيرها. فليس كل روتين يستحق الأتمتة."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "The café automates ==the grinder, not the greeting==",
+            "body": "The machine does the hundred identical cups. The regular who walks in sad still gets a person."
+          },
+          "ar": {
+            "title": "المقهى يؤتمت ==المطحنة لا الترحيب==",
+            "body": "الآلة تصنع المئة فنجان المتشابهة. أما الزبون الذي يدخل حزيناً فما زال يستحق إنساناً."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "Automate the hardest task first — that is where the time is.",
+            "fact": "Start with the most repeated one. The hardest task has the most exceptions, and exceptions are exactly what breaks an automation."
+          },
+          "ar": {
+            "myth": "أتمِت أصعب مهمة أولاً، ففيها الوقت الضائع.",
+            "fact": "ابدأ بالأكثر تكراراً. فأصعب مهمة هي صاحبة أكثر الاستثناءات، والاستثناءات هي ما يكسر الأتمتة."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Here is a task I repeat every week: [describe it]. Turn it into a numbered recipe: the inputs, the steps in order, and what done means — then mark the one step I should keep for myself."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "هذه مهمة أكرّرها كل أسبوع: [صِفها]. حوّلها إلى وصفة مرقّمة: المدخلات، والخطوات بالترتيب، ومعنى الإنجاز — ثم حدّد الخطوة التي أحتفظ بها لنفسي."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "One routine this week — ==and you press send=="
+          },
+          "ar": {
+            "title": "روتين واحد هذا الأسبوع — ==وأنت تضغط إرسال=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Here is a task I repeat every week: [describe it]. Turn it into a numbered recipe: the inputs, the steps in order, and what done means — then mark the one step I should keep for myself.",
+        "ar": "هذه مهمة أكرّرها كل أسبوع: [صِفها]. حوّلها إلى وصفة مرقّمة: المدخلات، والخطوات بالترتيب، ومعنى الإنجاز — ثم حدّد الخطوة التي أحتفظ بها لنفسي.",
+        "code": "L53"
+      },
+      "permalink": "https://www.instagram.com/p/DhRuc-2DZxE/",
+      "published_at": "2026-12-23T08:04:00+04:00",
+      "cover": "images/qahwa/week-11-day-73--1-learn-lesson-53.webp",
       "related_concepts": []
     }
   ]
