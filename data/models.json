@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T02:41:51+00:00",
+ "updated_at": "2026-12-24T17:27:01+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -1510,6 +1510,17 @@
    "moe": false
   },
   {
+   "id": "tencent/hy4.1-flash",
+   "name": "Tencent: Hy4.1 flash",
+   "hf": "tencent/Hy4.1-flash",
+   "context": 1048576,
+   "created": 1798084902,
+   "open": true,
+   "params_b": 220.26,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
    "id": "thedrummer/cydonia-24b-v4.1",
    "name": "TheDrummer: Cydonia 24B V4.1",
    "hf": "thedrummer/cydonia-24b-v4.1",
@@ -1599,7 +1610,7 @@
   },
   {
    "id": "thinkingmachines/inkling-small",
-   "name": "Thinking Machines: Inkling Small",
+   "name": "Thinking Machines: Inkling Small (batch)",
    "hf": "thinkingmachines/Inkling-Small",
    "context": 524288,
    "created": 1785443117,
