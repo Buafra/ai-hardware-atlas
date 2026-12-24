@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T07:45:00+04:00",
+  "generated_at": "2026-12-24T08:03:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -14786,6 +14786,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-24T07:45:00+04:00",
       "cover": "images/qahwa/week-11-day-72--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-74--1-learn-lesson-54",
+      "kind": "lesson",
+      "lesson": 54,
+      "code": "L54",
+      "week": 11,
+      "topic": "tools",
+      "title": {
+        "en": "When an agent goes wrong, and the stop button",
+        "ar": "حين يخطئ الوكيل، وزر التوقف"
+      },
+      "summary": {
+        "en": "The same step, again, with a slightly different wording. A loop usually means the finish line was never clear — or a tool keeps returning nothing and it will not accept that answer. Stop it; do not wait it out.",
+        "ar": "الخطوة نفسها، من جديد، بصياغة مختلفة قليلاً. والدوران يعني غالباً أن خط النهاية لم يكن واضحاً — أو أن أداة تعيد لا شيء وهو يرفض قبول ذلك. أوقفه، ولا تنتظر أن ينتهي وحده."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Find the stop button ==before you need it==",
+            "body": "Four ways an agent fails, and what each one looks like."
+          },
+          "ar": {
+            "title": "اعرف زر التوقف ==قبل أن تحتاجه==",
+            "body": "أربع طرق يفشل بها الوكيل، وكيف تبدو كل واحدة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "1 · It goes round in circles",
+            "body": "The same step, again, with a slightly different wording. A loop usually means ==the finish line was never clear== — or a tool keeps returning nothing and it will not accept that answer. Stop it; do not wait it out."
+          },
+          "ar": {
+            "title": "١ · يدور في حلقة",
+            "body": "الخطوة نفسها، من جديد، بصياغة مختلفة قليلاً. والدوران يعني غالباً أن ==خط النهاية لم يكن واضحاً== — أو أن أداة تعيد لا شيء وهو يرفض قبول ذلك. أوقفه، ولا تنتظر أن ينتهي وحده."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "2 · It is confidently wrong, then acts on it",
+            "body": "It settles on the wrong file, the wrong name, the wrong month — and the next step treats that as settled fact. ==The error compounds==: everything after it is built on top of it, neatly and convincingly."
+          },
+          "ar": {
+            "title": "٢ · يخطئ بثقة ثم ينفّذ خطأه",
+            "body": "يستقرّ على الملف الخطأ أو الاسم الخطأ أو الشهر الخطأ، فتتعامل الخطوة التالية مع ذلك كأنه حقيقة مستقرة. ==فيتراكم الخطأ==: وكل ما بعده يُبنى فوقه، بترتيب وإقناع."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "3 · It reports success it did not have",
+            "body": "\"Done — I have sent it.\" A report of success is text, generated like all the rest. ==Read the result, not the summary==: open the folder, check the sent items, look at the actual file."
+          },
+          "ar": {
+            "title": "٣ · يعلن نجاحاً لم يحدث",
+            "body": "«تم — لقد أرسلته.» إعلان النجاح نصّ مولَّد كبقية النصّ. ==اقرأ النتيجة لا الملخص==: افتح المجلد، وتحقّق من العناصر المُرسَلة، وانظر إلى الملف نفسه."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "4 · It does the undoable",
+            "body": "Sending, paying, publishing, deleting and overwriting ==cannot be taken back by a stop button==. Those stay on your hand, always. An agent that may only draft can never cause an emergency."
+          },
+          "ar": {
+            "title": "٤ · ينفّذ ما لا يُستردّ",
+            "body": "الإرسال والدفع والنشر والحذف والاستبدال ==لا يسترجعها زر توقف==. فهذه تبقى في يدك دائماً. والوكيل المسموح له بالمسوّدات فقط لا يصنع طارئاً أبداً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "The habit that covers all four",
+            "body": "Before it starts: ask for the plan as a list and ==make it mark anything irreversible==. While it runs: keep the window open. After it stops: check the real result yourself. Three minutes, every time."
+          },
+          "ar": {
+            "title": "العادة التي تغطّي الأربع",
+            "body": "قبل أن يبدأ: اطلب الخطة في قائمة و==اجعله يؤشّر على كل ما لا يُستردّ==. وأثناء العمل: أبقِ النافذة مفتوحة. وبعد التوقف: تحقّق من النتيجة بنفسك. ثلاث دقائق، في كل مرة."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "Every machine in a café has ==a switch on the wall==",
+            "body": "Nobody installs the grinder first and looks for the switch afterwards, in the dark, while it is screaming."
+          },
+          "ar": {
+            "title": "لكل آلة في المقهى ==مفتاح على الجدار==",
+            "body": "لا أحد يركّب المطحنة أولاً ثم يبحث عن المفتاح لاحقاً، في العتمة، وهي تصرخ."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "If it says the task is done, the task is done.",
+            "fact": "A report of success is generated text like any other. Open the folder, the inbox or the file and see for yourself."
+          },
+          "ar": {
+            "myth": "إذا قال إن المهمة تمّت فقد تمّت.",
+            "fact": "إعلان النجاح نصّ مولَّد كأي نصّ آخر. افتح المجلد أو البريد أو الملف وانظر بنفسك."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Before you do anything: list the exact actions you plan to take, in order, and mark any of them that cannot be undone. Then stop and wait for my go-ahead."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "قبل أن تفعل أي شيء: اذكر الإجراءات التي تنوي تنفيذها بالضبط وبالترتيب، وأشّر على كل إجراء لا يمكن التراجع عنه. ثم توقّف وانتظر موافقتي."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Ask for the plan — ==then read the result=="
+          },
+          "ar": {
+            "title": "اطلب الخطة — ==ثم اقرأ النتيجة=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Before you do anything: list the exact actions you plan to take, in order, and mark any of them that cannot be undone. Then stop and wait for my go-ahead.",
+        "ar": "قبل أن تفعل أي شيء: اذكر الإجراءات التي تنوي تنفيذها بالضبط وبالترتيب، وأشّر على كل إجراء لا يمكن التراجع عنه. ثم توقّف وانتظر موافقتي.",
+        "code": "L54"
+      },
+      "permalink": "https://www.instagram.com/p/DhUTJ7HDHUR/",
+      "published_at": "2026-12-24T08:03:00+04:00",
+      "cover": "images/qahwa/week-11-day-74--1-learn-lesson-54.webp",
       "related_concepts": []
     }
   ]
