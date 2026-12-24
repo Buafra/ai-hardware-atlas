@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T21:53:00+04:00",
+  "generated_at": "2026-12-24T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -14751,6 +14751,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-23T21:53:00+04:00",
       "cover": "images/qahwa/week-11-day-72--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-72--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 11,
+      "topic": "tools",
+      "title": {
+        "en": "A connected assistant works inside my computer, offline.",
+        "ar": "المساعد المرتبط يعمل داخل جهازي وبلا إنترنت."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "A connected assistant works ==inside my computer, offline.==",
+            "body": "Answer: Myth ❌ The usual assistants run on the provider's servers. A connected file is opened and its contents travel there to be processed. Running a model on your own machine is a different thing — that is Week 13."
+          },
+          "ar": {
+            "title": "المساعد المرتبط يعمل ==داخل جهازي وبلا إنترنت.==",
+            "body": "الجواب: خرافة ❌ المساعدات المعتادة تعمل على خوادم المزوّد. والملف المرتبط يُفتح وينتقل محتواه إلى هناك ليُعالَج. أما تشغيل نموذج على جهازك فشيء آخر — وهو موضوع الأسبوع 13."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-24T07:45:00+04:00",
+      "cover": "images/qahwa/week-11-day-72--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
