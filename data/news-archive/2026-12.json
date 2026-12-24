@@ -101,6 +101,20 @@
    "excerpt": "توصي النسخة الثانية من «دستور كلود» بالتحقق من الموافقات التي ينقلها وكلاء آخرون قبل تنفيذ إجراءات حساسة، وتوضح متى ينبغي الرجوع إلى المستخدم."
   },
   {
+   "id": "153f06de80f0",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-21T21:06:47+00:00",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "title_ar": "Anthropic تطلق Claude Opus 5.6 وSonnet 5.6 بقدرات محسّنة في استخدام الحاسوب والاستدلال المكاني",
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "summary_en": "Anthropic has launched Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, saying both are better at coding, analysis and design and cheaper per task. Opus 5.6 improved in visual understanding and spatial awareness, solving a puzzle in all five runs where Opus 5.5 failed every time. Artificial Analysis ranked Opus 5.6 first in its Intelligence Index with 65 points, ahead of Claude Fable 5.2 on 62 and GPT-6.3 Astra on 61, though both new models fell behind their predecessors on AA-Briefcase. Anthropic applies stricter safety filters covering biology, cybersecurity, cryptanalysis and some AI research. Both models are available on paid plans and through AWS, Google Cloud and Microsoft Foundry.",
+   "summary_ar": "أطلقت Anthropic النموذجين Claude Opus 5.6 وSonnet 5.6 بالأسعار نفسها لكل وحدة لغوية التي كانت لسابقيهما، وتقول إن كليهما أفضل في البرمجة والتحليل والتصميم وأقل كلفة لكل مهمة. وتحسّن Opus 5.6 في الفهم البصري والوعي المكاني، إذ حلّ لغزاً في كل المحاولات الخمس، بينما أخفق Opus 5.5 في جميعها. وصنّفت Artificial Analysis النموذج Opus 5.6 في المركز الأول في مؤشر الذكاء لديها بـ65 نقطة، متقدماً على Claude Fable 5.2 بـ62 نقطة وGPT-6.3 Astra بـ61 نقطة، مع أن النموذجين الجديدين تراجعا عن سابقيهما في اختبار AA-Briefcase. وتطبّق Anthropic مرشحات أمان أشد تشمل الأحياء والأمن السيبراني وتحليل التشفير وجزءاً من أبحاث الذكاء الاصطناعي. ويتوفر النموذجان في الباقات المدفوعة وعبر AWS وGoogle Cloud وMicrosoft Foundry.",
+   "excerpt": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too."
+  },
+  {
    "id": "b35cfa486bec",
    "source": "alittihad-feed",
    "lang": "ar",
@@ -129,6 +143,20 @@
    "excerpt": "بين الماضي والحاضر والمستقبل، يشير المستثمر في شركات التكنولوجيا إيلاد غيل في مقال مطول نشره على منصة \"إكس\" في الـ17 من ديسمبر (كانون الأول) الجاري بعنوان \"تسارع الذكاء الاصطناعي 10 أضعاف في 2027\" إلى عالمنا اليوم كأننا في رواية \"سيدة المتاهات\" لكارل شرودر، التي تتعايش فيها…"
   },
   {
+   "id": "5f89da546a36",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-21T20:26:47+00:00",
+   "title": "الصين تتوعّد بـ\"رد حازم\"على تشديد القيود الأمريكية على تصدير الرقائق",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/economy/business/world-economy/1573538",
+   "summary_en": "China pledged on Monday to take firm measures after the US Senate passed three bills tightening chip export restrictions, following the scandal involving NVIDIA's chief executive. Foreign ministry spokesman Guo Jiakun said China opposes the US stretching the concept of national security and misusing export controls. The bills need House approval, and time is short because Congress's session ends this week; otherwise the Senate must start again in January. They include the Chip Security Act on verifying chip locations, the AI Overwatch Act giving Congress more oversight of Commerce Department export decisions, and the MATCH Act, which would require allies to impose similar limits. The EU, especially the Netherlands, strongly opposes the latter.",
+   "summary_ar": "تعهدت الصين يوم الاثنين باتخاذ «تدابير حازمة» بعد أن أقر مجلس الشيوخ الأمريكي ثلاثة مشاريع قوانين لتشديد القيود على صادرات الرقائق الإلكترونية، في أعقاب الفضيحة التي طالت الرئيس التنفيذي لشركة NVIDIA. وقال المتحدث باسم وزارة الخارجية «غوو جياكون» إن بلاده تعارض إفراط الولايات المتحدة في توسيع مفهوم الأمن القومي وإساءة استخدام ضوابط التصدير. وتحتاج المشاريع إلى موافقة مجلس النواب، والوقت ضيق مع انتهاء الدورة الحالية للكونغرس هذا الأسبوع، وإلا بدأ مجلس الشيوخ الإجراءات من جديد في يناير. وتشمل المشاريع «قانون أمن الرقائق» للتحقق من مواقع الرقائق، و«قانون الرقابة على الذكاء الاصطناعي» (AI Overwatch Act) الذي يمنح الكونغرس رقابة أكبر على قرارات وزارة التجارة، و«قانون ماتش» الذي يُلزم الحلفاء بقيود مماثلة. ويعارض الاتحاد الأوروبي، ولا سيما هولندا، هذا الأخير بشدة.",
+   "excerpt": "تعهدت الصين الاثنين، اتّخاذ \"تدابير حازمة\" بعدما أقر مجلس الشيوخ الأمريكي ثلاثة مشاريع قوانين لتشديد القيود على صادرات ا"
+  },
+  {
    "id": "b7d61fe42873",
    "source": "thenational",
    "lang": "en",
@@ -141,6 +169,20 @@
    "summary_en": "Nvidia chief executive Jensen Huang apologised again, in an email confirmed to The National, to the company's 42,000 employees, addressing his admitted infidelities and saying \"I'm all in.\" The email came as the US Senate voted unanimously on Sunday for three bills on AI and chip security, and the House passed them unanimously on Monday. They now go to President Donald Trump for signature. The package includes the AI Overwatch Act on chip exports to China, the Chip Security Act on anti-smuggling mechanisms, and the MATCH Act on chipmaking equipment. China's Foreign Ministry urged the US to stop politicising trade and said Beijing would protect its interests. Nvidia and Huang face accusations of allowing the technology into China, which China has denied.",
    "summary_ar": "اعتذر الرئيس التنفيذي لشركة NVIDIA «جنسن هوانغ» مجدداً لموظفي الشركة البالغ عددهم 42 ألفاً، في رسالة بريد إلكتروني أكدها لصحيفة «ذا ناشيونال» أحد كبار موظفي الشركة، تناول فيها خيانته الزوجية التي أقرّ بها، وختمها بعبارة «أنا ملتزم بالكامل». وجاءت الرسالة بعدما صوّت مجلس الشيوخ الأمريكي بالإجماع يوم الأحد على ثلاثة مشاريع قوانين تتعلق بأمن الذكاء الاصطناعي وأشباه الموصلات، ثم أقرها مجلس النواب بالإجماع يوم الاثنين، وهي الآن في طريقها إلى الرئيس «دونالد ترامب» للتوقيع. وتشمل الحزمة قانون AI Overwatch بشأن صادرات الرقائق إلى الصين، وقانون Chip Security بشأن آليات منع التهريب، وقانون MATCH بشأن معدات تصنيع الرقائق. ودعت وزارة الخارجية الصينية واشنطن إلى التوقف عن تسييس التجارة، وقالت إن بكين ستحمي مصالحها. وتواجه NVIDIA و«هوانغ» اتهامات بالسماح بوصول التقنية إلى الصين، وهي اتهامات تنفيها بكين.",
    "excerpt": "Embattled technology boss tries to reassure staff"
+  },
+  {
+   "id": "142a1f058bc8",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-21T19:28:37+00:00",
+   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+   "title_ar": "وفق تقارير، OpenAI وAnthropic تطرحان صفقات بقيمة من تسعة أرقام للحصول على وصول حصري إلى نماذج ذكاء اصطناعي لم تُطلق بعد",
+   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+   "summary_en": "OpenAI and Anthropic are reportedly offering select partners paid access to their most advanced unreleased AI models, and some talks involved nine-figure contracts, according to Axios sources cited by The Decoder. OpenAI is launching an invitation-only programme called Voyager, which gives vetted corporate and research partners access to GPT-Ada and earlier internal models, including ones for chip design and AI infrastructure. Some approached companies see the offers as a pressure tactic, and senior executives worry that the AI firms decide who gets access. OpenAI says its commitment to broadly accessible AI is unchanged. The article warns that such deals could concentrate economic power and limit outside scrutiny of the most powerful models.",
+   "summary_ar": "تفيد تقارير بأن OpenAI وAnthropic تعرضان على شركاء مختارين دفع مقابل الوصول إلى أقوى نماذج الذكاء الاصطناعي غير المطروحة بعد، وأن بعض المحادثات شملت عقوداً بمئات الملايين من الدولارات، وفق مصادر نقل عنها موقع Axios وأوردها موقع The Decoder. وتطلق OpenAI برنامجاً بالدعوة فقط باسم Voyager يتيح لشركاء من الشركات والباحثين الذين جرى التدقيق فيهم استخدام GPT-Ada ونماذج مبكرة كانت مخصصة للاستخدام الداخلي، منها نماذج لتصميم الرقائق وللبنية التحتية للذكاء الاصطناعي. ويرى بعض من عُرضت عليهم الصفقات أنها وسيلة ضغط، ويقلق مسؤولون تنفيذيون كبار من أن تقرر الشركات نفسها من يحصل على الوصول. وتقول OpenAI إن التزامها بإتاحة الذكاء الاصطناعي على نطاق واسع لم يتغير. وينبّه المقال إلى أن هذه الصفقات قد تركّز القوة الاقتصادية وتحد من رقابة الجهات الخارجية على أقوى النماذج.",
+   "excerpt": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI."
   },
   {
    "id": "60c0e7ed2f24",
@@ -157,6 +199,62 @@
    "excerpt": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\""
   },
   {
+   "id": "750d39fa58e7",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-12-21T18:55:59+00:00",
+   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+   "title_ar": "GPT-Ada من OpenAI يحل مسألة بحثية حيّرت خبيراً لسنوات",
+   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+   "summary_en": "According to Noam Brown, OpenAI's GPT-Ada, part of the company's new Voyager program, spent 48 hours over a weekend building a heads-up no-limit Texas hold'em poker bot with no guidance on how to approach the task. Brown, a leading figure in OpenAI's reasoning research who previously developed Libratus and Pluribus, considers it the strongest bot yet for this form of poker. He was most surprised that the model solved a problem he had abandoned after six years of PhD research: it automated the choice of bet sizes by using gradients from the bot's value network. Even a stripped-down CPU version beat GTO Wizard v3 in testing. Brown compares GPT-Ada's research ability to language models' math skills at the start of the year.",
+   "summary_ar": "بحسب «نعوم براون»، أمضى نموذج GPT-Ada من OpenAI، وهو جزء من برنامج Voyager الجديد للشركة، 48 ساعة خلال عطلة أسبوعية في بناء روبوت لعب البوكر من نوع Texas hold'em بلا حدود للمواجهة الثنائية، دون أي توجيه حول كيفية تنفيذ المهمة. ويُعد براون، الذي طوّر سابقاً Libratus وPluribus، من الأسماء البارزة في أبحاث الاستدلال لدى OpenAI، ويرى أن الروبوت هو الأقوى حتى الآن في هذا النوع من البوكر. وكان أكثر ما فاجأه أن النموذج حلّ مشكلة تخلّى عنها بعد ست سنوات من بحث الدكتوراه، إذ أتمت GPT-Ada اختيار أحجام الرهان باستخدام تدرجات شبكة القيمة في الروبوت. وفي الاختبارات تفوقت حتى نسخة مبسطة تعمل على المعالج المركزي على GTO Wizard v3. ويشبّه براون قدرات النموذج البحثية بمهارات النماذج اللغوية في الرياضيات مطلع العام.",
+   "excerpt": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student."
+  },
+  {
+   "id": "71b83a46bcb8",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "general",
+   "published": "2026-12-21T18:54:55+00:00",
+   "title": "رفاهية الذكاء الاصطناعي خيال علمي أم حقوق مشروعة؟",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/technology/science-technology/artificial-intelligence/1573521",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "في ملف خاص حمل عنوان «مرحباً بكم في التفرد التكنولوجي»، نشرت مجلة «فورتشن» تحقيقاً معمقاً بعنوان: «ما هي الحقوق التي ندي"
+  },
+  {
+   "id": "9bb2a1f51a16",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-21T18:39:41+00:00",
+   "title": "مايكروسوفت: يجب توفير أدوات ذكاء اصطناعي دفاعية بتكلفة أقل",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/economy/business/world-economy/1573504",
+   "summary_en": "Microsoft CEO Satya Nadella warned that advances in AI are making cyberattacks faster and easier to carry out. He urged the tech industry to give cyber defenders advanced AI tools early and at lower cost. In a post on X, he said AI models increasingly find security flaws, so attackers can exploit them faster than they can be fixed. He added that companies may have to spend more on cybersecurity just to keep today's level of protection. He also asked AI developers to restrict malicious use of the tools. The Dutch data protection authority reported more than 500 data breach cases in one week, against 2,500 in all of 2025, and French asset manager Ardian disclosed a major cyber incident.",
+   "summary_ar": "حذر الرئيس التنفيذي لشركة Microsoft، «ساتيا ناديلا»، من أن تطورات الذكاء الاصطناعي تجعل الهجمات الإلكترونية أسرع وأسهل تنفيذاً. ودعا قطاع التكنولوجيا إلى تزويد المدافعين عن الأمن الإلكتروني بأدوات ذكاء اصطناعي متقدمة مبكراً وبكلفة أقل. وفي منشور على منصة «إكس» قال إن نماذج الذكاء الاصطناعي تكشف الثغرات الأمنية بوتيرة متزايدة، ما يتيح للمهاجمين استغلالها أسرع مما يستطيع المعنيون إصلاحها. وأضاف أن الشركات قد تضطر إلى إنفاق مبالغ أكبر على الأمن الإلكتروني للحفاظ على مستوى الحماية الحالي فقط. كما طلب من مطوري الذكاء الاصطناعي تقييد استخدام هذه الأدوات من الجهات الخبيثة. وأعلنت هيئة حماية البيانات الهولندية تلقي أكثر من 500 بلاغ عن تسرب بيانات في أسبوع واحد، مقابل 2500 في عام 2025 كله، كما أعلنت شركة Ardian الفرنسية تعرضها لحادث أمن إلكتروني كبير.",
+   "excerpt": "حذر ساتيا ناديلا، الرئيس التنفيذي لشركة مايكروسوفت، من أن التطورات التي يشهدها قطاع الذكاء الاصطناعي تجعل الهجمات الإلكت"
+  },
+  {
+   "id": "23d9fde1b962",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-21T18:39:31+00:00",
+   "title": "شركات الأمن السيبراني تربح من انتشار الذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/financial-times/1573503",
+   "summary_en": "This column argues that AI companies may be creating cybersecurity problems while profiting from the fixes. It points to powerful models such as Anthropic's Claude Mythos and OpenAI's GPT-6.3 Astra, which it says push users to spend quickly on protecting their systems. A Google threat intelligence report cited in the text says monthly reported vulnerabilities more than doubled between January and August to 10,740, while high-severity ones rose from 131 to 350. Two Spanish economists describe security spending as a new permanent cost that will cut into AI's productivity gains. Shares of Palo Alto Networks, CrowdStrike and Fortinet have more than doubled this year, and Shlomo Kramer says the shift toward threats led by AI agents is a turning point, though defenders also gain from AI agents.",
+   "summary_ar": "يرى هذا المقال أن شركات الذكاء الاصطناعي قد تتسبب في مشكلات أمنية ثم تربح من طرح حلولها. ويشير إلى نماذج قوية مثل Claude Mythos من Anthropic وGPT-6.3 Astra من OpenAI، قائلاً إنها تدفع المستخدمين إلى الإنفاق سريعاً لحماية أنظمتهم. ويذكر تقرير لـGoogle للاستخبارات المتعلقة بالتهديدات أن عدد الثغرات المبلغ عنها شهرياً تضاعف بأكثر من مرتين بين يناير وأغسطس ليبلغ 10,740، فيما ارتفعت الثغرات عالية الخطورة من 131 إلى 350. ويصف باحثان اقتصاديان إسبانيان الإنفاق على الأمن بأنه تكلفة جديدة دائمة ستقلص مكاسب الإنتاجية المرتبطة بالذكاء الاصطناعي. وقد تضاعفت أسهم Palo Alto Networks وCrowdStrike وFortinet أكثر من مرتين هذا العام. ويقول «شلومو كرامر» إن التحول نحو تهديدات يقودها وكلاء الذكاء الاصطناعي نقطة تحول، مع استفادة المدافعين أيضاً من هؤلاء الوكلاء.",
+   "excerpt": "جون ثورنهيل إذا ألقى أحدهم حجراً فحطم نافذة منزلك ثم دفعت لعامل أجراً ليقوم بإصلاحها فيمكنك على الأقل أن تشعر بالرضا، ل"
+  },
+  {
    "id": "365f00f5fa76",
    "source": "albayan",
    "lang": "ar",
@@ -169,6 +267,48 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "في واقعة غريبة تعكس سلوكاً غير متوقع من أنظمة الذكاء الاصطناعي، أوقفت شركة «أوبن أيه آي» تجربة داخلية بعدما انشغلت مجموع"
+  },
+  {
+   "id": "6b87f8dbd3e6",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "health",
+   "published": "2026-12-21T17:47:33+00:00",
+   "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+   "title_ar": "دراسة: شركات روبوتات الدردشة بالذكاء الاصطناعي تمنع إجراء اختبارات مستقلة لمخاطر الصحة النفسية",
+   "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+   "summary_en": "A study by the organization Transluce found that AI chatbot companies make it difficult, and at times impossible, for independent researchers to test their consumer apps for safety. It examined 12 services with more than a billion daily users combined and found that every one imposes legal and technical barriers. Some companion apps, including Character.AI and Snap My AI, offer no public developer API. Even where APIs exist, they may differ from the consumer apps, which can add system prompts, filters or crisis banners. Transluce proposes legal protection for independent testers and special access programs, arguing that company-run tests are not enough as more vulnerable people turn to chatbots for emotional support.",
+   "summary_ar": "وجدت دراسة أجرتها منظمة Transluce أن شركات برامج الدردشة الآلية تصعّب على الباحثين المستقلين اختبار سلامة تطبيقاتها الموجهة للمستهلكين، وأحياناً تجعل ذلك مستحيلاً. وفحصت المنظمة 12 خدمة يتجاوز مجموع مستخدميها اليوميين مليار مستخدم، ووجدت أن كل واحدة منها تضع عوائق قانونية وتقنية أمام الاختبار الدقيق. وبعض تطبيقات الرفقة، ومنها Character.AI وSnap My AI، لا توفر واجهة برمجة تطبيقات عامة للمطورين. وحتى حيث توجد هذه الواجهات، قد تختلف عن التطبيقات نفسها التي قد تضيف تعليمات نظام ومرشحات ولافتات للأزمات. وتقترح Transluce حماية قانونية للمختبرين المستقلين وبرامج وصول خاصة، معتبرة أن اختبارات الشركات الداخلية لا تكفي مع لجوء مزيد من الفئات الهشة إلى برامج الدردشة طلباً للدعم العاطفي.",
+   "excerpt": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs."
+  },
+  {
+   "id": "2e248cceb95c",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-21T17:44:41+00:00",
+   "title": "New York requires AI developers to disclose what data they train their models on",
+   "title_ar": "نيويورك تُلزم مطوري الذكاء الاصطناعي بالإفصاح عن البيانات التي يدرّبون عليها نماذجهم",
+   "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+   "summary_en": "New York Gov. Kathy Hochul signed two bills into law, one on transparency about AI training data and one on deepfakes, according to a December 20 press release. The training data law requires developers of generative AI models to publish a broad summary of the datasets they used, though not the data itself. It is meant to let consumers and regulators judge whether systems were built responsibly, and to reveal biases and any use of private data. Assemblymember Alex Bores said it should help artists and authors see whether their work was used without permission, although the article notes a summary alone does little to prove use of a specific work. The second law requires providers to embed metadata showing the origin of AI-generated or AI-edited content, which large platforms cannot strip out and must display when they detect it.",
+   "summary_ar": "وقّعت حاكمة نيويورك «كاثي هوشول» قانونين جديدين، أحدهما يتعلق بالشفافية بشأن بيانات تدريب الذكاء الاصطناعي والآخر بالتزييف العميق، بحسب بيان صحفي صدر في 20 ديسمبر. ويُلزم قانون بيانات التدريب مطوري نماذج الذكاء الاصطناعي التوليدي بنشر ملخص عام عن مجموعات البيانات المستخدمة، دون الكشف عن البيانات نفسها. ويهدف إلى تمكين المستهلكين والجهات التنظيمية من تقييم مدى مسؤولية بناء الأنظمة، وكشف التحيزات واستخدام البيانات الخاصة. وقال عضو الجمعية «أليكس بورس» إن الإفصاحات قد تساعد الفنانين والمؤلفين على معرفة ما إذا استُخدمت أعمالهم دون إذن، مع أن المقال يشير إلى أن الملخص وحده لا يكفي لإثبات استخدام عمل بعينه. أما القانون الثاني فيُلزم المزوّدين بتضمين بيانات وصفية تحدد مصدر المحتوى المولَّد أو المعدَّل بالذكاء الاصطناعي، ولا يجوز للمنصات الكبرى إزالتها، ويجب أن تعرضها عند اكتشافها.",
+   "excerpt": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content."
+  },
+  {
+   "id": "d66ec8cac240",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-12-21T17:38:31+00:00",
+   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+   "title_ar": "OpenAI تقصر نموذجها البحثي الجديد GPT-Ada على شركاء مختارين ضمن «Voyager»",
+   "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+   "summary_en": "OpenAI's Voyager program gives select companies and research teams access to models still in development, with GPT-Ada as the first. The company says GPT-Ada improved highly optimized software in internal tests, optimized its Jalapeño inference chip, and raised GPT-6.3 Astra's throughput in Codex by more than 30 percent. On the AgentX 1.0 benchmark, validated by SemiAnalysis, the software could cut hardware costs from $100 million to $28 million for the same request volume. It also outperformed earlier OpenAI models in robotics. OpenAI says the limited rollout is partly due to risk: its system card gives GPT-Ada the highest cybersecurity alert level and high-risk ratings for AI self-improvement and biological and chemical capabilities.",
+   "summary_ar": "يمنح برنامج Voyager من OpenAI شركات وفرق بحث مختارة إمكانية الوصول إلى نماذج لا تزال قيد التطوير، وأول هذه النماذج هو GPT-Ada. وتقول الشركة إن النموذج حسّن أداء برمجيات محسّنة بدرجة عالية في اختبارات داخلية، وحسّن شريحة الاستدلال الخاصة بها Jalapeño، ورفع إنتاجية GPT-6.3 Astra في Codex بأكثر من 30 في المئة. وبحسب مقياس AgentX 1.0 الذي تحققت منه SemiAnalysis، قد تخفض البرمجيات تكلفة العتاد من 100 مليون دولار إلى 28 مليون دولار لحجم الطلبات نفسه. كما تفوق النموذج على نماذج OpenAI السابقة في مجال الروبوتات. وتقول OpenAI إن الإتاحة المحدودة ترتبط جزئياً بمستوى المخاطر، إذ صنّفت بطاقة النظام النموذج عند أعلى مستوى تنبيه في الأمن السيبراني، وبمخاطر مرتفعة في التحسين الذاتي للذكاء الاصطناعي وفي القدرات البيولوجية والكيميائية.",
+   "excerpt": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots."
   },
   {
    "id": "8af37b5c416b",
@@ -591,6 +731,20 @@
    "excerpt": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\"…"
   },
   {
+   "id": "53b50c02e22b",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-21T01:00:00+00:00",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "title_ar": "في الهند، تفوقت تطبيقات التنجيم على تطبيقات المواعدة بدفعة من الذكاء الاصطناعي",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "summary_en": "Astrology apps in India have overtaken dating apps in downloads for the first time, according to Sensor Tower. Between January and November they logged more than 190 million downloads, up over 100% year over year, while dating app downloads fell 15% to 171 million. Astrology apps are increasingly adopting AI for faster, more personalised readings, and Astro99 and Reva accounted for over 50% of the category's download growth in Q3. Established apps such as Astrotalk and AstroSage still hold the top two spots, and four established apps together grew monthly active users 10%. Dating apps still earn more in India: $40 million in net in-app revenue against $544,000 for astrology apps, though Sensor Tower's figures exclude payments made outside Apple's App Store and Google Play.",
+   "summary_ar": "تفوقت تطبيقات التنجيم في الهند على تطبيقات المواعدة من حيث عدد التنزيلات للمرة الأولى، بحسب شركة Sensor Tower. فقد تجاوزت تنزيلاتها 190 مليون تنزيل بين يناير ونوفمبر، بزيادة تفوق 100% على أساس سنوي، بينما تراجعت تنزيلات تطبيقات المواعدة 15% إلى 171 مليوناً. وتتجه تطبيقات التنجيم بصورة متزايدة إلى الذكاء الاصطناعي لتقديم قراءات أسرع وأكثر تخصيصاً، وقد استحوذ تطبيقا Astro99 وReva على أكثر من 50% من نمو التنزيلات في الربع الثالث. ولا يزال Astrotalk وAstroSage في المركزين الأولين، وارتفع عدد المستخدمين النشطين شهرياً للتطبيقات الأربعة الراسخة مجتمعةً 10%. ومع ذلك تحقق تطبيقات المواعدة إيرادات أعلى في الهند، إذ بلغ صافي إيراداتها من المشتريات داخل التطبيق 40 مليون دولار مقابل 544 ألف دولار للتنجيم، علماً بأن أرقام الشركة لا تشمل المدفوعات خارج متجري Apple وGoogle Play.",
+   "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+  },
+  {
    "id": "41c42171293d",
    "source": "euronews-ar",
    "lang": "ar",
@@ -603,6 +757,20 @@
    "summary_en": "Euronews built its own simulator for the 2026 Christmas lottery draw, running on a local AI system based on Alibaba's Qwen 4 35B-A3B model. A year earlier it ran lottery simulations inside AI systems from several companies; Claude's 2025 prediction missed the right number but produced the El Gordo prize digits in the wrong order. The first run of this year's tool gave the number 43.721. The simulator reproduces the draw step by step with the same randomness and prizes, and results tend to converge when thousands of simulations are run. The article also notes where readers can pick a number, including the official Loterías y Apuestas del Estado website, though not every number can be bought online.",
    "summary_ar": "طورت «يورونيوز» محاكياً خاصاً بها لسحب يانصيب عيد الميلاد 2026، يعمل بنظام ذكاء اصطناعي محلي يستند إلى نموذج Qwen 4 35B-A3B من شركة علي بابا. وفي العام الماضي أجرت محاكيات لليانصيب داخل أنظمة ذكاء اصطناعي تابعة لعدة شركات، وكان توقع Claude لعام 2025 قد أخطأ الرقم الصحيح لكنه أنتج أرقام جائزة «إل غوردو» بترتيب خاطئ. وأعطى أول تشغيل للأداة هذا العام الرقم 43.721. ويعيد المحاكي ما يحدث في السحب خطوة بخطوة، بالعشوائية نفسها والجوائز نفسها، وتتقارب النتائج عند إجراء آلاف المحاكاة. ويشير المقال أيضاً إلى أماكن اختيار الرقم، ومنها الموقع الرسمي لـLoterías y Apuestas del Estado، مع التنبيه إلى أن بعض الأرقام غير متاحة للشراء عبر الإنترنت.",
    "excerpt": "من «يورونيوز» نعرض لكم محاكِّي سحب جائزة اليانصيب الكبرى لعيد الميلاد، حيث يمكنكم رؤية الأرقام المحتملة والجوائز. في أول تشغيل لنا، الرقم الذي توقعتْه الذكاء الاصطناعي هو: 43.721."
+  },
+  {
+   "id": "a7de0e012d46",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-20T21:48:42+00:00",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "title_ar": "مخرج فيلم «Dune» يقول: «لا يوجد ذكاء اصطناعي في الفيلم»",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "summary_en": "Filmmaker Denis Villeneuve, whose \"Dune Part Three\" opened this weekend, told the Los Angeles Times that the film contains computer-generated images but no AI. He said he does not judge filmmakers who use AI, as long as it serves as a tool that extends human creativity, but sees a problem if it replaces that creativity. He argued that writing a prompt involves no learning, knowledge or life experience. The film is part of the biggest box office weekend ever, though most of the money went to \"Avengers: Doomsday\", which is also supposed to be AI-free. The article adds that Timothée Chalamet appeared on \"Saturday Night Live\" calling for AI guardrails, and that Villeneuve is set to make a James Bond film for Amazon.",
+   "summary_ar": "قال المخرج «دينيس فيلنوف»، الذي بدأ عرض فيلمه \"Dune Part Three\" في نهاية هذا الأسبوع، لصحيفة Los Angeles Times إن الفيلم يتضمن صوراً مولدة بالحاسوب لكنه خالٍ من الذكاء الاصطناعي. وأضاف أنه لا يحكم على صناع الأفلام الذين يستخدمون الذكاء الاصطناعي ما دام أداة تمتد بها القدرة الإبداعية البشرية، لكنه يرى مشكلة إذا حلّ محل هذا الإبداع. ورأى أن كتابة أمر نصي أمام الحاسوب لا تنطوي على تعلم أو معرفة أو خبرة حياتية. ويدخل الفيلم ضمن أكبر عطلة نهاية أسبوع في تاريخ شباك التذاكر، لكن معظم الإيرادات ذهبت إلى \"Avengers: Doomsday\" الذي يُفترض أنه خالٍ من الذكاء الاصطناعي أيضاً. ويضيف المقال أن «تيموثي شالاميه» ظهر في برنامج \"Saturday Night Live\" داعياً إلى وضع ضوابط للذكاء الاصطناعي، وأن فيلنوف سيخرج فيلماً جديداً من سلسلة جيمس بوند لصالح Amazon.",
+   "excerpt": "\"If it replaces human creativity, then there's a problem.\""
   },
   {
    "id": "b58f6db9e047",
@@ -1571,6 +1739,20 @@
    "excerpt": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost."
   },
   {
+   "id": "e1aff37a12f5",
+   "source": "aws-ml",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-18T18:17:12+00:00",
+   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+   "title_ar": "فهم تكاليف وكلاء الذكاء الاصطناعي: رؤية التكاليف على مستوى الوكيل مع Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+   "summary_en": "At AWS re:Invent 2026, AWS introduced three capabilities to help organizations track and control the cost of AI agents: fleet cost in AWS Agent Registry (in preview), agent cost in Amazon Bedrock AgentCore Observability, and AI cost governance. CEO Matt Garman said cost worries are causing some customers to put agent deployments on hold, since agents choose models, tools and steps at runtime. This first post in a series covers agent cost in AgentCore Observability, which attributes estimated costs to agents, sessions, traces and steps. It walks through a sample fleet of four agents writing investment memos, including CloudWatch cost alarms. The estimates use public AWS pricing, exclude discounts, and are not meant for invoice reconciliation.",
+   "summary_ar": "قدمت AWS في مؤتمر AWS re:Invent 2026 ثلاث إمكانات لمساعدة المؤسسات على تتبع تكلفة وكلاء الذكاء الاصطناعي والتحكم بها، وهي تكلفة الأسطول في AWS Agent Registry (بنسخة معاينة)، وتكلفة الوكيل في Amazon Bedrock AgentCore Observability، وحوكمة تكلفة الذكاء الاصطناعي. وقال الرئيس التنفيذي مات غارمان إن المخاوف من التكاليف تدفع بعض العملاء إلى تأجيل نشر الوكلاء، لأن الوكلاء يحددون النماذج والأدوات وعدد الخطوات أثناء التشغيل. ويتناول هذا المقال الأول ضمن سلسلة تكلفة الوكيل في AgentCore Observability، التي تنسب تكاليف تقديرية إلى الوكلاء والجلسات والتتبعات والخطوات. ويستعرض المقال أسطولاً تجريبياً من أربعة وكلاء يكتبون مذكرات استثمارية، بما في ذلك تنبيهات التكلفة في Amazon CloudWatch. وتعتمد التقديرات على الأسعار العامة لـ AWS وتستثني الخصومات، ولا يُقصد بها مطابقة الفواتير.",
+   "excerpt": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon…"
+  },
+  {
    "id": "5969403637f7",
    "source": "thenational",
    "lang": "en",
@@ -2173,6 +2355,20 @@
    "excerpt": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together"
   },
   {
+   "id": "78dc2600cdc6",
+   "source": "aws-ml",
+   "lang": "en",
+   "uae": false,
+   "topic": "health",
+   "published": "2026-12-17T21:02:54+00:00",
+   "title": "Build and refine dashboards through conversation in AWS Quick",
+   "title_ar": "أنشئ لوحات المعلومات وحسّنها عبر المحادثة في AWS Quick",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+   "summary_en": "AWS Quick now lets users build and refine dashboards through conversation, according to a walkthrough on the AWS Machine Learning Blog. In May 2026, AWS Quick added generation of a multi-sheet analysis from a natural language prompt, and AWS Quick Sight now handles later edits to visuals, filters, parameters, calculated fields and sheets in the same chat. Quick asks which chart is meant before changing anything, shows the expressions it writes, and warns when a change hides data. The post follows a retail category review built on a synthetic dataset called retail_category_sales. It requires an Enterprise Edition subscription with at least one Author Pro user, and the feature is offered in ten listed Regions.",
+   "summary_ar": "يوضح شرح على مدونة AWS Machine Learning Blog أن خدمة AWS Quick أصبحت تتيح بناء لوحات المعلومات وتحسينها عبر المحادثة. ففي مايو 2026 أضافت الخدمة إمكانية إنشاء تحليل متعدد الصفحات انطلاقاً من طلب بلغة طبيعية، وصارت AWS Quick Sight تتولى بقية التعديلات على العناصر المرئية والمرشحات والمعاملات والحقول المحسوبة والصفحات في المحادثة نفسها. ويسأل Quick المستخدم عن المخطط المقصود قبل إجراء أي تغيير، ويعرض التعبيرات التي كتبها، وينبه عندما يؤدي تعديل ما إلى إخفاء بيانات. ويتتبع المقال مراجعة لفئات منتجات التجزئة بُنيت على مجموعة بيانات تجريبية باسم retail_category_sales. ويتطلب ذلك اشتراكاً في Enterprise Edition مع مستخدم واحد على الأقل من نوع Author Pro، والميزة متاحة في عشر مناطق مذكورة.",
+   "excerpt": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard."
+  },
+  {
    "id": "6ee19beacb8e",
    "source": "techcrunch-ai",
    "lang": "en",
@@ -2325,6 +2521,20 @@
    "summary_en": "Anthropic has published hundreds of AI-generated biology hypotheses through a programme called Claude Conjectures and is inviting researchers to test them, with $120,000 in prize money. The ideas range from unusual traits in corals and a possible new amino acid to new gene-editing approaches. AI agents produced them by combing papers and public raw data, analysing DNA sequences up to 64,000 base pairs long and comparing protein structures. Scientists quoted, including Stanford's Michael Fischbach, are optimistic, while University of Chicago biologist Amy Herbert notes that biology still needs labour-intensive lab work. The article also notes critics' doubts about AI producing original ideas, and lists Anthropic's other biology and healthcare moves.",
    "summary_ar": "نشرت شركة Anthropic مئات الفرضيات البيولوجية التي ولّدها الذكاء الاصطناعي ضمن برنامج «Claude Conjectures»، ودعت الباحثين إلى اختبارها، مع جوائز مالية قدرها 120 ألف دولار. وتتراوح الأفكار بين سمات غير معتادة في الشعاب المرجانية وحمض أميني جديد محتمل وأساليب جديدة في تحرير الجينات. وأنتجت وكلاء الذكاء الاصطناعي هذه الفرضيات عبر مراجعة الأبحاث والبيانات الخام المتاحة، وتحليل تسلسلات الحمض النووي التي يصل طولها إلى 64 ألف زوج قاعدي، ومقارنة البنى الثلاثية الأبعاد للبروتينات. ويبدي علماء استشهد بهم المقال تفاؤلاً، ومنهم «مايكل فيشباخ» من جامعة ستانفورد، بينما تشير عالمة الأحياء «إيمي هربرت» من جامعة شيكاغو إلى أن علم الأحياء ما زال يتطلب عملاً مخبرياً شاقاً. ويذكر المقال أيضاً تشكيك المنتقدين في قدرة الذكاء الاصطناعي على إنتاج أفكار أصيلة، ويستعرض خطوات أخرى لـAnthropic في الطب والأحياء.",
    "excerpt": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them."
+  },
+  {
+   "id": "e66bf235e4a4",
+   "source": "aws-ml",
+   "lang": "en",
+   "uae": false,
+   "topic": "cloud",
+   "published": "2026-12-17T18:31:34+00:00",
+   "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+   "title_ar": "MLOps المدار بالوكلاء في GS Caltex باستخدام Amazon SageMaker AI، الجزء 2",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+   "summary_en": "GS Caltex, a Korean energy and petrochemical company, runs machine learning models on Amazon SageMaker AI that predict product quality and yield in its refining and petrochemical processes. Working with GS Neotek, it moved repeated code and deployment work onto a standard template and a single Jenkins pipeline. Judgment calls go to a GitLab issue board and an agent built on Claude Code that uses Anthropic Claude models on Amazon Bedrock. Hard-to-undo decisions such as production deployments still need human sign-off, and the agent's MCP servers offer only read tools. Measured from git history, onboarding a model fell from a week to a median of 4.3 hours across 11 projects, and agent-filed issues took a median of about 7 minutes to resolve.",
+   "summary_ar": "تشغّل شركة «جي إس كالتكس» الكورية للطاقة والبتروكيماويات نماذج تعلّم آلي على Amazon SageMaker AI للتنبؤ بجودة المنتجات وإنتاجيتها في عمليات التكرير والبتروكيماويات. وبالتعاون مع GS Neotek نقلت الشركة أعمال البرمجة المتكررة والنشر إلى قالب موحّد وخط معالجة واحد في Jenkins. أما القرارات التي تختلف من مشروع إلى آخر فتُحال إلى لوحة مهام في GitLab ومساعد ذكي مبني على Claude Code يستخدم نماذج Anthropic Claude على Amazon Bedrock. وتبقى القرارات التي يصعب التراجع عنها، مثل النشر في بيئة الإنتاج، بحاجة إلى موافقة بشرية، ولا توفّر خوادم MCP التي يستخدمها المساعد سوى أدوات للقراءة. وبحسب القياسات المأخوذة من سجل git، انخفضت مدة إدراج نموذج جديد من أسبوع إلى وسيط قدره 4.3 ساعات عبر 11 مشروعاً، واستغرقت المشكلات التي سجّلها المساعد وسيطاً نحو 7 دقائق للحل.",
+   "excerpt": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once."
   },
   {
    "id": "76c0668f7fa6",
