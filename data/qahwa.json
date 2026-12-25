@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T19:45:00+04:00",
+  "generated_at": "2026-12-25T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -14957,6 +14957,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-24T19:45:00+04:00",
       "cover": "images/qahwa/week-11-day-73--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-73--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 11,
+      "topic": "tools",
+      "title": {
+        "en": "Automate the hardest task first.",
+        "ar": "أتمِت أصعب مهمة أولاً."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "Automate ==the hardest task first.==",
+            "body": "Answer: Myth ❌ Start with the most repeated task. The hardest one is full of exceptions, and exceptions are exactly what breaks an automation."
+          },
+          "ar": {
+            "title": "أتمِت ==أصعب مهمة أولاً.==",
+            "body": "الجواب: خرافة ❌ ابدأ بالمهمة الأكثر تكراراً. فالأصعب مليئة بالاستثناءات، والاستثناءات هي ما يكسر الأتمتة."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-25T07:45:00+04:00",
+      "cover": "images/qahwa/week-11-day-73--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
