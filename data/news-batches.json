@@ -1,4 +1,55 @@
 {
   "about": "Claude summary batches still running when a run ended; the next run collects their answers. Ids only.",
-  "batches": []
+  "batches": [
+    {
+      "id": "msgbatch_01HDppoPn17BdNmFhMAMTFCi",
+      "step": "summary",
+      "created_at": "2026-12-25T02:38:48+00:00",
+      "requests": {
+        "r0": {
+          "items": [
+            "a92d78603d08",
+            "6b25d4d81d76",
+            "484ad6d52828",
+            "d842f2c41923",
+            "c556a47a1de8"
+          ],
+          "basis": {
+            "a92d78603d08": "article",
+            "6b25d4d81d76": "article",
+            "484ad6d52828": "article",
+            "d842f2c41923": "article",
+            "c556a47a1de8": "article"
+          },
+          "version": 2
+        },
+        "r1": {
+          "items": [
+            "dd87d41dc2fa",
+            "c3524591163a",
+            "e379b62cf571",
+            "1e6c02cbd5f8",
+            "b897df1a47d4"
+          ],
+          "basis": {
+            "dd87d41dc2fa": "article",
+            "c3524591163a": "article",
+            "e379b62cf571": "excerpt",
+            "1e6c02cbd5f8": "excerpt",
+            "b897df1a47d4": "excerpt"
+          },
+          "version": 2
+        },
+        "r2": {
+          "items": [
+            "78f036627b63"
+          ],
+          "basis": {
+            "78f036627b63": "article"
+          },
+          "version": 2
+        }
+      }
+    }
+  ]
 }
