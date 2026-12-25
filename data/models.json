@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T02:59:07+00:00",
+ "updated_at": "2026-12-25T17:26:45+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -2868,6 +2868,17 @@
    "hf": null,
    "context": 128000,
    "created": 1795135865,
+   "open": false,
+   "params_b": null,
+   "params_source": null,
+   "moe": false
+  },
+  {
+   "id": "moonshotai/kimi-k3.2-flash",
+   "name": "MoonshotAI: Kimi K3.2 Flash",
+   "hf": null,
+   "context": 1048576,
+   "created": 1798207066,
    "open": false,
    "params_b": null,
    "params_source": null,
