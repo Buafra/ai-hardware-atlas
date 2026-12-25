@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T07:45:00+04:00",
+  "generated_at": "2026-12-25T08:04:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -14992,6 +14992,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-25T07:45:00+04:00",
       "cover": "images/qahwa/week-11-day-73--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-75--1-learn-lesson-55",
+      "kind": "lesson",
+      "lesson": 55,
+      "code": "L55",
+      "week": 11,
+      "topic": "tools",
+      "title": {
+        "en": "Software that uses the computer for you",
+        "ar": "برنامج يستخدم الحاسوب بدلاً عنك"
+      },
+      "summary": {
+        "en": "It takes a picture of the screen, works out what is on it, then moves the pointer and types — the same two hands you use, borrowed. No special access to the program underneath.",
+        "ar": "يلتقط صورة للشاشة، ويستنتج ما عليها، ثم يحرّك المؤشّر ويكتب — اليدان نفسهما اللتان تستخدمهما، مستعارتين. دون أي صلاحية خاصة داخل البرنامج نفسه."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "It can take ==the mouse==",
+            "body": "Some assistants now read the screen and click. Here is where that helps."
+          },
+          "ar": {
+            "title": "يستطيع أن يمسك ==الفأرة==",
+            "body": "بعض المساعدات صارت تقرأ الشاشة وتنقر. وهنا يفيد ذلك."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "What it actually does",
+            "body": "It takes a picture of the screen, works out what is on it, then moves the pointer and types — ==the same two hands you use==, borrowed. No special access to the program underneath."
+          },
+          "ar": {
+            "title": "ماذا يفعل فعلاً",
+            "body": "يلتقط صورة للشاشة، ويستنتج ما عليها، ثم يحرّك المؤشّر ويكتب — ==اليدان نفسهما اللتان تستخدمهما==، مستعارتين. دون أي صلاحية خاصة داخل البرنامج نفسه."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Why it exists at all",
+            "body": "For the places a connector cannot reach: ==an old program with no modern link==, a government portal, a desktop app nobody built a door for. If a connector exists, use the connector instead — always."
+          },
+          "ar": {
+            "title": "لماذا وُجد أصلاً",
+            "body": "لأجل الأماكن التي لا يصلها رابط: ==برنامج قديم بلا وصلة حديثة==، أو بوابة حكومية، أو تطبيق سطح مكتب لم يبنِ له أحد باباً. فإن وُجد رابط فاستخدم الرابط — دائماً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "It is slower and more fragile",
+            "body": "A connector reads data; this reads pixels. ==A moved button, a new pop-up or a slow page is enough to derail it==, and it can be confidently sure it clicked the right thing. Expect to restart it."
+          },
+          "ar": {
+            "title": "أبطأ وأكثر هشاشة",
+            "body": "الرابط يقرأ بيانات، وهذا يقرأ بكسلات. ==وزرّ تحرّك مكانه، أو نافذة منبثقة جديدة، أو صفحة بطيئة، يكفي لإخراجه عن المسار==، وقد يكون واثقاً أنه نقر الصحيح. فتوقّع أن تعيد تشغيله."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "It sees whatever is on the screen",
+            "body": "Close the other windows first. ==Nothing with a password, a card number or someone else's private message== should be visible while it works — and never hand it the typing of a password or a one-time code."
+          },
+          "ar": {
+            "title": "يرى كل ما على الشاشة",
+            "body": "أغلق النوافذ الأخرى أولاً. ==ولا يظهر أثناء عمله شيء فيه كلمة مرور أو رقم بطاقة أو رسالة خاصة لأحد==، ولا تسلّمه أبداً كتابة كلمة مرور أو رمز تحقّق."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Watch it the first time, every time",
+            "body": "New task, new watch. Give it ==short tasks with a visible end==, stay in the room for the first run, and keep anything irreversible for your own hand — the rule from yesterday does not change here."
+          },
+          "ar": {
+            "title": "راقبه في المرة الأولى، في كل مرة",
+            "body": "مهمة جديدة، ومراقبة جديدة. أعطه ==مهام قصيرة لها نهاية ظاهرة==، وابقَ في الغرفة في التشغيل الأول، واحتفظ بكل ما لا يُستردّ ليدك أنت — فقاعدة الأمس لا تتغيّر هنا."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "A robot arm that ==works your machine==",
+            "body": "It does not understand espresso. It knows which button is where — until somebody moves the machine."
+          },
+          "ar": {
+            "title": "ذراع آلية ==تشغّل آلتك==",
+            "body": "لا علم لها بالإسبريسو. هي تعرف موضع كل زر — إلى أن ينقل أحدهم الآلة."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "I can leave it running my computer all day while I am out.",
+            "fact": "These features are new and they work best on short, watched tasks with a clear end. Long unattended runs still drift, and a drift you did not see is a drift you cannot undo."
+          },
+          "ar": {
+            "myth": "أستطيع تركه يدير حاسوبي طوال اليوم وأنا خارج البيت.",
+            "fact": "هذه المزايا جديدة، وأفضل ما تعمل في مهام قصيرة مراقَبة لها نهاية واضحة. أما التشغيل الطويل بلا مراقبة فما زال ينحرف، والانحراف الذي لم تره لا تستطيع التراجع عنه."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "I want to hand over this on-screen task: [describe it]. Ask me what you would need to see at each step, then name the three places it is most likely to break."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "أريد تسليم هذه المهمة التي تجري على الشاشة: [صِفها]. اسألني ماذا تحتاج أن ترى في كل خطوة، ثم اذكر أكثر ثلاثة مواضع يُحتمل أن تتعثّر فيها."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Short tasks, ==open windows closed=="
+          },
+          "ar": {
+            "title": "مهام قصيرة، ==ونوافذ مغلقة=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "I want to hand over this on-screen task: [describe it]. Ask me what you would need to see at each step, then name the three places it is most likely to break.",
+        "ar": "أريد تسليم هذه المهمة التي تجري على الشاشة: [صِفها]. اسألني ماذا تحتاج أن ترى في كل خطوة، ثم اذكر أكثر ثلاثة مواضع يُحتمل أن تتعثّر فيها.",
+        "code": "L55"
+      },
+      "permalink": "https://www.instagram.com/p/DhW4CFUFfBp/",
+      "published_at": "2026-12-25T08:04:00+04:00",
+      "cover": "images/qahwa/week-11-day-75--1-learn-lesson-55.webp",
       "related_concepts": []
     }
   ]
