@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T19:45:00+04:00",
+  "generated_at": "2026-12-25T20:20:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15163,6 +15163,42 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-25T19:45:00+04:00",
       "cover": "images/qahwa/week-11-day-74--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-75--3-check-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 11,
+      "topic": "tools",
+      "title": {
+        "en": "It can run my computer all day while I am out.",
+        "ar": "يستطيع إدارة حاسوبي طوال اليوم وأنا خارج البيت."
+      },
+      "summary": {
+        "en": "Myth or fact?",
+        "ar": "خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "en": {
+            "title": "It can run my computer ==all day while I am out.==",
+            "hint": "Vote",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "يستطيع إدارة حاسوبي ==طوال اليوم وأنا خارج البيت.==",
+            "hint": "صوّت",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-25T20:20:00+04:00",
+      "cover": "images/qahwa/week-11-day-75--3-check-story.webp",
       "related_concepts": []
     }
   ]
