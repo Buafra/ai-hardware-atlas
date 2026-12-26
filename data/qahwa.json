@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T07:50:00+04:00",
+  "generated_at": "2026-12-26T08:02:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15269,6 +15269,91 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-26T07:50:00+04:00",
       "cover": "images/qahwa/week-11-day-75--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-77--1-recap-carousel",
+      "kind": "recap",
+      "lesson": null,
+      "code": null,
+      "week": 11,
+      "topic": "recap",
+      "title": {
+        "en": "Week 11 recap",
+        "ar": "ملخص الأسبوع الحادي عشر"
+      },
+      "summary": {
+        "en": "What to hand over, and what to keep.",
+        "ar": "ما تسلّمه، وما تحتفظ به."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Week 11 ==in a few cards==",
+            "body": "What to hand over, and what to keep."
+          },
+          "ar": {
+            "title": "الأسبوع الحادي عشر ==في بطاقات==",
+            "body": "ما تسلّمه، وما تحتفظ به."
+          }
+        },
+        {
+          "type": "bullets",
+          "en": {
+            "title": "What we learned",
+            "items": [
+              "An agent is a goal, a set of tools, and permission to take steps — the engine is the same one",
+              "A connector is a key with your name on it: one folder, read-only, reviewed monthly",
+              "Hand over the most repeated task, not the hardest — exceptions break automations",
+              "Four failures: it loops, it compounds a wrong fact, it reports false success, it does the undoable",
+              "Screen-controlling tools read pixels, not data — short tasks, watched, windows closed"
+            ]
+          },
+          "ar": {
+            "title": "ما تعلّمناه",
+            "items": [
+              "الوكيل هدف وأدوات وإذن باتخاذ خطوات — والمحرّك هو نفسه",
+              "الرابط مفتاح يحمل اسمك: مجلد واحد، وقراءة فقط، ومراجعة شهرية",
+              "سلّم المهمة الأكثر تكراراً لا الأصعب — فالاستثناءات تكسر الأتمتة",
+              "أربعة إخفاقات: يدور، ويراكم خطأً، ويعلن نجاحاً كاذباً، وينفّذ ما لا يُستردّ",
+              "أدوات التحكّم بالشاشة تقرأ بكسلات لا بيانات — مهام قصيرة ومراقَبة ونوافذ مغلقة"
+            ]
+          }
+        },
+        {
+          "type": "bullets",
+          "en": {
+            "title": "Keep these for yourself",
+            "items": [
+              "Sending, paying, publishing, deleting — anything a stop button cannot take back",
+              "The last read before it reaches a customer, a boss or a public feed",
+              "The decision about what finished means"
+            ]
+          },
+          "ar": {
+            "title": "احتفظ بهذه لنفسك",
+            "items": [
+              "الإرسال والدفع والنشر والحذف — وكل ما لا يسترجعه زر توقف",
+              "القراءة الأخيرة قبل أن يصل الشيء إلى عميل أو مدير أو حساب عام",
+              "القرار في معنى الإنجاز"
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Narrow door, ==clear finish line=="
+          },
+          "ar": {
+            "title": "باب ضيق، ==وخط نهاية واضح=="
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/p/DhZcmcZFX17/",
+      "published_at": "2026-12-26T08:02:00+04:00",
+      "cover": "images/qahwa/week-11-day-77--1-recap-carousel.webp",
       "related_concepts": []
     }
   ]
