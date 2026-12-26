@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T02:32:27+00:00",
+ "updated_at": "2026-12-26T16:30:15+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -1114,6 +1114,17 @@
    "moe": true
   },
   {
+   "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+   "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+   "hf": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "context": 262144,
+   "created": 1753806965,
+   "open": true,
+   "params_b": 30.53,
+   "params_source": "huggingface",
+   "moe": true
+  },
+  {
    "id": "qwen/qwen3-32b",
    "name": "Qwen: Qwen3 32B",
    "hf": "Qwen/Qwen3-32B",
@@ -1149,6 +1160,17 @@
   {
    "id": "qwen/qwen3-coder-next",
    "name": "Qwen: Qwen3 Coder Next",
+   "hf": "Qwen/Qwen3-Coder-Next",
+   "context": 262144,
+   "created": 1770164101,
+   "open": true,
+   "params_b": 79.67,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "qwen/qwen3-coder-next:tee",
+   "name": "Qwen: Qwen3 Coder Next (TEE)",
    "hf": "Qwen/Qwen3-Coder-Next",
    "context": 262144,
    "created": 1770164101,
@@ -1512,6 +1534,17 @@
   {
    "id": "tencent/hy4.1-flash",
    "name": "Tencent: Hy4.1 flash",
+   "hf": "tencent/Hy4.1-flash",
+   "context": 1048576,
+   "created": 1798084902,
+   "open": true,
+   "params_b": 220.26,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "tencent/hy4.1-flash:tee",
+   "name": "Tencent: Hy4.1 flash (TEE)",
    "hf": "tencent/Hy4.1-flash",
    "context": 1048576,
    "created": 1798084902,
