@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T07:45:00+04:00",
+  "generated_at": "2026-12-26T07:50:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15234,6 +15234,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-26T07:45:00+04:00",
       "cover": "images/qahwa/week-11-day-74--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-75--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 11,
+      "topic": "tools",
+      "title": {
+        "en": "It can run my computer all day while I am out.",
+        "ar": "يستطيع إدارة حاسوبي طوال اليوم وأنا خارج البيت."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "It can run my computer ==all day while I am out.==",
+            "body": "Answer: Myth ❌ Screen-controlling features are new, and they work best on short watched tasks with a clear end. A long unattended run still drifts — and a drift nobody saw is one nobody can undo."
+          },
+          "ar": {
+            "title": "يستطيع إدارة حاسوبي ==طوال اليوم وأنا خارج البيت.==",
+            "body": "الجواب: خرافة ❌ مزايا التحكّم بالشاشة جديدة، وأفضل ما تعمل في مهام قصيرة مراقَبة لها نهاية واضحة. أما التشغيل الطويل بلا مراقبة فما زال ينحرف، وانحراف لم يره أحد لا يستطيع أحد التراجع عنه."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-26T07:50:00+04:00",
+      "cover": "images/qahwa/week-11-day-75--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
