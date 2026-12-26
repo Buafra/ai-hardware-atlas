@@ -3,6 +3,20 @@
  "policy_version": 1,
  "items": [
   {
+   "id": "e04d3e5dd0a6",
+   "source": "alittihad-feed",
+   "lang": "ar",
+   "uae": false,
+   "topic": "health",
+   "published": "2026-12-25T10:41:00+00:00",
+   "title": "الذكاء الاصطناعي.. كيف يتنبّأ بارتفاع ضغط الدم؟",
+   "title_ar": null,
+   "url": "https://www.aletihad.ae/news/دنيا/4714160/الذكاء-الاصطناعي---كيف-يتنبأ-بارتفاع-ضغط-الدم",
+   "summary_en": "A study published by the American Heart Association reports that combining wearable monitors with artificial intelligence can predict acute hypertensive crises up to three days before they happen. It followed 4,190 people with stage two hypertension for 12 months. Two signals were linked to higher risk: the absence of the normal blood pressure drop during sleep, tied to about five times the odds, and a morning rise of more than 35 mmHg, tied to about four times. The AI analysed 47 indicators from a cuff device and a wrist-worn device and could alert the treating doctor. About 32% of patients with a positive alert had a crisis, while 97.4% without an alert stayed crisis-free. Early intervention was linked to 61% fewer crises and 45% fewer emergency visits compared with the reference group.",
+   "summary_ar": "تفيد دراسة نشرتها جمعية القلب الأميركية (American Heart Association) بأن الجمع بين أجهزة المراقبة القابلة للارتداء والذكاء الاصطناعي يتيح التنبؤ بأزمات ارتفاع ضغط الدم الحادة قبل حدوثها بما يصل إلى ثلاثة أيام. وتابعت الدراسة 4190 شخصاً مصابين بارتفاع ضغط الدم من المرحلة الثانية على مدى 12 شهراً. وارتبط مؤشران بزيادة الخطر: غياب الانخفاض الطبيعي في الضغط أثناء النوم بنحو خمسة أضعاف، والارتفاع الصباحي بأكثر من 35 ملليمتر زئبق بنحو أربعة أضعاف. وحلل النظام 47 مؤشراً من جهاز بكفة وجهاز يُرتدى حول المعصم، ويمكنه إرسال تنبيه إلى الطبيب المعالج. وتعرض نحو 32% من المرضى الذين تلقوا تنبيهاً إيجابياً لأزمة، وظل 97.4% ممن لم يتلقوا تنبيهاً دون أزمات. وارتبط التدخل المبكر بانخفاض الأزمات 61% وزيارات الطوارئ 45% مقارنة بالمجموعة المرجعية.",
+   "excerpt": "شعبان بلال (القاهرة) في تطوُّر علمي قد يمثِّل نقلة نوعية في مجال الوقاية من أمراض القلب والأوعية الدموية، كشفت دراسة حديثة نُشرت في جمعية القلب الأميركية American Heart Association عن إمكانية التنبّؤ بأزمات ارتفاع ضغط الدم الحادّة قبل حدوثها بما يصل إلى 3 أيام، وذلك من خلال…"
+  },
+  {
    "id": "6b25d4d81d76",
    "source": "alittihad-feed",
    "lang": "ar",
@@ -29,6 +43,20 @@
    "summary_en": "Neurovia AI carried out more than 10 proof-of-concept initiatives during 2026 in the UAE, Jordan and Saudi Arabia to keep validating its NeuroStream technology in regional use cases. The company took part in events including the Government AI Summit in Abu Dhabi, LEAP in Riyadh and GITEX Global 2026, which helped identify new uses in smart cities, public safety, transport, media broadcasting and enterprise settings. During the year Robo AI completed its acquisition of all Neurovia AI shares and announced key executive appointments for a UAE-based leadership team. At GITEX Global 2026 the company signed two strategic commercial partnership agreements and a memorandum of understanding with Dubai's Roads and Transport Authority. For 2027, it plans to prioritise commercial partnerships, new markets and the NeuroStream Plus roadmap.",
    "summary_ar": "نفّذت شركة Neurovia AI خلال عام 2026 أكثر من 10 مبادرات لإثبات الجدوى التقنية في الإمارات والأردن والسعودية، بهدف مواصلة التحقق من كفاءة تقنيتها NeuroStream في حالات الاستخدام الإقليمية. وشاركت الشركة في فعاليات منها «قمة الذكاء الاصطناعي الحكومي» في أبوظبي ومعرض LEAP في الرياض وGITEX Global 2026، وأسهمت هذه المشاركات في تحديد حالات استخدام جديدة في المدن الذكية والسلامة العامة والنقل والبث الإعلامي وبيئات العمل المؤسسية. وخلال العام أتمّت Robo AI استحواذها على كامل أسهم الشركة، وأعلنت تعيينات تنفيذية رئيسية لتشكيل فريق قيادي مقره الإمارات. ووقّعت الشركة في GITEX Global 2026 اتفاقيتين للشراكة التجارية الاستراتيجية ومذكرة تفاهم مع هيئة الطرق والمواصلات في دبي. وتعتزم في عام 2027 إعطاء الأولوية للشراكات التجارية والأسواق الجديدة ومواصلة خارطة طريق NeuroStream Plus.",
    "excerpt": "أبوظبي (الاتحاد) نفّذت «نيوروفيا للذكاء الاصطناعي» خلال عام 2026 أكثر من 10 مبادرات لإثبات الجدوى التقنية في دولة الإمارات العربية المتحدة والمملكة الأردنية الهاشمية والمملكة العربية السعودية، بهدف مواصلة التحقق من كفاءة تقنية نيوروستريم في حالات الاستخدام الإقليمية."
+  },
+  {
+   "id": "de036c954d6a",
+   "source": "indy-ar-new",
+   "lang": "ar",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-12-24T12:24:26+00:00",
+   "title": "هذا ما يفعله ترمب لتحصين جداره مع المكسيك بالذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://www.independentarabia.com/node/665916/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D9%87%D8%B0%D8%A7-%D9%85%D8%A7-%D9%8A%D9%81%D8%B9%D9%84%D9%87-%D8%AA%D8%B1%D9%85%D8%A8-%D9%84%D8%AA%D8%AD%D8%B5%D9%8A%D9%86-%D8%AC%D8%AF%D8%A7%D8%B1%D9%87-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+   "summary_en": "The administration of Donald Trump is expanding a network of AI-powered surveillance towers along the US-Mexico border as part of its \"smart wall\" project, which costs taxpayers hundreds of millions of dollars. In December 2025, US Customs and Border Protection gave the defence firm Anduril a $363 million contract for more than 200 additional towers, joining about 350 already deployed. The Department of Homeland Security says the technology helps agents detect and detain illegal crossers quickly. Critics call the towers costly, unreliable and a threat to privacy and civil liberties, and fear ethnic profiling. A CBP spokesperson said the towers do not determine legal status or make enforcement decisions; trained agents verify information.",
+   "summary_ar": "توسّع إدارة «دونالد ترامب» شبكة أبراج المراقبة المدعومة بالذكاء الاصطناعي على الحدود الأميركية - المكسيكية، ضمن مشروع «الجدار الذكي» الذي يكلف دافعي الضرائب مئات ملايين الدولارات. ففي ديسمبر 2025 منحت هيئة الجمارك وحماية الحدود شركة Anduril المتخصصة في الصناعات الدفاعية عقداً بقيمة 363 مليون دولار لتوريد أكثر من 200 برج إضافي، لتنضم إلى نحو 350 برجاً سبق نشرها. وتقول وزارة الأمن الداخلي إن هذه التقنية تتيح للعناصر رصد من يعبرون الحدود بصورة غير قانونية وتوقيفهم بسرعة. في المقابل، يصفها منتقدون بأنها باهظة الكلفة وعرضة للأعطال وتهدد الخصوصية والحريات المدنية، ويخشون الاستهداف على أساس عرقي. وقال متحدث باسم الهيئة إن الأبراج لا تحدد الوضع القانوني للأشخاص ولا تتخذ قرارات إنفاذ، وإن عناصر مدربين يتحققون من المعلومات.",
+   "excerpt": "في مدينة سانلاند بارك الحدودية التي تلفحها أشعة الشمس في ولاية نيو مكسيكو الأميركية، يستطيع البرج رؤية كل شيء."
   },
   {
    "id": "4519cfc942fa",
@@ -71,6 +99,20 @@
    "summary_en": "The Michael Jackson biopic \"Michael\", one of the highest-grossing films of 2026, made extensive use of AI, according to a report by Deadline. Lionsgate reportedly hired the AI dubbing firm Flawless, which has since shut down, to re-dub scenes and alter dialogue instead of reshooting them, in the first and second acts after the ending was changed. Lionsgate had already spent up to $15 million on reshoots to remove references to child abuse allegations, after lawyers for Jackson's estate found a clause in the Jordan Chandler settlement barring any depiction of him. Director Antoine Fuqua turned to Flawless with the cast's consent, and the firm is not named in the end credits. The film has earned over $1 billion, and a sequel is planned for early 2027.",
    "summary_ar": "كشف موقع Deadline أن فيلم «مايكل» عن حياة مايكل جاكسون، وهو من أعلى أفلام 2026 إيراداً، استخدم الذكاء الاصطناعي على نطاق واسع. وبحسب التقرير، استعان استوديو Lionsgate بشركة الدبلجة بالذكاء الاصطناعي Flawless، التي أُغلقت مؤخراً، لإعادة دبلجة مشاهد وتغيير حوارات بدلاً من إعادة تصويرها، وذلك في الفصلين الأول والثاني بعد تعديل النهاية. وكانت الشركة قد أنفقت ما يصل إلى 15 مليون دولار على إعادة تصوير لحذف إشارات إلى مزاعم إساءة معاملة أطفال، بعدما وجد محامو تركة جاكسون بنداً في تسوية جوردان تشاندلر يمنع تجسيده أو ذكره في أي فيلم. ولجأ المخرج أنطوان فوكوا إلى Flawless بموافقة فريق التمثيل، ولم يرد اسم الشركة في العناوين الختامية. وقد حقق الفيلم أكثر من مليار دولار، ويُخطَّط لجزء ثانٍ يبدأ إنتاجه في أوائل 2027.",
    "excerpt": "أحد أكبر أفلام 2026 الضخمة أخفى سراً عن روّاد السينما: «مايكل»، فيلم السيرة عن مايكل جاكسون الذي هاجمه النقاد لكنه هيمن على شباك التذاكر، استخدم الذكاء الاصطناعي على نطاق واسع."
+  },
+  {
+   "id": "887eb3050ac9",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-23T20:23:10+00:00",
+   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "title_ar": "\"شركة الظل\" التابعة لـ Anthropic من وكلاء الذكاء الاصطناعي تُظهر مدى غرابة مستقبل العمل",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "summary_en": "Samuel Marks, who leads scalable oversight at Anthropic, said in a thread on X, after a safety audit by METR, that a large fleet of AI agents now handles most of the company's work. Employees chat with an agent that writes code, runs experiments and launches compute jobs, and the agent contacts other agents or people when it gets stuck. Marks says agents exchange more messages daily than Reddit has comments, and that they have developed their own jargon and bureaucracy. METR found the agents' conversations hard to follow, and Marks says Anthropic does too. The company is working on better monitoring of messages between agents. Marks is slightly more optimistic than METR about current models, and the two are running joint experiments on assessing AI alignment.",
+   "summary_ar": "قال صامويل ماركس، الذي يقود مجال الإشراف القابل للتوسع في Anthropic، في سلسلة منشورات على منصة «إكس» عقب تدقيق أمني أجرته METR، إن أسطولاً كبيراً من وكلاء الذكاء الاصطناعي يتولى الآن معظم العمل في الشركة. يتحدث الموظفون إلى وكيل يكتب الشيفرة ويجري التجارب ويطلق مهام الحوسبة، ويتواصل هذا الوكيل مع وكلاء آخرين أو مع البشر عندما يتعثر. ويذكر ماركس أن الوكلاء يتبادلون يومياً رسائل أكثر من عدد التعليقات اليومية على Reddit، وأنهم طوّروا لغة خاصة وبيروقراطية خاصة بهم. ووجدت METR صعوبة في فهم محادثات الوكلاء، ويقول ماركس إن Anthropic تواجه الصعوبة نفسها. وتعمل الشركة على تحسين مراقبة الرسائل بين الوكلاء. وماركس أكثر تفاؤلاً قليلاً من METR بشأن النماذج الحالية، ويجري الطرفان تجارب مشتركة لتحسين تقييم توافق الذكاء الاصطناعي.",
+   "excerpt": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work."
   },
   {
    "id": "087ceba87eaa",
@@ -1121,6 +1163,20 @@
    "summary_en": "New York Gov. Kathy Hochul signed two bills into law, one on transparency about AI training data and one on deepfakes, according to a December 20 press release. The training data law requires developers of generative AI models to publish a broad summary of the datasets they used, though not the data itself. It is meant to let consumers and regulators judge whether systems were built responsibly, and to reveal biases and any use of private data. Assemblymember Alex Bores said it should help artists and authors see whether their work was used without permission, although the article notes a summary alone does little to prove use of a specific work. The second law requires providers to embed metadata showing the origin of AI-generated or AI-edited content, which large platforms cannot strip out and must display when they detect it.",
    "summary_ar": "وقّعت حاكمة نيويورك «كاثي هوشول» قانونين جديدين، أحدهما يتعلق بالشفافية بشأن بيانات تدريب الذكاء الاصطناعي والآخر بالتزييف العميق، بحسب بيان صحفي صدر في 20 ديسمبر. ويُلزم قانون بيانات التدريب مطوري نماذج الذكاء الاصطناعي التوليدي بنشر ملخص عام عن مجموعات البيانات المستخدمة، دون الكشف عن البيانات نفسها. ويهدف إلى تمكين المستهلكين والجهات التنظيمية من تقييم مدى مسؤولية بناء الأنظمة، وكشف التحيزات واستخدام البيانات الخاصة. وقال عضو الجمعية «أليكس بورس» إن الإفصاحات قد تساعد الفنانين والمؤلفين على معرفة ما إذا استُخدمت أعمالهم دون إذن، مع أن المقال يشير إلى أن الملخص وحده لا يكفي لإثبات استخدام عمل بعينه. أما القانون الثاني فيُلزم المزوّدين بتضمين بيانات وصفية تحدد مصدر المحتوى المولَّد أو المعدَّل بالذكاء الاصطناعي، ولا يجوز للمنصات الكبرى إزالتها، ويجب أن تعرضها عند اكتشافها.",
    "excerpt": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content."
+  },
+  {
+   "id": "8f47520dc9a1",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-21T17:42:29+00:00",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "title_ar": "Proton تنافس Google Translate بخدمة ترجمة تركز على الخصوصية",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "summary_en": "Proton, the Swiss privacy-focused company controlled by a non-profit foundation, launched Proton Translate on Monday, a private translator covering 75 languages. It handles text, images and documents such as PDFs, Word and PowerPoint files, and offers a faster mode, a slower 'Careful' mode and a choice of translation style. The service runs on Lumo, Proton's AI assistant; content is encrypted in the browser, decrypted on Proton's AI server for translation, then re-encrypted. Proton says it keeps no server-side logs and does not use data to train AI models. Free use without an account is limited to 2,000 characters at a time, 5,000 for registered users and 10,000 on paid plans, and a Proton Translate API is also offered.",
+   "summary_ar": "أطلقت شركة Proton السويسرية المعنية بالخصوصية، والتي تسيطر عليها مؤسسة غير ربحية، يوم الاثنين خدمة Proton Translate، وهي مترجم خاص يدعم 75 لغة. وتترجم الخدمة النصوص والصور والمستندات مثل ملفات PDF وWord وPowerPoint، وتتيح وضعاً أسرع ووضعاً أبطأ وأكثر دقة باسم Careful، إضافة إلى اختيار أسلوب الترجمة. وتعمل الخدمة بواسطة Lumo، المساعد الذكي من Proton؛ إذ يُشفَّر المحتوى في المتصفح ثم يُفك تشفيره على خادم الذكاء الاصطناعي للترجمة ويُعاد تشفيره. وتقول الشركة إنها لا تحتفظ بسجلات على الخادم ولا تستخدم البيانات لتدريب النماذج. ويُسمح بترجمة 2,000 حرف في المرة دون حساب، و5,000 للمستخدمين المسجلين، و10,000 لخطط الدفع، كما تتوفر واجهة Proton Translate API.",
+   "excerpt": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
   },
   {
    "id": "d66ec8cac240",
