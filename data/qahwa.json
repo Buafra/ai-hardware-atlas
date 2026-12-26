@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T08:02:00+04:00",
+  "generated_at": "2026-12-26T21:01:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15354,6 +15354,62 @@
       "permalink": "https://www.instagram.com/p/DhZcmcZFX17/",
       "published_at": "2026-12-26T08:02:00+04:00",
       "cover": "images/qahwa/week-11-day-77--1-recap-carousel.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-76--3-challenge-story",
+      "kind": "challenge",
+      "lesson": null,
+      "code": null,
+      "week": 11,
+      "topic": "challenge",
+      "title": {
+        "en": "Three steps, graded out of three",
+        "ar": "ثلاث خطوات، من ثلاث"
+      },
+      "summary": {
+        "en": "Something real and reversible: gather, sort, then draft. Say what finished looks like in one sentence before you start.",
+        "ar": "شيء حقيقي وقابل للتراجع: اجمع، ثم رتّب، ثم اكتب مسودة. وقل كيف يبدو الإنجاز في جملة واحدة قبل أن تبدأ."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Challenge 11: ==three steps, out of three==",
+            "body": "Give an assistant a three-step task, then mark it honestly."
+          },
+          "ar": {
+            "title": "التحدّي 11: ==ثلاث خطوات من ثلاث==",
+            "body": "أعطِ مساعداً مهمة من ثلاث خطوات، ثم صحّح له بصدق."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "The task",
+            "body": "Something real and reversible: gather, sort, then draft. Say what finished looks like in one sentence before you start."
+          },
+          "ar": {
+            "title": "المهمة",
+            "body": "شيء حقيقي وقابل للتراجع: اجمع، ثم رتّب، ثم اكتب مسودة. وقل كيف يبدو الإنجاز في جملة واحدة قبل أن تبدأ."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "The marking",
+            "body": "One point per step it finished without you fixing it. Then one line: where did it lose the point? Post your score."
+          },
+          "ar": {
+            "title": "التصحيح",
+            "body": "درجة لكل خطوة أنهاها دون أن تصلحها أنت. ثم سطر واحد: أين خسر الدرجة؟ وانشر نتيجتك."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-26T21:01:00+04:00",
+      "cover": "images/qahwa/week-11-day-76--3-challenge-story.webp",
       "related_concepts": []
     }
   ]
