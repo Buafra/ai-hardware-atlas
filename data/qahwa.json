@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T20:20:00+04:00",
+  "generated_at": "2026-12-26T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15199,6 +15199,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-25T20:20:00+04:00",
       "cover": "images/qahwa/week-11-day-75--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-74--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 11,
+      "topic": "tools",
+      "title": {
+        "en": "If it says \"done\", the task is done.",
+        "ar": "إذا قال «تم» فقد تمّت المهمة."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "If it says \"done\", ==the task is done.==",
+            "body": "Answer: Myth ❌ A report of success is generated text like any other. Open the folder, the sent items or the file and see for yourself."
+          },
+          "ar": {
+            "title": "إذا قال «تم» ==فقد تمّت المهمة.==",
+            "body": "الجواب: خرافة ❌ إعلان النجاح نصّ مولَّد كأي نصّ آخر. افتح المجلد أو العناصر المُرسَلة أو الملف وانظر بنفسك."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-26T07:45:00+04:00",
+      "cover": "images/qahwa/week-11-day-74--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
