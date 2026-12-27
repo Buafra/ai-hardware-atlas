@@ -3,6 +3,62 @@
  "policy_version": 1,
  "items": [
   {
+   "id": "27509b656729",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "general",
+   "published": "2026-12-25T15:40:47+00:00",
+   "title": "هل هذه نهاية «إنفيديا» في الصين؟",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/financial-times/1574310",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "تشينغ لينغ لسنوات طويلة تعامل جنسن هوانغ مع الصين باعتبارها سوقاً لا تملك «إنفيديا» رفاهية خسارتها؛ أما اليوم فالسؤ"
+  },
+  {
+   "id": "c6fc25f4b574",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-25T15:40:13+00:00",
+   "title": "الذكاء الاصطناعي يعيد رسم اقتصاد صناعة الأفلام",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/financial-times/1574307",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "ألف لوري الرئيس السابق لقسم البرامج الواقعية الترفيهية في القناة الرابعة البريطانية قبل ست سنوات، كلفت فريقاً"
+  },
+  {
+   "id": "1dd118c2b1a2",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-25T14:55:11+00:00",
+   "title": "ترامب يصعّد حرب الرقائق.. هدنة واشنطن وبكين على حافة الانفجار",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/economy/business/world-economy/1574303",
+   "summary_en": "Washington and Beijing had only just agreed to extend their trade truce by a further six months when signs of a new escalation appeared. According to the article's opening, these developments threaten the understanding between the two sides, and the headline links the tension to a chip war that President Donald Trump is stepping up.",
+   "summary_ar": "لم تكد واشنطن وبكين تتفقان على تمديد الهدنة التجارية بينهما ستة أشهر إضافية حتى ظهرت بوادر تصعيد جديد. وبحسب مطلع المقال، تهدد هذه التطورات التفاهم بين الطرفين، ويربط العنوان هذا التوتر بحرب الرقائق التي يصعّدها الرئيس «دونالد ترامب».",
+   "excerpt": "لم تكد واشنطن وبكين تتفقان على تمديد الهدنة التجارية بينهما ستة أشهر إضافية، حتى ظهرت بوادر تصعيد جديد يهدد هذا التفاهم،"
+  },
+  {
+   "id": "e2800e00057f",
+   "source": "kt-uae",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-25T13:00:02+00:00",
+   "title": "Maglev trains, humanoid robots: Dubai's RTA looks to China for transport ideas",
+   "title_ar": "قطارات الماغليف والروبوتات البشرية: هيئة الطرق والمواصلات في دبي تتطلع إلى الصين للحصول على أفكار في مجال النقل",
+   "url": "https://www.khaleejtimes.com/uae/transport/maglev-trains-humanoid-robots-dubai-rta-visits-china",
+   "summary_en": "Dubai's Roads and Transport Authority (RTA) is exploring how technologies used in China could help develop its transport system. A group of 20 RTA leaders visited academic institutions, research centres and technology companies in Shanghai, Shenzhen and Dongguan. They toured the Shanghai Maglev, Shanghai Metro and Hongqiao Integrated Transportation Hub, looked at humanoid robots, learned about Pony.ai's autonomous taxis, and reviewed Huawei's AI-powered traffic management and Shenzhen Smart City Group's work on AI and digital twins. The trip was part of the second cohort of RTA's Advanced Leadership Programme, run with Hult Ashridge Executive Education. RTA has not announced specific projects or timelines, nor said where robots could be used.",
+   "summary_ar": "تدرس هيئة الطرق والمواصلات في دبي كيف يمكن لتقنيات مستخدمة في الصين أن تسهم في تطوير منظومة النقل في الإمارة. وزار 20 من قيادات الهيئة مؤسسات أكاديمية ومراكز بحثية وشركات تقنية في مدن شنغهاي وشنتشن ودونغقوان. وشملت الجولة قطار Maglev في شنغهاي ومترو المدينة ومركز هونغتشياو للنقل المتكامل، كما اطلع الوفد على الروبوتات البشرية وتجربة Pony.ai في تشغيل سيارات الأجرة ذاتية القيادة، وعلى حلول Huawei لإدارة المرور بالذكاء الاصطناعي، وأعمال Shenzhen Smart City Group في الذكاء الاصطناعي والتوائم الرقمية. وجاءت الزيارة ضمن الدفعة الثانية من برنامج القيادة المتقدمة للهيئة الذي يُنفَّذ بالتعاون مع Hult Ashridge Executive Education. ولم تعلن الهيئة عن مشاريع أو جداول زمنية محددة، ولم تحدد أين يمكن استخدام الروبوتات.",
+   "excerpt": "A group of 20 RTA leaders visited three Chinese cities to explore driverless taxis, AI-powered traffic management and the use of robots in transport services."
+  },
+  {
    "id": "1fe5ae960d1d",
    "source": "euronews-ar",
    "lang": "ar",
@@ -17,6 +73,34 @@
    "excerpt": "تكمن خصوصية هذه الأدوات في أنها تستطيع تنفيذ سلسلة من المهام، وفحص نتائج كل مرحلة، وتعديل خطواتها التالية وفقاً لما تكتشفه، مع تفاوت مستوى الإشراف البشري."
   },
   {
+   "id": "096be3a1a023",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-25T11:54:42+00:00",
+   "title": "أتلتيكو مدريد ينتصر للمشاعر الإنسانية في عصر الذكاء الاصطناعي (فيديو)",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/sports/international-stadiums/1574260",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": "اختار نادي أتلتيكو مدريد الاحتفال بأعياد الميلاد هذا العام بطريقة غير تقليدية، من خلال إطلاق فيلم قصير ينتصر فيه للمشاعر"
+  },
+  {
+   "id": "59681ca8c810",
+   "source": "wam-en",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-25T11:24:45+00:00",
+   "title": "Emirates Giving Coalition launches community, humanitarian AI Clinics Initiative",
+   "title_ar": "ائتلاف الإمارات للعطاء يطلق مبادرة عيادات الذكاء الاصطناعي المجتمعية والإنسانية",
+   "url": "https://www.wam.ae/en/article/c3xhb66-emirates-giving-coalition-launches-community",
+   "summary_en": "On 25th December 2026, the Emirates Giving Coalition announced its first strategic initiative, the Community and Humanitarian Artificial Intelligence Clinics Initiative. Over five years, under its 2027–2031 strategy, it aims to reach 10 million beneficiaries and train and empower 100,000 medical professionals and frontline personnel. The first phase targets one million people through more than 14 smart mobile clinics in the UAE's seven emirates and seven international destinations, and training for 10,000 participants in the Jaheziya programme. The clinics will combine field services, remote specialist consultations and AI applications, including early detection of chronic and cardiovascular diseases and referral management. Partners include the Zayed Giving Initiative, Sharjah Charity House, Dar Al Ber Society and more than 10 universities and training centres.",
+   "summary_ar": "أعلن ائتلاف الإمارات للعطاء في 25 ديسمبر 2026 عن أولى مبادراته الاستراتيجية، وهي «مبادرة عيادات الذكاء الاصطناعي المجتمعية والإنسانية». وتهدف المبادرة، خلال خمس سنوات وفي إطار استراتيجية الائتلاف 2027–2031، إلى الوصول إلى 10 ملايين مستفيد وتدريب 100 ألف من الكوادر الطبية والعاملين في الصفوف الأمامية وتمكينهم. وتستهدف المرحلة الأولى مليون شخص عبر أكثر من 14 عيادة متنقلة ذكية في الإمارات السبع وسبع وجهات دولية، إضافة إلى تدريب 10 آلاف مشارك في برنامج «جاهزية». وستجمع العيادات بين الخدمات الميدانية والاستشارات الطبية المتخصصة عن بُعد وتطبيقات الذكاء الاصطناعي، ومنها الكشف المبكر عن الأمراض المزمنة وأمراض القلب وإدارة الإحالات. ويشارك في التنفيذ مبادرة زايد العطاء وبيت الخير الشارقة وجمعية دار البر وأكثر من 10 جامعات ومراكز تدريب. وقال الرئيس التنفيذي لمبادرة زايد العطاء إن التقنية أداة لتمكين المختصين وليست بديلاً عن خبرتهم البشرية.",
+   "excerpt": null
+  },
+  {
    "id": "7fc89347f601",
    "source": "indy-ar-new",
    "lang": "ar",
@@ -29,6 +113,20 @@
    "summary_en": "OpenAI chief executive Sam Altman is urging the US government to create a federal body to oversee AI companies and lead international standard-setting, so that their products do not slip out of human control. The article notes that in May 2023 he proposed an international agency modelled on the International Atomic Energy Agency. In a long post on X, he said AI models are now smarter than humans in some important respects and that OpenAI has voluntarily and sharply slowed its capability development to focus on safety. He wants oversight limited to a few firms building the most advanced systems, with safety evidence and inspections. The article links the timing to lobbying over legislation before Democrats take control of Congress, to commercial competition and to the US-China rivalry.",
    "summary_ar": "يدعو الرئيس التنفيذي لشركة OpenAI «سام ألتمان» الحكومة الأميركية إلى إنشاء هيئة فيدرالية تراقب شركات الذكاء الاصطناعي وتقود جهود وضع المعايير الدولية، حتى لا تخرج منتجاتها عن سيطرة البشر. ويشير المقال إلى أنه اقترح في مايو 2023 إنشاء وكالة دولية على غرار الوكالة الدولية للطاقة الذرية. وقال في منشور مطول على منصة «إكس» إن نماذج الذكاء الاصطناعي صارت أكثر ذكاءً من البشر في بعض الجوانب المهمة، وإن شركته أبطأت طوعاً وبشكل كبير تطوير قدرات نماذجها للتركيز على السلامة. ويقترح حصر الرقابة في عدد محدود من الشركات التي تطور أكثر الأنظمة تقدماً، مع تقديم أدلة على السلامة وإجراء عمليات تفتيش. ويربط المقال توقيت الدعوة بمحاولات التأثير في التشريعات قبل سيطرة الديمقراطيين على الكونغرس، وبالمنافسة التجارية والتنافس الأميركي الصيني.",
    "excerpt": "خلال الأعوام الماضية تعرض الرئيس التنفيذي لشركة \"أوبن إيه آي\"، سام ألتمان إلى اتهامات بتغليب السباق التجاري في تطوير الذكاء الاصطناعي على اعتبارات السلامة، لكن الرجل الذي قاد واحدة من أسرع الثورات التكنولوجية في التاريخ يطالب اليوم الحكومة الأميركية بالتدخل لوضع حدود لمستوى…"
+  },
+  {
+   "id": "4155b3841ba2",
+   "source": "wam-ar",
+   "lang": "ar",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-25T10:52:48+00:00",
+   "title": "\"ائتلاف إمارات العطاء\" يطلق عيادات الذكاء الاصطناعي لخدمة 10 ملايين مستفيد",
+   "title_ar": null,
+   "url": "https://www.wam.ae/ar/article/c3xh3ds-ائتلاف-إمارات-العطاء-يطلق-عيادات-الذكاء-الاصطناعي",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": null
   },
   {
    "id": "e04d3e5dd0a6",
@@ -57,6 +155,34 @@
    "summary_en": "Abu Dhabi Police are using AI and virtual reality to teach road safety through a new Traffic Innovation Hall at the Traffic and Security Patrols Directorate. Brigadier Nasser Suleiman Al Maskari, Director of the Central Operations Sector, inaugurated the facility. Developed with Yas Training Academy, it offers virtual reality equipment and driving simulators for motorists and motorcyclists, AI-powered traffic robots that answer questions, an electronic road safety game, and a hologram with an AI virtual assistant giving traffic guidance. Children can take part in augmented reality activities and meet specially designed traffic robots. The police say the aim is to reach all age groups, helping children build safe habits and encouraging drivers to act more responsibly.",
    "summary_ar": "تستخدم شرطة أبوظبي الذكاء الاصطناعي والواقع الافتراضي في تعليم السلامة المرورية، وذلك عبر «قاعة الابتكار المروري» الجديدة في مديرية الدوريات المرورية والأمنية. وافتتح القاعة العميد ناصر سليمان المسكري، مدير قطاع العمليات المركزية. وقد أُنشئت بالتعاون مع أكاديمية ياس للتدريب، وتضم تجهيزات واقع افتراضي ومحاكيات قيادة للسائقين وسائقي الدراجات النارية، وروبوتات مرورية تعمل بالذكاء الاصطناعي وتجيب عن أسئلة الزوار، ولعبة إلكترونية للسلامة المرورية، وتقنية هولوغرام مزودة بمساعد افتراضي ذكي يقدم الإرشادات المرورية. ويستطيع الأطفال المشاركة في أنشطة بالواقع المعزز والتعرف إلى روبوتات مرورية صُممت خصيصاً لهم. وتقول الشرطة إن الهدف هو الوصول إلى مختلف الفئات العمرية، ومساعدة الأطفال على اكتساب عادات آمنة وتشجيع السائقين على قدر أكبر من المسؤولية.",
    "excerpt": "Abu Dhabi Police launch a new traffic innovation hall featuring AI-powered robots, virtual reality, driving simulators and interactive road safety games."
+  },
+  {
+   "id": "8163afc829b4",
+   "source": "wam-en",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-25T07:17:22+00:00",
+   "title": "etisalat UAE launches National AI Programme to develop Emirati talent",
+   "title_ar": "اتصالات الإمارات (etisalat UAE) تطلق البرنامج الوطني للذكاء الاصطناعي لتطوير الكفاءات الإماراتية",
+   "url": "https://www.wam.ae/en/article/17lcj38-etisalat-uae-launches-national-programme-develop",
+   "summary_en": "etisalat has launched the National AI Programme, a 12-month learn-and-work initiative to develop Emirati graduates into agentic AI professionals, as announced on 25th December 2026. Candidates will come from UAE universities and work on live projects in etisalat UAE's internal Software Factory. The first cohort begins in Q1 2027. The first six months cover AI and data, generative AI, large language models and agentic AI fundamentals; the second half offers four specialist pathways: Agentic Solutions, Process Business Analysis, Agentic Operations, and Product and Platform Expertise. Graduates receive an industry certification, an etisalat Academy certificate, a capstone portfolio and a placement within a Software Factory squad. The company says the programme builds home-grown expertise to support growing AI adoption in the UAE.",
+   "summary_ar": "أطلقت شركة etisalat «البرنامج الوطني للذكاء الاصطناعي»، وهو برنامج مدته 12 شهراً يجمع بين التعلم والعمل لتأهيل الخريجين الإماراتيين ليصبحوا مختصين في الذكاء الاصطناعي الوكيلي (agentic AI)، وذلك وفق ما أُعلن في 25 ديسمبر 2026. وسيُختار المرشحون من جامعات الإمارات للعمل على مشاريع حية داخل Software Factory التابع لـ etisalat UAE، وتبدأ الدفعة الأولى في الربع الأول من 2027. وتغطي الأشهر الستة الأولى أساسيات الذكاء الاصطناعي والبيانات والذكاء الاصطناعي التوليدي والنماذج اللغوية الكبيرة وأساسيات الذكاء الاصطناعي الوكيلي، ثم يختار المشاركون في النصف الثاني أحد أربعة مسارات متخصصة هي الحلول الوكيلية وتحليل الأعمال والعمليات والعمليات الوكيلية وخبرة المنتجات والمنصات. وينال الخريجون شهادة مهنية وشهادة من etisalat Academy ومحفظة أعمال ختامية وتعييناً ضمن أحد فرق Software Factory. وتقول الشركة إن البرنامج يبني خبرات وطنية تدعم تزايد اعتماد الذكاء الاصطناعي في الإمارات.",
+   "excerpt": "ABU DHABI, 25th December, 2026 (WAM) -- etisalat has launched the National AI Programme, a 12-month learn-and-work initiative designed to develop Emirati graduates into agentic AI professionals, building home-grown expertise to support the growing adoption of AI across the UAE's…"
+  },
+  {
+   "id": "df399333c757",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-12-25T04:30:25+00:00",
+   "title": "حرب الرقائق تشتعل مجدداً.. ترامب يعتزم توقيع قانون يثير غضب بكين",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/news/world/1574203",
+   "summary_en": "US President Donald Trump said at his Mar-a-Lago resort in Florida that he intends to sign a sweeping bill tightening China's access to advanced computing chips, while using the presidential discretion it grants to decide which chips are sold. Congress passed the bill unanimously after it emerged that advanced AI chips made by NVIDIA had reached China. The bill requires Congress to be notified of export licences, calls for anti-smuggling features, and obliges allies including the Netherlands not to sell advanced chipmaking equipment to China. Beijing condemned it on Thursday as a serious departure from the understanding between Trump and Xi Jinping and promised firm countermeasures. Trump dismissed fears of retaliation. The bill arrives the same week the two governments agreed to extend a trade truce until July 2027.",
+   "summary_ar": "قال الرئيس الأمريكي «دونالد ترامب» في منتجعه مار-إيه-لاغو بولاية فلوريدا إنه يعتزم التوقيع على مشروع قانون واسع يشدد وصول الصين إلى رقائق الحوسبة المتطورة، مع استخدام الصلاحيات الرئاسية التقديرية التي يمنحها المشروع لتحديد الرقائق التي ستُباع. وكان الكونغرس قد أقر المشروع بالإجماع بعد الكشف عن وصول رقائق الذكاء الاصطناعي المتقدمة من NVIDIA إلى الصين. ويُلزم المشروع بإخطار الكونغرس بتراخيص التصدير، ويشترط ميزات لمكافحة التهريب، ويُلزم حلفاء واشنطن، ومنهم هولندا، بعدم بيع معدات تصنيع الرقائق المتطورة إلى الصين. وأدانت بكين المشروع الخميس ووصفته بأنه ابتعاد خطير عن التفاهم بين «ترامب» و«شي جين بينغ»، وتعهدت برد بإجراءات مضادة حازمة، بينما استبعد «ترامب» أي رد انتقامي. ويصل المشروع في الأسبوع نفسه الذي اتفق فيه الطرفان على تمديد هدنة تجارية حتى يوليو 2027.",
+   "excerpt": "أعلن الرئيس الأمريكي دونالد ترامب، عزمه التوقيع على مشروع قانون واسع النطاق من شأنه فرض مزيد من القيود على وصول الصين إل"
   },
   {
    "id": "502e5254b93a",
@@ -1249,6 +1375,20 @@
    "excerpt": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year."
   },
   {
+   "id": "15c463d157b8",
+   "source": "wired-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-12-21T21:52:38+00:00",
+   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+   "title_ar": "الكونغرس يتولى بنفسه الآن ملف حرب رقائق الذكاء الاصطناعي ضد الصين",
+   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "summary_en": "Congress passed the Export Controls Modernization Act, which would reduce the Trump administration's authority over which AI chips companies such as Nvidia may sell to China. The Senate approved it without objection on Sunday and the House unanimously on Monday, and it now goes to President Donald Trump, who has not said whether he will sign it. The bill would require Commerce Department rules within a year for location verification of certain AI chips, create a database of chips shipped overseas, and raise the baseline civil penalty from $300,000 to $1.2 million per violation. It also targets model distillation and sales of chipmaking equipment. China's foreign ministry signalled it could retaliate.",
+   "summary_ar": "أقرّ الكونغرس «قانون تحديث ضوابط التصدير» (Export Controls Modernization Act) الذي يحدّ من صلاحية إدارة الرئيس «دونالد ترامب» في تحديد رقائق الذكاء الاصطناعي التي يجوز لشركات مثل NVIDIA بيعها إلى الصين. وافق عليه مجلس الشيوخ دون اعتراض يوم الأحد، ومجلس النواب بالإجماع يوم الاثنين، ويُحال الآن إلى ترامب الذي لم يعلن ما إذا كان سيوقّعه. ويُلزم المشروع وزارة التجارة بوضع قواعد خلال عام للتحقق من مواقع بعض الرقائق، وإنشاء قاعدة بيانات للرقائق المشحونة إلى الخارج، ورفع الغرامة المدنية الأساسية من 300 ألف دولار إلى 1.2 مليون دولار عن كل مخالفة. ويستهدف أيضاً تقطير النماذج (model distillation) وبيع معدات تصنيع الرقائق. وألمحت وزارة الخارجية الصينية إلى إمكان الرد بإجراءات مضادة.",
+   "excerpt": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI."
+  },
+  {
    "id": "ef2733925ded",
    "source": "aitnews",
    "lang": "ar",
@@ -1807,6 +1947,20 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "في إطار جهودها لتطوير الكفاءات الوطنية وتمكين الشباب من قيادة مستقبل الصناعة والتكنولوجيا المتقدمة في الإمارات، تواصل وز"
+  },
+  {
+   "id": "dd51d944db44",
+   "source": "wired-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-21T12:00:00+00:00",
+   "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+   "title_ar": "«Artificial» يسخر من صنّاع الذكاء الاصطناعي ويوجّه تحذيراً قاتماً من مخاطره",
+   "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+   "summary_en": "WIRED reviews Artificial, a comedy-drama about OpenAI and the AI race, directed by Luca Guadagnino. Andrew Garfield plays Sam Altman, Yuri Borisov plays Ilya Sutskever and Ike Barinholtz plays Elon Musk. The film opens on December 25 in select US cities and everywhere on January 8. Amazon MGM was originally set to release it but dropped it this summer after Amazon struck a $50 billion deal with OpenAI, and Neon took it over. The reviewer says the film portrays the AI industry's leaders unflatteringly, as a black comedy in which Sutskever pleads for safeguards while nearly everyone else argues for rapid growth. The review also notes the film's point that the technology already exists, so the question is who controls it.",
+   "summary_ar": "تستعرض WIRED فيلم Artificial، وهو دراما كوميدية عن OpenAI وسباق الذكاء الاصطناعي من إخراج «لوكا غوادانيوني». يؤدي «أندرو غارفيلد» دور «سام ألتمان»، و«يوري بوريسوف» دور «إيليا سوتسكيفر»، و«آيك بارينهولتز» دور «إيلون ماسك». يُعرض الفيلم في 25 ديسمبر في مدن أمريكية محددة، ثم في كل مكان في 8 يناير. وكانت Amazon MGM مقررة لإصداره، لكنها تخلت عنه هذا الصيف بعد اتفاق بقيمة 50 مليار دولار بين Amazon وOpenAI، فتولته شركة Neon. ويرى كاتب المراجعة أن الفيلم يصور قادة القطاع بصورة غير مجاملة، في كوميديا سوداء يطالب فيها سوتسكيفر بضمانات وإبطاء بينما يدافع معظم الآخرين عن النمو السريع. ويشير أيضاً إلى أن التقنية موجودة أصلاً، فيصبح السؤال عمّن يتحكم بها.",
+   "excerpt": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness."
   },
   {
    "id": "590a5bff973c",
@@ -3853,6 +4007,20 @@
    "excerpt": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business."
   },
   {
+   "id": "826ff95d406e",
+   "source": "huggingface",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-17T19:24:18+00:00",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "title_ar": "إضافة التجزئة والإشارة دون نص إلى vLLM لنموذج Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "summary_en": "Molmo 3 is an update to the Molmo 2 vision-language model that supports new 3D and grounding tasks. It uses attention-based pointing and segmentation heads to build points and masks, rather than writing coordinates out as text. In a Hugging Face post, the author describes porting it to vLLM, an inference codebase that is not set up for such modelling changes. The port relies on workarounds: extra tokenizer tokens that carry location IDs, and an extended embedding tensor wider than the model expects, with integers split into base-256 digits because of bf16 limits. The author says this approach works with vLLM's image caching. The post also reflects on how code infrastructure affects AI model design.",
+   "summary_ar": "Molmo 3 هو تحديث لنموذج الرؤية واللغة Molmo 2، ويدعم مهام جديدة في الأبعاد الثلاثية وتحديد المواضع. يعتمد النموذج على رؤوس انتباه للتأشير والتجزئة لبناء النقاط والأقنعة، بدلاً من كتابة الإحداثيات على شكل نص. في مقال على مدونة Hugging Face، يصف الكاتب تجربته في نقل النموذج إلى vLLM، وهي منظومة برمجية للاستدلال لم تُصمَّم لاستيعاب مثل هذه التغييرات. واعتمد النقل على حلول التفافية، منها إضافة وحدات لغوية إلى المحلل اللغوي لحمل معرّفات المواقع، واستخدام مصفوفة تضمين أعرض مما يتوقعه النموذج، مع تقسيم الأعداد الصحيحة إلى أرقام بالنظام ذي الأساس 256 بسبب قيود الصيغة bf16. ويذكر الكاتب أن هذا الأسلوب يعمل مع التخزين المؤقت للصور في vLLM. كما يتناول المقال أثر البنية البرمجية في تصميم نماذج الذكاء الاصطناعي.",
+   "excerpt": "A Blog post by Ai2 on Hugging Face"
+  },
+  {
    "id": "d2aa08076f3d",
    "source": "ars-ai",
    "lang": "en",
@@ -3935,6 +4103,34 @@
    "summary_en": "French AI startup Mistral released two open-weight models on Thursday, Mistral Nano and Mistral Flash 5, four months after Mistral Flash 4. VP of Science Pierre Stock says Flash 5 is on par with DeepSeek's V4.1 Flash but not yet as capable as Moonshot's Kimi K3.1, though at 422B parameters it is seven times smaller than Kimi. He says Nano, a tenth the size of standard frontier models, matches Anthropic's Claude Haiku 5.5 and can run on a single Nvidia H100 GPU. Both were pre-trained from scratch with Nvidia. Stock says European companies have no reason to use Chinese open models, and that Mistral aims to set the frontier's pace by 2027, having announced €229 million in debt financing for French data centers.",
    "summary_ar": "أطلقت شركة «ميسترال» الفرنسية الناشئة في مجال الذكاء الاصطناعي يوم الخميس نموذجين مفتوحي الأوزان هما Mistral Nano وMistral Flash 5، بعد أربعة أشهر من إطلاق Mistral Flash 4. ويقول نائب رئيس العلوم «بيار ستوك» إن Flash 5 يعادل نموذج DeepSeek V4.1 Flash، لكنه لا يبلغ بعد قدرات Kimi K3.1 من Moonshot، مع أن حجمه البالغ 422B معامل أصغر بسبعة أضعاف. ويضيف أن Nano، وهو بحجم عُشر النماذج الرائدة المعتادة، يضاهي Claude Haiku 5.5 من Anthropic ويعمل على وحدة معالجة رسومية واحدة من نوع Nvidia H100. وقد دُرّب النموذجان من الصفر بالتعاون مع Nvidia. ويرى ستوك أنه لا مبرر لأن تلجأ الشركات الأوروبية إلى النماذج الصينية المفتوحة، وأن «ميسترال» تطمح إلى تحديد وتيرة التقدم في المجال بحلول عام 2027، بعد إعلانها تمويلاً بالدين قدره 229 مليون يورو لمراكز بيانات في فرنسا.",
    "excerpt": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+  },
+  {
+   "id": "e918b3a2fd20",
+   "source": "sharjah24-en",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-17T18:24:00+00:00",
+   "title": "CE-Creates backs two UAE AI startups under AED 250 million plan",
+   "title_ar": "CE-Creates تدعم شركتين إماراتيتين ناشئتين في الذكاء الاصطناعي ضمن خطة بقيمة 250 مليون درهم",
+   "url": "https://sharjah24.ae/en/Articles/2026/12/17/mm12",
+   "summary_en": "CE-Creates is leading the pre-seed funding round of Twenty and investing in Cami to support its UAE launch, as part of a plan the headline values at AED 250 million. The investments follow the platform's Build and Back approach, which combines staged capital, operational expertise and commercial partnerships. Twenty uses AI agents to run defined freight-forwarding workflows as a managed service, with specialists handling exceptions. Its first paying customer is Momentum Logistics, a Gulftainer subsidiary, and it is targeting the United States for expansion. Cami offers an AI-native operating system for appointment-based businesses such as salons and spas, using WhatsApp, and says it is approaching US$1 million in monthly transactions within three months of launch. It plans to expand to Saudi Arabia and the wider GCC.",
+   "summary_ar": "تقود CE-Creates جولة التمويل الأولي (pre-seed) لشركة Twenty وتستثمر في Cami لدعم إطلاقها في الإمارات، ضمن خطة تبلغ قيمتها 250 مليون درهم بحسب العنوان. وتأتي هذه الاستثمارات وفق نهج المنصة «البناء والدعم» (Build and Back) الذي يجمع بين رأس المال المرحلي والخبرة التشغيلية والشراكات التجارية. وتعتمد Twenty على وكلاء من الذكاء الاصطناعي لتنفيذ مهام محددة في الشحن واللوجستيات بنموذج الخدمة المُدارة، بينما يتولى متخصصون معالجة الحالات الاستثنائية. وأول عملائها المدفوعين شركة Momentum Logistics التابعة لـ Gulftainer، وتستهدف الولايات المتحدة للتوسع الدولي. أما Cami فتقدم نظام تشغيل قائماً على الذكاء الاصطناعي للأعمال التي تعتمد على المواعيد مثل الصالونات والمنتجعات الصحية، عبر WhatsApp، وتقول إنها تقترب من مليون دولار أمريكي من المعاملات الشهرية بعد ثلاثة أشهر من الإطلاق. وتخطط للتوسع في السعودية ودول الخليج.",
+   "excerpt": "CE-Creates, the venture-building arm of Crescent Enterprises, has backed UAE-based AI startups Twenty and Cami as part of its AED 250 million expansion…"
+  },
+  {
+   "id": "be487a460328",
+   "source": "sharjah24-ar",
+   "lang": "ar",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-17T18:23:00+00:00",
+   "title": "\"الهلال للمشاريع\" تدعم شركتين للذكاء الاصطناعي بـ250 مليون درهم",
+   "title_ar": null,
+   "url": "https://sharjah24.ae/ar/Articles/2026/12/17/mm12",
+   "summary_en": "Al Hilal for Projects announced it is backing Twenty and Cami, two AI companies based in the UAE. The support is part of an investment commitment worth AED 250 million, according to the headline.",
+   "summary_ar": "أعلنت «الهلال للمشاريع» دعم شركتي Twenty وCami المتخصصتين في الذكاء الاصطناعي، واللتين تتخذان من الإمارات مقراً لهما. ويأتي هذا الدعم ضمن التزام استثماري تبلغ قيمته 250 مليون درهم بحسب العنوان.",
+   "excerpt": "أعلنت الهلال للمشاريع الابتكارية دعم شركتي توينتي وكامي المتخصصتين في الذكاء الاصطناعي، واللتين تتخذان من الإمارات مقراً لهما، ضمن التزام استثماري بقيمة 250…"
   },
   {
    "id": "9b73c2d3d6b9",
@@ -6749,6 +6945,20 @@
    "summary_en": "Google's Lyria 4, the latest version of its music-making AI, begins by producing a timestamped outline with sections, BPM, instrumentation, styling and lyrics. Users can then revise specific sections, instruments or lyrics without regenerating the whole song. New features include prompt-controlled stem editing, genre changes and alternate takes, and tracks can now run from 45 seconds to five minutes, up from three. Users can also guide the AI with their own audio references, such as a stem or a hummed melody, and translate lyrics into languages including English, Spanish, French, Italian, Portuguese and Japanese. It is rolling out today in Google Flow Music, the Gemini API, Google AI Studio and the Gemini app for Google AI Ultra subscribers.",
    "summary_ar": "يبدأ Lyria 4، أحدث إصدار من أداة Google لتوليد الموسيقى بالذكاء الاصطناعي، بإنشاء مخطط زمني للأغنية يتضمن الأقسام وعدد النبضات في الدقيقة (BPM) والآلات والأسلوب والكلمات. ويستطيع المستخدم بعد ذلك تعديل أقسام أو آلات أو كلمات محددة دون إعادة توليد الأغنية كاملة. ومن الميزات الجديدة تحرير المسارات المنفصلة (stems) بالأوامر النصية وتغيير النمط الموسيقي وتوليد نسخ بديلة، كما صارت مدة المقطوعات من 45 ثانية إلى خمس دقائق بدلاً من ثلاث. ويمكن أيضاً توجيه النموذج بمراجع صوتية من تسجيلات المستخدم، مثل مسار منفصل أو لحن مدندن، وترجمة الكلمات إلى لغات منها الإنجليزية والإسبانية والفرنسية والإيطالية والبرتغالية واليابانية. ويُطرح اليوم في Google Flow Music وGemini API وGoogle AI Studio وتطبيق Gemini لمشتركي Google AI Ultra.",
    "excerpt": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\""
+  },
+  {
+   "id": "c89a305ded37",
+   "source": "deepmind",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-15T18:01:30+00:00",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "title_ar": "Lyria 4: تطوير توليد الموسيقى ليصبح إنتاجاً مشتركاً",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "summary_en": null,
+   "summary_ar": null,
+   "excerpt": null
   },
   {
    "id": "a7813bcbc115",
