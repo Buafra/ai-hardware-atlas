@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T08:04:00+04:00",
+  "generated_at": "2026-12-27T19:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15545,6 +15545,43 @@
       "permalink": "https://www.instagram.com/p/DhcBn2GlelC/",
       "published_at": "2026-12-27T08:04:00+04:00",
       "cover": "images/qahwa/week-12-day-78--1-learn-lesson-56.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-77--3-quiz-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 11,
+      "topic": "quiz",
+      "title": {
+        "en": "Which of these should an agent never do on its own?",
+        "ar": "أي هذه لا يفعله الوكيل وحده أبداً؟"
+      },
+      "summary": {
+        "en": "Which one stays in your hands?",
+        "ar": "أيها يبقى في يدك؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "chip": "quiz",
+          "en": {
+            "title": "Which of these should an agent ==never do on its own?==",
+            "hint": "Pick an answer",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "أي هذه ==لا يفعله الوكيل وحده أبداً؟==",
+            "hint": "اختر من الخيارات",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-27T19:45:00+04:00",
+      "cover": "images/qahwa/week-11-day-77--3-quiz-story.webp",
       "related_concepts": []
     }
   ]
