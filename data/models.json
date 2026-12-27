@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:30:15+00:00",
+ "updated_at": "2026-12-27T01:40:58+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -159,6 +159,17 @@
   {
    "id": "deepseek/deepseek-v3.2",
    "name": "DeepSeek: DeepSeek V3.2",
+   "hf": "deepseek-ai/DeepSeek-V3.2",
+   "context": 163840,
+   "created": 1764594642,
+   "open": true,
+   "params_b": 685.36,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "deepseek/deepseek-v3.2:tee",
+   "name": "DeepSeek: DeepSeek V3.2 (TEE)",
    "hf": "deepseek-ai/DeepSeek-V3.2",
    "context": 163840,
    "created": 1764594642,
@@ -751,6 +762,17 @@
    "moe": false
   },
   {
+   "id": "mistralai/mistral-nemo:tee",
+   "name": "Mistral: Mistral Nemo (TEE)",
+   "hf": "mistralai/Mistral-Nemo-Instruct-2407",
+   "context": 131072,
+   "created": 1721347200,
+   "open": true,
+   "params_b": 12.25,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
    "id": "mistralai/mistral-small-24b-instruct-2501",
    "name": "Mistral: Mistral Small 3",
    "hf": "mistralai/Mistral-Small-24B-Instruct-2501",
@@ -841,17 +863,6 @@
   {
    "id": "moonshotai/kimi-k3",
    "name": "MoonshotAI: Kimi K3",
-   "hf": "moonshotai/Kimi-K3",
-   "context": 1048576,
-   "created": 1784215858,
-   "open": true,
-   "params_b": 2779.93,
-   "params_source": "huggingface",
-   "moe": false
-  },
-  {
-   "id": "moonshotai/kimi-k3:tee",
-   "name": "MoonshotAI: Kimi K3 (TEE)",
    "hf": "moonshotai/Kimi-K3",
    "context": 1048576,
    "created": 1784215858,
@@ -973,6 +984,17 @@
   {
    "id": "openai/gpt-oss-120b",
    "name": "OpenAI: gpt-oss-120b",
+   "hf": "openai/gpt-oss-120b",
+   "context": 131072,
+   "created": 1754414231,
+   "open": true,
+   "params_b": 116.83,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "openai/gpt-oss-120b:tee",
+   "name": "OpenAI: gpt-oss-120b (TEE)",
    "hf": "openai/gpt-oss-120b",
    "context": 131072,
    "created": 1754414231,
@@ -1204,6 +1226,17 @@
   {
    "id": "qwen/qwen3-vl-30b-a3b-instruct",
    "name": "Qwen: Qwen3 VL 30B A3B Instruct",
+   "hf": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+   "context": 262144,
+   "created": 1759794476,
+   "open": true,
+   "params_b": 31.07,
+   "params_source": "huggingface",
+   "moe": true
+  },
+  {
+   "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+   "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
    "hf": "Qwen/Qwen3-VL-30B-A3B-Instruct",
    "context": 262144,
    "created": 1759794476,
@@ -2920,17 +2953,6 @@
   {
    "id": "~moonshotai/kimi-latest",
    "name": "MoonshotAI: Kimi Latest",
-   "hf": null,
-   "context": 1048576,
-   "created": 1777318428,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "~moonshotai/kimi-latest:tee",
-   "name": "MoonshotAI: Kimi Latest (TEE)",
    "hf": null,
    "context": 1048576,
    "created": 1777318428,
