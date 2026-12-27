@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T21:01:00+04:00",
+  "generated_at": "2026-12-27T08:04:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15410,6 +15410,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-26T21:01:00+04:00",
       "cover": "images/qahwa/week-11-day-76--3-challenge-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-78--1-learn-lesson-56",
+      "kind": "lesson",
+      "lesson": 56,
+      "code": "L56",
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "A month of content in one sitting",
+        "ar": "محتوى شهر في جلسة واحدة"
+      },
+      "summary": {
+        "en": "Name the four or five things your business always has something to say about: the work itself, the people, the questions you get asked, what is new. Then the calendar is filling slots, not inventing from nothing.",
+        "ar": "سمِّ الأربعة أو الخمسة أشياء التي لدى مشروعك ما يقوله عنها دائماً: العمل نفسه، والناس، والأسئلة التي تُسأل، والجديد. عندها يصير التقويم ملء خانات لا اختراعاً من فراغ."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "A month of posts ==in one sitting==",
+            "body": "The expensive part was never the writing. It was deciding what to say."
+          },
+          "ar": {
+            "title": "منشورات شهر ==في جلسة واحدة==",
+            "body": "الجزء المكلف لم يكن الكتابة قط، بل قرار ما تقوله."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Start with pillars, not posts",
+            "body": "Name the four or five things your business always has something to say about: the work itself, the people, the questions you get asked, what is new. ==Then the calendar is filling slots==, not inventing from nothing."
+          },
+          "ar": {
+            "title": "ابدأ بالمحاور لا بالمنشورات",
+            "body": "سمِّ الأربعة أو الخمسة أشياء التي لدى مشروعك ما يقوله عنها دائماً: العمل نفسه، والناس، والأسئلة التي تُسأل، والجديد. ==عندها يصير التقويم ملء خانات== لا اختراعاً من فراغ."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Ask for thirty, keep twelve",
+            "body": "Ideas are cheap to generate and cheap to throw away. ==The yield is the point==: a long list you cross most of out of is a better hour than three ideas you felt obliged to use."
+          },
+          "ar": {
+            "title": "اطلب ثلاثين، واحتفظ باثنتي عشرة",
+            "body": "توليد الأفكار رخيص، ورميها رخيص. ==والحصيلة هي المقصود==: قائمة طويلة تشطب أكثرها ساعةٌ أفضل من ثلاث أفكار شعرت أنك مضطر لاستخدامها."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Write the first line yourself",
+            "body": "The opening is the whole post on a feed — and it is the line that sounds most borrowed when it is not yours. ==Write the hooks; let it write the middles==, then cut every sentence that says nothing."
+          },
+          "ar": {
+            "title": "اكتب السطر الأول بنفسك",
+            "body": "الافتتاحية هي المنشور كله في تطبيق يمرّ سريعاً — وهي أكثر سطر يبدو مستعاراً إن لم يكن منك. ==اكتب الخطّافات، ودعه يكتب المتون==، ثم احذف كل جملة لا تقول شيئاً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Leave a third of the month empty",
+            "body": "A fully pre-written month reads like a brochure: nothing in it can answer a question a customer asked on Tuesday. ==Batch the evergreen two thirds==, and keep the rest for whatever actually happens."
+          },
+          "ar": {
+            "title": "اترك ثلث الشهر فارغاً",
+            "body": "الشهر المكتوب كله سلفاً يُقرأ كمطوية: ليس فيه ما يجيب سؤالاً سأله عميل يوم الثلاثاء. ==جهّز الثلثين الدائمين دفعةً==، واترك الباقي لما يحدث فعلاً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Save what worked, as a file",
+            "body": "At the end of the sitting, keep two things: the list of pillars and the prompt that produced the usable ideas. ==Next month starts from that file==, not from a blank screen — which is how one sitting becomes twenty minutes."
+          },
+          "ar": {
+            "title": "احفظ ما نجح، في ملف",
+            "body": "في نهاية الجلسة احتفظ بشيئين: قائمة المحاور، والأمر الذي أنتج الأفكار الصالحة. ==والشهر القادم يبدأ من ذلك الملف== لا من شاشة فارغة — وهكذا تصير الجلسة عشرين دقيقة."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "The café preps ==the syrups on Sunday==",
+            "body": "Nobody boils sugar at eight on a Tuesday morning. The prep is done early so the morning can be spent on people."
+          },
+          "ar": {
+            "title": "المقهى يجهّز ==شرابه يوم الأحد==",
+            "body": "لا أحد يغلي السكر الثامنة صباح الثلاثاء. التحضير يسبق، ليُنفَق الصباح على الناس."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "Batching a month makes the account sound robotic.",
+            "fact": "What sounds robotic is publishing the first draft. Batch the ideas, write the opening lines yourself, and leave room for the week's actual news."
+          },
+          "ar": {
+            "myth": "تجهيز شهر دفعةً يجعل الحساب يبدو آلياً.",
+            "fact": "ما يبدو آلياً هو نشر المسودة الأولى. جهّز الأفكار دفعةً، واكتب السطور الافتتاحية بنفسك، واترك مساحة لأخبار الأسبوع الحقيقية."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "My business is [what you sell] and my customers are [who they are]. Give me five content pillars, then six post ideas under each — titles only, no captions."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "مشروعي هو [ما تبيعه] وعملائي هم [من هم]. أعطني خمسة محاور للمحتوى، ثم ست أفكار منشورات تحت كل محور — عناوين فقط بلا نصوص."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Five pillars — ==then fill the slots=="
+          },
+          "ar": {
+            "title": "خمسة محاور — ==ثم املأ الخانات=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "My business is [what you sell] and my customers are [who they are]. Give me five content pillars, then six post ideas under each — titles only, no captions.",
+        "ar": "مشروعي هو [ما تبيعه] وعملائي هم [من هم]. أعطني خمسة محاور للمحتوى، ثم ست أفكار منشورات تحت كل محور — عناوين فقط بلا نصوص.",
+        "code": "L56"
+      },
+      "permalink": "https://www.instagram.com/p/DhcBn2GlelC/",
+      "published_at": "2026-12-27T08:04:00+04:00",
+      "cover": "images/qahwa/week-12-day-78--1-learn-lesson-56.webp",
       "related_concepts": []
     }
   ]
