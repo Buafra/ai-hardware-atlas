@@ -3,6 +3,34 @@
  "policy_version": 1,
  "items": [
   {
+   "id": "8544511bf901",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-25T19:35:47+00:00",
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "title_ar": "FlashCUA بديل سريع ومفتوح المصدر لأداة Skydive من OpenAI لاستخدام الحاسوب",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "summary_en": "Researchers at Carnegie Mellon University have released FlashCUA, an open-source toolkit that lets standard open vision-language models operate computers in real time without specialized training. They report that Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The system uses a compact command format, sends only the changed parts of each screenshot, and overlaps frame capture with GPU processing. On OSWorld-50, Qwen4-35B-A3B completes 75.8 percent of tasks versus 87.6 percent for Skydive, while Deepseek-V4.1-Flash matches Skydive but needs four B300 GPUs. The researchers advise against production use without more training, and the code is on GitHub under Apache 2.0.",
+   "summary_ar": "أطلق باحثون في جامعة كارنيغي ميلون أداة FlashCUA مفتوحة المصدر، تتيح لنماذج الرؤية واللغة المفتوحة الجاهزة تشغيل الحواسيب في الوقت الفعلي دون تدريب متخصص. ويفيد الباحثون بأن النموذج Qwen4-35B-A3B يستجيب خلال نحو 100 مللي ثانية لكل خطوة على وحدة معالجة رسومية واحدة من طراز B300، أي أسرع بنحو الضعف من Skydive التابع لـOpenAI. ويعتمد النظام صيغة أوامر مختصرة، ويرسل الأجزاء التي تغيرت فقط من كل لقطة شاشة، ويلتقط الإطار التالي أثناء معالجة السابق. وفي اختبار OSWorld-50 ينجز Qwen4-35B-A3B نسبة 75.8 في المئة من المهام مقابل 87.6 في المئة لـSkydive، بينما يعادل Deepseek-V4.1-Flash نتيجة Skydive لكنه يحتاج إلى أربع وحدات B300. وينصح الباحثون بعدم استخدامه في الإنتاج دون تدريب إضافي، والشيفرة متاحة على GitHub بترخيص Apache 2.0.",
+   "excerpt": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training."
+  },
+  {
+   "id": "c606270bcd8c",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "hardware",
+   "published": "2026-12-25T18:45:28+00:00",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "title_ar": "وكيل nano-code2video المفتوح المصدر من Nvidia يحوّل الشيفرة البرمجية إلى مشاهد ثلاثية الأبعاد قابلة للتحرير",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "summary_en": "Nvidia has open-sourced nano-code2video, an agent that generates editable 3D scenes directly from code. In a rally racing demo, agents built a car in Blender, simulated tire physics and showed mud being wiped from the windshield. Yukang Chen's team paired the agent with the GPT-6.3 Astra model and says the result is on par with a rally scene OpenAI showed for its unreleased GPT-Ada. The video took 515 agents 33 hours and 6.28 billion tokens, costing $4,518.60. A new always-on nano-skill has agents write lean code from the start; with GPT-6.3 Astra it cuts token costs by 69 percent, spending by 53 percent and code by 51 percent, with no loss of video quality, according to Chen.",
+   "summary_ar": "أتاحت NVIDIA مفتوحاً مصدر nano-code2video، وهو وكيل ذكي ينشئ مشاهد ثلاثية الأبعاد قابلة للتحرير انطلاقاً من الشيفرة البرمجية مباشرة. وفي عرض تجريبي لسباق رالي، بنى الوكلاء سيارة في Blender، وحاكوا فيزياء الإطارات، وأظهروا مسح الوحل عن الزجاج الأمامي. وقرن فريق يوكانغ تشن الوكيل بنموذج GPT-6.3 Astra، ويقول تشن إن النتيجة تضاهي مشهد الرالي الذي عرضته OpenAI لنموذجها GPT-Ada غير المتاح بعد. واستغرق إنتاج الفيديو 515 وكيلاً لمدة 33 ساعة، واستهلكوا 6.28 مليار وحدة لغوية بتكلفة 4,518.60 دولاراً. وتدفع «المهارة المصغرة» (nano-skill) الجديدة الوكلاء إلى كتابة شيفرة مقتضبة منذ البداية، وبحسب تشن تخفض مع GPT-6.3 Astra تكلفة الوحدات اللغوية بنسبة 69 في المئة، والإنفاق الفعلي 53 في المئة، وحجم الشيفرة 51 في المئة دون التضحية بجودة الفيديو.",
+   "excerpt": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce."
+  },
+  {
    "id": "27509b656729",
    "source": "albayan",
    "lang": "ar",
@@ -43,6 +71,34 @@
    "summary_en": "Washington and Beijing had only just agreed to extend their trade truce by a further six months when signs of a new escalation appeared. According to the article's opening, these developments threaten the understanding between the two sides, and the headline links the tension to a chip war that President Donald Trump is stepping up.",
    "summary_ar": "لم تكد واشنطن وبكين تتفقان على تمديد الهدنة التجارية بينهما ستة أشهر إضافية حتى ظهرت بوادر تصعيد جديد. وبحسب مطلع المقال، تهدد هذه التطورات التفاهم بين الطرفين، ويربط العنوان هذا التوتر بحرب الرقائق التي يصعّدها الرئيس «دونالد ترامب».",
    "excerpt": "لم تكد واشنطن وبكين تتفقان على تمديد الهدنة التجارية بينهما ستة أشهر إضافية، حتى ظهرت بوادر تصعيد جديد يهدد هذا التفاهم،"
+  },
+  {
+   "id": "3a27f28c632a",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-12-25T14:43:05+00:00",
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "title_ar": "محكمة هولندية تأمر Meta بوقف بيع نظاراتها الذكية المزودة بالذكاء الاصطناعي فوراً",
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "summary_en": "A Dutch court in Amsterdam has ordered Meta to stop selling its AI smart glasses in the Netherlands immediately. It also barred the company from processing recordings of people living in the country or using them to train AI, with fines of €100,000 a day, up to €10 million, starting January 18, 2027. The rulings followed lawsuits by the Offlimits and Firewall foundations and the consumer group Consumentenbond. The court found the glasses' discreet design and recording-light problems make covert filming easier, and that Meta breaches the GDPR. Claims against Luxottica were dismissed. Meta plans to appeal and says it complies with the GDPR.",
+   "summary_ar": "أمرت محكمة هولندية في أمستردام شركة Meta بوقف بيع نظارتها الذكية المزوّدة بالذكاء الاصطناعي في هولندا فوراً. ومنعت المحكمة الشركة كذلك من معالجة تسجيلات الأشخاص المقيمين في البلاد أو استخدامها في تدريب الذكاء الاصطناعي، مع غرامات قدرها 100 ألف يورو يومياً بحد أقصى 10 ملايين يورو اعتباراً من 18 يناير 2027. وجاء الحكمان إثر دعاوى رفعتها مؤسستا Offlimits وFirewall ومنظمة حماية المستهلك Consumentenbond. ورأت المحكمة أن تصميم النظارة غير الملفت ومشكلات مؤشر التسجيل الضوئي تسهّلان تصوير الناس دون علمهم، وأن Meta تخالف اللائحة الأوروبية لحماية البيانات (GDPR). ورفضت المحكمة الدعاوى المقامة ضد شركة Luxottica. وتعتزم Meta الاستئناف، وتقول إنها تلتزم بتلك اللائحة.",
+   "excerpt": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training."
+  },
+  {
+   "id": "305b6cba958e",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "apps",
+   "published": "2026-12-25T14:32:20+00:00",
+   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "title_ar": "OpenAI توضح كيف تؤثر بياناتك الشخصية في ما يعثر عليه ChatGPT على الويب",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "summary_en": "OpenAI has explained how ChatGPT decides what to show when it searches the web. The chatbot turns the latest message and the earlier conversation into one or more search queries, also factoring in location and, if Memory is enabled, saved preferences. OpenAI names relevance, freshness and search intent as the main factors that shape which results appear and in what order. Memory can draw on past chats, custom instructions, files and connected apps, and turning it off does not end all personalization. ChatGPT Search uses its own index and other providers such as Microsoft's Bing. Location is estimated from the IP address, and sharing device location is optional and off by default.",
+   "summary_ar": "أوضحت شركة OpenAI كيف يقرر ChatGPT ما يعرضه عند البحث في الويب. يحوّل الروبوت آخر رسالة والمحادثة السابقة إلى استعلام بحث أو أكثر، ويأخذ في الاعتبار موقع المستخدم، وكذلك تفضيلاته المحفوظة إذا فعّل ميزة الذاكرة (Memory). وتحدد الشركة ثلاثة عوامل رئيسية تؤثر في النتائج وترتيبها، هي الصلة بالموضوع والحداثة ونية البحث. ويمكن للذاكرة الاستفادة من المحادثات السابقة والتعليمات المخصصة والملفات والتطبيقات المرتبطة، ولا يلغي إيقافها التخصيص بالكامل. ويعتمد البحث على فهرس OpenAI الخاص وعلى مزوّدين آخرين مثل Bing من Microsoft. ويُقدَّر الموقع من عنوان IP، أما مشاركة موقع الجهاز فاختيارية ومعطّلة افتراضياً.",
+   "excerpt": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat."
   },
   {
    "id": "e2800e00057f",
@@ -143,6 +199,20 @@
    "excerpt": "شعبان بلال (القاهرة) في تطوُّر علمي قد يمثِّل نقلة نوعية في مجال الوقاية من أمراض القلب والأوعية الدموية، كشفت دراسة حديثة نُشرت في جمعية القلب الأميركية American Heart Association عن إمكانية التنبّؤ بأزمات ارتفاع ضغط الدم الحادّة قبل حدوثها بما يصل إلى 3 أيام، وذلك من خلال…"
   },
   {
+   "id": "23b3088b2063",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-25T10:15:53+00:00",
+   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "title_ar": "دراسة: وكلاء الذكاء الاصطناعي ما زالوا يواجهون صعوبة في تحويل مقاطع فيديو الاجتماعات إلى تعديلات نهائية على الملفات",
+   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "summary_en": "Researchers at Alibaba and several universities have built a benchmark called Omni-CoWork to test whether AI agents can watch a meeting and carry out its decisions on their own, such as editing a presentation without extra instructions. According to the article, even the best models rarely got everything right, while humans completed most of the tasks.",
+   "summary_ar": "بنى باحثون في شركة Alibaba وعدد من الجامعات اختباراً معيارياً باسم Omni-CoWork لقياس قدرة وكلاء الذكاء الاصطناعي على مشاهدة اجتماع وتنفيذ قراراته بأنفسهم، مثل تعديل عرض تقديمي دون تعليمات إضافية. ووفق المقال، نادراً ما أنجزت أفضل النماذج كل شيء على نحو صحيح، بينما أكمل البشر معظم المهام.",
+   "excerpt": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks."
+  },
+  {
    "id": "5ebe98b788d9",
    "source": "gn-uae",
    "lang": "en",
@@ -155,6 +225,34 @@
    "summary_en": "Abu Dhabi Police are using AI and virtual reality to teach road safety through a new Traffic Innovation Hall at the Traffic and Security Patrols Directorate. Brigadier Nasser Suleiman Al Maskari, Director of the Central Operations Sector, inaugurated the facility. Developed with Yas Training Academy, it offers virtual reality equipment and driving simulators for motorists and motorcyclists, AI-powered traffic robots that answer questions, an electronic road safety game, and a hologram with an AI virtual assistant giving traffic guidance. Children can take part in augmented reality activities and meet specially designed traffic robots. The police say the aim is to reach all age groups, helping children build safe habits and encouraging drivers to act more responsibly.",
    "summary_ar": "تستخدم شرطة أبوظبي الذكاء الاصطناعي والواقع الافتراضي في تعليم السلامة المرورية، وذلك عبر «قاعة الابتكار المروري» الجديدة في مديرية الدوريات المرورية والأمنية. وافتتح القاعة العميد ناصر سليمان المسكري، مدير قطاع العمليات المركزية. وقد أُنشئت بالتعاون مع أكاديمية ياس للتدريب، وتضم تجهيزات واقع افتراضي ومحاكيات قيادة للسائقين وسائقي الدراجات النارية، وروبوتات مرورية تعمل بالذكاء الاصطناعي وتجيب عن أسئلة الزوار، ولعبة إلكترونية للسلامة المرورية، وتقنية هولوغرام مزودة بمساعد افتراضي ذكي يقدم الإرشادات المرورية. ويستطيع الأطفال المشاركة في أنشطة بالواقع المعزز والتعرف إلى روبوتات مرورية صُممت خصيصاً لهم. وتقول الشرطة إن الهدف هو الوصول إلى مختلف الفئات العمرية، ومساعدة الأطفال على اكتساب عادات آمنة وتشجيع السائقين على قدر أكبر من المسؤولية.",
    "excerpt": "Abu Dhabi Police launch a new traffic innovation hall featuring AI-powered robots, virtual reality, driving simulators and interactive road safety games."
+  },
+  {
+   "id": "8ff300d6f933",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-25T09:20:41+00:00",
+   "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+   "title_ar": "نماذج نصية جديدة تهدف إلى خداع أدوات كشف الذكاء الاصطناعي لتظن أن إنساناً كتب النص",
+   "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+   "summary_en": "Slashy Labs and EcoGPT have released three new language models in the contest over AI-text detection. Slashy's Prose and EcoGPT's EcoHuman-1 rewrite AI drafts so detectors classify them as human-written, while EcoSlop-9B aims to catch both raw and rewritten AI text. Prose is a LoRA adapter for Qwen3.8-27B offered through a paid API with a waitlist, and EcoHuman-1 builds on Mistral-Large-Instruct-2411, with downloadable weights under a research licence. Both companies cite high pass rates from small in-house tests, which the article says deserve skepticism. StealthGPT's retest found only one of five Prose examples passed. EcoGPT says EcoSlop-9B detects 61.4 percent of rewritten texts at a 1 percent false positive rate.",
+   "summary_ar": "أطلقت شركتا Slashy Labs وEcoGPT ثلاثة نماذج لغوية جديدة في سباق كشف النصوص المولدة بالذكاء الاصطناعي. يعيد نموذجا Prose من Slashy وEcoHuman-1 من EcoGPT صياغة مسودات الذكاء الاصطناعي كي تصنفها أدوات الكشف نصوصاً بشرية، بينما يهدف EcoSlop-9B إلى كشف النصوص الخام والمعاد صياغتها. ويُعد Prose محوّل LoRA لنموذج Qwen3.8-27B ويُتاح عبر واجهة برمجية مدفوعة مع قائمة انتظار، أما EcoHuman-1 فيعتمد على Mistral-Large-Instruct-2411 وأوزانه متاحة للتنزيل برخصة بحثية. وتعرض الشركتان نسب نجاح مرتفعة من اختبارات داخلية صغيرة، ويرى المقال أنها تستحق التشكيك. وأعادت StealthGPT اختبار خمسة أمثلة من Prose فاجتاز واحد منها فقط. وتقول EcoGPT إن EcoSlop-9B يكشف 61.4% من النصوص المعاد صياغتها عند معدل إيجابيات كاذبة قدره 1%.",
+   "excerpt": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act."
+  },
+  {
+   "id": "6d578a182cf6",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-25T08:00:10+00:00",
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "title_ar": "معيار جديد من Google DeepMind: حتى أفضل وكلاء الذكاء الاصطناعي ما زالوا يخفقون في ما يقارب ثلث المهام اليومية",
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "summary_en": "Google Deepmind has introduced a benchmark called MultiVerse that tests 12 AI models on tasks in replicas of services such as Gmail and Slack. According to the article, even the best model fails at nearly a third of the tasks. One example scenario has an agent asked to reschedule dinner plans when the new time appears nowhere in the inbox or calendar, so the agent must ask the user rather than assume the usual time.",
+   "summary_ar": "قدمت Google Deepmind اختباراً معيارياً باسم MultiVerse يقيس أداء 12 نموذجاً للذكاء الاصطناعي في مهام داخل نسخ مماثلة لخدمات مثل Gmail وSlack. ووفق المقال، يفشل حتى أفضل نموذج في نحو ثلث المهام. ومن السيناريوهات المطروحة أن يُطلب من الوكيل تغيير موعد عشاء بينما لا يظهر الموعد الجديد في البريد ولا في التقويم، فيتعين عليه سؤال المستخدم بدلاً من افتراض الموعد المعتاد.",
+   "excerpt": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent."
   },
   {
    "id": "8163afc829b4",
@@ -715,6 +813,20 @@
    "summary_en": "Lab equipment and biological research technology companies have added about $270 billion to their market value in 2026, as investors bet that makers of gene-analysis devices and lab supplies will gain from wider use of AI in drug discovery. A Financial Times analysis found a basket of 115 life-science technology companies rose 33% between early April and mid-December, versus 16% for the MSCI World Health Care index. Illumina, Oxford Nanopore and Revvity gained roughly two-thirds. AI models need huge volumes of biological data, and RBC Capital Markets analyst Charles Weston said investors' view of AI as a threat to these firms shifted in the second quarter. Revenue growth has not yet followed, though physical lab testing remains necessary.",
    "summary_ar": "أضافت شركات معدات المختبرات وتقنيات الأبحاث البيولوجية نحو 270 مليار دولار إلى قيمتها السوقية خلال عام 2026، مع رهان المستثمرين على أن تستفيد الشركات المصنّعة لأجهزة تحليل الجينات ومستلزمات المختبرات من التوسع في استخدام الذكاء الاصطناعي في اكتشاف الأدوية. ووفق تحليل لصحيفة Financial Times، ارتفعت القيمة السوقية لسلة من 115 شركة في علوم الحياة بنسبة 33% بين مطلع أبريل ومنتصف ديسمبر، مقابل 16% لمؤشر MSCI World Health Care. وارتفعت أسهم Illumina وOxford Nanopore وRevvity بنحو الثلثين. وتحتاج نماذج الذكاء الاصطناعي إلى كميات ضخمة من البيانات البيولوجية، وقال المحلل «تشارلز ويستون» من RBC Capital Markets إن نظرة المستثمرين إلى الذكاء الاصطناعي بوصفه تهديداً لهذه الشركات تغيّرت في الربع الثاني. ولم يتحول التفاؤل بعد إلى نمو في الإيرادات، لكن الاختبارات العملية في المختبر تظل ضرورية.",
    "excerpt": "أضافت شركات معدات المختبرات وتقنيات الأبحاث البيولوجية نحو 270 مليار دولار إلى قيمتها السوقية خلال عام 2026، مع تزايد ر"
+  },
+  {
+   "id": "4a18fa680082",
+   "source": "kt-business",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-23T11:41:44+00:00",
+   "title": "UAE leads global surge in AI-driven entrepreneurship, Visa research finds",
+   "title_ar": "الإمارات تتصدر الارتفاع العالمي في ريادة الأعمال المدعومة بالذكاء الاصطناعي، بحسب بحث لـ Visa",
+   "url": "https://www.khaleejtimes.com/business/uae-leads-global-surge-in-ai-driven-entrepreneurship-visa-research-finds",
+   "summary_en": "A study released by Visa on Wednesday ranks the UAE first among 68 markets for the concentration of AI-driven entrepreneurs, with a density nearly seven times the global average. Visa counts more than 1.2 million cards worldwide as belonging to \"AI Builders\", defined as cardholders spending at least $200 a month on AI tools alongside business services, with over 100,000 new cards joining monthly since February 2026. In the UAE, 47 per cent fall into the \"Moonlight Builders\" group, followed by technology entrepreneurs at 21 per cent, local businesses at 19 per cent and mobile businesses at 13 per cent. AI Builders are under 2 per cent of AI users but account for over a quarter of AI tool spending. Australia, Germany, the United States and Canada follow the UAE.",
+   "summary_ar": "أظهرت دراسة أصدرتها فيزا يوم الأربعاء أن دولة الإمارات تحتل المرتبة الأولى بين 68 سوقاً من حيث كثافة روّاد الأعمال المعتمدين على الذكاء الاصطناعي، بمعدل يقارب سبعة أضعاف المتوسط العالمي. وتحصي فيزا أكثر من 1.2 مليون بطاقة حول العالم ضمن فئة «AI Builders»، وهم حاملو بطاقات ينفقون ما لا يقل عن 200 دولار شهرياً على أدوات الذكاء الاصطناعي إلى جانب خدمات الأعمال، مع انضمام أكثر من 100 ألف بطاقة جديدة شهرياً منذ فبراير 2026. وفي الإمارات تقع 47% من البطاقات ضمن فئة «Moonlight Builders»، تليها التكنولوجيا بنسبة 21% والأنشطة المحلية 19% والأعمال المتنقلة 13%. ويمثل هؤلاء أقل من 2% من مستخدمي الذكاء الاصطناعي، لكنهم يستحوذون على أكثر من ربع الإنفاق على أدواته. وتأتي بعد الإمارات أستراليا وألمانيا والولايات المتحدة وكندا.",
+   "excerpt": "New research shows entrepreneurs are increasingly using AI alongside digital services, with spending patterns pointing to opportunities beyond tech startups"
   },
   {
    "id": "f51b76fb26aa",
@@ -1403,6 +1515,20 @@
    "excerpt": "توصي النسخة الثانية من «دستور كلود» بالتحقق من الموافقات التي ينقلها وكلاء آخرون قبل تنفيذ إجراءات حساسة، وتوضح متى ينبغي الرجوع إلى المستخدم."
   },
   {
+   "id": "3dba3987313e",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-21T21:35:40+00:00",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "title_ar": "OpenAI تخفف القيود المفروضة على نماذجها لصالح المتخصصين في الأمن السيبراني",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "summary_en": "OpenAI released an updated cybersecurity-focused model, GPT-6.2 Cyber, on Monday for select teams in its Daybreak Red program for vetted defenders, and said it is relaxing some guardrails that have limited security professionals. By OpenAI's own evaluation, it scored higher than GPT-6.3 Astra, Gemini Titanium and Claude Mythos 5.2 on ExploitBench Plus. The company said the model can work with little human direction and is built to assist red-teaming that Astra typically refuses. OpenAI also plans to add organizations to Daybreak Blue and pilot Daybreak for Cryptography. It did not say how much the model costs, and Satya Nadella voiced concern about rising security costs.",
+   "summary_ar": "أطلقت OpenAI يوم الاثنين نموذجاً محدثاً متخصصاً في الأمن السيبراني هو GPT-6.2 Cyber لفرق مختارة ضمن برنامج Daybreak Red المخصص للمدافعين الموثوقين، وقالت إنها تخفف بعض القيود التي حدّت من استخدام المختصين الأمنيين لنماذجها. وبحسب تقييم OpenAI نفسها، تفوق النموذج على GPT-6.3 Astra وGemini Titanium وClaude Mythos 5.2 في اختبار ExploitBench Plus. وأضافت أن النموذج يعمل بتوجيه بشري قليل، وصُمم للمساعدة في اختبارات الاختراق الهجومية (red-teaming) التي يرفضها Astra عادة. وتعتزم الشركة ضم جهات إلى Daybreak Blue وإطلاق برنامج تجريبي باسم Daybreak for Cryptography. ولم تذكر سعر النموذج، وأبدى «ساتيا ناديلا» قلقاً من ارتفاع كلفة الحماية.",
+   "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+  },
+  {
    "id": "153f06de80f0",
    "source": "the-decoder",
    "lang": "en",
@@ -1459,6 +1585,20 @@
    "excerpt": "تعهدت الصين الاثنين، اتّخاذ \"تدابير حازمة\" بعدما أقر مجلس الشيوخ الأمريكي ثلاثة مشاريع قوانين لتشديد القيود على صادرات ا"
   },
   {
+   "id": "b0e7b232a28f",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "research",
+   "published": "2026-12-21T20:14:47+00:00",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "title_ar": "Google تعزو حذف مقال في مدونتها حول البحث بالذكاء الاصطناعي وتراجع الزيارات إلى \"خطأ تحريري\"",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "summary_en": "Google has apologised for what it called an \"editorial lapse\" after removing a Google Cloud blog post that acknowledged \"far fewer people\" were clicking through to original sources with AI search. The post was a marketing pitch to publishers, and it drew attention from the SEO community because it seemed to confirm concerns about AI Overviews that Google has disputed. A spokesperson said the Cloud Networking team wrote it for customers focused on AI agent crawling, but that it was framed too broadly and did not reflect Google Search's guidance. The post suggested using Cloud CDN and related tools to serve AI bots stripped-down text versions of pages. The article adds that Penske Media's lawsuit against Google was dismissed on September 30, 2026, and Penske is appealing.",
+   "summary_ar": "اعتذرت «غوغل» عمّا وصفته بـ«الزلة التحريرية» بعد حذف مقال من مدوّنة Google Cloud أقرّ بأن «عدداً أقل بكثير» من الناس باتوا ينقرون للوصول إلى المصدر الأصلي مع البحث بالذكاء الاصطناعي. وكان المقال عرضاً تسويقياً موجهاً إلى الناشرين، ولفت انتباه مختصي تحسين محركات البحث لأنه بدا وكأنه يؤكد مخاوف بشأن AI Overviews كانت الشركة قد اعترضت عليها. وقال متحدث باسم الشركة إن فريق Cloud Networking كتبه لعملاء مهتمين بحالات زحف وكلاء الذكاء الاصطناعي، لكن صياغته كانت عامة أكثر من اللازم ولم تعكس إرشادات بحث غوغل. واقترح المقال استخدام Cloud CDN وأدوات ذات صلة لتقديم نسخ نصية مبسطة من الصفحات إلى الروبوتات. ويضيف التقرير أن دعوى شركة Penske Media ضد غوغل رُدّت في 30 سبتمبر 2026، وأن الشركة تستأنف الحكم.",
+   "excerpt": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+  },
+  {
    "id": "b7d61fe42873",
    "source": "thenational",
    "lang": "en",
@@ -1471,6 +1611,20 @@
    "summary_en": "Nvidia chief executive Jensen Huang apologised again, in an email confirmed to The National, to the company's 42,000 employees, addressing his admitted infidelities and saying \"I'm all in.\" The email came as the US Senate voted unanimously on Sunday for three bills on AI and chip security, and the House passed them unanimously on Monday. They now go to President Donald Trump for signature. The package includes the AI Overwatch Act on chip exports to China, the Chip Security Act on anti-smuggling mechanisms, and the MATCH Act on chipmaking equipment. China's Foreign Ministry urged the US to stop politicising trade and said Beijing would protect its interests. Nvidia and Huang face accusations of allowing the technology into China, which China has denied.",
    "summary_ar": "اعتذر الرئيس التنفيذي لشركة NVIDIA «جنسن هوانغ» مجدداً لموظفي الشركة البالغ عددهم 42 ألفاً، في رسالة بريد إلكتروني أكدها لصحيفة «ذا ناشيونال» أحد كبار موظفي الشركة، تناول فيها خيانته الزوجية التي أقرّ بها، وختمها بعبارة «أنا ملتزم بالكامل». وجاءت الرسالة بعدما صوّت مجلس الشيوخ الأمريكي بالإجماع يوم الأحد على ثلاثة مشاريع قوانين تتعلق بأمن الذكاء الاصطناعي وأشباه الموصلات، ثم أقرها مجلس النواب بالإجماع يوم الاثنين، وهي الآن في طريقها إلى الرئيس «دونالد ترامب» للتوقيع. وتشمل الحزمة قانون AI Overwatch بشأن صادرات الرقائق إلى الصين، وقانون Chip Security بشأن آليات منع التهريب، وقانون MATCH بشأن معدات تصنيع الرقائق. ودعت وزارة الخارجية الصينية واشنطن إلى التوقف عن تسييس التجارة، وقالت إن بكين ستحمي مصالحها. وتواجه NVIDIA و«هوانغ» اتهامات بالسماح بوصول التقنية إلى الصين، وهي اتهامات تنفيها بكين.",
    "excerpt": "Embattled technology boss tries to reassure staff"
+  },
+  {
+   "id": "03f0f5320e88",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "education",
+   "published": "2026-12-21T19:30:00+00:00",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "title_ar": "Anthropic تطلق نموذجَي Sonnet وOpus الجديدين بمهارات ثلاثية الأبعاد محسّنة",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "summary_en": "On Monday, Anthropic updated its Sonnet and Opus models to version 5.6, roughly three months after the 5.5 versions arrived in September. The company says the models focus on business skills such as coding and legal work and score significantly higher on related benchmarks than their predecessors. Safeguards are strengthened for tasks involving cybersecurity, biology, cryptography research and LLM pre-training, and pricing stays the same. A new 3D Build artifact lets Claude generate a 3D model that can be edited, shared or exported to a standalone CAD program. Unity Technologies used a pre-release Opus 5.6 to build a real-time model of its Montreal office. The article notes that the development could concern CAD software firms like Autodesk, though how it compares with specialised software remains to be seen.",
+   "summary_ar": "حدّثت Anthropic يوم الاثنين نموذجيها Sonnet وOpus إلى الإصدار 5.6، بعد نحو ثلاثة أشهر من صدور الإصدارين 5.5 في سبتمبر. وتفيد الشركة بأن النموذجين يركزان على مهارات الأعمال مثل البرمجة والعمل القانوني، وأنهما حققا درجات أعلى بكثير من سابقيهما في الاختبارات المرجعية ذات الصلة. كما عُززت الضمانات للمهام المتعلقة بالأمن السيبراني والأحياء وأبحاث التشفير والتدريب الأولي للنماذج اللغوية الكبيرة، مع بقاء الأسعار كما هي. ويضيف الإصداران أداة جديدة تسمى 3D Build تتيح لـ Claude إنشاء نموذج ثلاثي الأبعاد يمكن تعديله ومشاركته أو تصديره إلى برنامج CAD مستقل. واستخدمت Unity Technologies نسخة تجريبية من Opus 5.6 لبناء نموذج فوري لمكتبها في مونتريال. ويشير المقال إلى أن ذلك قد يثير قلق شركات برمجيات التصميم مثل Autodesk، لكن مقارنته بالبرامج المتخصصة ما زالت غير واضحة.",
+   "excerpt": "Pricing will remain the same for both models."
   },
   {
    "id": "142a1f058bc8",
@@ -3837,6 +3991,20 @@
    "summary_en": "Commerce Secretary Howard Lutnick faced a three-hour hearing before a bipartisan Senate panel over the suspected smuggling of advanced Nvidia chips into China. Senators criticised his department for apparently failing to stop the smuggling sooner and for waiting until November 2026 to add Megaspeed, a company formerly tied to Alice Huang, to the Entity List. Lutnick denied missteps, blamed the trade team of Scott Bessent and Jamieson Greer for the delay, and said some smuggling cannot be prevented on the agency's current budget. Sen. Elizabeth Warren accused him of pointing fingers at others. US officials have warned that giving China the most advanced AI chips could help it catch up in the AI race.",
    "summary_ar": "خضع وزير التجارة الأمريكي هوارد لوتنيك لجلسة استمرت ثلاث ساعات أمام لجنة من أعضاء مجلس الشيوخ من الحزبين، بشأن الاشتباه في تهريب رقائق NVIDIA المتقدمة إلى الصين. وانتقد الشيوخ وزارته لأنها لم توقف التهريب في وقت أبكر على ما يبدو، ولأنها انتظرت حتى نوفمبر 2026 لإضافة شركة Megaspeed، التي كانت مرتبطة بأليس هوانغ، إلى قائمة الكيانات. ونفى لوتنيك ارتكاب أخطاء، وحمّل فريق التجارة المكوّن من سكوت بيسنت وجاميسون غرير مسؤولية التأخير، وقال إن قدراً من التهريب لا يمكن منعه بميزانية الوزارة الحالية. واتهمته السيناتورة إليزابيث وارن بإلقاء اللوم على الآخرين. وكان مسؤولون أمريكيون قد حذروا من أن منح الصين أحدث رقائق الذكاء الاصطناعي قد يساعدها على اللحاق بالركب في سباق الذكاء الاصطناعي.",
    "excerpt": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat."
+  },
+  {
+   "id": "b5db69034a8d",
+   "source": "ars-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "business",
+   "published": "2026-12-17T21:45:45+00:00",
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "title_ar": "بحسب تقارير، OpenAI تؤجل إطلاق مكبّر الصوت الذكي بينما تدرس استخدامه المحتمل في الأعمال",
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "summary_en": "OpenAI has delayed its smart speaker, according to a report from The Information that cites an anonymous source. The device was earlier reported to arrive in February 2027, but the release is now said to be pushed to March or April at the earliest, with one source linking the delay to supply chain complexities. Bloomberg previously reported that the speaker would be doughnut-shaped, battery-powered and priced above $300. The report adds that Sam Altman and Greg Brockman have pushed staff to speed up the launch, and that Brockman wants at least one business-focused application. It also describes tension between OpenAI's devices division and other teams, while Apple is suing OpenAI over hardware trade secrets.",
+   "summary_ar": "أجّلت OpenAI إطلاق مكبّر الصوت الذكي الخاص بها، بحسب تقرير لموقع The Information نقل عن مصدر مجهول. كان التقرير السابق يشير إلى وصول الجهاز في فبراير 2027، لكن الموعد صار الآن مارس أو أبريل في أبكر تقدير، وربط أحد المصادر التأخير بتعقيدات في سلسلة التوريد. وكانت Bloomberg قد ذكرت سابقاً أن المكبّر سيكون على شكل كعكة دائرية، ويعمل بالبطارية، ويتجاوز سعره 300 دولار. ويضيف التقرير أن سام ألتمان وغريغ بروكمان دفعا الموظفين إلى تسريع الإطلاق، وأن بروكمان يريد أن يدعم الجهاز تطبيقاً واحداً على الأقل موجهاً للأعمال. كما يصف توتراً بين قسم الأجهزة في OpenAI وفرق أخرى، في وقت ترفع فيه Apple دعوى ضد OpenAI بشأن أسرار تجارية متعلقة بالأجهزة.",
+   "excerpt": "OpenAI canceled plans to unveil the gadget this year."
   },
   {
    "id": "50039861c5cd",

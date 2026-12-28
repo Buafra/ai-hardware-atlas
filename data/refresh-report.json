@@ -1,30 +1,17 @@
 {
-  "at": "2026-12-27T17:04:48+00:00",
+  "at": "2026-12-28T02:12:45+00:00",
   "health": {
-    "successful_sources": 293,
-    "failed_sources": 3,
+    "successful_sources": 290,
+    "failed_sources": 6,
     "attempted_sources": 296
   },
   "changes": [],
-  "review": [
-    {
-      "url": "https://forums.developer.nvidia.com/t/introducing-the-jetson-orin-nx-series-and-jetson-agx-orin-developer-kit-availability/209139",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-12-27T17:04:48+00:00"
-    },
-    {
-      "url": "https://forums.developer.nvidia.com/t/jetson-orin-modules-and-developer-kit-announcements/209137",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-12-27T17:04:48+00:00"
-    },
-    {
-      "url": "https://forums.developer.nvidia.com/t/release-date-for-jetson-agx-orin-64gb-developer-kit/254524",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-12-27T17:04:48+00:00"
-    }
-  ],
+  "review": [],
   "errors": {
     "https://developer.nvidia.com/embedded/develop/roadmap": "ValueError: Source incomplete or blocked",
+    "https://forums.developer.nvidia.com/t/introducing-the-jetson-orin-nx-series-and-jetson-agx-orin-developer-kit-availability/209139": "HTTPError 403: Forbidden",
+    "https://forums.developer.nvidia.com/t/jetson-orin-modules-and-developer-kit-announcements/209137": "HTTPError 403: Forbidden",
+    "https://forums.developer.nvidia.com/t/release-date-for-jetson-agx-orin-64gb-developer-kit/254524": "HTTPError 403: Forbidden",
     "https://www.nvidia.com/en-us/data-center/dgx-h200.md": "ValueError: Unsupported source response",
     "https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/282577/geforce-rtx-2080-ti-availability-update/": "ValueError: Source incomplete or blocked"
   },
