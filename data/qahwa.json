@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T07:45:00+04:00",
+  "generated_at": "2026-12-28T08:03:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15617,6 +15617,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-28T07:45:00+04:00",
       "cover": "images/qahwa/week-11-day-77--3-quiz-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-79--1-learn-lesson-57",
+      "kind": "lesson",
+      "lesson": 57,
+      "code": "L57",
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "Customer replies that still sound like you",
+        "ar": "ردود العملاء بصوتك أنت"
+      },
+      "summary": {
+        "en": "Paste ten real replies you have already sent and ask for the rules of how you write: how long, how formal, do you open with the name, do you apologize first. Save those rules in a file and reuse them.",
+        "ar": "الصق عشرة ردود حقيقية سبق أن أرسلتها، واطلب قواعد طريقتك في الكتابة: الطول، ودرجة الرسمية، وهل تبدأ بالاسم، وهل تعتذر أولاً. ثم احفظ تلك القواعد في ملف وأعد استخدامها."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Faster replies ==in your own voice==",
+            "body": "Your customers can tell. Here is how to keep the voice and lose the typing."
+          },
+          "ar": {
+            "title": "ردود أسرع ==بصوتك أنت==",
+            "body": "عملاؤك يميّزون الفرق. وهكذا تحتفظ بالصوت وتتخلّص من الكتابة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Teach it your voice from your own replies",
+            "body": "Paste ten real replies you have already sent and ask for ==the rules of how you write==: how long, how formal, do you open with the name, do you apologize first. Save those rules in a file and reuse them."
+          },
+          "ar": {
+            "title": "علّمه صوتك من ردودك أنت",
+            "body": "الصق عشرة ردود حقيقية سبق أن أرسلتها، واطلب ==قواعد طريقتك في الكتابة==: الطول، ودرجة الرسمية، وهل تبدأ بالاسم، وهل تعتذر أولاً. ثم احفظ تلك القواعد في ملف وأعد استخدامها."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "It drafts. You send.",
+            "body": "Every reply arrives in your hand first. ==A customer message is not a place to find out what it would have written==, and the thirty seconds you spend reading is the whole reason this is safe."
+          },
+          "ar": {
+            "title": "هو يكتب المسودة، وأنت ترسل",
+            "body": "كل ردّ يصل إلى يدك أولاً. ==ورسالة العميل ليست المكان الذي تكتشف فيه ما كان سيكتبه==، والثلاثون ثانية التي تقرأ فيها هي سبب أمان هذا كله."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Never let it invent a policy",
+            "body": "Refunds, delivery dates, warranty, exceptions — ==paste your written answers in and tell it to use only those==. A plausible sentence about your return policy is not your return policy, and the customer will hold you to it."
+          },
+          "ar": {
+            "title": "لا تدعه يخترع سياسة",
+            "body": "الاسترجاع، ومواعيد التوصيل، والضمان، والاستثناءات — ==الصق إجاباتك المكتوبة واطلب منه ألا يستخدم غيرها==. فجملة معقولة عن سياسة الإرجاع ليست سياسة الإرجاع، والعميل سيحاسبك عليها."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "An angry message gets a slow reply",
+            "body": "Complaints are the one place speed hurts. Let it draft, then ==read it twice and remove every defensive line==. A fast wrong answer to an upset customer costs more than an hour of silence."
+          },
+          "ar": {
+            "title": "الرسالة الغاضبة تستحق ردّاً بطيئاً",
+            "body": "الشكاوى هي الموضع الوحيد الذي تضرّ فيه السرعة. دعه يكتب المسودة، ثم ==اقرأها مرتين واحذف كل سطر دفاعي==. فالجواب السريع الخطأ لعميل غاضب أغلى من ساعة صمت."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Strip the customer out first",
+            "body": "Names, numbers, addresses and order details do not need to be in the chat for the draft to work. ==Replace them with [name] and [order]== — the rule from Lesson 21, applied to somebody else's data instead of your own."
+          },
+          "ar": {
+            "title": "جرّد الرسالة من بيانات العميل أولاً",
+            "body": "الأسماء والأرقام والعناوين وتفاصيل الطلب لا تحتاج أن تكون في المحادثة ليعمل الردّ. ==استبدلها بـ [الاسم] و[الطلب]== — وهي قاعدة الدرس 21 مطبَّقة على بيانات غيرك لا بياناتك."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "The regular notices ==when the greeting changes==",
+            "body": "They cannot tell you what is different. They can tell you somebody else is behind the counter."
+          },
+          "ar": {
+            "title": "الزبون الدائم يلاحظ ==تغيّر التحية==",
+            "body": "لا يستطيع أن يقول لك ما الذي اختلف. لكنه يستطيع أن يقول إن أحداً آخر خلف الطاولة."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "A faster reply is always a better reply.",
+            "fact": "For a complaint, accuracy beats speed. The fast wrong answer is the one that gets screenshotted."
+          },
+          "ar": {
+            "myth": "الردّ الأسرع هو الأفضل دائماً.",
+            "fact": "في الشكوى، الدقة أهم من السرعة. فالجواب السريع الخطأ هو الذي يُلتقط له تصوير شاشة."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Here are ten replies I have written to customers: [paste them]. Describe my tone as five rules, then use those rules to draft a reply to this message: [paste the message]."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "هذه عشرة ردود كتبتها لعملائي: [الصقها]. صِف نبرتي في خمس قواعد، ثم استخدم تلك القواعد لكتابة مسودة ردّ على هذه الرسالة: [الصق الرسالة]."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Your voice, your policy — ==and your send button=="
+          },
+          "ar": {
+            "title": "صوتك وسياستك — ==وزرّ الإرسال بيدك=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Here are ten replies I have written to customers: [paste them]. Describe my tone as five rules, then use those rules to draft a reply to this message: [paste the message].",
+        "ar": "هذه عشرة ردود كتبتها لعملائي: [الصقها]. صِف نبرتي في خمس قواعد، ثم استخدم تلك القواعد لكتابة مسودة ردّ على هذه الرسالة: [الصق الرسالة].",
+        "code": "L57"
+      },
+      "permalink": "https://www.instagram.com/p/DhemZrQFu-3/",
+      "published_at": "2026-12-28T08:03:00+04:00",
+      "cover": "images/qahwa/week-12-day-79--1-learn-lesson-57.webp",
       "related_concepts": []
     }
   ]
