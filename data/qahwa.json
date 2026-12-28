@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T08:03:00+04:00",
+  "generated_at": "2026-12-28T19:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15752,6 +15752,42 @@
       "permalink": "https://www.instagram.com/p/DhemZrQFu-3/",
       "published_at": "2026-12-28T08:03:00+04:00",
       "cover": "images/qahwa/week-12-day-79--1-learn-lesson-57.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-78--3-check-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "Batching a month makes an account sound robotic.",
+        "ar": "تجهيز شهر دفعةً يجعل الحساب يبدو آلياً."
+      },
+      "summary": {
+        "en": "Myth or fact?",
+        "ar": "خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "en": {
+            "title": "Batching a month makes an account ==sound robotic.==",
+            "hint": "Vote",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "تجهيز شهر دفعةً يجعل الحساب ==يبدو آلياً.==",
+            "hint": "صوّت",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-28T19:45:00+04:00",
+      "cover": "images/qahwa/week-12-day-78--3-check-story.webp",
       "related_concepts": []
     }
   ]
