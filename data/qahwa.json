@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T19:45:00+04:00",
+  "generated_at": "2026-12-28T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15582,6 +15582,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-27T19:45:00+04:00",
       "cover": "images/qahwa/week-11-day-77--3-quiz-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-11-day-77--3-quiz-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 11,
+      "topic": "quiz",
+      "title": {
+        "en": "Which of these should an agent never do on its own?",
+        "ar": "أي هذه لا يفعله الوكيل وحده أبداً؟"
+      },
+      "summary": {
+        "en": "Answer: Which one stays in your hands?",
+        "ar": "الجواب: أيها يبقى في يدك؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "answer",
+          "en": {
+            "title": "Which of these should an agent ==never do on its own?==",
+            "body": "Answer: Sending mail in your name ✅ Sorting a folder and summarizing a report are both reversible — you can read them and fix them. A sent message cannot be unsent, so that step stays on your hand."
+          },
+          "ar": {
+            "title": "أي هذه ==لا يفعله الوكيل وحده أبداً؟==",
+            "body": "الجواب: إرسال بريد باسمك ✅ ترتيب مجلد وتلخيص تقرير كلاهما قابل للتراجع — تستطيع قراءته وإصلاحه. أما الرسالة المُرسَلة فلا تُستردّ، فتبقى تلك الخطوة في يدك."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-28T07:45:00+04:00",
+      "cover": "images/qahwa/week-11-day-77--3-quiz-story-answer.webp",
       "related_concepts": []
     }
   ]
