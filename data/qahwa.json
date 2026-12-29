@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T08:03:00+04:00",
+  "generated_at": "2026-12-29T19:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15958,6 +15958,42 @@
       "permalink": "https://www.instagram.com/p/DhhLNU6lslb/",
       "published_at": "2026-12-29T08:03:00+04:00",
       "cover": "images/qahwa/week-12-day-80--1-learn-lesson-58.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-79--3-check-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "A faster reply is always a better reply.",
+        "ar": "الردّ الأسرع هو الأفضل دائماً."
+      },
+      "summary": {
+        "en": "Myth or fact?",
+        "ar": "خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "en": {
+            "title": "A faster reply is ==always a better reply.==",
+            "hint": "Vote",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "الردّ الأسرع هو ==الأفضل دائماً.==",
+            "hint": "صوّت",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-29T19:45:00+04:00",
+      "cover": "images/qahwa/week-12-day-79--3-check-story.webp",
       "related_concepts": []
     }
   ]
