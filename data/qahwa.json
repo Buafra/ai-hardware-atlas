@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T07:45:00+04:00",
+  "generated_at": "2026-12-29T08:03:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15823,6 +15823,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-29T07:45:00+04:00",
       "cover": "images/qahwa/week-12-day-78--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-80--1-learn-lesson-58",
+      "kind": "lesson",
+      "lesson": 58,
+      "code": "L58",
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "Product descriptions and photos, honestly",
+        "ar": "وصف المنتج وصوره بصدق"
+      },
+      "summary": {
+        "en": "Size, material, weight, what is in the box, how it is cleaned. Paste the real facts and tell it to use only those — then ask it what a buyer would still want to know. That gap list is worth more than the paragraph.",
+        "ar": "المقاس، والخامة، والوزن، وما في العلبة، وطريقة التنظيف. الصق الحقائق واطلب منه ألا يستخدم غيرها، ثم اسأله ماذا سيبقى المشتري يريد معرفته. فقائمة النواقص تلك أثمن من الفقرة نفسها."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Describe it well, ==describe it true==",
+            "body": "A description that oversells is a refund with extra steps."
+          },
+          "ar": {
+            "title": "صِفه جيداً، ==وصِفه بصدق==",
+            "body": "الوصف المبالِغ استرجاعٌ بخطوات إضافية."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Give it the facts, not the feeling",
+            "body": "Size, material, weight, what is in the box, how it is cleaned. ==Paste the real facts and tell it to use only those== — then ask it what a buyer would still want to know. That gap list is worth more than the paragraph."
+          },
+          "ar": {
+            "title": "أعطه الحقائق لا الإحساس",
+            "body": "المقاس، والخامة، والوزن، وما في العلبة، وطريقة التنظيف. ==الصق الحقائق واطلب منه ألا يستخدم غيرها==، ثم اسأله ماذا سيبقى المشتري يريد معرفته. فقائمة النواقص تلك أثمن من الفقرة نفسها."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "It will fill a gap if you leave one",
+            "body": "Leave the material out and a confident sentence appears about premium cotton. ==An invented spec is still on your page==, in your name, and a buyer who measures it will say so publicly."
+          },
+          "ar": {
+            "title": "سيملأ أي فراغ تتركه",
+            "body": "اترك الخامة ناقصة فتظهر جملة واثقة عن قطن فاخر. ==والمواصفة المخترَعة تبقى على صفحتك== وباسمك، والمشتري الذي يقيسها سيقول ذلك على الملأ."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Fix the photo, do not replace the product",
+            "body": "Straightening, brightening and cleaning the background are photography. ==Generating a picture of a product that does not look like yours is a different thing== — the buyer opens the box and compares."
+          },
+          "ar": {
+            "title": "عالِج الصورة، ولا تستبدل المنتج",
+            "body": "التعديل والإضاءة وتنظيف الخلفية تصوير. ==أما توليد صورة لمنتج لا يشبه منتجك فشيء آخر== — فالمشتري يفتح العلبة ويقارن."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Generated images have a place — a small one",
+            "body": "A banner, a mood, an illustration beside the text: fine, and labelled. ==The photo the buyer decides from should be the real object==, shot on a phone on a clean table if that is what you have."
+          },
+          "ar": {
+            "title": "للصور المولَّدة مكان — صغير",
+            "body": "بانر، أو جوّ عام، أو رسم بجانب النص: لا بأس، مع الإفصاح. ==أما الصورة التي يقرّر المشتري بناءً عليها فينبغي أن تكون الشيء الحقيقي==، ولو بهاتف على طاولة نظيفة إن كان ذلك ما تملك."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "The test before you publish",
+            "body": "Read it as the customer who already paid. ==Would they feel the page was honest?== If any line would make them feel tricked when the box opens, that line costs more than it earns."
+          },
+          "ar": {
+            "title": "الاختبار قبل النشر",
+            "body": "اقرأه بعين العميل الذي دفع بالفعل. ==هل سيشعر أن الصفحة كانت صادقة؟== فأي سطر يجعله يشعر بالخداع عند فتح العلبة يكلّفك أكثر مما يكسب."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "Photograph ==the cup you actually serve==",
+            "body": "The poster with the perfect foam brings people in once. The cup on the table decides whether they come back."
+          },
+          "ar": {
+            "title": "صوّر ==الفنجان الذي تقدّمه فعلاً==",
+            "body": "الملصق ذو الرغوة المثالية يجلب الناس مرة. أما الفنجان على الطاولة فهو الذي يقرّر إن كانوا سيعودون."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "A generated photo of my product is just better lighting.",
+            "fact": "Better lighting on the real photo is better lighting. A generated image is a picture of something that does not exist — and the buyer compares it with the box."
+          },
+          "ar": {
+            "myth": "الصورة المولَّدة لمنتجي مجرد إضاءة أفضل.",
+            "fact": "الإضاءة الأفضل على الصورة الحقيقية هي الإضاءة الأفضل. أما الصورة المولَّدة فصورة لشيء غير موجود — والمشتري يقارنها بالعلبة."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Here are the real facts about my product: [paste them]. Write a 60-word description using only these facts, then list every question a buyer would ask that these facts do not answer."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "هذه حقائق منتجي الحقيقية: [الصقها]. اكتب وصفاً في ستين كلمة من هذه الحقائق وحدها، ثم اذكر كل سؤال سيسأله المشتري ولا تجيب عنه هذه الحقائق."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Real photo, ==real specs, labelled art=="
+          },
+          "ar": {
+            "title": "صورة حقيقية، ==ومواصفات حقيقية، ورسم مُفصَح عنه=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Here are the real facts about my product: [paste them]. Write a 60-word description using only these facts, then list every question a buyer would ask that these facts do not answer.",
+        "ar": "هذه حقائق منتجي الحقيقية: [الصقها]. اكتب وصفاً في ستين كلمة من هذه الحقائق وحدها، ثم اذكر كل سؤال سيسأله المشتري ولا تجيب عنه هذه الحقائق.",
+        "code": "L58"
+      },
+      "permalink": "https://www.instagram.com/p/DhhLNU6lslb/",
+      "published_at": "2026-12-29T08:03:00+04:00",
+      "cover": "images/qahwa/week-12-day-80--1-learn-lesson-58.webp",
       "related_concepts": []
     }
   ]
