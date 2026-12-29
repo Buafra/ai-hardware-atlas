@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T19:45:00+04:00",
+  "generated_at": "2026-12-29T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15788,6 +15788,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-28T19:45:00+04:00",
       "cover": "images/qahwa/week-12-day-78--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-78--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "Batching a month makes an account sound robotic.",
+        "ar": "تجهيز شهر دفعةً يجعل الحساب يبدو آلياً."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "Batching a month makes an account ==sound robotic.==",
+            "body": "Answer: Myth ❌ What sounds robotic is publishing the first draft. Batch the ideas, write the opening lines yourself, and leave a third of the month for what actually happens."
+          },
+          "ar": {
+            "title": "تجهيز شهر دفعةً يجعل الحساب ==يبدو آلياً.==",
+            "body": "الجواب: خرافة ❌ ما يبدو آلياً هو نشر المسودة الأولى. جهّز الأفكار دفعةً، واكتب السطور الافتتاحية بنفسك، واترك ثلث الشهر لما يحدث فعلاً."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-29T07:45:00+04:00",
+      "cover": "images/qahwa/week-12-day-78--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
