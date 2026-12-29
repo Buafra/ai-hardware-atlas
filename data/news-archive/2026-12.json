@@ -3,6 +3,20 @@
  "policy_version": 1,
  "items": [
   {
+   "id": "b06ac7aa91f4",
+   "source": "thenational",
+   "lang": "en",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-12-28T19:07:32+00:00",
+   "title": "China says stronger US chip and AI export laws would be 'detrimental' to bilateral ties",
+   "title_ar": "الصين تقول إن تشديد الولايات المتحدة قوانين تصدير الرقائق والذكاء الاصطناعي سيكون «ضاراً» بالعلاقات الثنائية",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan/",
+   "summary_en": "China says US legislation tightening chip and AI exports is detrimental to bilateral ties. President Donald Trump said on Sunday he would neither sign nor veto the three bills passed by Congress, citing fears of serious damage to relations with China, so they will take effect. They are the AI Overwatch Act, the Chip Security Act and the Match Act. China's foreign ministry spokeswoman Mao Ning said the measures depart from the understanding between Trump and Xi Jinping, and warned of resolute countermeasures if they are fully enforced. Analysts differed: Chris McGuire criticised Trump's approach, while Mark MacCarthy argued export controls could push China to invest more in its own chip manufacturing.",
+   "summary_ar": "قالت الصين إن التشريعات الأميركية التي تشدد قيود تصدير الرقائق والذكاء الاصطناعي تضر بالعلاقات الثنائية. وكان الرئيس «دونالد ترامب» قد أعلن يوم الأحد أنه لن يوقّع مشاريع القوانين الثلاثة التي أقرها الكونغرس ولن يستخدم حق النقض ضدها، خشية إلحاق ضرر جسيم بالعلاقة مع الصين، وبذلك ستدخل حيز التنفيذ. وتشمل هذه المشاريع AI Overwatch Act وChip Security Act وMatch Act. وقالت المتحدثة باسم الخارجية الصينية «ماو نينغ» إن هذه الإجراءات تخالف التفاهم بين ترامب و«شي جين بينغ»، وحذرت من ردٍّ حازم إذا طُبقت بالكامل. وتباينت آراء الخبراء، إذ انتقد «كريس ماكغواير» موقف ترامب، بينما رأى «مارك ماكارثي» أن القيود قد تدفع الصين إلى زيادة استثماراتها في تصنيع الرقائق محلياً.",
+   "excerpt": "President Donald Trump says he won't sign recently passed laws, but won't veto them either"
+  },
+  {
    "id": "2458198ad5f7",
    "source": "alittihad-feed",
    "lang": "ar",
@@ -1555,6 +1569,20 @@
    "summary_en": null,
    "summary_ar": null,
    "excerpt": "بعد مرور نحو ألفي عام على ثوران بركان فيزوف الذي دمّر مدينتي بومبي وهيركولانيوم الرومانيتين، بدأت كلمات مخطوطة قديمة تعو"
+  },
+  {
+   "id": "bb5b5535dff8",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-12-22T15:00:00+00:00",
+   "title": "Are we in the middle of the next crypto war?",
+   "title_ar": "هل نحن في خضم حرب العملات المشفرة القادمة؟",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "summary_en": "A dispute over who controls encryption has resurfaced, driven by recent events involving major AI labs and the US government. After a Dec. 2 NSA alert about AI advances in mathematics, OpenAI and Anthropic said on Dec. 5 that their frontier models had found previously unknown weaknesses in a widely used form of encryption, later identified as elliptic curve encryption. On Dec. 8 the two labs said they had limited access to their powerful cryptanalysis tools to a small group of insiders and the government, and nearly 300 cryptographers signed an open letter on Dec. 11 urging them to reverse course. Critics such as Paul Grubbs and Christopher Soghoian accuse the NSA of seeking power and money, noting that Congress added $2 billion for the agency to respond to AI threats. TechCrunch contacted the NSA, Anthropic and OpenAI for comment.",
+   "summary_ar": "عاد الجدل حول من يتحكم في التشفير إلى الواجهة بسبب تطورات حديثة تشمل كبرى مختبرات الذكاء الاصطناعي والحكومة الأمريكية. فبعد تنبيه أصدرته وكالة الأمن القومي في 2 ديسمبر عن تقدم الذكاء الاصطناعي في الرياضيات، أعلنت OpenAI وAnthropic في 5 ديسمبر أن نماذجهما المتقدمة اكتشفت نقاط ضعف رياضية غير معروفة في شكل واسع الاستخدام من التشفير، تبيّن لاحقاً أنه التشفير بالمنحنيات الإهليلجية. وفي 8 ديسمبر قالت الشركتان إنهما قصرتا الوصول إلى أدوات تحليل التشفير القوية على مجموعة صغيرة من المطلعين والحكومة، ووقّع نحو 300 من خبراء التشفير رسالة مفتوحة في 11 ديسمبر يطالبون فيها بالتراجع عن ذلك. ويتهم منتقدون مثل «بول غربس» و«كريستوفر سوغويان» وكالة الأمن القومي بالسعي إلى النفوذ والمال، مشيرين إلى أن الكونغرس أضاف ملياري دولار للوكالة للتصدي لتهديدات الذكاء الاصطناعي. وتواصلت TechCrunch مع الوكالة وAnthropic وOpenAI للحصول على تعليق.",
+   "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
   },
   {
    "id": "c4ac2e967f3d",
@@ -3725,6 +3753,20 @@
    "summary_en": "The Register reports that open-weight models perform as well as frontier large language models at diagnosing outages. According to the short description, LLMs are far better at pinpointing problems when the relevant clues are already in their context.",
    "summary_ar": "تفيد «ذا ريجستر» بأن النماذج المفتوحة الأوزان تضاهي النماذج اللغوية الكبيرة الرائدة في تشخيص انقطاعات الخدمة. ووفق الوصف المختصر، تكون هذه النماذج أفضل بكثير في تحديد المشكلات عندما تكون القرائن ذات الصلة موجودة مسبقاً ضمن السياق المتاح لها.",
    "excerpt": "Turns out LLMs are far better at pinning down problems when the clues are already in context"
+  },
+  {
+   "id": "7ce5239169bd",
+   "source": "google-research",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-18T19:40:00+00:00",
+   "title": "Mathematical proof discovery with Gemini",
+   "title_ar": "اكتشاف البراهين الرياضية باستخدام Gemini",
+   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+   "summary_en": "Google Research's Cogentic team, in a post by Aranyak Mehta, reports recent milestones in mathematical proof discovery using Gemini models, including Gemini 4 Argon, Gemini 4 Carbon and Gemini 4 Neon. The results span number theory, algorithmic economics, game theory, learning theory, combinatorics and complexity. They were produced with Cogentic, a multi-agent system that starts from a problem statement and coordinates specialized AI agents to discover, stress-test, refine and formalize research-level proofs. The team says it has moved from narrower open questions to decades-old barriers, and that the results are either verified by human experts or machine-checked end to end in Lean 4. It invites the research community to explore its catalog of results on its website.",
+   "summary_ar": "يعرض فريق Cogentic في Google Research، في مقال لـ«أرانياك ميهتا»، إنجازات حديثة في اكتشاف البراهين الرياضية باستخدام نماذج Gemini، ومنها Gemini 4 Argon وGemini 4 Carbon وGemini 4 Neon. وتغطي النتائج نظرية الأعداد والاقتصاد الخوارزمي ونظرية الألعاب ونظرية التعلم والتوافقيات والتعقيد. وتحققت هذه النتائج بفضل Cogentic، وهو نظام متعدد الوكلاء ينطلق من صياغة المسألة وينسق بين وكلاء ذكاء اصطناعي متخصصين لاكتشاف براهين بمستوى البحث العلمي واختبارها وتحسينها وصياغتها صورياً. ويقول الفريق إنه انتقل من مسائل مفتوحة أضيق نطاقاً إلى عقبات عمرها عقود، وإن النتائج إما تحقق منها خبراء بشريون وإما جرى التحقق منها آلياً من البداية إلى النهاية في Lean 4. ويدعو الفريق المجتمع البحثي إلى استكشاف فهرس النتائج على موقعه.",
+   "excerpt": null
   },
   {
    "id": "5dff4c69c91a",
