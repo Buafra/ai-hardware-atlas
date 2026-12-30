@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T08:04:00+04:00",
+  "generated_at": "2026-12-30T19:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -16164,6 +16164,42 @@
       "permalink": "https://www.instagram.com/p/Dhjv__wDFtJ/",
       "published_at": "2026-12-30T08:04:00+04:00",
       "cover": "images/qahwa/week-12-day-81--1-learn-lesson-59.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-80--3-check-story",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "A generated product photo is just better lighting.",
+        "ar": "الصورة المولَّدة للمنتج مجرد إضاءة أفضل."
+      },
+      "summary": {
+        "en": "Myth or fact?",
+        "ar": "خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "myth",
+          "en": {
+            "title": "A generated product photo is ==just better lighting.==",
+            "hint": "Vote",
+            "answer": "Answer tomorrow morning"
+          },
+          "ar": {
+            "title": "الصورة المولَّدة للمنتج ==مجرد إضاءة أفضل.==",
+            "hint": "صوّت",
+            "answer": "الجواب صباح الغد"
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-30T19:45:00+04:00",
+      "cover": "images/qahwa/week-12-day-80--3-check-story.webp",
       "related_concepts": []
     }
   ]
