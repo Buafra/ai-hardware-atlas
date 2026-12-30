@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30T02:53:22+00:00",
+  "at": "2026-12-30T17:47:52+00:00",
   "health": {
     "successful_sources": 285,
     "failed_sources": 11,
@@ -10,27 +10,27 @@
     {
       "url": "https://forums.developer.nvidia.com/t/introducing-the-jetson-orin-nx-series-and-jetson-agx-orin-developer-kit-availability/209139",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-12-30T02:53:22+00:00"
+      "at": "2026-12-30T17:47:52+00:00"
     },
     {
       "url": "https://forums.developer.nvidia.com/t/jetson-orin-modules-and-developer-kit-announcements/209137",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-12-30T02:53:22+00:00"
+      "at": "2026-12-30T17:47:52+00:00"
     },
     {
       "url": "https://forums.developer.nvidia.com/t/release-date-for-jetson-agx-orin-64gb-developer-kit/254524",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-12-30T02:53:22+00:00"
+      "at": "2026-12-30T17:47:52+00:00"
     },
     {
-      "url": "https://www.amd.com/en/blogs/2025/amd-radeon-ai-pro-r9700-to-be-available-in-workstation.html",
+      "url": "https://www.amd.com/en/blogs/2025/amd-ryzen-ai-max-395-processor-breakthrough-ai-.html",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-12-30T02:53:22+00:00"
+      "at": "2026-12-30T17:47:52+00:00"
     },
     {
-      "url": "https://www.amd.com/en/blogs/2026/exascale-was-the-beginning-amd-instinct--mi430x-gpus.html",
+      "url": "https://www.amd.com/en/blogs/2026/amd-powers-next-generation-agent-computers-with-new-ryzen-ai-hal.html",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2026-12-30T02:53:22+00:00"
+      "at": "2026-12-30T17:47:52+00:00"
     }
   ],
   "errors": {
@@ -46,16 +46,7 @@
     "https://www.nvidia.com/en-us/data-center/dgx-h200.md": "ValueError: Unsupported source response",
     "https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/282577/geforce-rtx-2080-ti-availability-update/": "ValueError: Source incomplete or blocked"
   },
-  "new_errors": [
-    "https://resources.nvidia.com/en-us-blackwell-architecture/blackwell-ultra-datasheet",
-    "https://resources.nvidia.com/en-us-briefcase-for-datasheets/proviz-rtx-a1000-datasheet",
-    "https://resources.nvidia.com/en-us-briefcase-for-datasheets/rtx-5000-ada-datashe",
-    "https://resources.nvidia.com/en-us-dgx-systems/dgx-b300-datasheet",
-    "https://resources.nvidia.com/en-us-dgx-systems/dgx-h200-datasheet",
-    "https://resources.nvidia.com/en-us-dgx-systems/dgx-rubin-nvl8-datasheet",
-    "https://resources.nvidia.com/en-us-hopper-architecture/nvidia-h100-tensor-c",
-    "https://resources.nvidia.com/en-us-rtx-pro-6000/data-center-datasheet-rtx-pro-4500"
-  ],
+  "new_errors": [],
   "manual_checks": [
     {
       "url": "https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/",
