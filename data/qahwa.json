@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T07:45:00+04:00",
+  "generated_at": "2026-12-30T08:04:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -16029,6 +16029,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-30T07:45:00+04:00",
       "cover": "images/qahwa/week-12-day-79--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-81--1-learn-lesson-59",
+      "kind": "lesson",
+      "lesson": 59,
+      "code": "L59",
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "Invoices, stock and the boring half",
+        "ar": "الفواتير والمخزون والنصف الممل"
+      },
+      "summary": {
+        "en": "Turning a messy list into a tidy table. Drafting the polite third reminder. Sorting expenses into categories. Explaining a term on a form before you sign it — the shape of the work, not the sums.",
+        "ar": "تحويل قائمة فوضوية إلى جدول مرتّب. وكتابة مسودة التذكير الثالث المهذّب. وتصنيف المصروفات إلى أبواب. وشرح مصطلح في نموذج قبل أن توقّعه — شكل العمل لا الأرقام."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "The boring half, ==in half the time==",
+            "body": "It is excellent at the paperwork. It is still bad at the arithmetic."
+          },
+          "ar": {
+            "title": "النصف الممل ==في نصف الوقت==",
+            "body": "ممتاز في الأوراق. وما زال ضعيفاً في الحساب."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "What it is genuinely good at",
+            "body": "Turning a messy list into a tidy table. Drafting the polite third reminder. Sorting expenses into categories. ==Explaining a term on a form before you sign it== — the shape of the work, not the sums."
+          },
+          "ar": {
+            "title": "ما هو بارع فيه فعلاً",
+            "body": "تحويل قائمة فوضوية إلى جدول مرتّب. وكتابة مسودة التذكير الثالث المهذّب. وتصنيف المصروفات إلى أبواب. ==وشرح مصطلح في نموذج قبل أن توقّعه== — شكل العمل لا الأرقام."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Never make it the calculator",
+            "body": "You learned why in Lesson 43: it predicts text, so a long column is a guess that looks like a total. ==Let it write the formula; let the spreadsheet do the sum==, and check one row by hand."
+          },
+          "ar": {
+            "title": "لا تجعله الآلة الحاسبة أبداً",
+            "body": "عرفت السبب في الدرس 43: إنه يتنبأ بالنص، فالعمود الطويل تخمين يشبه المجموع. ==دعه يكتب المعادلة، ودع الجدول يحسب==، وتحقّق من صفّ واحد بيدك."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Build the sheet, not the answer",
+            "body": "Ask for the columns, the formula and the validation rule — then the sheet keeps working next month without asking anyone. ==A tool you build once beats an answer you request twelve times.=="
+          },
+          "ar": {
+            "title": "ابنِ الجدول لا الجواب",
+            "body": "اطلب الأعمدة والمعادلة وقاعدة التحقق — عندها يستمر الجدول في العمل الشهر القادم دون أن يسأل أحداً. ==أداة تبنيها مرة أفضل من جواب تطلبه اثنتي عشرة مرة.=="
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Your books stay the record",
+            "body": "The accounting file is the truth; the chat is a draft beside it. ==Nothing becomes real until it is written back into the system you actually keep== — and that stays your job, for a reason."
+          },
+          "ar": {
+            "title": "دفاترك تبقى هي السجل",
+            "body": "ملف المحاسبة هو الحقيقة، والمحادثة مسودة بجانبه. ==ولا يصير شيء واقعاً حتى يُكتب في النظام الذي تحفظه فعلاً== — وتلك تبقى مهمتك، لسبب وجيه."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Keep the sensitive columns out",
+            "body": "Bank details, full card numbers, national IDs and customer addresses do not belong in a general chat window. ==Paste the shape of the table, not the live data==, and put the real values in yourself."
+          },
+          "ar": {
+            "title": "أبقِ الأعمدة الحساسة خارجاً",
+            "body": "بيانات البنك، وأرقام البطاقات كاملة، والهويات، وعناوين العملاء، لا مكان لها في نافذة محادثة عامة. ==الصق شكل الجدول لا البيانات الحية==، وأدخِل القيم الحقيقية بنفسك."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "The till is ==not the barista's memory==",
+            "body": "They can tell you roughly how the day went. The drawer is what you count at closing."
+          },
+          "ar": {
+            "title": "الصندوق ==ليس ذاكرة الباريستا==",
+            "body": "يستطيع أن يخبرك كيف كان اليوم تقريباً. أما الدرج فهو ما تعدّه عند الإغلاق."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "It can do my accounts.",
+            "fact": "It can build the sheet, write the formula and explain the terms. The arithmetic belongs to the spreadsheet, and the responsibility stays with you."
+          },
+          "ar": {
+            "myth": "يستطيع أن يمسك حساباتي.",
+            "fact": "يستطيع بناء الجدول وكتابة المعادلة وشرح المصطلحات. أما الحساب فللجدول، والمسؤولية تبقى عليك."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Turn this expense list into a table with a category column, then give me the formula that totals each category — do not add the numbers yourself: [paste it]."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "حوّل قائمة المصروفات هذه إلى جدول فيه عمود للتصنيف، ثم أعطني المعادلة التي تجمع كل تصنيف — ولا تجمع الأرقام بنفسك: [الصقها]."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "It writes the formula — ==the sheet does the sum=="
+          },
+          "ar": {
+            "title": "هو يكتب المعادلة — ==والجدول يحسب=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Turn this expense list into a table with a category column, then give me the formula that totals each category — do not add the numbers yourself: [paste it].",
+        "ar": "حوّل قائمة المصروفات هذه إلى جدول فيه عمود للتصنيف، ثم أعطني المعادلة التي تجمع كل تصنيف — ولا تجمع الأرقام بنفسك: [الصقها].",
+        "code": "L59"
+      },
+      "permalink": "https://www.instagram.com/p/Dhjv__wDFtJ/",
+      "published_at": "2026-12-30T08:04:00+04:00",
+      "cover": "images/qahwa/week-12-day-81--1-learn-lesson-59.webp",
       "related_concepts": []
     }
   ]
