@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T19:45:00+04:00",
+  "generated_at": "2026-12-30T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -15994,6 +15994,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-29T19:45:00+04:00",
       "cover": "images/qahwa/week-12-day-79--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-79--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "A faster reply is always a better reply.",
+        "ar": "الردّ الأسرع هو الأفضل دائماً."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "A faster reply is ==always a better reply.==",
+            "body": "Answer: Myth ❌ For a complaint, accuracy beats speed. Let it draft, read it twice, cut the defensive lines — then send."
+          },
+          "ar": {
+            "title": "الردّ الأسرع هو ==الأفضل دائماً.==",
+            "body": "الجواب: خرافة ❌ في الشكوى، الدقة أهم من السرعة. دعه يكتب المسودة، واقرأها مرتين، واحذف السطور الدفاعية — ثم أرسل."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-30T07:45:00+04:00",
+      "cover": "images/qahwa/week-12-day-79--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
