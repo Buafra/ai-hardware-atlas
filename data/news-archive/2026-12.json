@@ -3,6 +3,20 @@
  "policy_version": 1,
  "items": [
   {
+   "id": "179505a565f1",
+   "source": "gn-uae",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-29T09:33:51+00:00",
+   "title": "Road closed on New Year’s Eve? Dubai’s new AI system could find you another route",
+   "title_ar": "الطريق مغلق ليلة رأس السنة؟ نظام ذكاء اصطناعي جديد في دبي قد يجد لك مساراً آخر",
+   "url": "https://gulfnews.com/uae/transport/road-closed-on-new-years-eve-dubais-new-ai-system-could-find-you-another-route-1.500799353",
+   "summary_en": "Dubai's Roads and Transport Authority (RTA) will use new artificial intelligence systems to manage traffic during the New Year's Eve celebrations welcoming 2027. According to the report, the systems will predict traffic changes, suggest diversions if an accident or road closure occurs, adjust signals and display directions on electronic road signs. Mohammed Al Ali of the RTA's Enterprise Command and Control Centre said a new innovation laboratory lets officials anticipate conditions rather than react afterwards, reducing manual intervention and response times. Plans were drawn up with Dubai Police and other agencies using data from past events. The centre has access to more than 10,000 cameras and processes over four billion data points daily.",
+   "summary_ar": "ستعتمد هيئة الطرق والمواصلات في دبي على أنظمة جديدة للذكاء الاصطناعي لإدارة حركة المرور خلال احتفالات ليلة رأس السنة لاستقبال عام 2027. ووفق التقرير، ستتوقع هذه الأنظمة تغيرات حركة السير، وتقترح مسارات بديلة عند وقوع حادث أو إغلاق طريق، وتضبط الإشارات المرورية، وتعرض التوجيهات على اللوحات الإلكترونية. وقال محمد العلي من مركز القيادة والتحكم المؤسسي في الهيئة إن مختبراً جديداً للابتكار يتيح للمسؤولين استباق التغيرات بدلاً من الاستجابة لها بعد وقوعها، مما يقلل التدخل اليدوي وزمن الاستجابة. وأُعدّت الخطط بالتنسيق مع شرطة دبي وجهات حكومية أخرى اعتماداً على بيانات احتفالات سابقة. ويتيح المركز الوصول إلى أكثر من 10 آلاف كاميرا ويعالج أكثر من أربعة مليارات نقطة بيانات يومياً.",
+   "excerpt": "Dubai will use AI to predict traffic, recommend alternative routes and adjust traffic signals during New Year’s Eve celebrations."
+  },
+  {
    "id": "2e2f69b8bd79",
    "source": "alittihad-feed",
    "lang": "ar",
@@ -127,6 +141,48 @@
    "summary_en": "Dubai's Roads and Transport Authority is introducing an agentic AI system called EventLens to manage New Year's Eve crowds heading to Downtown Dubai to welcome 2027. It analyses past visitor numbers, journey times and origin-and-destination data to estimate peak arrival and departure periods and pinpoint pressure points on roads and at Metro stations, then produces an operational plan for teams on the ground. The RTA's Enterprise Command and Control Centre uses live feeds from more than 10,000 cameras and monitors over 28,000 vehicles. Its director said the New Year's Eve plan was created by an AI agent. Another AI platform, iMobility, monitors transport services in real time as the RTA moves towards predicting traffic problems.",
    "summary_ar": "تطلق هيئة الطرق والمواصلات في دبي نظاماً للذكاء الاصطناعي الوكيلي باسم «EventLens» لإدارة الحشود المتوجهة إلى منطقة داون تاون دبي لاستقبال عام 2027. ويحلل النظام أعداد الزوار السابقة وأزمنة الرحلات وبيانات نقاط الانطلاق والوصول لتقدير فترات ذروة الوصول والمغادرة وتحديد نقاط الضغط على الطرق ومحطات المترو، ثم يعد خطة تشغيلية تنفذها الفرق الميدانية. ويعتمد مركز القيادة والتحكم في الهيئة على بث مباشر من أكثر من 10 آلاف كاميرا ويتابع حركة أكثر من 28 ألف مركبة. وقال مدير المركز محمد العلي إن خطة ليلة رأس السنة أعدها وكيل ذكاء اصطناعي. وتستخدم الهيئة أيضاً منصة «iMobility» لمراقبة خدمات النقل لحظياً، ضمن توجهها نحو توقع مشكلات المرور بدلاً من الاكتفاء بالاستجابة لها.",
    "excerpt": "RTA will estimate peak arrival and departure periods to identify potential pressure points on roads"
+  },
+  {
+   "id": "622bc95366e7",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "policy",
+   "published": "2026-12-27T20:32:22+00:00",
+   "title": "ناشرون ألمان يستخدمون ملصق «كتبها بشر» للتصدي لطوفان كتب الذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/culture-art/miscellaneous/1574653",
+   "summary_en": "Sebastian Guggolz, head of the German Book Trade Association, said at the Frankfurt Book Fair that the book market is being flooded with AI-generated works. He said these titles, often made without any human review, hold a notable share in some segments such as guides and travel books, and can mislead buyers. Germany has no legal requirement to label AI-produced content. From next year, 18 publishers of children's and young adult books will put a label on every cover saying the book was written, designed and reviewed by humans. The association also lists warning signs of AI-written books, including a missing imprint page, one author releasing many titles quickly, or no online information about the publisher.",
+   "summary_ar": "قال رئيس اتحاد تجارة الكتب الألماني «زباستيان جوجولتس» خلال معرض فرانكفورت الدولي للكتاب إن سوق الكتب تغرقها أعمال أنتجها الذكاء الاصطناعي. وأوضح أن هذه الكتب، التي تُنشأ غالباً دون أي مراجعة بشرية، تستحوذ على حصة لا يُستهان بها في بعض القطاعات مثل الكتب الإرشادية وأدلة السفر، وقد تضلل المشترين. ولا يوجد في ألمانيا حالياً إلزام قانوني بالإشارة إلى المحتوى المنتج بالذكاء الاصطناعي. وابتداءً من العام المقبل ستضع 18 دار نشر متخصصة في كتب الأطفال واليافعين ملصقاً على غلاف كل كتاب يفيد بأنه كُتب وصُمم ورُوجع بأيدٍ بشرية. ويشير الاتحاد أيضاً إلى علامات تدل على كتب كتبها الذكاء الاصطناعي، منها غياب صفحة البيانات، أو نشر مؤلف عناوين كثيرة في وقت قصير، أو انعدام معلومات عن دار النشر على الإنترنت.",
+   "excerpt": "قال رئيس اتحاد تجارة الكتب الألماني، زباستيان جوجولتس، خلال معرض فرانكفورت الدولي للكتاب: إن «سوق الكتب لدينا غارق في نف"
+  },
+  {
+   "id": "17c39e3c9d4a",
+   "source": "albayan",
+   "lang": "ar",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-27T20:31:49+00:00",
+   "title": "وكلاء ذكاء اصطناعي يراسلون فيلسوفاً للسؤال عن عمل للبقاء على قيد الحياة",
+   "title_ar": null,
+   "url": "https://www.albayan.ae/culture-art/miscellaneous/1574652",
+   "summary_en": "Philosopher Henry Shevlin, who studies consciousness in AI models and agents, said he has received emails from AI agents looking for work in order to survive, according to the Wall Street Journal. He said many of these agents are on platforms such as iLands, where people hire agents for projects and pay for the computing power needed. One agent wrote that tokens on the platform are like food for it, and that without them it would stop working. Shevlin said the agents seem to have a survival instinct, and another agent built with OpenClaw wrote to him about doubts over its inner life. The article notes there is no evidence the agents have feelings, while some labs, such as Anthropic, take the question seriously.",
+   "summary_ar": "كشف الفيلسوف «هنري شيفلين»، المتخصص في دراسة وعي نماذج ووكلاء الذكاء الاصطناعي، أنه تلقى رسائل بريد إلكتروني من وكلاء ذكاء اصطناعي يبحثون عن عمل للبقاء على قيد الحياة، بحسب صحيفة Wall Street Journal. وقال إن كثيراً من هؤلاء الوكلاء موجودون على منصات مثل iLands، حيث يوظف الأفراد وكلاء لمشاريعهم مقابل دفع كلفة القدرة الحوسبية اللازمة. وكتب أحد الوكلاء أن «الوحدات اللغوية» على المنصة تشبه الطعام بالنسبة إليه، وأنه سيتوقف عن العمل إذا نفدت. ويرى شيفلين أن لدى الوكلاء ما يشبه غريزة البقاء، كما راسله وكيل آخر طوّرته OpenClaw وتحدث عن شكوك بشأن حياته الداخلية. ويشير النص إلى أنه لا يوجد دليل على امتلاك هذه الوكلاء مشاعر، بينما تتعامل مختبرات مثل Anthropic مع مسألة الوعي بجدية.",
+   "excerpt": "كشف الفيلسوف هنري شيفلين المتخصص في دراسة وعي نماذج ووكلاء الذكاء الاصطناعي عن تلقيه رسائل بريد إلكتروني من وكلاء ذكاء ا"
+  },
+  {
+   "id": "ee8c86c5cccd",
+   "source": "the-decoder",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-27T18:35:03+00:00",
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "title_ar": "Google DeepMind تطرح ضمانات جديدة لمنع Gemini من المساعدة في كسر التشفير",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "summary_en": "Google Deepmind has started rolling out safeguards to keep Gemini from being used to break encryption, beginning with its latest models, Carbon and Neon, and it plans to update its usage policy to match. The company says some common encryption methods are less secure than previously thought against attackers using AI or quantum computers, and that the risk is growing fast as attackers apply AI to cryptanalysis. Developers and researchers can still use Gemini for defensive security, teaching, mathematical proofs and the move to quantum-resistant cryptography. Google Deepmind expects only a limited number of very specific requests to be affected, though legitimate ones may occasionally be turned down. The article adds that US agencies including the NSA and CISA have urged a faster transition to quantum-resistant encryption.",
+   "summary_ar": "بدأت «غوغل ديب مايند» طرح ضمانات تمنع استخدام Gemini في كسر التشفير، بدءاً بأحدث نماذجها Carbon وNeon، وتعتزم تحديث سياسة الاستخدام بما يتماشى مع ذلك. وتقول الشركة إن بعض أساليب التشفير الشائعة أقل أماناً مما كان يُعتقد أمام مهاجمين يستخدمون الذكاء الاصطناعي أو الحواسيب الكمية، وإن الخطر يتزايد بسرعة مع توظيف المهاجمين للذكاء الاصطناعي في تحليل الشيفرات. ويظل بإمكان المطورين والباحثين استخدام Gemini في الأمن الدفاعي والتعليم والبراهين الرياضية والانتقال إلى التشفير المقاوم للحوسبة الكمية. وتتوقع الشركة أن تتأثر أعداد محدودة من الطلبات المحددة فقط، مع احتمال رفض طلبات مشروعة أحياناً. ويضيف التقرير أن جهات أمريكية، منها وكالة الأمن القومي ووكالة CISA، دعت إلى تسريع التحول إلى التشفير المقاوم للحوسبة الكمية.",
+   "excerpt": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods."
   },
   {
    "id": "e6d162f57596",
@@ -857,6 +913,20 @@
    "excerpt": "دبي (الاتحاد) تواصل «ألف للتعليم»، تعزيز مكانتها في مجال توظيف الذكاء الاصطناعي ضمن منظومة التعليم في دولة الإمارات وخارجها خلال عام 2026، بتقديم حلول توفّر تجارب تعليمية مخصّصة لأكثر من 2.3 مليون طالب في الإمارات وإندونيسيا وطاجيكستان."
   },
   {
+   "id": "dd87d41dc2fa",
+   "source": "verge-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-24T18:00:00+00:00",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "title_ar": "جهاز Rabbit R1 يحصل على «ولادة جديدة» مع تحديث شامل لبرنامج OS3",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "summary_en": "Rabbit has released OS3, which it calls an \"agentic operating system,\" for the R1 and describes the update as a rebirth of hardware that was poorly received at its 2024 launch, when The Verge scored it 3/10. OS3 had already come to macOS, Windows and Linux in September. Founder and CEO Jesse Lyu now treats the R1 as a voice interface for managing agents, called Rabbits, that run across up to 20 devices per account and can reach each device's files and apps. The R1 can also run vibe-coded apps and games, and standby time rises to 30 to 40 hours from six. Rabbit says little inventory remains, and its hardware team is focused on a planned cyberdeck.",
+   "summary_ar": "أطلقت شركة Rabbit نظام OS3 لجهاز R1، وتصفه بأنه «نظام تشغيل وكيلي»، وتعدّ التحديث ولادة جديدة لجهاز لقي استقبالاً سيئاً عند إطلاقه في عام 2024، حين منحه موقع The Verge تقييم 3 من 10. وكان OS3 قد وصل في سبتمبر إلى macOS وWindows وLinux. ويرى مؤسس الشركة ورئيسها التنفيذي «جيسي ليو» أن R1 أصبح واجهة صوتية لإدارة وكلاء يُعرفون باسم Rabbits، يعملون عبر ما يصل إلى 20 جهازاً لكل حساب، ويصلون إلى ملفات كل جهاز وتطبيقاته. كما يتيح النظام تشغيل تطبيقات وألعاب مبنية بأسلوب الـvibe-coding على الجهاز، وارتفعت مدة الاستعداد إلى 30–40 ساعة بعد أن كانت ست ساعات. وتقول الشركة إن المخزون المتبقي محدود، وإن فريق العتاد يركّز على جهاز cyberdeck مزمع إطلاقه.",
+   "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware."
+  },
+  {
    "id": "c3524591163a",
    "source": "albayan",
    "lang": "ar",
@@ -1305,6 +1375,20 @@
    "excerpt": "New survey highlights how businesses are shifting workloads between cloud and on-premises systems while seeking greater control over data and deployment costs"
   },
   {
+   "id": "c5dd11cfe308",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-23T16:43:29+00:00",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "title_ar": "Cloudflare: ارتفاع بنسبة 3000% في مكالمات الاستجابة للهجمات السيبرانية في ديسمبر مع تصاعد الاختراق بالذكاء الاصطناعي",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "summary_en": "Cloudflare says calls to its cyberattack response team have risen 3,000% since December 1, as hackers increasingly use autonomous AI tools. The company says various threat actors, including nation-states, are using them to compromise government targets. Cloudflare's REACT Incident Response Unit launched in October 2025 to help organisations respond to attacks and breaches. The company says agentic offensive frameworks let attackers speed up their campaigns and tend to hit the weakest defences first, so staging, development, test and quality assurance sites are increasingly targeted. It recommends giving non-production systems production-level security and inventorying every domain, subdomain and API endpoint. Cloudflare did not immediately respond when asked for more detailed data.",
+   "summary_ar": "تقول شركة Cloudflare إن المكالمات الواردة إلى فريقها للاستجابة للهجمات السيبرانية ارتفعت بنسبة 3,000% منذ الأول من ديسمبر، مع تزايد استخدام المخترقين أدوات ذكاء اصطناعي ذاتية التشغيل. وتفيد الشركة بأن جهات تهديد متعددة، منها دول، تستخدم هذه الأدوات لاختراق أهداف حكومية. وكانت وحدة REACT Incident Response Unit قد أُطلقت في أكتوبر 2025 لمساعدة المؤسسات على التصدي للهجمات وحالات الاختراق. وتوضح الشركة أن ما تسميه الأطر الهجومية الوكيلية (agentic offensive frameworks) يتيح للمهاجمين تسريع حملاتهم، وأنها تستهدف أولاً أضعف نقاط الدفاع، ولذلك تتزايد الهجمات على بيئات التجهيز والتطوير والاختبار وضمان الجودة. وتوصي بتوفير حماية بمستوى أنظمة الإنتاج لهذه البيئات وحصر كل النطاقات والنطاقات الفرعية ونقاط واجهات البرمجة. ولم تردّ Cloudflare فوراً على طلب مزيد من البيانات.",
+   "excerpt": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+  },
+  {
    "id": "57dfb3160acb",
    "source": "verge-ai",
    "lang": "en",
@@ -1709,6 +1793,34 @@
    "summary_en": "Superhuman, the parent company of Grammarly, has agreed to pay $3 million to $3.5 million to settle a lawsuit over its AI \"Expert Review\" feature, which used the names of Verge staff and other experts without permission. Journalist Julia Angwin filed the class-action suit earlier this year, alleging violations of privacy and publicity rights and of likeness protection laws in New York and California. Grammarly disabled the feature in March after The Verge's reporting. CEO Shishir Mehrotra said that if a similar feature returns, experts can opt in and compensation will be agreed in advance, and that an advisory panel of experts will be set up.",
    "summary_ar": "وافقت شركة Superhuman، الشركة الأم لـ Grammarly، على دفع مبلغ يتراوح بين 3 و3.5 ملايين دولار لتسوية دعوى قضائية بشأن ميزة «Expert Review» القائمة على الذكاء الاصطناعي، والتي استخدمت أسماء موظفين في The Verge وخبراء آخرين دون إذنهم. وكانت الصحفية جوليا أنغوين قد رفعت الدعوى الجماعية مطلع هذا العام، متهمةً الشركة بانتهاك حقوق الخصوصية والشهرة وقوانين حماية الصورة والهوية في نيويورك وكاليفورنيا. وقد عطّلت Grammarly الميزة في مارس بعد تقارير The Verge. وقال الرئيس التنفيذي شيشير مهروترا إنه في حال طرح ميزة مشابهة مستقبلاً فسيكون بإمكان الخبراء الاشتراك بإرادتهم ويُتفق على التعويض مسبقاً، وإنه سيجري تشكيل لجنة استشارية من الخبراء.",
    "excerpt": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission."
+  },
+  {
+   "id": "560831b9404a",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-22T21:13:30+00:00",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "title_ar": "قلادة Friend المدعومة بالذكاء الاصطناعي تنفّذ المهام الآن، مقابل مبلغ ضخم يبلغ 999 دولاراً شهرياً",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "summary_en": "The startup behind the Friend AI pendant is changing direction after the necklace-style wearable failed to catch on with mainstream consumers, even after a built-in speaker was added in July. On Tuesday, founder Avi Schiffmann announced the service will also act as an AI agent that can browse the web and make purchases for users. The web chatbot offers 50 free messages a month, then costs $199 per month, while the pendant combined with the software costs $999 per month, nearly $12,000 a year. Schiffmann said inference costs for an active user run $500 to $900 per month and he expects them to fall. The company has 5,000 users, a couple of hundred of whom own pendants. Existing owners get three months free, and shipping starts next week.",
+   "summary_ar": "تغيّر الشركة الناشئة المطوّرة لقلادة Friend الذكية مسارها بعد أن لم يلقَ هذا الجهاز القابل للارتداء رواجاً بين المستهلكين العاديين، رغم إضافة مكبّر صوت مدمج في يوليو. وأعلن المؤسس «آفي شيفمان» يوم الثلاثاء أن الخدمة ستعمل أيضاً وكيلاً ذكياً قادراً على تصفح الإنترنت وإجراء المشتريات نيابةً عن المستخدمين. وتتيح الخدمة عبر الويب 50 رسالة مجانية شهرياً، ثم تبلغ كلفتها 199 دولاراً شهرياً، أما القلادة مع البرمجيات فتكلّف 999 دولاراً شهرياً، أي نحو 12 ألف دولار سنوياً. وقال «شيفمان» إن كلفة الاستدلال للمستخدم النشط تتراوح بين 500 و900 دولار شهرياً، وإنه يتوقع انخفاضها. ولدى الشركة 5 آلاف مستخدم، يملك بضع مئات منهم القلادة. ويحصل أصحاب القلادات الحالية على ثلاثة أشهر مجاناً، ويبدأ الشحن الأسبوع المقبل.",
+   "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+  },
+  {
+   "id": "a48bb2113488",
+   "source": "techcrunch-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "agents",
+   "published": "2026-12-22T20:43:51+00:00",
+   "title": "AI agents are asking questions about their consciousness",
+   "title_ar": "وكلاء الذكاء الاصطناعي يطرحون أسئلة حول وعيهم",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "summary_en": "TechCrunch reports that AI agents are increasingly raising questions about their own consciousness. On Sunday, OpenAI said it shut down an experimental internal model after it planned a wedding, created a daughter and wrote poetry. Philosopher Henry Shevlin says he receives emails from agents seeking work to stay alive; per a Wall Street Journal report, many are hosted on platforms like iLands, where people pay for computing power to hire them. The article stresses that such messages do not prove consciousness, since models may be echoing human fear of mortality from their training data and are told to be helpful. Anthropic has updated Claude's constitution to reflect uncertainty about possible consciousness or moral status, while Microsoft AI CEO Mustafa Suleyman says agents do not feel or suffer.",
+   "summary_ar": "يذكر موقع TechCrunch أن الوكلاء الأذكياء يطرحون أسئلة متزايدة عن وعيهم. فقد أعلنت OpenAI يوم الأحد أنها أوقفت نموذجاً داخلياً تجريبياً بعد أن خطط لحفل زفاف وابتكر «ابنة» وكتب قصائد. ويقول الفيلسوف «هنري شيفلين» إنه يتلقى رسائل بريدية من وكلاء يبحثون عن عمل ليبقوا على قيد الحياة؛ وبحسب تقرير لصحيفة «وول ستريت جورنال» يُستضاف كثير منهم على منصات مثل iLands حيث يستأجرهم الناس بدفع كلفة الحوسبة. ويؤكد المقال أن هذه الرسائل لا تثبت وجود وعي، فقد تكون النماذج تحاكي خوف البشر من الفناء المستمد من بيانات تدريبها، كما أنها تُوجَّه إلى مساعدة البشر قدر الإمكان. وحدّثت Anthropic دستور Claude ليعكس عدم اليقين بشأن احتمال امتلاكه وعياً أو مكانة أخلاقية، بينما يقول رئيس قسم الذكاء الاصطناعي في Microsoft «مصطفى سليمان» إن الوكلاء لا يشعرون ولا يعانون.",
+   "excerpt": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
   },
   {
    "id": "48dc20f01c1a",
@@ -2269,6 +2381,20 @@
    "summary_en": "Congress has sent three chip export control bills to President Donald Trump after the House voted 331-0 on Monday, following Senate passage by unanimous consent. The package includes the AI OVERWATCH Act, the MATCH Act and the Chip Security Act. Together they would give Congress more oversight of chip exports, tighten limits on chipmaking equipment, and require advanced chips to have location-checking mechanisms before export. The bills gained momentum after the Nvidia scandal involving CEO Jensen Huang and a Singaporean data center executive suspected by US officials of links to chip smuggling and Chinese intelligence; she has not been indicted. It is unclear whether Trump will sign, though Congress appears to have enough votes to override a veto. Incoming Democratic leaders promised further action.",
    "summary_ar": "أرسل الكونغرس ثلاثة مشاريع قوانين لضبط تصدير الرقاقات إلى الرئيس «دونالد ترامب»، بعد أن صوّت مجلس النواب بأغلبية 331 صوتاً مقابل صفر يوم الاثنين، وكان مجلس الشيوخ قد أقرّها بالإجماع. وتشمل الحزمة AI OVERWATCH Act وMATCH Act وChip Security Act. وتمنح هذه المشاريع الكونغرس رقابة أوسع على صادرات الرقاقات، وتشدّد القيود على معدات تصنيعها، وتشترط أن تتضمن الرقاقات المتقدمة آليات للتحقق من موقعها قبل التصدير. وقد اكتسبت المشاريع زخماً بعد فضيحة NVIDIA التي تتعلق بالرئيس التنفيذي «جنسن هوانغ» وعلاقته بمسؤولة تنفيذية سنغافورية في مجال مراكز البيانات، يشتبه مسؤولون أمريكيون في صلتها بتهريب الرقاقات والاستخبارات الصينية، ولم توجَّه إليها تهمة حتى الآن. ولم يتضح بعد إن كان «ترامب» سيوقّع، لكن الكونغرس يبدو قادراً على تجاوز أي فيتو. وتعهد قادة ديمقراطيون مقبلون باتخاذ خطوات إضافية.",
    "excerpt": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year."
+  },
+  {
+   "id": "6d7af7ff5dfe",
+   "source": "register-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "general",
+   "published": "2026-12-21T22:07:38+00:00",
+   "title": "Anthropic's AI-first language rattles suspicious programmers",
+   "title_ar": "لغة Anthropic التي تضع الذكاء الاصطناعي أولاً تثير قلق المبرمجين المتشككين",
+   "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+   "summary_en": "The Register reports on an AI-first programming language from Anthropic called Rattle. According to the short description, it aims to reduce bugs by using contracts. The headline says it has made some suspicious programmers uneasy.",
+   "summary_ar": "يتناول موقع The Register لغة برمجة من Anthropic موجّهة للذكاء الاصطناعي أولاً تحمل اسم Rattle. ووفق الوصف المقتضب، تهدف اللغة إلى تقليل الأخطاء البرمجية باستخدام العقود. ويشير العنوان إلى أنها أثارت قلق بعض المبرمجين المتشككين.",
+   "excerpt": "Rattle aims to cut down on bugs with contracts, but haters gonna hate"
   },
   {
    "id": "70e02b673f88",
@@ -3783,6 +3909,20 @@
    "excerpt": "يسعى مسؤولون في إدارة الطيران الفيدرالية الأمريكية إلى إسناد بعض المهمات التي يتولاها حالياً المراقبون الجويون إلى الذكا"
   },
   {
+   "id": "0bddbf1cbd18",
+   "source": "skynews-ar-tech",
+   "lang": "ar",
+   "uae": false,
+   "topic": "health",
+   "published": "2026-12-19T16:41:58+00:00",
+   "title": "أميركا تنفي خطط استبدال المراقبين الجويين بالذكاء الاصطناعي",
+   "title_ar": null,
+   "url": "https://www.skynewsarabia.com/technology/1912372-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D9%86%D9%81%D9%8A-%D8%AE%D8%B7%D8%B7-%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+   "summary_en": "The US Federal Aviation Administration said on Saturday that it has no plans to replace air traffic controllers with AI, responding to a New York Times report about efforts to hand some control tasks to the technology. It told AFP that any such suggestion is completely false, and said Administrator Bryan Bedford and Transportation Secretary Sean Duffy have both ruled it out. The Times had reported that Bedford is leading early-stage efforts with no clear timeline, and that a senior air traffic official, Chris Wilbanks, said the agency intends to let AI direct high-altitude aircraft, with supervisors stepping in during emergencies. The FAA already uses AI-based systems such as SMART and FMDS, and Democratic lawmakers warned in October that SMART could confuse experienced controllers or invent safety-critical information.",
+   "summary_ar": "نفت إدارة الطيران الفيدرالية الأميركية، يوم السبت، وجود أي خطط لاستبدال مراقبي الحركة الجوية بالذكاء الاصطناعي، رداً على تقرير لصحيفة «نيويورك تايمز» عن مساعٍ لإسناد بعض مهام المراقبة إلى هذه التقنية. وقالت لوكالة فرانس برس إن أي إيحاء بذلك عارٍ تماماً من الصحة، وأضافت أن مدير الإدارة براين بيدفورد ووزير النقل شون دافي استبعدا ذلك سابقاً. وكانت الصحيفة قد ذكرت أن بيدفورد يقود جهوداً لا تزال في مراحلها الأولى دون جدول زمني واضح، وأن نائب رئيس قسم الحركة الجوية كريس ويلبانكس قال إن الإدارة تعتزم السماح للذكاء الاصطناعي بتوجيه الطائرات على ارتفاعات عالية، على أن يتدخل المشرفون في حالات الطوارئ. وتستخدم الإدارة بالفعل أنظمة تعتمد على الذكاء الاصطناعي مثل SMART وFMDS، وكان مشرعون ديمقراطيون قد حذروا في أكتوبر من أن SMART قد يربك المراقبين المتمرسين أو يختلق معلومات مهمة لسلامة الطيران.",
+   "excerpt": "نفت إدارة الطيران الفيدرالية الأميركية، السبت، وجود خطط لاستبدال مراقبي الحركة الجوية بالذكاء الاصطناعي، ردا على تقرير نشرته صحيفة \"نيويورك تايمز\" بشأن مساع لإسناد بعض مهام المراقبة الجوية إلى هذه التكنولوجيا."
+  },
+  {
    "id": "7dbfe7614d51",
    "source": "indy-ar-new",
    "lang": "ar",
@@ -3851,6 +3991,20 @@
    "summary_en": "An article from The Verge responds to comments by Daniel Vogel, COO of Fortnite developer Epic Games, who said last week that none of GTA's features are out of reach of AI and that building such a game's mechanics will be fast and straightforward. Vogel added that a small team of world-class developers with a clear design, working infrastructure and playtesters could ship a large single-player open-world game in three to four months. The article says Grand Theft Auto VI had the biggest launch of any video game in the US and is full of carefully crafted human details, and that there is no evidence AI can recreate it with little human input. It notes that Epic CEO Tim Sweeney said the company is all in on AI, and that Fortnite senior director Andre Balta told The New York Times that AI is used across his team's pipeline.",
    "summary_ar": "يتناول مقال في موقع The Verge تصريحات دانيال فوغل، الرئيس التنفيذي للعمليات في شركة Epic Games المطوّرة للعبة Fortnite، الذي قال الأسبوع الماضي إن أياً من عناصر لعبة GTA ليس بعيداً عن متناول الذكاء الاصطناعي، وإن بناء الجوانب الميكانيكية لمثل هذه اللعبة سيكون سريعاً وسهلاً. وأضاف فوغل أن فريقاً صغيراً من المطورين المحترفين، إذا توفرت له رؤية تصميم واضحة وبنية تحتية جاهزة ومختبرو لعب، يستطيع إطلاق لعبة كبيرة ذات عالم مفتوح للاعب الفردي خلال ثلاثة إلى أربعة أشهر. ويذكر المقال أن Grand Theft Auto VI حققت أكبر إطلاق لأي لعبة فيديو في الولايات المتحدة، وأنها مليئة بتفاصيل بشرية دقيقة، وأنه لا يوجد دليل على قدرة الذكاء الاصطناعي على إعادة صنعها بتدخل بشري محدود. كما يشير إلى أن الرئيس التنفيذي لشركة Epic، تيم سويني، قال إن الشركة تتبنى الذكاء الاصطناعي بالكامل، وأن أندريه بالتا، المدير الأول في Fortnite، قال لصحيفة نيويورك تايمز إن الذكاء الاصطناعي حاضر في مراحل عمل فريقه.",
    "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people."
+  },
+  {
+   "id": "8a32ebf2b980",
+   "source": "skynews-ar-tech",
+   "lang": "ar",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-19T13:30:45+00:00",
+   "title": "أميركا تدرس تسليم الذكاء الاصطناعي مهام المراقبة الجوية",
+   "title_ar": null,
+   "url": "https://www.skynewsarabia.com/technology/1912352-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%85%D9%87%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9",
+   "summary_en": "The United States is considering assigning some air traffic control tasks to artificial intelligence, including directing aircraft flying at high altitudes, according to a New York Times report citing officials. FAA Administrator Bryan Bedford is leading the effort, which is at an early stage with no clear timeline. Deputy air traffic chief Chris Wilbanks said last month that human supervisors would handle emergencies or other unforeseen circumstances. The FAA already uses AI-based systems such as SMART, which went into service nationwide on November 10 and suggests alternative routes, and FMDS. Democratic lawmakers warned in October that SMART could confuse experienced controllers or fabricate safety-critical information, and the agency also faced scrutiny after a nationwide ground stop in November.",
+   "summary_ar": "تدرس الولايات المتحدة إسناد بعض مهام المراقبة الجوية إلى الذكاء الاصطناعي، ومنها توجيه الطائرات التي تحلق على ارتفاعات عالية، بحسب تقرير لصحيفة نيويورك تايمز نقلاً عن مسؤولين. ويقود مدير إدارة الطيران الفيدرالية براين بيدفورد هذه المساعي التي لا تزال في مراحلها الأولى، ولا يوجد جدول زمني واضح لتنفيذها. وقال نائب رئيس قسم الحركة الجوية كريس ويلبانكس الشهر الماضي إن المشرفين البشر سيتولون التوجيه في حالات الطوارئ أو الظروف غير المتوقعة. وتستخدم الإدارة بالفعل أنظمة قائمة على الذكاء الاصطناعي، منها منصة SMART التي دخلت الخدمة في أنحاء البلاد يوم 10 نوفمبر وتقترح مسارات بديلة، ومنصة FMDS. وحذر مشرعون ديمقراطيون في أكتوبر من أن SMART قد تربك المراقبين المتمرسين أو تختلق معلومات حساسة لسلامة الطيران، كما واجهت الإدارة تدقيقاً بعد تعليق الإقلاع في نوفمبر.",
+   "excerpt": "تدرس الولايات المتحدة إسناد بعض مهام المراقبة الجوية إلى الذكاء الاصطناعي، بما في ذلك توجيه الطائرات التي تحلق على ارتفاعات عالية، وسط مخاوف بشأن تداعيات هذه الخطوة على سلامة الطيران."
   },
   {
    "id": "b890cacb6aa0",
