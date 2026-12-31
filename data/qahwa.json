@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T07:45:00+04:00",
+  "generated_at": "2026-12-31T08:04:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -16235,6 +16235,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-31T07:45:00+04:00",
       "cover": "images/qahwa/week-12-day-80--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-82--1-learn-lesson-60",
+      "kind": "lesson",
+      "lesson": 60,
+      "code": "L60",
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "Where not to let AI near a customer",
+        "ar": "أين لا تضع الذكاء الاصطناعي قريباً من العميل"
+      },
+      "summary": {
+        "en": "A delivery date, a price, a refund, an exception. A sentence that sounds like a promise can be held against you whether or not anyone meant it — and the customer kept the screenshot.",
+        "ar": "موعد توصيل، أو سعر، أو استرجاع، أو استثناء. والجملة التي تبدو وعداً قد تُحاسَب عليها سواء قصدها أحد أم لا — والعميل احتفظ بصورة الشاشة."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Four places it ==should not answer==",
+            "body": "Everywhere else, let it help. These four it hands straight to you."
+          },
+          "ar": {
+            "title": "أربعة مواضع ==لا يجيب فيها==",
+            "body": "وفي ما عداها دعه يساعد. أما هذه الأربعة فيسلّمها إليك مباشرة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "1 · Anything that promises",
+            "body": "A delivery date, a price, a refund, an exception. ==A sentence that sounds like a promise can be held against you== whether or not anyone meant it — and the customer kept the screenshot."
+          },
+          "ar": {
+            "title": "١ · كل ما فيه وعد",
+            "body": "موعد توصيل، أو سعر، أو استرجاع، أو استثناء. ==والجملة التي تبدو وعداً قد تُحاسَب عليها== سواء قصدها أحد أم لا — والعميل احتفظ بصورة الشاشة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "2 · Anything emotional",
+            "body": "A complaint, a loss, a mistake that cost somebody money. ==The right answer there is not the correct one, it is the human one== — and the fastest way to lose a customer for good is a polite paragraph that does not know it is talking to a person."
+          },
+          "ar": {
+            "title": "٢ · كل ما فيه مشاعر",
+            "body": "شكوى، أو خسارة، أو خطأ كلّف أحداً مالاً. ==والجواب الصحيح هناك ليس الدقيق بل الإنساني== — وأسرع طريق لخسارة عميل إلى الأبد فقرة مهذّبة لا تدري أنها تخاطب إنساناً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "3 · Anything that is advice, not information",
+            "body": "Medical, legal, financial. ==Explaining your return policy is information; telling somebody what to do about their contract is advice==, and your business is not licensed to give it."
+          },
+          "ar": {
+            "title": "٣ · كل ما هو نصيحة لا معلومة",
+            "body": "طبية أو قانونية أو مالية. ==فشرح سياسة الإرجاع معلومة، أما إخبار أحد بما يفعله في عقده فنصيحة==، ومشروعك غير مرخَّص لتقديمها."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "4 · Anything it has no written answer for",
+            "body": "Give it your policy page and nothing else, and tell it to say ==\"let me get you a person\"== for everything outside it. A bot that cannot admit a gap will fill it — that is the whole failure mode in one line."
+          },
+          "ar": {
+            "title": "٤ · كل ما ليس له جواب مكتوب",
+            "body": "أعطه صفحة سياساتك ولا شيء غيرها، واطلب منه أن يقول ==«سأوصلك بشخص»== في كل ما خرج عنها. فالروبوت العاجز عن الاعتراف بالنقص سيملؤه — وهذا هو الإخفاق كله في سطر."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "And say that it is a bot",
+            "body": "In the first message, plainly, with a visible way to reach a person. ==People forgive a bot for being limited==; they do not forgive a business for pretending somebody was listening."
+          },
+          "ar": {
+            "title": "وقل إنه روبوت",
+            "body": "في الرسالة الأولى، بوضوح، ومعها طريق ظاهر للوصول إلى إنسان. ==فالناس يسامحون الروبوت على محدوديته==، ولا يسامحون مشروعاً تظاهر بأن أحداً كان يسمع."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "Some cups ==go to the owner's table==",
+            "body": "The staff pour a hundred a day. The complaint about the hundred-and-first is carried over by hand."
+          },
+          "ar": {
+            "title": "بعض الفناجين ==تذهب إلى طاولة صاحب المحل==",
+            "body": "الموظفون يصبّون مئة فنجان في اليوم. أما الشكوى على الفنجان الواحد بعد المئة فتُحمَل باليد."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "An AI assistant on my page is 24/7 customer service.",
+            "fact": "It is 24/7 until it invents a delivery date at two in the morning. Give it only the answers you have written, and one easy door to a person."
+          },
+          "ar": {
+            "myth": "روبوت الدردشة في صفحتي خدمة عملاء على مدار الساعة.",
+            "fact": "هو على مدار الساعة حتى يخترع موعد توصيل الثانية فجراً. أعطه الإجابات المكتوبة وحدها، وباباً واحداً سهلاً إلى إنسان."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Here is my policy page: [paste it]. Write ten real customer questions it does not answer — those are the ones a bot must hand to a human."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "هذه صفحة سياساتي: [الصقها]. اكتب عشرة أسئلة حقيقية لعملاء لا تجيب عنها الصفحة — فتلك هي التي يسلّمها الروبوت لإنسان."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Written answers only — ==and a door to a person=="
+          },
+          "ar": {
+            "title": "إجابات مكتوبة فقط — ==وباب إلى إنسان=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Here is my policy page: [paste it]. Write ten real customer questions it does not answer — those are the ones a bot must hand to a human.",
+        "ar": "هذه صفحة سياساتي: [الصقها]. اكتب عشرة أسئلة حقيقية لعملاء لا تجيب عنها الصفحة — فتلك هي التي يسلّمها الروبوت لإنسان.",
+        "code": "L60"
+      },
+      "permalink": "https://www.instagram.com/p/DhmU1ChjKIc/",
+      "published_at": "2026-12-31T08:04:00+04:00",
+      "cover": "images/qahwa/week-12-day-82--1-learn-lesson-60.webp",
       "related_concepts": []
     }
   ]
