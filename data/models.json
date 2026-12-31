@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T02:47:31+00:00",
+ "updated_at": "2026-12-31T18:05:35+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -617,17 +617,6 @@
    "params_b": 822.04,
    "params_source": "huggingface",
    "moe": true
-  },
-  {
-   "id": "microsoft/phi-4",
-   "name": "Microsoft: Phi 4",
-   "hf": "microsoft/phi-4",
-   "context": 16384,
-   "created": 1736489872,
-   "open": true,
-   "params_b": 14.66,
-   "params_source": "huggingface",
-   "moe": false
   },
   {
    "id": "minimax/minimax-m2.5",
@@ -1906,6 +1895,17 @@
    "moe": false
   },
   {
+   "id": "z-ai/glm-5.4:tee",
+   "name": "Z.ai: GLM 5.4 (TEE)",
+   "hf": "zai-org/GLM-5.4",
+   "context": 262144,
+   "created": 1796186836,
+   "open": true,
+   "params_b": 753.99,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
    "id": "aion-labs/aion-3.5",
    "name": "AionLabs: Aion 3.5",
    "hf": null,
@@ -2879,17 +2879,6 @@
    "hf": null,
    "context": 1048576,
    "created": 1796311489,
-   "open": false,
-   "params_b": null,
-   "params_source": null,
-   "moe": false
-  },
-  {
-   "id": "mistralai/codestral-2508",
-   "name": "Mistral: Codestral 2508",
-   "hf": null,
-   "context": 256000,
-   "created": 1754079630,
    "open": false,
    "params_b": null,
    "params_source": null,
@@ -4274,7 +4263,7 @@
    "id": "~z-ai/glm-latest:tee",
    "name": "Z.ai: GLM Latest (TEE)",
    "hf": null,
-   "context": 1048576,
+   "context": 262144,
    "created": 1787151053,
    "open": false,
    "params_b": null,
