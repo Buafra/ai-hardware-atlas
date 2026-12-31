@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T19:45:00+04:00",
+  "generated_at": "2026-12-31T07:45:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -16200,6 +16200,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2026-12-30T19:45:00+04:00",
       "cover": "images/qahwa/week-12-day-80--3-check-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-80--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "A generated product photo is just better lighting.",
+        "ar": "الصورة المولَّدة للمنتج مجرد إضاءة أفضل."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "A generated product photo is ==just better lighting.==",
+            "body": "Answer: Myth ❌ Better lighting on the real photo is better lighting. A generated image shows something that does not exist — and the buyer compares it with what arrives in the box."
+          },
+          "ar": {
+            "title": "الصورة المولَّدة للمنتج ==مجرد إضاءة أفضل.==",
+            "body": "الجواب: خرافة ❌ الإضاءة الأفضل على الصورة الحقيقية هي الإضاءة الأفضل. أما الصورة المولَّدة فتُظهر شيئاً غير موجود — والمشتري يقارنها بما يصل في العلبة."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2026-12-31T07:45:00+04:00",
+      "cover": "images/qahwa/week-12-day-80--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
