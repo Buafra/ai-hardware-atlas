@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T02:58:41+00:00",
+ "updated_at": "2027-01-01T18:24:57+00:00",
  "source": "https://openrouter.ai/api/v1/models",
  "models": [
   {
@@ -1473,6 +1473,17 @@
    "created": 1793818990,
    "open": true,
    "params_b": 64.78,
+   "params_source": "huggingface",
+   "moe": false
+  },
+  {
+   "id": "river/river-1-base",
+   "name": "River: River-1 Base",
+   "hf": "riverai-org/River-1-Base",
+   "context": 1048576,
+   "created": 1798811598,
+   "open": true,
+   "params_b": 2661.5,
    "params_source": "huggingface",
    "moe": false
   },

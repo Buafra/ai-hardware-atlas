@@ -1,0 +1,20 @@
+{
+ "month": "2027-01",
+ "policy_version": 1,
+ "items": [
+  {
+   "id": "961d7c6a3ffa",
+   "source": "alittihad-feed",
+   "lang": "ar",
+   "uae": false,
+   "topic": "models",
+   "published": "2027-01-01T02:54:51+00:00",
+   "title": "الذكاء الاصطناعي «الجيد بما يكفي»!",
+   "title_ar": null,
+   "url": "https://www.aletihad.ae/opinion/4715150/الذكاء-الاصطناعي--الجيد-بما-يكفي",
+   "summary_en": "This opinion piece argues that AI is entering an era of models that are good enough rather than cutting-edge. It notes that Microsoft's AI chief Mustafa Suleyman said the company deliberately trails the frontier by two or three months, and CEO Satya Nadella called lagging a great position if it yields cheaper AI. According to OpenRouter, open-weight models overtook closed models from Anthropic and OpenAI in token usage in mid-February and reached a 78% share in late November. Their share of spending was only 29%, because they use more tokens for the same results. The author says this trend pressures prices, may erode US advantages as China advances in open-weight models, and is reflected by the startup Legora, valued at $8.8 billion.",
+   "summary_ar": "يرى هذا المقال أن الذكاء الاصطناعي يدخل عصر النماذج «الجيدة بما يكفي» بدلاً من النماذج الأكثر تقدماً. ويشير إلى أن رئيس قطاع الذكاء الاصطناعي في Microsoft، «مصطفى سليمان»، قال إن الشركة تتأخر عمداً شهرين أو ثلاثة أشهر عن أحدث التقنيات، ووصف الرئيس التنفيذي «ساتيا ناديلا» التأخر بأنه وضع رائع إذا أتاح ذكاءً اصطناعياً أقل تكلفة. ووفق OpenRouter، تفوقت النماذج المفتوحة الأوزان على النماذج المغلقة من Anthropic وOpenAI في استخدام الوحدات اللغوية في منتصف فبراير، وبلغت حصتها 78% في أواخر نوفمبر، لكن حصتها من الإنفاق لم تتجاوز 29% لأنها تستهلك وحدات أكثر للنتائج نفسها. ويرى الكاتب أن الاتجاه يضغط على الأسعار وقد يقلص المزايا الأميركية مع تقدّم الصين في النماذج المفتوحة، ويمثّله مثال شركة Legora الناشئة التي تبلغ قيمتها 8.8 مليار دولار.",
+   "excerpt": "حدث أمر لافت مؤخراً، عندما قال مصطفى سليمان، رئيس قطاع الذكاء الاصطناعي في شركة مايكروسوفت، إن الشركة تتأخر عمداً شهرين أو ثلاثة أشهر عن أحدث ما وصلت إليه التكنولوجيا."
+  }
+ ]
+}
