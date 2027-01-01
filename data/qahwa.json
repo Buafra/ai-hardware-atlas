@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T07:45:00+04:00",
+  "generated_at": "2027-01-01T07:48:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -16477,6 +16477,41 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2027-01-01T07:45:00+04:00",
       "cover": "images/qahwa/week-12-day-81--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-82--3-check-story-answer",
+      "kind": "story",
+      "lesson": null,
+      "code": null,
+      "week": 12,
+      "topic": "life",
+      "title": {
+        "en": "An AI assistant on my page is 24/7 customer service.",
+        "ar": "روبوت الدردشة في صفحتي خدمة عملاء على مدار الساعة."
+      },
+      "summary": {
+        "en": "Answer: Myth or fact?",
+        "ar": "الجواب: خرافة أم حقيقة؟"
+      },
+      "slides": [
+        {
+          "type": "answer",
+          "verdict": "myth",
+          "en": {
+            "title": "An AI assistant on my page is ==24/7 customer service.==",
+            "body": "Answer: Myth ❌ It is around the clock until it invents a delivery date at two in the morning. Give it only the answers you have written, and one easy door to a person."
+          },
+          "ar": {
+            "title": "روبوت الدردشة في صفحتي ==خدمة عملاء على مدار الساعة.==",
+            "body": "الجواب: خرافة ❌ هو على مدار الساعة حتى يخترع موعد توصيل الثانية فجراً. أعطه الإجابات المكتوبة وحدها، وباباً واحداً سهلاً إلى إنسان."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2027-01-01T07:48:00+04:00",
+      "cover": "images/qahwa/week-12-day-82--3-check-story-answer.webp",
       "related_concepts": []
     }
   ]
