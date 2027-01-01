@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T07:48:00+04:00",
+  "generated_at": "2027-01-01T08:02:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -16512,6 +16512,91 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2027-01-01T07:48:00+04:00",
       "cover": "images/qahwa/week-12-day-82--3-check-story-answer.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-84--1-recap-carousel",
+      "kind": "recap",
+      "lesson": null,
+      "code": null,
+      "week": 12,
+      "topic": "recap",
+      "title": {
+        "en": "Week 12 recap",
+        "ar": "ملخص الأسبوع الثاني عشر"
+      },
+      "summary": {
+        "en": "A small business week — customers, stock and the honest version.",
+        "ar": "أسبوع المشروع الصغير — العملاء والمخزون والنسخة الصادقة."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Week 12 ==in a few cards==",
+            "body": "A small business week — customers, stock and the honest version."
+          },
+          "ar": {
+            "title": "الأسبوع الثاني عشر ==في بطاقات==",
+            "body": "أسبوع المشروع الصغير — العملاء والمخزون والنسخة الصادقة."
+          }
+        },
+        {
+          "type": "bullets",
+          "en": {
+            "title": "What we learned",
+            "items": [
+              "Batch a month from four or five pillars, keep twelve ideas from thirty, write the hooks yourself",
+              "Teach it your voice from your own past replies — then it drafts and you send",
+              "Paste the real specs and ask what is missing; a gap you leave gets filled with an invention",
+              "It builds the sheet and writes the formula; the spreadsheet does the sum",
+              "Four places it must not answer: promises, feelings, advice, and anything unwritten"
+            ]
+          },
+          "ar": {
+            "title": "ما تعلّمناه",
+            "items": [
+              "جهّز شهراً من أربعة أو خمسة محاور، واحتفظ باثنتي عشرة فكرة من ثلاثين، واكتب الخطّافات بنفسك",
+              "علّمه صوتك من ردودك السابقة — ثم هو يكتب المسودة وأنت ترسل",
+              "الصق المواصفات الحقيقية واسأل عن النواقص؛ فالفراغ الذي تتركه يُملأ باختراع",
+              "هو يبني الجدول ويكتب المعادلة، والجدول يحسب",
+              "أربعة مواضع لا يجيب فيها: الوعود، والمشاعر، والنصيحة، وكل ما لم يُكتب"
+            ]
+          }
+        },
+        {
+          "type": "bullets",
+          "en": {
+            "title": "The rule under all five",
+            "items": [
+              "It writes; you decide what reaches a customer",
+              "Your books and your policy page are the record — the chat is a draft beside them",
+              "Say when it is a bot, and leave an easy door to a person"
+            ]
+          },
+          "ar": {
+            "title": "القاعدة تحت الخمس",
+            "items": [
+              "هو يكتب، وأنت تقرّر ما يصل إلى العميل",
+              "دفاترك وصفحة سياساتك هما السجل — والمحادثة مسودة بجانبهما",
+              "قل متى يكون روبوتاً، واترك باباً سهلاً إلى إنسان"
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Save the week — ==then open your own page=="
+          },
+          "ar": {
+            "title": "احفظ الأسبوع — ==ثم افتح صفحتك أنت=="
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/p/Dho5XaDFSZr/",
+      "published_at": "2027-01-01T08:02:00+04:00",
+      "cover": "images/qahwa/week-12-day-84--1-recap-carousel.webp",
       "related_concepts": []
     }
   ]
