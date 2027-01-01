@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T08:02:00+04:00",
+  "generated_at": "2027-01-01T21:01:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -16597,6 +16597,62 @@
       "permalink": "https://www.instagram.com/p/Dho5XaDFSZr/",
       "published_at": "2027-01-01T08:02:00+04:00",
       "cover": "images/qahwa/week-12-day-84--1-recap-carousel.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-12-day-83--3-challenge-story",
+      "kind": "challenge",
+      "lesson": null,
+      "code": null,
+      "week": 12,
+      "topic": "challenge",
+      "title": {
+        "en": "Rewrite your bio",
+        "ar": "أعد كتابة تعريفك"
+      },
+      "summary": {
+        "en": "Give it what you sell, who buys it and where you are. Ask for five versions under twelve words, then pick one and fix it yourself.",
+        "ar": "أعطه ما تبيعه ومن يشتريه وأين أنت. واطلب خمس صيغ تحت اثنتي عشرة كلمة، ثم اختر واحدة وأصلحها بنفسك."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Challenge 12: ==rewrite your bio==",
+            "body": "Your business in one line — the old one beside the new one."
+          },
+          "ar": {
+            "title": "التحدّي 12: ==أعد كتابة تعريفك==",
+            "body": "مشروعك في سطر واحد — القديم بجانب الجديد."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "The brief",
+            "body": "Give it what you sell, who buys it and where you are. Ask for five versions under twelve words, then pick one and fix it yourself."
+          },
+          "ar": {
+            "title": "الوصف",
+            "body": "أعطه ما تبيعه ومن يشتريه وأين أنت. واطلب خمس صيغ تحت اثنتي عشرة كلمة، ثم اختر واحدة وأصلحها بنفسك."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "The test",
+            "body": "Show both lines to someone who does not know your work. If they cannot say what you sell, neither line won."
+          },
+          "ar": {
+            "title": "الاختبار",
+            "body": "اعرض السطرين على شخص لا يعرف عملك. فإن عجز عن قول ما تبيعه فلم يفز أي من السطرين."
+          }
+        }
+      ],
+      "prompt": null,
+      "permalink": "https://www.instagram.com/qahwa.w.ai/",
+      "published_at": "2027-01-01T21:01:00+04:00",
+      "cover": "images/qahwa/week-12-day-83--3-challenge-story.webp",
       "related_concepts": []
     }
   ]
