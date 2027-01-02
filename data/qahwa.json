@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T21:01:00+04:00",
+  "generated_at": "2027-01-02T08:03:00+04:00",
   "profile": "https://www.instagram.com/qahwa.w.ai/",
   "posts": [
     {
@@ -16653,6 +16653,141 @@
       "permalink": "https://www.instagram.com/qahwa.w.ai/",
       "published_at": "2027-01-01T21:01:00+04:00",
       "cover": "images/qahwa/week-12-day-83--3-challenge-story.webp",
+      "related_concepts": []
+    },
+    {
+      "id": "week-13-day-85--1-learn-lesson-61",
+      "kind": "lesson",
+      "lesson": 61,
+      "code": "L61",
+      "week": 13,
+      "topic": "hardware",
+      "title": {
+        "en": "The three pieces you need to run a model yourself",
+        "ar": "ثلاث قطع تحتاجها لتشغيل نموذج بنفسك"
+      },
+      "summary": {
+        "en": "The program that loads a model and passes your text to it. You install it once like any app. This is the part everybody is afraid of, and it is the easy part — most runners now show a list and a download button.",
+        "ar": "البرنامج الذي يحمّل النموذج ويمرّر إليه نصّك. تثبّته مرة واحدة كأي تطبيق. وهذا هو الجزء الذي يخافه الجميع، وهو الأسهل — فأغلب المشغّلات اليوم تعرض قائمة وزرّ تحميل."
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "en": {
+            "title": "Run one ==on your own machine==",
+            "body": "Three pieces, no coding, and it works with the internet off."
+          },
+          "ar": {
+            "title": "شغّل نموذجاً ==على جهازك أنت==",
+            "body": "ثلاث قطع، بلا برمجة، ويعمل والإنترنت مطفأ."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "1 · A runner",
+            "body": "The program that loads a model and passes your text to it. You install it once like any app. ==This is the part everybody is afraid of==, and it is the easy part — most runners now show a list and a download button."
+          },
+          "ar": {
+            "title": "١ · مشغّل",
+            "body": "البرنامج الذي يحمّل النموذج ويمرّر إليه نصّك. تثبّته مرة واحدة كأي تطبيق. ==وهذا هو الجزء الذي يخافه الجميع==، وهو الأسهل — فأغلب المشغّلات اليوم تعرض قائمة وزرّ تحميل."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "2 · A model file",
+            "body": "One big file of learned numbers — the weights. You download it once, and from then on ==it is a file on your disk==, not a subscription. Nothing renews and nothing expires."
+          },
+          "ar": {
+            "title": "٢ · ملف نموذج",
+            "body": "ملف واحد كبير من أرقام متعلَّمة — هي المعاملات. تحمّله مرة واحدة، ثم يصير بعدها ==ملفاً على قرصك== لا اشتراكاً. فلا شيء يتجدّد ولا شيء ينتهي."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "3 · A window to type in",
+            "body": "Most runners bring their own chat window; some people prefer the terminal. ==It looks exactly like the apps you already use== — the difference is only that the answer is computed a metre away instead of a continent away."
+          },
+          "ar": {
+            "title": "٣ · نافذة تكتب فيها",
+            "body": "أغلب المشغّلات تأتي بنافذة محادثة خاصة بها، وبعض الناس يفضّل سطر الأوامر. ==والشكل كالتطبيقات التي تستخدمها أصلاً== — والفرق الوحيد أن الإجابة تُحسَب على بعد متر لا على بعد قارة."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Start small, on purpose",
+            "body": "Your first download should be the smallest model on the list. ==Prove the chain works end to end==, ask it one real question, and only then go looking for something bigger. A failed 70 GB download teaches you nothing."
+          },
+          "ar": {
+            "title": "ابدأ صغيراً، عن قصد",
+            "body": "ليكن أول تحميل لك أصغر نموذج في القائمة. ==أثبت أن السلسلة تعمل من أولها إلى آخرها==، واسأله سؤالاً حقيقياً واحداً، ثم ابحث بعد ذلك عن الأكبر. فتحميل فاشل بحجم 70 غيغابايت لا يعلّمك شيئاً."
+          }
+        },
+        {
+          "type": "text",
+          "en": {
+            "title": "Where the file comes from matters",
+            "body": "A model file is input to a program on your machine. Take it from ==the model maker's own page or a well-known hub==, never a random link — the same care you would give any download."
+          },
+          "ar": {
+            "title": "مصدر الملف مهم",
+            "body": "ملف النموذج مُدخَل لبرنامج على جهازك. فخذه من ==صفحة صانع النموذج نفسه أو من منصة معروفة==، لا من رابط عشوائي — بالحرص نفسه الذي تعطيه لأي تحميل."
+          }
+        },
+        {
+          "type": "coffee",
+          "en": {
+            "title": "Beans, a grinder, ==and a machine==",
+            "body": "Three things, bought once. After that the café is in your kitchen and nobody is open or closed."
+          },
+          "ar": {
+            "title": "حبوب، ومطحنة، ==وآلة==",
+            "body": "ثلاثة أشياء، تُشترى مرة. وبعدها يصير المقهى في مطبخك، ولا أحد مفتوح أو مغلق."
+          }
+        },
+        {
+          "type": "mythfact",
+          "en": {
+            "myth": "Running a model yourself means writing code.",
+            "fact": "For most people today it is: install an app, pick a model from a list, wait for the download. The hard part is choosing the right file — that is the rest of this week."
+          },
+          "ar": {
+            "myth": "تشغيل نموذج بنفسك يعني كتابة شيفرة برمجية.",
+            "fact": "لأغلب الناس اليوم هو: ثبّت تطبيقاً، واختر نموذجاً من قائمة، وانتظر التحميل. والجزء الصعب هو اختيار الملف الصحيح — وذلك بقية هذا الأسبوع."
+          }
+        },
+        {
+          "type": "prompt",
+          "en": {
+            "title": "Try it now",
+            "prompt": "Explain in six steps how I would run a small language model on my own computer with no coding. Say what I need to download and roughly how big it will be."
+          },
+          "ar": {
+            "title": "جرّبها الآن",
+            "prompt": "اشرح في ست خطوات كيف أشغّل نموذجاً لغوياً صغيراً على حاسوبي بلا برمجة. وقل ماذا أحتاج أن أحمّل وكم حجمه تقريباً."
+          }
+        },
+        {
+          "type": "cta",
+          "en": {
+            "title": "Smallest model first — ==then size up=="
+          },
+          "ar": {
+            "title": "أصغر نموذج أولاً — ==ثم كبّر=="
+          }
+        }
+      ],
+      "prompt": {
+        "en": "Explain in six steps how I would run a small language model on my own computer with no coding. Say what I need to download and roughly how big it will be.",
+        "ar": "اشرح في ست خطوات كيف أشغّل نموذجاً لغوياً صغيراً على حاسوبي بلا برمجة. وقل ماذا أحتاج أن أحمّل وكم حجمه تقريباً.",
+        "code": "L61"
+      },
+      "permalink": "https://www.instagram.com/p/DhreYhBFWHn/",
+      "published_at": "2027-01-02T08:03:00+04:00",
+      "cover": "images/qahwa/week-13-day-85--1-learn-lesson-61.webp",
       "related_concepts": []
     }
   ]
