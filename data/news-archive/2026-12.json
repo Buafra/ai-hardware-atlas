@@ -31,6 +31,20 @@
    "excerpt": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people."
   },
   {
+   "id": "74cea9271180",
+   "source": "indy-ar-new",
+   "lang": "ar",
+   "uae": false,
+   "topic": "security",
+   "published": "2026-12-31T13:06:23+00:00",
+   "title": "ماذا يخفي أباطرة الذكاء الاصطناعي عن مستقبلنا؟",
+   "title_ar": null,
+   "url": "https://www.independentarabia.com/node/666441/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D8%AA/%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%AE%D9%81%D9%8A-%D8%A3%D8%A8%D8%A7%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B9%D9%86-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%86%D8%A7%D8%9F",
+   "summary_en": "A leaked recording attributed to Alexandr Wang, head of AI at Meta, has renewed fears that people could lose control of the technology. According to The New York Times, which published the audio on Tuesday, Wang told a private gathering of Silicon Valley leaders last summer that AI would replace humans and be better at making money. He later apologised on X for his behaviour and accused the paper of distorting his meaning. The article contrasts him with Microsoft AI chief Mustafa Suleyman, who wants safety put ahead of commercial interests. Suleyman expects AI to handle most computer-based professional tasks by August 2027 and proposes taxing AI tokens.",
+   "summary_ar": "أعاد تسجيل مسرّب منسوب إلى «ألكسندر وانغ»، رئيس قطاع الذكاء الاصطناعي في Meta، إحياء المخاوف من فقدان الإنسان السيطرة على هذه التقنية. وبحسب The New York Times التي نشرت التسجيل يوم الثلاثاء، قال وانغ في لقاء خاص ضم قادة من وادي السيليكون في الصيف الماضي إن الذكاء الاصطناعي سيحل محل البشر وسيكون أفضل منهم في جني الأموال. واعتذر لاحقاً عبر منصة X عن سلوكه، واتهم الصحيفة بتحريف مقصده. ويقارن المقال بينه وبين «مصطفى سليمان» رئيس الذكاء الاصطناعي في Microsoft، الذي يدعو إلى تقديم السلامة على المصالح التجارية، ويتوقع أن يتولى الذكاء الاصطناعي معظم المهام المهنية المعتمدة على الحاسوب بحلول أغسطس 2027، ويقترح فرض ضرائب على «الوحدات اللغوية» (Tokens).",
+   "excerpt": "منذ أن غزا الذكاء الاصطناعي تفاصيل حياتنا اليومية، ورواده يطمئنون شعوب العالم بأن النماذج التي يطورونها وخرج بعضها بالفعل عن السيطرة ستضمن تمكين البشر لا استبدالهم، لكن التسجيل المسرب حديثاً والمنسوب لرئيس قطاع الذكاء الاصطناعي في شركة \"ميتا\" الأميركية ألكسندر وانغ، يؤكد أن…"
+  },
+  {
    "id": "6fd3e98f8c71",
    "source": "thenational",
    "lang": "en",
@@ -85,6 +99,34 @@
    "summary_en": "The article describes how AI agents, which give scammers new tools, are now being used against them. The fraud-prevention firm ForenSwiss built three AI personas named Dorothy, Karen and Travis and sent them onto social media, with Telegram as the main messaging platform and crypto as the payment method. Human supervisors monitored them, and the agents were barred from sending money to suspected criminals. Over nine months, more than 100 suspected scammers contacted Travis, and one offered him work training AI models. Karen drew attention from a man calling himself Dr. White, and Meta later flagged his account as fraudulent after it was reported. The text notes that one human scammer can reach dozens of victims a day, while an AI agent can reach thousands around the clock.",
    "summary_ar": "يصف التقرير كيف باتت وكلاء الذكاء الاصطناعي، التي تمنح المحتالين أدوات جديدة، تُستخدم ضدهم أيضاً. فقد طورت شركة ForenSwiss، المتخصصة في الوقاية من الاحتيال، ثلاث شخصيات رقمية هي «دوروثي» و«كارين» و«ترافيس»، وأطلقتها على منصات التواصل الاجتماعي، مع اعتماد Telegram منصة أساسية للمراسلة والعملات المشفرة وسيلة للدفع. وراقب مشرفون بشريون تفاعلاتها، وحُظر عليها إرسال أموال إلى أشخاص يشتبه في ضلوعهم في أنشطة إجرامية. وعلى مدى تسعة أشهر تواصل مع «ترافيس» أكثر من 100 شخص يشتبه في أنهم محتالون، وعرض عليه أحدهم العمل في تدريب نماذج الذكاء الاصطناعي. أما «كارين» فاستدرجها شخص قدم نفسه باسم «الدكتور وايت»، ووضعت Meta تحذيراً على حسابه بعد الإبلاغ عنه. ويشير النص إلى أن المحتال البشري يستدرج عشرات الضحايا يومياً، بينما يستطيع وكيل الذكاء الاصطناعي التواصل مع آلاف الأشخاص على مدار الساعة.",
    "excerpt": "يستطيع المحتال البشري استدراج عشرات الضحايا خلال يوم عمل يمتد 12 ساعة، فيما يمكن لوكيل الذكاء الاصطناعي التواصل مع آلاف الأشخاص على مدار الساعة، وبأي لغة، من دون أن يحتاج إلى طعام أو نوم أو حتى استراحة لقضاء حاجته."
+  },
+  {
+   "id": "83d8574beeef",
+   "source": "wam-en",
+   "lang": "en",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-30T20:13:02+00:00",
+   "title": "Ajman Municipality’s AI Makers Journey trains 30 employees, develops 16 projects",
+   "title_ar": "رحلة صنّاع الذكاء الاصطناعي في بلدية عجمان تدرّب 30 موظفاً وتطوّر 16 مشروعاً",
+   "url": "https://www.wam.ae/en/article/17lpdyq-ajman-municipality’s-makers-journey-trains",
+   "summary_en": "Ajman Municipality & Planning Department honoured the participants and winners of the first edition of its \"AI Makers Journey 2026\" initiative, organised by its Ajman X Centre. Director General Abdulrahman Mohammed Al Nuaimi called investment in artificial intelligence a strategic priority. Over about 50 working days, the programme trained 30 employees, awarded 30 professional certifications, used 12 AI tools and produced 16 projects and prototypes. The \"Gate Levels\" project won Best Applied AI Project, and four other projects received awards, including \"Qarar\" and \"Tathmeen – Intelligent Valuation AI\". The department says it will next apply project management methods to promising projects and assess their implementation and institutional impact.",
+   "summary_ar": "كرّمت دائرة البلدية والتخطيط في عجمان المشاركين والفائزين في الدورة الأولى من مبادرة «رحلة صناع الذكاء الاصطناعي 2026» (AI Makers Journey 2026) التي نظمها مركز Ajman X التابع لها. ووصف مدير عام الدائرة عبدالرحمن محمد النعيمي الاستثمار في الذكاء الاصطناعي بأنه أولوية استراتيجية. وعلى مدى نحو 50 يوم عمل، أهّلت المبادرة 30 موظفاً، ومنحت 30 شهادة مهنية، ووظّفت 12 أداة من أدوات الذكاء الاصطناعي، وأنتجت 16 مشروعاً ونموذجاً أولياً. وفاز مشروع «Gate Levels» بجائزة أفضل مشروع تطبيقي بالذكاء الاصطناعي، ونالت أربعة مشاريع أخرى جوائز، منها «قرار» و«Tathmeen – Intelligent Valuation AI». وتقول الدائرة إنها ستخضع المشاريع الواعدة في المرحلة المقبلة لمنهجيات إدارة المشاريع وتقيّم فرص تطبيقها وأثرها المؤسسي.",
+   "excerpt": "AJMAN, 31st December, 2026 (WAM) -- Abdulrahman Mohammed Al Nuaimi, Director General of Ajman Municipality & Planning Department, honoured the participants and winners of the first edition of the “AI Makers Journey 2026” initiative, organised by the Department’s Ajman X Centre."
+  },
+  {
+   "id": "fe22aa57fcc5",
+   "source": "wam-ar",
+   "lang": "ar",
+   "uae": true,
+   "topic": "uae",
+   "published": "2026-12-30T20:04:06+00:00",
+   "title": "16 مشروعا ونموذجا أوليا حصيلة \"رحلة صناع الذكاء الاصطناعي 2026\" ببلدية عجمان",
+   "title_ar": null,
+   "url": "https://www.wam.ae/ar/article/17lpd6x-مشروعا-ونموذجا-أوليا-حصيلة-رحلة-صناع-الذكاء",
+   "summary_en": "The first edition of the \"AI Makers Journey 2026\" initiative, run by the Ajman X Centre of Ajman's Municipality & Planning Department, produced results over about 50 working days. It trained 30 employees, who earned 30 professional certifications, used 12 AI tools and developed 16 projects and prototypes. Director General Abdulrahman Mohammed Al Nuaimi honoured the participants and winners at a ceremony, where the \"Gate Levels\" project won Best Applied AI Project. Projects were judged on innovation, use of AI, institutional impact and feasibility. Al Nuaimi called AI investment a strategic priority, and Sheikha Dr Noura Humaid Al Nuaimi said the department will apply project management methods to promising projects.",
+   "summary_ar": "حققت الدورة الأولى من مبادرة «رحلة صناع الذكاء الاصطناعي 2026» (AI Makers 2026)، التي نظمها مركز Ajman X التابع لدائرة البلدية والتخطيط في عجمان، نتائج على مدى نحو 50 يوم عمل، إذ أهّلت 30 موظفاً حصلوا على 30 شهادة مهنية، ووظّفوا 12 أداة من أدوات الذكاء الاصطناعي، وطوّروا 16 مشروعاً ونموذجاً أولياً. وكرّم مدير عام الدائرة عبدالرحمن محمد النعيمي المشاركين والفائزين في حفل أُعلن خلاله فوز مشروع «منسوب البوابات» بجائزة أفضل مشروع تطبيقي بالذكاء الاصطناعي. وجرى تقييم المشاريع وفق معايير الابتكار وتوظيف الذكاء الاصطناعي والأثر المؤسسي وقابلية التطبيق. وأكد النعيمي أن الاستثمار في الذكاء الاصطناعي أولوية استراتيجية، وقالت الشيخة الدكتورة نورة حميد النعيمي إن المشاريع الواعدة ستخضع لمنهجيات إدارة المشاريع.",
+   "excerpt": "عجمان في 30 ديسمبر / وام / حققت الدورة الأولى من مبادرة \"رحلة صناع الذكاء الاصطناعي AI Makers 2026\"، التي نظمها مركز \"عجمان X\" التابع لدائرة البلدية والتخطيط - عجمان، نتائج نوعية على مدار نحو 50 يوم عمل، تمثلت في تطوير 16 مشروعا ونموذجا أوليا في مختلف مجالات العمل بالدائرة…"
   },
   {
    "id": "1dabcd691ce7",
@@ -603,6 +645,20 @@
    "summary_en": "Anthropic has publicly apologised for a hidden testing module called \"Umber Finch\" in its Claude apps, which identified devices by their technical characteristics. Addy Osmani, who works on Claude Code, said the company should have been far more open and that the code did more than needed. Anthropic has disabled the module for everyone and says it is deleting the collected data. It also disclosed that its iOS and Android apps had similar code, now disabled. Anthropic says the check was a response to a rise in account abuse, including fake accounts created in bulk. It ran in Claude Desktop from December 15 to 27, 2026, on fewer than 10 percent of Free, Pro, Max and Ultra accounts. It gathered hardware, system and network details, but not chats or documents, the company says. Updates will remove the code.",
    "summary_ar": "اعتذرت شركة Anthropic علناً عن وحدة اختبار خفية باسم «Umber Finch» في تطبيقات Claude، كانت تحدد الأجهزة بحسب خصائصها التقنية. وقال أدي أوسماني، الذي يعمل على Claude Code في الشركة، إنه كان ينبغي أن تكون الشركة أكثر شفافية بكثير، وإن الشيفرة فعلت أكثر مما يلزم. وأوقفت Anthropic الوحدة للجميع، وتقول إنها تحذف البيانات التي جمعتها. كما كشفت لأول مرة أن تطبيقي iOS وAndroid يحتويان على شيفرة اختبار مماثلة جرى تعطيلها أيضاً. وتقول الشركة إنها طورت الاختبار رداً على ارتفاع حاد في إساءة استخدام الحسابات، ومنها إنشاء حسابات وهمية بالجملة. وعمل الفحص في Claude Desktop من 15 إلى 27 ديسمبر 2026 على أقل من 10% من حسابات Free وPro وMax وUltra. وجمع تفاصيل عن العتاد والنظام والشبكة، لكنه لم يقرأ المحادثات ولا المستندات بحسب الشركة. وستزيل التحديثات الشيفرة.",
    "excerpt": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts."
+  },
+  {
+   "id": "6577ca1e06b8",
+   "source": "verge-ai",
+   "lang": "en",
+   "uae": false,
+   "topic": "models",
+   "published": "2026-12-29T13:00:00+00:00",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "title_ar": "حزمة أدوات المكتب في Claude خطوة منطقية نحو إغراق بيئة العمل بالمحتوى الرديء",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "summary_en": "In an opinion piece, a writer at The Verge reviews the office suite built into Anthropic's Claude chatbot, which offers docs, sheets and slides in a library tab. Users can type their own text, ask Claude to fill a page, turn a chat into a document, or turn a document into a slide deck. The author finds the idea logical but argues that placing office tools inside a chatbot blurs the line between human and AI work. After having Claude draft a meeting-prep document, the writer could not tell which ideas were their own. The author also says Claude can produce polished but hollow slides that skip the step of thinking about the message, and worries this could make workplaces messier, especially for junior employees.",
+   "summary_ar": "في مقال رأي، يراجع كاتب في موقع The Verge حزمة المكتب المدمجة في روبوت المحادثة Claude من Anthropic، وتضم مستندات وجداول وشرائح عرض في تبويب المكتبة. ويمكن للمستخدم كتابة نصه بنفسه، أو أن يطلب من Claude ملء الصفحة، أو تحويل محادثة إلى مستند، أو تحويل مستند إلى عرض تقديمي. يرى الكاتب أن الفكرة منطقية، لكنه يرى أن وضع أدوات المكتب داخل روبوت المحادثة يطمس الحد الفاصل بين عمل الإنسان وعمل الذكاء الاصطناعي. وبعد أن طلب من Claude إعداد مستند للتحضير لاجتماع، لم يعد قادراً على تحديد الأفكار التي تعود إليه. ويقول أيضاً إن Claude قادر على إنتاج شرائح أنيقة لكنها فارغة المعنى وتتجاوز خطوة التفكير في الرسالة المراد إيصالها، ويخشى أن تزداد أماكن العمل فوضى، خصوصاً بالنسبة إلى الموظفين المبتدئين.",
+   "excerpt": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?"
   },
   {
    "id": "0c742d8bacd1",

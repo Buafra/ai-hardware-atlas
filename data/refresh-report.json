@@ -1,140 +1,138 @@
 {
-  "at": "2027-01-01T18:22:15+00:00",
+  "at": "2027-01-02T02:48:35+00:00",
   "health": {
-    "successful_sources": 285,
-    "failed_sources": 11,
+    "successful_sources": 282,
+    "failed_sources": 14,
     "attempted_sources": 296
   },
   "changes": [],
   "review": [
     {
-      "url": "https://forums.developer.nvidia.com/t/introducing-the-jetson-orin-nx-series-and-jetson-agx-orin-developer-kit-availability/209139",
+      "url": "https://newsroom.amd.com/category/ai/",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
-      "url": "https://forums.developer.nvidia.com/t/jetson-orin-modules-and-developer-kit-announcements/209137",
+      "url": "https://newsroom.amd.com/category/client-computing/",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
-      "url": "https://forums.developer.nvidia.com/t/release-date-for-jetson-agx-orin-64gb-developer-kit/254524",
+      "url": "https://newsroom.amd.com/news/aai-2026-helios-update/",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1264/amd-powers-u-s-sovereign-ai-factory-supercomputers-accelerating-an-open-american-ai-stack",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://newsroom.amd.com/category/data-center/",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
       "url": "https://newsroom.amd.com/news/aai-2026-mi400-instinct-update/",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
-      "url": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/",
+      "url": "https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
-      "url": "https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/",
+      "url": "https://www.amd.com/en/blogs/2025/amd-radeon-ai-pro-r9700-to-be-available-in-workstation.html",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://newsroom.amd.com/news/amd-unveils-next-generation-amd-rdna-4-architectu/",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://newsroom.amd.com/news/amd-unveils-vision-for-an-open-ai-ecosystem-detai/",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://newsroom.amd.com/news/sc26-amd-expands-frontier-scientific-computing/",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news/new-nvidia-rtx-gpus-power-next-generation-of-workstations-and-pcs-for-millions-of-artists-designers-engineers-and-virtual-desktop-users",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-record-adoption-of-new-turing-t4-cloud-gpu-6747520",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news/nvidia-dgx-station-a100-offers-researchers-ai-data-center-in-a-box",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-inference-platforms-for-large-language-models-and-generative-ai-workloads",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news/nvidia-reveals-the-titan-of-turing-titan-rtx-6747510",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news/nvidia-sets-path-for-future-of-edge-ai-and-autonomous-machines-with-new-jetson-agx-orin-robotics-computer",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news?q=RTX+A6000",
-      "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
       "url": "https://www.amd.com/en/blogs/2025/amd-ryzen-ai-max-395-processor-breakthrough-ai-.html",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
-      "url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html",
+      "url": "https://www.amd.com/en/blogs/2026/exascale-was-the-beginning-amd-instinct--mi430x-gpus.html",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
-      "url": "https://www.amd.com/en/products/accelerators/instinct/mi400/mi450x.html",
+      "url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi325x.html",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
+    },
+    {
+      "url": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi350x.html",
+      "reason": "Official page changed; inspect timeline and unparsed specifications",
+      "at": "2027-01-02T02:48:35+00:00"
+    },
+    {
+      "url": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "reason": "Official page changed; inspect timeline and unparsed specifications",
+      "at": "2027-01-02T02:48:35+00:00"
+    },
+    {
+      "url": "https://www.amd.com/en/products/accelerators/instinct/mi400/mi430x.html",
+      "reason": "Official page changed; inspect timeline and unparsed specifications",
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
       "url": "https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
-      "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+      "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
+    },
+    {
+      "url": "https://www.amd.com/en/products/graphics/workstations/radeon-pro/w7900.html",
+      "reason": "Official page changed; inspect timeline and unparsed specifications",
+      "at": "2027-01-02T02:48:35+00:00"
+    },
+    {
+      "url": "https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-max-pro-400-series/amd-ryzen-ai-max-plus-pro-495.html",
+      "reason": "Official page changed; inspect timeline and unparsed specifications",
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
       "url": "https://www.amd.com/en/products/rackscale-solutions/helios.html",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/data-center/gb200-nvl72/",
+      "reason": "Official page changed; inspect timeline and unparsed specifications",
+      "at": "2027-01-02T02:48:35+00:00"
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/data-center/h100/",
+      "reason": "Official page changed; inspect timeline and unparsed specifications",
+      "at": "2027-01-02T02:48:35+00:00"
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3050/",
+      "reason": "Official page changed; inspect timeline and unparsed specifications",
+      "at": "2027-01-02T02:48:35+00:00"
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/",
+      "reason": "Official page changed; inspect timeline and unparsed specifications",
+      "at": "2027-01-02T02:48:35+00:00"
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "reason": "Official page changed; inspect timeline and unparsed specifications",
+      "at": "2027-01-02T02:48:35+00:00"
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "reason": "Official page changed; inspect timeline and unparsed specifications",
+      "at": "2027-01-02T02:48:35+00:00"
     },
     {
       "url": "https://www.nvidia.com/en-us/titan/titan-rtx/",
       "reason": "Official page changed; inspect timeline and unparsed specifications",
-      "at": "2027-01-01T18:22:15+00:00"
+      "at": "2027-01-02T02:48:35+00:00"
     }
   ],
   "errors": {
     "https://developer.nvidia.com/embedded/develop/roadmap": "ValueError: Source incomplete or blocked",
+    "https://forums.developer.nvidia.com/t/introducing-the-jetson-orin-nx-series-and-jetson-agx-orin-developer-kit-availability/209139": "HTTPError 429: Too Many Requests",
+    "https://forums.developer.nvidia.com/t/jetson-orin-modules-and-developer-kit-announcements/209137": "HTTPError 429: Too Many Requests",
+    "https://forums.developer.nvidia.com/t/release-date-for-jetson-agx-orin-64gb-developer-kit/254524": "HTTPError 429: Too Many Requests",
     "https://resources.nvidia.com/en-us-blackwell-architecture/blackwell-ultra-datasheet": "ValueError: Source incomplete or blocked",
     "https://resources.nvidia.com/en-us-briefcase-for-datasheets/proviz-rtx-a1000-datasheet": "ValueError: Source incomplete or blocked",
     "https://resources.nvidia.com/en-us-briefcase-for-datasheets/rtx-5000-ada-datashe": "ValueError: Source incomplete or blocked",
